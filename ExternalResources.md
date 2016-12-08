@@ -69,8 +69,7 @@ zsh (not POSIX compatible by default)
 
 Historical: Thompson shell, Bourne Shell
 
-[[A Pipe Has Two Ends. Using APL in a multiprocess/multiprocessor environment.|https://kar.kent.ac.uk/13447/]] -- 1989.  *A proposal for a flexible but easy to use syntax.*  * I offer for general consideration a device that allows data to be piped out of APL, through (a series of) shell commands, and back into APL.*
-
+[[A Pipe Has Two Ends. Using APL in a multiprocess/multiprocessor environment.|https://kar.kent.ac.uk/13447/]] -- 1989.  *A proposal for a flexible but easy to use syntax.*  ... *I offer for general consideration a device that allows data to be piped out of APL, through (a series of) shell commands, and back into APL.*
 
 TODO
 
