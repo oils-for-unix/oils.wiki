@@ -26,7 +26,7 @@ Oh is a new implementation of the [[Choc Shell|https://scholar.google.com/schola
 
 Every language seems to have an internal DSL for shell commands.  This approach has been tried repeatedly but I think it has fundamental limitations.
 
-[[plumbum for Python|https://github.com/tomerfiliba/plumbum]] 
+[[plumbum in Python|https://github.com/tomerfiliba/plumbum]]  -- *The motto of the library is "Never write shell scripts again", and thus it attempts to mimic the shell syntax ("shell combinators") where it makes sense, while keeping it all Pythonic and cross-platform.*
 
 TODO: Perl/Ruby/JavaScript/Scala/OCaml/Haskell/etc. shells
 
