@@ -19,7 +19,7 @@ Oh is a new implementation of the [[Choc Shell|https://scholar.google.com/schola
 
 [[es shell|https://wryun.github.io/es-shell/]] -- "A shell with higher order functions".  This is based on Lisp and has garbage collection.  Influenced by the rc shell.
 
-[[rc shell|https://scholar.google.com/scholar?cluster=8039020473461085552]]] -- The Plan 9 Shell.  No word splitting.  Feature set is very similar to Bourne shell or bash, but the syntax is entirely different.  "Nobody really knows what the Bourne shell's grammar is".
+[[rc shell|https://scholar.google.com/scholar?cluster=8039020473461085552]] -- The Plan 9 Shell.  No word splitting.  Feature set is very similar to Bourne shell or bash, but the syntax is entirely different.  "Nobody really knows what the Bourne shell's grammar is".
 
 ## POSIX Shells
 
