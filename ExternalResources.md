@@ -42,16 +42,17 @@ Every language seems to have an internal DSL for shell commands.  This approach 
 
 [[psh in Perl|https://gnp.github.io/psh/]] -- *Perl Shell (psh) combines aspects of bash and other shells with the power of Perl scripting*.  This one is notable because Perl has a heavy influence from shell, sed, and awk.  It appears it's still not close enough.
 
+[[scsh in Scheme|https://scsh.net/]] -- *Scsh has two main components: a process notation for running programs and setting up pipelines and redirections, and a complete syscall library for low-level access to the operating system*.  Oil also aims to have a complete syscall library.
+
 [[Ammonite-Ops in Scala|http://www.lihaoyi.com/Ammonite/#Ammonite-Ops]] -- *a library to make common filesystem operations in Scala as concise and easy-to-use as from the Bash shell*
 
 [[HSH in Haskell|https://github.com/jgoerzen/hsh/wiki]] -- *HSH is designed to let you mix and match shell expressions with Haskell programs.*
 
-[[scsh in Scheme|https://scsh.net/]] -- *Scsh has two main components: a process notation for running programs and setting up pipelines and redirections, and a complete syscall library for low-level access to the operating system*.  Oil also aims to have a complete syscall library.
+[[Caml-Shcaml: an OCaml Library for Unix Shell Programming|https://scholar.google.com/scholar?cluster=16784460611035264561&hl]]
 
+### Shell Complements
 
-TODO: Perl/JavaScript/OCaml/etc. shells
-
-
+[[ShellJs|https://github.com/shelljs/shelljs]] -- This is the opposite of a shell in JavaScript -- it's all the Unix utilities in JavaScript, and you use JS as your shell language.
 
 ## Scientific Workflow Languages
 
@@ -68,6 +69,8 @@ GNU bash -- most popular shell in the world, on Linux, Mac, Windows
 ksh / pdksh / mksh -- ksh was a proprietary extension of the original Bourne shell; pdksh was an open source clone of ksh; mksh is a fork of pdksh and used on Android.
 
 dash / busybox ash (same lineage)
+
+busybox hush -- shell in one file.
 
 yash -- ground up.  Includes line editing library.  Debian package.
 
