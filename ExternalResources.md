@@ -102,3 +102,7 @@ TODO
 ## Tools  / Software
 
 See http://www.oilshell.org/cross-ref.html
+
+## Interesting Links
+
+[[Unix Shell on Wikipedia|https://en.wikipedia.org/wiki/Unix_shell]] -- Some useful links, most of which are on this page.
