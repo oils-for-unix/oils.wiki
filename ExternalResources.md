@@ -20,6 +20,10 @@ Oh is a new implementation of the [[Choc Shell|https://scholar.google.com/schola
 
 [[rc shell|https://scholar.google.com/scholar?cluster=8039020473461085552]] -- The Plan 9 Shell.  No word splitting.  Feature set is very similar to Bourne shell or bash, but the syntax is entirely different.  "Nobody really knows what the Bourne shell's grammar is".
 
+## Scientific Workflow Languages
+
+TODO
+
 ## POSIX Shells
 
 See list starting at http://www.oilshell.org/cross-ref.html#bash
