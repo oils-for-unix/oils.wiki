@@ -26,6 +26,8 @@ Oh is a new implementation of the [[Choc Shell|https://scholar.google.com/schola
 
 Every language seems to have an internal DSL for shell commands.  This approach has been tried repeatedly but I think it has fundamental limitations.
 
+[[xonsh|http://xon.sh/index.html]] -- *Xonsh is a Python-ish, BASHwards-looking shell language and command prompt. The language is a superset of Python 3.4+ with additional shell primitives that you are used to from Bash and IPython*.  This is focused on the interactive use case, and isn't its own programming language.  It's written in Python and exposes Python to the user.
+
 [[plumbum in Python|https://github.com/tomerfiliba/plumbum]]  -- *The motto of the library is "Never write shell scripts again", and thus it attempts to mimic the shell syntax ("shell combinators") where it makes sense, while keeping it all Pythonic and cross-platform.*
 
 TODO: Perl/Ruby/JavaScript/Scala/OCaml/Haskell/etc. shells
