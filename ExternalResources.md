@@ -40,11 +40,14 @@ Every language seems to have an internal DSL for shell commands.  This approach 
 
 [[Shell in Ruby|http://ruby-doc.org/stdlib-2.3.3/libdoc/shell/rdoc/Shell.html]] -- *It provides users the ability to execute commands with filters and pipes, like sh/csh by using native facilities of Ruby.*  This is in the standard library?
 
-[[Ammonite-Ops|http://www.lihaoyi.com/Ammonite/#Ammonite-Ops]] -- *a library to make common filesystem operations in Scala as concise and easy-to-use as from the Bash shell*
+[[psh in Perl|https://gnp.github.io/psh/]] -- *Perl Shell (psh) combines aspects of bash and other shells with the power of Perl scripting*.  This one is notable because Perl has a heavy influence from shell, sed, and awk.  It appears it's still not close enough.
+
+[[Ammonite-Ops in Scala|http://www.lihaoyi.com/Ammonite/#Ammonite-Ops]] -- *a library to make common filesystem operations in Scala as concise and easy-to-use as from the Bash shell*
 
 [[HSH in Haskell|https://github.com/jgoerzen/hsh/wiki]] -- *HSH is designed to let you mix and match shell expressions with Haskell programs.*
 
 [[scsh in Scheme|https://scsh.net/]] -- *Scsh has two main components: a process notation for running programs and setting up pipelines and redirections, and a complete syscall library for low-level access to the operating system*.  Oil also aims to have a complete syscall library.
+
 
 TODO: Perl/JavaScript/OCaml/etc. shells
 
