@@ -1,6 +1,6 @@
 # Resources on Unix Shells, Programming Language Design, and Implementation
 
-## Active Alternative Shells
+## Active Alternative Shell Languages
 
 [[Fish Shell|https://fishshell.com/]] -- Probably the most popular non-POSIX shell.  Focused on the interactive use case, but also has a new programming language.
 
@@ -16,7 +16,7 @@ Oh is a new implementation of the [[Choc Shell|https://scholar.google.com/schola
 
 [[PowerShell|https://github.com/PowerShell/PowerShell]] -- Microsoft's shell that deals with structured data, and has "workflows".  Not a Unix shell.  Depends on a big VM.  850K lines of C# code.
 
-## Dormant/Historical Alternative Shells
+## Dormant/Historical Alternative Shell Languages
 
 [[shok|http://shok.io/]] -- Cross-platform shell, appears to be dormant as of 2014.  [[Hacker News Thread|https://news.ycombinator.com/item?id=6978496]].
 
@@ -24,11 +24,15 @@ Oh is a new implementation of the [[Choc Shell|https://scholar.google.com/schola
 
 [[rc shell|https://scholar.google.com/scholar?cluster=8039020473461085552]] -- The Plan 9 Shell.  No word splitting.  Feature set is very similar to Bourne shell or bash, but the syntax is entirely different.  "Nobody really knows what the Bourne shell's grammar is".
 
+## Interactive Shells
+
+This section is for shells which are only interactive -- they do not define a new syntax for programming, i.e. they borrow the syntax from another language or combination of languages.
+
+[[xonsh|http://xon.sh/index.html]] -- *Xonsh is a Python-ish, BASHwards-looking shell language and command prompt. The language is a superset of Python 3.4+ with additional shell primitives that you are used to from Bash and IPython*.  This is focused on the interactive use case, and isn't its own programming language.  It's written in Python and exposes Python to the user.
+
 ## Language-Specific Shells
 
 Every language seems to have an internal DSL for shell commands.  This approach has been tried repeatedly but I think it has fundamental limitations.
-
-[[xonsh|http://xon.sh/index.html]] -- *Xonsh is a Python-ish, BASHwards-looking shell language and command prompt. The language is a superset of Python 3.4+ with additional shell primitives that you are used to from Bash and IPython*.  This is focused on the interactive use case, and isn't its own programming language.  It's written in Python and exposes Python to the user.
 
 [[plumbum in Python|https://github.com/tomerfiliba/plumbum]]  -- *The motto of the library is "Never write shell scripts again", and thus it attempts to mimic the shell syntax ("shell combinators") where it makes sense, while keeping it all Pythonic and cross-platform.*
 
