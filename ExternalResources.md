@@ -22,6 +22,16 @@ Oh is a new implementation of the [[Choc Shell|https://scholar.google.com/schola
 
 [[rc shell|https://scholar.google.com/scholar?cluster=8039020473461085552]] -- The Plan 9 Shell.  No word splitting.  Feature set is very similar to Bourne shell or bash, but the syntax is entirely different.  "Nobody really knows what the Bourne shell's grammar is".
 
+## Language-Specific Shells
+
+Every language seems to have an internal DSL for shell commands.  This approach has been tried repeatedly but I think it has fundamental limitations.
+
+[[plumbum for Python|https://github.com/tomerfiliba/plumbum]] 
+
+TODO: Perl/Ruby/JavaScript/Scala/OCaml/Haskell/etc. shells
+
+
+
 ## Scientific Workflow Languages
 
 TODO
