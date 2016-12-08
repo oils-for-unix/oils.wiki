@@ -36,7 +36,11 @@ Every language seems to have an internal DSL for shell commands.  This approach 
 
 [[Ammonite-Ops|http://www.lihaoyi.com/Ammonite/#Ammonite-Ops]] -- *a library to make common filesystem operations in Scala as concise and easy-to-use as from the Bash shell*
 
-TODO: Perl/Ruby/JavaScript/Scala/OCaml/Haskell/etc. shells
+[[HSH in Haskell|https://github.com/jgoerzen/hsh/wiki]] -- *HSH is designed to let you mix and match shell expressions with Haskell programs.*
+
+[[scsh in Scheme|https://scsh.net/]] -- *Scsh has two main components: a process notation for running programs and setting up pipelines and redirections, and a complete syscall library for low-level access to the operating system*.  Oil also aims to have a complete syscall library.
+
+TODO: Perl/Ruby/JavaScript/OCaml/etc. shells
 
 
 
