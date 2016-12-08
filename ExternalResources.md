@@ -106,3 +106,10 @@ See http://www.oilshell.org/cross-ref.html
 ## Interesting Links
 
 [[Unix Shell on Wikipedia|https://en.wikipedia.org/wiki/Unix_shell]] -- Some useful links, most of which are on this page.
+
+[[comp.unix.shell thread|http://unix.derkeiler.com/Newsgroups/comp.unix.shell/2009-10/msg00324.html]] -- A huge list of links to shell implementations.
+
+[[libc manual: Implementing a Job Control Shell|https://www.gnu.org/software/libc/manual/html_node/Implementing-a-Shell.html]]
+
+[[Notes on coprocesses|http://www.ict.griffith.edu.au/anthony/info/co-processing/general_hints.txt]]
+
