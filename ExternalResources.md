@@ -77,9 +77,15 @@ yash -- ground up.  Includes line editing library.  Debian package.
 zsh (not POSIX compatible by default) 
 
 
-## Academic Papers
+## Publications and Academic Papers
 
-Historical: Thompson shell, Bourne Shell
+TODO:
+
+* Thompson shell 
+* Bourne Shell
+* ksh paper (Usenix)
+* bash papers
+
 
 [[A Pipe Has Two Ends. Using APL in a multiprocess/multiprocessor environment.|https://kar.kent.ac.uk/13447/]] -- 1989.  *A proposal for a flexible but easy to use syntax.*  ... *I offer for general consideration a device that allows data to be piped out of APL, through (a series of) shell commands, and back into APL.*
 
