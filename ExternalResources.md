@@ -2,18 +2,54 @@
 
 ## Active Alternative Shells
 
-[[Oh Shell|https://github.com/michaelmacinnis/oh]] -- Successor to Choc Shell
+[[Oh Shell|https://github.com/michaelmacinnis/oh]] -- Goal: combine good programming features and an interactive shell.  Successor to Choc Shell.  Influenced by Lisp, has prototypical inheritance, CSP with channels and threads.
 
-[[Mash Shell|http://mash-shell.org/]] ([[Github|https://github.com/mdr/mash]])
+[[NGS|https://github.com/ilyash/ngs]] -- Next Generation Unix Shell.  Idempotent actions.  Interactivity (browser UI).
+
+[[Elvish|https://github.com/elves/elvish]] -- Goal: good programming features.
+
+[[Mash Shell|http://mash-shell.org/]] ([[Github|https://github.com/mdr/mash]]) -- An object shell.  Dealing with structured data.
+
+[[PowerShell|https://github.com/PowerShell/PowerShell]] -- Microsoft's shell that deals with structured data, and has "workflows".  Not a Unix shell.  Depends on a big VM.  850K lines of C# code.
 
 
 ## Historical Alternative Shells
 
+es shell
 
-[[Alternative Shells]]
+rc shell
 
-[[Historical Shells]]
 
-[[Videos]] -- Programming Design and Implementation
+## POSIX Shells
 
-[[Books]] -- Programming Design and Implementation
+See list starting at http://www.oilshell.org/cross-ref.html#bash
+
+GNU bash -- most popular shell in the world, on Linux, Mac, Windows
+
+ksh / pdksh / mksh -- ksh was a proprietary extension of the original Bourne shell; pdksh was an open source clone of ksh; mksh is a fork of pdksh and used on Android.
+
+dash / busybox ash (same lineage)
+
+yash -- ground up.  Includes line editing library.
+
+zsh (not POSIX compatible by default) 
+
+
+## Academic Papers
+
+Historical: Thompson shell, Bourne Shell
+
+## Videos
+
+Programming Design and Implementation
+
+## Books
+
+Programming Design and Implementation
+
+See http://www.oilshell.org/cross-ref.html
+
+## Tools  / Software
+
+See http://www.oilshell.org/cross-ref.html
+
