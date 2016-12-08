@@ -14,7 +14,9 @@ Oh is a new implementation of the [[Choc Shell|https://scholar.google.com/schola
 
 [[PowerShell|https://github.com/PowerShell/PowerShell]] -- Microsoft's shell that deals with structured data, and has "workflows".  Not a Unix shell.  Depends on a big VM.  850K lines of C# code.
 
-## Historical Alternative Shells
+## Dormant/Historical Alternative Shells
+
+[[http://shok.io/|shok]] -- Cross-platform shell, appears to be dormant as of 2014.  [[Hacker News Thread|https://news.ycombinator.com/item?id=6978496]].
 
 [[es shell|https://wryun.github.io/es-shell/]] -- "A shell with higher order functions".  Based on Lisp and has garbage collection.  Influenced by the rc shell.
 
