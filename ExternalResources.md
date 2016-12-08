@@ -16,7 +16,7 @@ Oh is a new implementation of the [[Choc Shell|https://scholar.google.com/schola
 
 ## Dormant/Historical Alternative Shells
 
-[[http://shok.io/|shok]] -- Cross-platform shell, appears to be dormant as of 2014.  [[Hacker News Thread|https://news.ycombinator.com/item?id=6978496]].
+[[shok|http://shok.io/]] -- Cross-platform shell, appears to be dormant as of 2014.  [[Hacker News Thread|https://news.ycombinator.com/item?id=6978496]].
 
 [[es shell|https://wryun.github.io/es-shell/]] -- "A shell with higher order functions".  Based on Lisp and has garbage collection.  Influenced by the rc shell.
 
