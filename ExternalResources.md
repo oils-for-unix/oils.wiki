@@ -30,9 +30,9 @@ This section is for shells which are only interactive -- they do not define a ne
 
 [[xonsh|http://xon.sh/index.html]] -- *Xonsh is a Python-ish, BASHwards-looking shell language and command prompt. The language is a superset of Python 3.4+ with additional shell primitives that you are used to from Bash and IPython*.  This is focused on the interactive use case, and isn't its own programming language.  It's written in Python and exposes Python to the user.
 
-## Language-Specific Shells
+## Internal Shell DSLs in Various Languages
 
-Every language seems to have an internal DSL for shell commands.  This approach has been tried repeatedly but I think it has fundamental limitations.
+Every language seems to have an internal DSL for shell commands.  This approach is probably OK for small things, but I haven't seen it in the wild in major pieces of software.
 
 [[plumbum in Python|https://github.com/tomerfiliba/plumbum]]  -- *The motto of the library is "Never write shell scripts again", and thus it attempts to mimic the shell syntax ("shell combinators") where it makes sense, while keeping it all Pythonic and cross-platform.*
 
@@ -45,6 +45,8 @@ Every language seems to have an internal DSL for shell commands.  This approach 
 [[psh in Perl|https://gnp.github.io/psh/]] -- *Perl Shell (psh) combines aspects of bash and other shells with the power of Perl scripting*.  This one is notable because Perl has a heavy influence from shell, sed, and awk.  It appears it's still not close enough.
 
 [[scsh in Scheme|https://scsh.net/]] -- *Scsh has two main components: a process notation for running programs and setting up pipelines and redirections, and a complete syscall library for low-level access to the operating system*.  Oil also aims to have a complete syscall library.
+
+[[inferior-shell in Common Lisp|http://quickdocs.org/inferior-shell/]] -- *This CL library allows you to spawn local or remote processes and shell pipes. It lets me use CL in many cases where I would previously write shell scripts.*
 
 [[Ammonite-Ops in Scala|http://www.lihaoyi.com/Ammonite/#Ammonite-Ops]] -- *a library to make common filesystem operations in Scala as concise and easy-to-use as from the Bash shell*
 
