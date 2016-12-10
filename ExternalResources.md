@@ -30,6 +30,8 @@ Oh is a new implementation of the [[Choc Shell|https://scholar.google.com/schola
 
 [[Miller|http://johnkerl.org/miller/doc/index.html]] ([[Language Reference|http://johnkerl.org/miller/doc/reference.html]]) -- *Miller is like awk, sed, cut, join, and sort for name-indexed data such as CSV, TSV, and tabular JSON.*  Written in C.
 
+[[TXR|http://nongnu.org/txr/]] -- *TXR is a pragmatic, convenient tool ready to take on your daily hacking challenges with its dual personality: its whole-document pattern matching and extraction language for scraping information from arbitrary text sources, and its powerful data-processing language to slice through problems like a hot knife through butter. Many tasks can be accomplished with TXR "one liners" directly from your system prompt.*  There is a TXR Lisp and then it is embedded in a pattern language.  Sort of like the reverse of a template language?
+
 [[jq|https://stedolan.github.io/jq/]] -- *jq is like sed for JSON data - you can use it to slice and filter and map and transform structured data with the same ease that sed, awk, grep and friends let you play with text.*  Written in C.
 
 #### Dormant
