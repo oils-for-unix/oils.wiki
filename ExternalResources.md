@@ -2,13 +2,13 @@
 
 ## Active Alternative Shell Languages
 
-[[Fish Shell|https://fishshell.com/]] -- Probably the most popular non-POSIX shell.  Focused on the interactive use case, but also has a new programming language.
+[[Fish Shell|https://fishshell.com/]] -- Probably the most popular non-POSIX shell.  Focused on the interactive use case, but also has a new programming language.  Written in C++.
 
 [[Oh Shell|https://github.com/michaelmacinnis/oh]] -- Goal: combine good programming features and an interactive shell. Influenced by Lisp, has prototypical inheritance, CSP with channels and threads.
 
 Oh is a new implementation of the [[Choc Shell|https://scholar.google.com/scholar?cluster=9993440116444147516]] in Go.  This master's thesis has a great historical overview of shells and a motivation for putting programming language features in a shell.
 
-[[NGS|https://github.com/ilyash/ngs]] ([[Blog by Ilya Sher|https://ilya-sher.org/]])-- Next Generation Unix Shell.  Idempotent actions.  Interactivity (browser UI).
+[[NGS|https://github.com/ilyash/ngs]] ([[Blog by Ilya Sher|https://ilya-sher.org/]])-- Next Generation Unix Shell.  Idempotent actions.  Interactivity (browser UI).  Written in C.
 
 [[Elvish|https://github.com/elves/elvish]] -- Goal: good programming features.  Written in Go.
 
