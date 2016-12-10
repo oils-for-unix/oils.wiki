@@ -32,6 +32,7 @@ PowerShell?
 ## Domain-Specific Languages
 
 - sqlite: uses bespoke Lemon parser generator (bottom up).
+- protobuf compiler: hand-written lexer and recursive descent parser.  (What about other schema languages?)
 
 ## Other Programming Languages
 
