@@ -27,6 +27,7 @@ PowerShell?
 ## Build Tools
 
 - Ninja: re2c for lexer (for speed, used to be hand-coded), recursive descent for parser.
+- Bazel: hand-coded lexer and recursive descent parser
 
 ## Domain-Specific Languages
 
@@ -41,8 +42,14 @@ PowerShell?
 - Ruby
 - Perl
 - Lua: hand-coded lexer and recursive descent parser in C.  There is no AST because it generates code while parsing!
+- Wren: hand-coded lexer, recursive descent with Pratt parsing.
 - v8
+- Dart
+- CoffeeScript: hand-coded lexer with regexes, token "fixups", JISON bottom up parser
 - Julia: lexer and parser are hand-written in femtolisp!  Enables Julia macros.
 - Clang -- hand-written parser, enormous hand-written AST with C++ classes
 - Go: hand-written C that was automatically converted to Go
-- CoffeeScript: hand-coded lexer with regexes, token "fixups", JISON bottom up parser
+- Rust
+- OCaml
+- Haskell
+
