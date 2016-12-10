@@ -16,7 +16,7 @@ Oh is a new implementation of the [[Choc Shell|https://scholar.google.com/schola
 
 [[PowerShell|https://github.com/PowerShell/PowerShell]] -- Microsoft's shell that deals with structured data, and has "workflows".  Not a Unix shell.  Depends on a big VM.  850K lines of C# code.
 
-### Dormant/Historical Alternative Shell Languages
+### Dormant/Historical
 
 [[shok|http://shok.io/]] ([[Github|https://github.com/nfomon/shok]]) -- Cross-platform shell, appears to be dormant as of 2014.  [[Hacker News Thread|https://news.ycombinator.com/item?id=6978496]].  Written in C++ (with Boost), and some Python.
 
@@ -24,7 +24,7 @@ Oh is a new implementation of the [[Choc Shell|https://scholar.google.com/schola
 
 [[rc shell|https://scholar.google.com/scholar?cluster=8039020473461085552]] -- The Plan 9 Shell.  No word splitting.  Feature set is very similar to Bourne shell or bash, but the syntax is entirely different.  "Nobody really knows what the Bourne shell's grammar is".
 
-## Active Awk/Sed-Like Languages
+## Awk/Sed-Like Languages
 
 [[Tab Language|http://tkatchev.bitbucket.org/tab/]] -- An interesting statically-typed, non Turing complete language that apparently fills the niche of Awk.  Written in C++.
 
@@ -32,7 +32,7 @@ Oh is a new implementation of the [[Choc Shell|https://scholar.google.com/schola
 
 [[jq|https://stedolan.github.io/jq/]] -- *jq is like sed for JSON data - you can use it to slice and filter and map and transform structured data with the same ease that sed, awk, grep and friends let you play with text.*  Written in C.
 
-### Dormant Awk-like languages
+### Dormant
 
 [[r17|http://www.rseventeen.com/]] ([[Github|https://github.com/matthewnourse/r17]], written in C++) -- *A flexible, scalable, relational data mining language*.  No releases since 2013.
    - *r17's syntax is a cross between UNIX shell and SQL.*
