@@ -36,8 +36,9 @@ PowerShell?
    - generated AST, with Zephyr ASDL
 - Ruby
 - Perl
-- Julia: lexer and parser are hand-written in femtolisp!  Enables Julia macros.
+- Lua: hand-coded lexer and recursive descent parser in C.  There is no AST because it generates code while parsing!
 - v8
+- Julia: lexer and parser are hand-written in femtolisp!  Enables Julia macros.
 - Clang -- hand-written parser, enormous hand-written AST with C++ classes
 - Go: hand-written C that was automatically converted to Go
 - CoffeeScript: hand-coded lexer with regexes, token "fixups", JISON bottom up parser
