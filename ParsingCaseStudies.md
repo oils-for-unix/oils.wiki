@@ -24,6 +24,10 @@ See [[ExternalResources]]
 
 PowerShell?
 
+## Build Tools
+
+- Ninja: re2c for lexer (for speed, used to be hand-coded), recursive descent for parser.
+
 ## Other Language Implementaitons
 
 - Python
