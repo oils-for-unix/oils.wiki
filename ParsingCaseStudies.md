@@ -42,13 +42,17 @@ PowerShell?
    - generated AST, with Zephyr ASDL
 - Ruby
 - Perl
+- PHP
 - Lua: hand-coded lexer and recursive descent parser in C.  There is no AST because it generates code while parsing!
 - Wren: hand-coded lexer, recursive descent with Pratt parsing.
 - Dart
 - CoffeeScript: hand-coded lexer with regexes, token "fixups", JISON bottom up parser
+- Java
+- C#
 - Clang -- hand-written parser, enormous hand-written AST with C++ classes
 - Go: hand-written C that was automatically converted to Go
 - Rust
+- Swift
 - OCaml
 - Haskell
 
