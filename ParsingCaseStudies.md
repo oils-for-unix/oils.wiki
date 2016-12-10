@@ -4,7 +4,7 @@ What algorithms and tools do production-quality languages use for parsing?
 ## POSIX Shells
 
 - bash: multiple parsers.  yacc is used for the command language (judged to be a mistake in retrospect)
-- dash: hand-written lexer, recursive descent parser
+- dash: hand-written lexer, recursive descent parser, generated AST nodes
 - mksh: stateful lexer
 - zsh: 
 
@@ -21,4 +21,4 @@ See [[ExternalResources]]
 - Ruby
 - Perl
 - v8
-
+- CoffeeScript: hand-coded lexer with regexes, token "fixups", JISON bottom up parser
