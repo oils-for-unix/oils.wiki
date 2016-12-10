@@ -12,6 +12,8 @@ TODO: Add links
 - bash: multiple parsers.
    - yacc is used for the command language (judged to be a mistake in retrospect). 
    - recursive descent (Wirth-style) is used for arithmetic, i.e. `$(( ))`
+   - recursive descent for boolean language [[ ]] (in parse.y)
+   - ad hoc parser for variable/word language
 - dash: hand-written lexer, recursive descent parser, generated AST nodes
 - mksh: stateful lexer
 - zsh: 
@@ -29,6 +31,6 @@ See [[ExternalResources]]
 - Ruby
 - Perl
 - v8
-- Clang -- hand-written parser
+- Clang -- hand-written parser, enormous hand-written AST with C++ classes
 - Go: hand-written C that was automatically converted to Go
 - CoffeeScript: hand-coded lexer with regexes, token "fixups", JISON bottom up parser
