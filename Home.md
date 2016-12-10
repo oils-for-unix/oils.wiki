@@ -4,3 +4,11 @@ Welcome to the oil wiki!
 
 [[External Resources|ExternalResources]] -- External Resources on Unix shells, programming language design, and implementation
 
+## Programming Language Implementation
+
+[[Parsing Case Studies|ParsingCaseStudies]] -- What algorithms and tools do production-quality languages use for parsing?
+
+[[Bootstrapping Case Studies|BootstrappingCaseStudies]] -- How are languages bootstrapped?
+
+
+
