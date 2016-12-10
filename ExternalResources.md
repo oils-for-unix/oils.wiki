@@ -16,6 +16,10 @@ Oh is a new implementation of the [[Choc Shell|https://scholar.google.com/schola
 
 [[PowerShell|https://github.com/PowerShell/PowerShell]] -- Microsoft's shell that deals with structured data, and has "workflows".  Not a Unix shell.  Depends on a big VM.  850K lines of C# code.
 
+## Active Awk-Like Languages
+
+[[Tab Language|http://tkatchev.bitbucket.org/tab/]] -- An interesting statically-typed, non Turing complete language that apparently fills the niche of Awk.
+
 ## Dormant/Historical Alternative Shell Languages
 
 [[shok|http://shok.io/]] ([[Github|https://github.com/nfomon/shok]]) -- Cross-platform shell, appears to be dormant as of 2014.  [[Hacker News Thread|https://news.ycombinator.com/item?id=6978496]].  Written in C++ (with Boost), and some Python.
