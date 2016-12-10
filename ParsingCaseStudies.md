@@ -22,6 +22,8 @@ TODO: Add links
 
 See [[ExternalResources]]
 
+PowerShell?
+
 ## Other Language Implementaitons
 
 - Python
@@ -30,6 +32,7 @@ See [[ExternalResources]]
    - generated AST, with Zephyr ASDL
 - Ruby
 - Perl
+- Julia: lexer and parser are hand-written in femtolisp!  Enables Julia macros.
 - v8
 - Clang -- hand-written parser, enormous hand-written AST with C++ classes
 - Go: hand-written C that was automatically converted to Go
