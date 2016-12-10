@@ -18,7 +18,7 @@ Oh is a new implementation of the [[Choc Shell|https://scholar.google.com/schola
 
 ## Active Awk/Sed-Like Languages
 
-[[Tab Language|http://tkatchev.bitbucket.org/tab/]] -- An interesting statically-typed, non Turing complete language that apparently fills the niche of Awk.
+[[Tab Language|http://tkatchev.bitbucket.org/tab/]] -- An interesting statically-typed, non Turing complete language that apparently fills the niche of Awk.  Written in C++.
 
 [[Miller|http://johnkerl.org/miller/doc/index.html]] ([[Language Reference|http://johnkerl.org/miller/doc/reference.html]]) -- *Miller is like awk, sed, cut, join, and sort for name-indexed data such as CSV, TSV, and tabular JSON.*  Written in C.
 
