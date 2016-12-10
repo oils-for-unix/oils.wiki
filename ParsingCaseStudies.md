@@ -45,18 +45,25 @@ PowerShell?
 - Wren: hand-coded lexer, recursive descent with Pratt parsing.
 - Dart
 - CoffeeScript: hand-coded lexer with regexes, token "fixups", JISON bottom up parser
-- Julia: lexer and parser are hand-written in femtolisp!  Enables Julia macros.
 - Clang -- hand-written parser, enormous hand-written AST with C++ classes
 - Go: hand-written C that was automatically converted to Go
 - Rust
 - OCaml
 - Haskell
 
+- Awk: sort of a poster child for yacc.
+
+- Scientific languages
+   - Julia: lexer and parser are hand-written in femtolisp!  Enables Julia macros.
+   - R
+   - Mathematica?
+
 - JavaScript
     - v8
     - duktape
     - mujs
-    - narcissus (JS in JS)
+    - narcissus (JS - Awkin JS)
+
 
 Tiny Languages
 
