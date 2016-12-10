@@ -28,7 +28,11 @@ PowerShell?
 
 - Ninja: re2c for lexer (for speed, used to be hand-coded), recursive descent for parser.
 
-## Other Language Implementaitons
+## Domain-Specific Languages
+
+- sqlite: uses bespoke Lemon parser generator (bottom up).
+
+## Other Programming Languages
 
 - Python
    - hand-coded lexer with indentation stack
