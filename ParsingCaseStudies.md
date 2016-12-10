@@ -43,7 +43,6 @@ PowerShell?
 - Perl
 - Lua: hand-coded lexer and recursive descent parser in C.  There is no AST because it generates code while parsing!
 - Wren: hand-coded lexer, recursive descent with Pratt parsing.
-- v8
 - Dart
 - CoffeeScript: hand-coded lexer with regexes, token "fixups", JISON bottom up parser
 - Julia: lexer and parser are hand-written in femtolisp!  Enables Julia macros.
@@ -52,4 +51,15 @@ PowerShell?
 - Rust
 - OCaml
 - Haskell
+
+- JavaScript
+    - v8
+    - duktape
+    - mujs
+    - narcissus (JS in JS)
+
+Tiny Languages
+
+- TCC 
+- tinypy -- Pratt parsing in Python.
 
