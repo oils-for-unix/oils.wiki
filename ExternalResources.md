@@ -152,7 +152,7 @@ See http://www.oilshell.org/cross-ref.html
 
 [[Unix Shell on Wikipedia|https://en.wikipedia.org/wiki/Unix_shell]] -- Some useful links, most of which are on this page.
 
-[[List of build automation software on Wikipedia||https://en.wikipedia.org/wiki/List_of_build_automation_software]]
+[[List of build automation software on Wikipedia|https://en.wikipedia.org/wiki/List_of_build_automation_software]]
 
 [[UNIX Shell Implementations on rosettacode.org|https://rosettacode.org/wiki/Category:UNIX_Shell_Implementations]] 
 
