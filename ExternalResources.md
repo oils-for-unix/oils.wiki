@@ -76,6 +76,8 @@ Every language seems to have an internal DSL for shell commands.  This approach 
 
 As with shells, each language community has explored idea of using their language to express build rules.
 
+[[SCons in Python|http://scons.org/]] -- *Configuration files are Python scripts--use the power of a real programming language to solve build problems*
+
 [[Rake in Ruby|https://github.com/ruby/rake]] -- *Rakefiles (rake's version of Makefiles) are completely defined in standard Ruby syntax*.  The book Beautiful Code has an essay by Matz which discusses why this is possible and nice in Ruby.
 
 [[Jake in JavaScript|http://jakejs.com/docs#overview_jakefile_syntax]] -- *A Jakefile is just executable JavaScript. You can include whatever JavaScript you want in it.*
