@@ -72,6 +72,19 @@ Every language seems to have an internal DSL for shell commands.  This approach 
 
 [[Caml-Shcaml: an OCaml Library for Unix Shell Programming|https://scholar.google.com/scholar?cluster=16784460611035264561&hl]]
 
+### Internal Build Tool DSLs
+
+As with shells, each language community has explored idea of using their language to express build rules.
+
+[[Rake in Ruby|https://github.com/ruby/rake]] -- *Rakefiles (rake's version of Makefiles) are completely defined in standard Ruby syntax*.  The book Beautiful Code has an essay by Matz which discusses why this is possible and nice in Ruby.
+
+[[Jake in JavaScript|http://jakejs.com/docs#overview_jakefile_syntax]] -- *A Jakefile is just executable JavaScript. You can include whatever JavaScript you want in it.*
+
+[[Grunt in JavaScript|http://gruntjs.com/sample-gruntfile]] -- This is called a "task runner" rather than a build tool.  A **shell** is also a task runner!  The Gruntfile can execute arbitrary code and do I/O, i.e. read package.json files.
+
+[[Shake in Haskell|http://shakebuild.com/why]] -- *Shake is implemented as a Haskell library, and Shake build systems are structured as Haskell programs which make heavy use of the Shake library functions*
+
+
 ### Shell Complements
 
 [[ShellJs|https://github.com/shelljs/shelljs]] -- This is the opposite of a shell in JavaScript -- it's all the Unix utilities in JavaScript, and you use JS as your shell language.
