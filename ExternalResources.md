@@ -86,6 +86,8 @@ As with shells, each language community has explored idea of using their languag
 
 [[Shake in Haskell|http://shakebuild.com/why]] -- *Shake is implemented as a Haskell library, and Shake build systems are structured as Haskell programs which make heavy use of the Shake library functions*
 
+[[sbt in Scala|http://www.scala-sbt.org/0.13/docs/index.html]] -- *Scala-based build definition that can use the full flexibility of Scala code*
+
 
 ### Shell Complements
 
