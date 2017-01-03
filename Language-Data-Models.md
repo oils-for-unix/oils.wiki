@@ -11,7 +11,7 @@ https://news.ycombinator.com/item?id=13293290
 - Python: untyped object graph only!  Pandas adds homogeneous arrays.  (Values have types, but the composites don't have types)
 - Lua: same as Python, but no Pandas
 - Perl: same as Python
-- shell: POSIX shell has no model -- just strings.  Bash has half an array type and an associative array type which are sort of like an untyped COBOL records system.
+- shell: POSIX shell has no model -- just strings.  Bash has half an array type and an associative array type which are sort of like an untyped COBOL records system.  (He mentions the hierarchical file system as a model, which is shell's answer for more structured data, but that proves it doesn't belong in the taxonomy)
 - OCaml: typed object graph.  It might have arrays, but typed linked lists are more central (and same with SML)
 - Scientific Languages
   - R: untyped object graph + homogeneous arrays, tables of heterogeneous columns
