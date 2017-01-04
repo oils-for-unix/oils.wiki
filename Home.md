@@ -13,3 +13,7 @@ Welcome to the oil wiki!
 ## Programming Language Design
 
 [[Language Data Models]]
+
+### Programming Patterns
+
+[[Exhaustive Test Suite]]
