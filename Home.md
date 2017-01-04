@@ -14,7 +14,7 @@ Welcome to the oil wiki!
 
 [[Language Data Models]]
 
-### Programming Patterns
+## Programming Patterns
 
 [[Exhaustive Test Suite]]
 
