@@ -17,3 +17,5 @@ Welcome to the oil wiki!
 ### Programming Patterns
 
 [[Exhaustive Test Suite]]
+
+[[Language Subsets]]
