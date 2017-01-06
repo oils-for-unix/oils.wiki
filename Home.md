@@ -24,4 +24,9 @@ Welcome to the oil wiki!
 
 [[Language Subsets]]
 
+## Blog Post Ideas
+
+* Other languages: Clang AST, TypeScript external visitors with "switch", TableGen language in LLVM.
+
+
 
