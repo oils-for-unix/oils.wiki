@@ -26,7 +26,8 @@ Welcome to the oil wiki!
 
 ## Blog Post Ideas
 
-* Other languages: Clang AST, TypeScript external visitors with "switch", TableGen language in LLVM.
+* Other languages: Clang AST, TypeScript external visitors with "switch", TableGen language in LLVM, sh/awk/C code gen in most shells.
+
 
 
 
