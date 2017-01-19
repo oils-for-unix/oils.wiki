@@ -14,7 +14,7 @@ Design a modern Unix shell that can do everything bash/zsh/etc. can do, and more
 
 - Easy upgrade path from bash, the most popular shell in the world.  To do this, I've written a [very compatible bash parser][bash-parser], which will allow automatic conversion of bash (osh) to oil.  So the language has a different syntax and a superset of bash semantics.
 
-- Consistent syntax.  POSIX sh and bash have evolved many quirks.
+- Consistent syntax.  POSIX sh and bash have evolved [many quirks](http://www.oilshell.org/blog/2016/10/28.html).
 
 - Semantic fixes, such as [fixing arrays](http://www.oilshell.org/blog/2016/11/06.html).
 
