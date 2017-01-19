@@ -1,11 +1,12 @@
-Here are the goals of the oil project, roughly in chronological order.
 
 ### High level Goals
 
-Design a modern shell for these applications:
+Design a modern Unix shell that can do everything bash/zsh/etc. can do, and more:
 
 - System Administration -- Building Linux distributions.  Startup scripts, configure and build scripts.
 - Distributed Computing -- Building containers, specifying remote jobs.  Feedback and Monitoring.
+  - Performance measurement
+  - Security testing
 - Scientific Computing -- heterogeneous "big data" and small data pipelines.  The language should scale down as well as scale up, i.e. low startup latency for small jobs.
 - Interactive Computing -- a general purpose REPL.
 
@@ -22,12 +23,13 @@ Thus the language has a different syntax, but a superset of bash semantics.
 
 - Quality implementation: proper error messages like Clang/Swift.  [Static Parsing](http://www.oilshell.org/blog/2016/10/22.html).
 
-
 [bash-parser]: http://www.oilshell.org/blog/2016/11/09.html
 
-Longer Term Goals
+### Longer Term Goals
 
-- A toolkit for little languages -- lexing, parsing, AST representation, etc.
-- Metaprogramming
+- Expose our toolkit for little languages -- lexing, parsing, AST representation, etc.  So that other languages can be built in the same way.
+- Metaprogramming with ASTs as first class data structures.
+
+
 
 
