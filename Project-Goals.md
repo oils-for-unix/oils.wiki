@@ -47,6 +47,8 @@ Design a modern Unix shell that can do everything bash/zsh/etc. can do, and more
 - C and C++ bindings
   - provide access to advanced Linux kernel features - namespaces, cgroups, tracing, /proc, etc. (but remain portable to other Unices)
   - It should be possible to write a busybox in oil.
+- Should be the best language for writing quick command line tools.
+  - In particular, replace the getopt interface in bash with something much better.
 
 [bash-parser]: http://www.oilshell.org/blog/2016/11/09.html
 
