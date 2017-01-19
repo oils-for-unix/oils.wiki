@@ -1,4 +1,4 @@
-I was asked what the project goals were, so I dumped some pie-in-the-sky ideas on this page.  It look like 5-10 years of work, so it will have to be pruned.
+I was asked what the project goals were, so I dumped the 10,000 foot view on this page.  It look like 5-10 years of work, so it will have to be pruned.
 
 For a more immediate view of the project goals, see the [Oil blog](http://www.oilshell.org/blog/).
 
