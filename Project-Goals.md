@@ -7,14 +7,12 @@ Design a modern Unix shell that can do everything bash/zsh/etc. can do, and more
 - Distributed Computing -- Building containers, specifying remote jobs.  Feedback and Monitoring.
   - Performance measurement
   - Security testing
-- Scientific Computing -- heterogeneous "big data" and small data pipelines.  The language should scale down as well as scale up, i.e. low startup latency for small jobs.
-- Interactive Computing -- a general purpose REPL.
+- Scientific Computing -- heterogeneous "big data" and small data pipelines.  The language should scale down as well as scale up, i.e. low startup latency for small jobs.  Incorporate features of "workflow languages" and systems in the MapReduce family.
+- Interactive Computing -- a general purpose REPL.  May hook into Jupyter at first.
 
 ### Oil Language Design Goals
 
-- Has a upgrade path from bash, the most popular shell in the world.  To do this, I've written a [very compatible bash parser][bash-parser], which will allow automatic conversion of bash (osh) to oil.
-
-Thus the language has a different syntax, but a superset of bash semantics.
+- Easy upgrade path from bash, the most popular shell in the world.  To do this, I've written a [very compatible bash parser][bash-parser], which will allow automatic conversion of bash (osh) to oil.  So the language has a different syntax and a superset of bash semantics.
 
 - Treat the shell as a real programming language.  Example: Completion functions in bash are fairly difficult have a bad API involving globals.  It should feel more like writing completion in Python or JavaScript.
   - selected influences: Python, R, Ruby, Perl 6, Lua (API), ML, C and C++.  Power Shell.
@@ -29,7 +27,4 @@ Thus the language has a different syntax, but a superset of bash semantics.
 
 - Expose our toolkit for little languages -- lexing, parsing, AST representation, etc.  So that other languages can be built in the same way.
 - Metaprogramming with ASTs as first class data structures.
-
-
-
 
