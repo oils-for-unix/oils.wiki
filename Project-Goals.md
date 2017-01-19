@@ -7,28 +7,32 @@ Design a modern Unix shell that can do everything bash/zsh/etc. can do, and more
   - Building Linux distributions (e.g. Arch Linux uses bash for PKGBUILD).
   - Startup scripts
   - Configure and build scripts.  Reproducible and distributed builds.
-- Distributed Computing -- Building containers, specifying remote jobs.  Feedback and Monitoring.
-  - Performance measurement
-  - Security testing
-- Scientific Computing -- heterogeneous "big data" and small data pipelines.
-  - The language should scale down as well as scale up, i.e. low startup latency for small jobs.
+- Distributed Computing
+  - Building containers
+  - specifying remote jobs
+  - Feedback and Monitoring: performance measurement, security testing.
+- Scientific Computing
+  - Heterogeneous "big data" and small data pipelines.  The language should scale down as well as scale up, i.e. low startup latency for small jobs.
   - Incorporate features of "workflow languages" and systems in the MapReduce family.
   - [Reproducible Research](https://en.wikipedia.org/wiki/Reproducibility#Reproducible_research).
 - Interactive Computing 
   - a general purpose REPL (terminal and probably a Jupyter kernel).
 
-
 ### Oil Language Design Goals
 
-- Easy upgrade path from bash, the most popular shell in the world.  To do this, I've written a [very compatible bash parser][bash-parser], which will allow automatic conversion of bash (osh) to oil.  So the language has a different syntax and a superset of bash semantics.
-- Consistent syntax.  POSIX sh and bash have evolved [many quirks](http://www.oilshell.org/blog/2016/10/28.html).
-- Semantic fixes
+- Easy upgrade path from bash, the most popular shell in the world.
+  - To do this, I've written a [very compatible bash parser][bash-parser], which will allow automatic conversion of bash (osh) to oil.  So the language has a different syntax and a superset of bash semantics.
+- Consistent syntax.
+  - POSIX sh and bash have evolved [many quirks](http://www.oilshell.org/blog/2016/10/28.html).
+- Semantic Improvements and Fixes
   - Proper [Arrays](http://www.oilshell.org/blog/2016/11/06.html) 
   - Strict mode for developer productivity (enhanced set -o errexit, nounset, pipefail)
-- Treat the shell as a real programming language.  Example: Completion functions in bash are fairly difficult have a bad API involving globals.  It should feel more like writing completion in Python or JavaScript.
+- Treat the shell as a real programming language.
+  - Example: Completion functions in bash are fairly difficult have a bad API involving globals.  It should feel more like writing completion in Python or JavaScript.
   - Fill in obvious gaps, like abspath, etc.
-  - selected influences: Python, R, Ruby, Perl 6, Lua (API), ML, C and C++.  Power Shell.
-- Reduce language cacophony in shell programming.  Example: combine [shell, awk, and make](http://oilshell.org/blog/2016/11/13.html).
+  - Selected influences: Python, R, Ruby, Perl 6, Lua (API), ML, C and C++.  Power Shell.
+- Reduce language cacophony in shell programming
+  - Example: combine [shell, awk, and make](http://oilshell.org/blog/2016/11/13.html).
   - Also combine tools like find (which has its own expression parser and starts processes), and xargs/GNU parallel, 
     which both start processes.  GNU parallel is actually mentioned in the bash manual.
 - Security
