@@ -6,7 +6,7 @@ Design a modern Unix shell that can do everything bash/zsh/etc. can do, and more
 - System Administration
   - Building Linux distributions (e.g. Arch Linux uses bash for PKGBUILD).
   - Startup scripts
-  - Configure and build scripts.  Reproducible and distributed Builds.
+  - Configure and build scripts.  Reproducible and distributed builds.
 - Distributed Computing -- Building containers, specifying remote jobs.  Feedback and Monitoring.
   - Performance measurement
   - Security testing
@@ -14,7 +14,9 @@ Design a modern Unix shell that can do everything bash/zsh/etc. can do, and more
   - The language should scale down as well as scale up, i.e. low startup latency for small jobs.
   - Incorporate features of "workflow languages" and systems in the MapReduce family.
   - [Reproducible Research](https://en.wikipedia.org/wiki/Reproducibility#Reproducible_research).
-- Interactive Computing -- a general purpose REPL.  May hook into Jupyter at first.
+- Interactive Computing 
+  - a general purpose REPL (terminal and probably a Jupyter kernel).
+
 
 ### Oil Language Design Goals
 
@@ -22,7 +24,9 @@ Design a modern Unix shell that can do everything bash/zsh/etc. can do, and more
 
 - Consistent syntax.  POSIX sh and bash have evolved [many quirks](http://www.oilshell.org/blog/2016/10/28.html).
 
-- Semantic fixes, such as [fixing arrays](http://www.oilshell.org/blog/2016/11/06.html).
+- Semantic fixes
+  - [Fixing arrays](http://www.oilshell.org/blog/2016/11/06.html).
+  - strictness (enhanced set -o errexit, nounset, pipefail)
 
 - Treat the shell as a real programming language.  Example: Completion functions in bash are fairly difficult have a bad API involving globals.  It should feel more like writing completion in Python or JavaScript.
   - Fill in obvious gaps, like abspath, etc.
@@ -43,11 +47,11 @@ Design a modern Unix shell that can do everything bash/zsh/etc. can do, and more
 
 - Proper error messages like Clang/Swift.  [Static Parsing](http://www.oilshell.org/blog/2016/10/22.html).
 - Provide end-to-end tracing and profiling tools (e.g. for pipelines that run for hours)
-
-
+- Library-based design like LLVM.  Example: the same parser is used in batch mode as well as completion mode, which is not true of all shell implementations.  The parser can be used for auto-formatting and linting, which is also not true of other implementations.
 
 ### Longer Term Goals
 
 - Expose our toolkit for little languages -- lexing, parsing, AST representation, etc.  So that other languages can be built in the same way.
 - Metaprogramming with ASTs as first class data structures.
+
 
