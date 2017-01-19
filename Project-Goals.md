@@ -9,14 +9,14 @@ Design a modern Unix shell that can do everything bash/zsh/etc. can do, and more
   - Configure and build scripts.  Reproducible and distributed builds.
 - Distributed Computing
   - Building containers
-  - specifying remote jobs
+  - Specifying remote jobs
   - Feedback and Monitoring: performance measurement, security testing.
 - Data Science / Scientific Computing
   - Heterogeneous "big data" and small data pipelines.  The language should scale down as well as scale up, i.e. low startup latency for small jobs.
   - Incorporate features of "workflow languages" and systems in the MapReduce family.
   - [Reproducible Research](https://en.wikipedia.org/wiki/Reproducibility#Reproducible_research).
 - Interactive Computing 
-  - a general purpose REPL (terminal and probably a Jupyter kernel).
+  - A general purpose REPL (terminal and probably a Jupyter kernel).
 - Document Publishing
   - http://oilshell.org/ and many programming books are built and orchestrated with shell scripts / Makefiles
 
