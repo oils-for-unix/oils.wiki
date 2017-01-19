@@ -3,7 +3,10 @@
 
 Design a modern Unix shell that can do everything bash/zsh/etc. can do, and more:
 
-- System Administration -- Building Linux distributions.  Startup scripts, configure and build scripts.  Reproducible Builds.
+- System Administration
+  - Building Linux distributions (e.g. Arch Linux uses bash for PKGBUILD).
+  - Startup scripts
+  - Configure and build scripts.  Reproducible and distributed Builds.
 - Distributed Computing -- Building containers, specifying remote jobs.  Feedback and Monitoring.
   - Performance measurement
   - Security testing
