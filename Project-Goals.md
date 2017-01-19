@@ -24,24 +24,23 @@ Design a modern Unix shell that can do everything bash/zsh/etc. can do, and more
   - To do this, I've written a [very compatible bash parser][bash-parser], which will allow automatic conversion of bash (osh) to oil.  So the language has a different syntax and a superset of bash semantics.
 - Consistent syntax.
   - POSIX sh and bash have evolved [many quirks](http://www.oilshell.org/blog/2016/10/28.html).
-- Semantic Improvements and Fixes
+- Improve and fix semantics (in a backward compatible way).
   - Proper [Arrays](http://www.oilshell.org/blog/2016/11/06.html) 
   - Strict mode for developer productivity (enhanced set -o errexit, nounset, pipefail)
 - Treat the shell as a real programming language.
   - Example: Completion functions in bash are fairly difficult have a bad API involving globals.  It should feel more like writing completion in Python or JavaScript.
   - Fill in obvious gaps, like abspath, etc.
   - Selected influences: Python, R, Ruby, Perl 6, Lua (API), ML, C and C++.  Power Shell.
-- Reduce language cacophony in shell programming
+- Reduce language cacophony in shell programming.
   - Example: combine [shell, awk, and make](http://oilshell.org/blog/2016/11/13.html).
   - Also combine tools like find (which has its own expression parser and starts processes), and xargs/GNU parallel, 
     which both start processes.  GNU parallel is actually mentioned in the bash manual.
-- Security
+- Allow secure programs to be written.
   - In emitting strings: escaping
   - In reading strings: error checking should be easy, better control over "read" delimiters, etc.
   - Fix issues with globs and flags, i.e. untrusted file system and untrusted variables
 
 [bash-parser]: http://www.oilshell.org/blog/2016/11/09.html
-
 
 
 ### Implementation Goals
