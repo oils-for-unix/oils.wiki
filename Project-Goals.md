@@ -28,7 +28,7 @@ Design a modern Unix shell that can do everything bash/zsh/etc. can do, and more
   - Proper [Arrays](http://www.oilshell.org/blog/2016/11/06.html) 
   - Strict mode for developer productivity (enhanced set -o errexit, nounset, pipefail)
 - Treat the shell as a real programming language.
-  - Example: Completion functions in bash are fairly difficult have a bad API involving globals.  It should feel more like writing completion in Python or JavaScript.
+  - Example: Completion functions in bash have a bad API involving globals and are difficult to write.  It should feel more like writing completion functions in Python or JavaScript.
   - Fill in obvious gaps, like abspath, etc.
   - Selected influences: Python, R, Ruby, Perl 6, Lua (API), ML, C and C++.  Power Shell.
 - Reduce language cacophony in shell programming.
