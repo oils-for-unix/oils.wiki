@@ -44,6 +44,9 @@ Design a modern Unix shell that can do everything bash/zsh/etc. can do, and more
   - In emitting strings: escaping
   - In reading strings: error checking should be easy, better control over "read" delimiters, etc.
   - Fix issues with globs and flags, i.e. untrusted file system and untrusted variables
+- C and C++ bindings
+  - provide access to advanced Linux kernel features - namespaces, cgroups, tracing, /proc, etc. (but remain portable to other Unices)
+  - It should be possible to write a busybox in oil.
 
 [bash-parser]: http://www.oilshell.org/blog/2016/11/09.html
 
@@ -54,6 +57,7 @@ Design a modern Unix shell that can do everything bash/zsh/etc. can do, and more
 - Provide end-to-end tracing and profiling tools (e.g. for pipelines that run for hours)
 - Library-based design like LLVM.  Example: the same parser is used in batch mode as well as completion mode, which is not true of all shell implementations.  The parser can be used for auto-formatting and linting, which is also not true of other implementations.
 - Few dependencies so it can be used in bootstrapping Unix systems and clusters.  (e.g. distributed as a C++ file and optional oil source.)
+- Much of oil should be written in oil (which means the VM needs to be fast enough for this).
 
 ### Longer Term Goals
 
