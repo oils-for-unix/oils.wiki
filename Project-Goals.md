@@ -17,6 +17,9 @@ Design a modern Unix shell that can do everything bash/zsh/etc. can do, and more
   - [Reproducible Research](https://en.wikipedia.org/wiki/Reproducibility#Reproducible_research).
 - Interactive Computing 
   - a general purpose REPL (terminal and probably a Jupyter kernel).
+- Document Publishing
+  - http://oilshell.org/ and many programming books are built and orchestrated with shell scripts / Makefiles
+
 
 ### Oil Language Design Goals
 
