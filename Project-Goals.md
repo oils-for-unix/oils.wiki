@@ -45,6 +45,7 @@ Design a modern Unix shell that can do everything bash/zsh/etc. can do, and more
 - Proper error messages like Clang/Swift.  [Static Parsing](http://www.oilshell.org/blog/2016/10/22.html).
 - Provide end-to-end tracing and profiling tools (e.g. for pipelines that run for hours)
 - Library-based design like LLVM.  Example: the same parser is used in batch mode as well as completion mode, which is not true of all shell implementations.  The parser can be used for auto-formatting and linting, which is also not true of other implementations.
+- Few dependencies so it can be used in bootstrapping Unix systems and clusters.  (e.g. distributed as a C++ file and optional oil source.)
 
 ### Longer Term Goals
 
