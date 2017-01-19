@@ -18,6 +18,8 @@ Design a modern Unix shell that can do everything bash/zsh/etc. can do, and more
   - selected influences: Python, R, Ruby, Perl 6, Lua (API), ML, C and C++.  Power Shell.
 
 - Reduce language cacophony in shell programming.  Example: combine [shell, awk, and make](http://oilshell.org/blog/2016/11/13.html).
+  - Also combine tools like find (which has its own expression parser and starts processes), and xargs/GNU parallel, 
+    which both start processes.  GNU parallel is actually mentioned in the bash manual.
 
 - Quality implementation: proper error messages like Clang/Swift.  [Static Parsing](http://www.oilshell.org/blog/2016/10/22.html).
 
