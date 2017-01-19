@@ -11,7 +11,7 @@ Design a modern Unix shell that can do everything bash/zsh/etc. can do, and more
   - Building containers
   - specifying remote jobs
   - Feedback and Monitoring: performance measurement, security testing.
-- Scientific Computing
+- Data Science / Scientific Computing
   - Heterogeneous "big data" and small data pipelines.  The language should scale down as well as scale up, i.e. low startup latency for small jobs.
   - Incorporate features of "workflow languages" and systems in the MapReduce family.
   - [Reproducible Research](https://en.wikipedia.org/wiki/Reproducibility#Reproducible_research).
