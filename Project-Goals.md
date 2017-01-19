@@ -7,7 +7,10 @@ Design a modern Unix shell that can do everything bash/zsh/etc. can do, and more
 - Distributed Computing -- Building containers, specifying remote jobs.  Feedback and Monitoring.
   - Performance measurement
   - Security testing
-- Scientific Computing -- heterogeneous "big data" and small data pipelines.  The language should scale down as well as scale up, i.e. low startup latency for small jobs.  Incorporate features of "workflow languages" and systems in the MapReduce family.  Reproducible Science.
+- Scientific Computing -- heterogeneous "big data" and small data pipelines.
+  - The language should scale down as well as scale up, i.e. low startup latency for small jobs.
+  - Incorporate features of "workflow languages" and systems in the MapReduce family.
+  - [Reproducible Research](https://en.wikipedia.org/wiki/Reproducibility#Reproducible_research).
 - Interactive Computing -- a general purpose REPL.  May hook into Jupyter at first.
 
 ### Oil Language Design Goals
