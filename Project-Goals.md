@@ -18,7 +18,10 @@ Thus the language has a different syntax, but a superset of bash semantics.
 - Treat the shell as a real programming language.  Example: Completion functions in bash are fairly difficult have a bad API involving globals.  It should feel more like writing completion in Python or JavaScript.
   - selected influences: Python, R, Ruby, Perl 6, Lua (API), ML, C and C++.  Power Shell.
 
-- Combine [shell, awk, and make](http://oilshell.org/blog/2016/11/13.html).
+- Reduce language cacophony in shell programming.  Example: combine [shell, awk, and make](http://oilshell.org/blog/2016/11/13.html).
+
+- Quality implementation: proper error messages like Clang/Swift.  [Static Parsing](http://www.oilshell.org/blog/2016/10/22.html).
+
 
 [bash-parser]: http://www.oilshell.org/blog/2016/11/09.html
 
