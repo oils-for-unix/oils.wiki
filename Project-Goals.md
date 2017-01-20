@@ -17,6 +17,8 @@ Design a modern Unix shell that can do everything bash/zsh/etc. can do, and more
 - Data Science / Scientific Computing
   - Heterogeneous "big data" and small data pipelines.  The language should scale down as well as scale up, i.e. low startup latency for small jobs.
   - Incorporate features of "workflow languages" and systems in the MapReduce family.
+  - Concise data cleaning, transformation, and metrics.  Non-goal: mathematical modeling.  That should be left to
+    specialized languages like R, Julia, and Matlab.
   - [Reproducible Research](https://en.wikipedia.org/wiki/Reproducibility#Reproducible_research).
 - Interactive Computing 
   - A general purpose REPL (terminal and probably a Jupyter kernel).
@@ -53,6 +55,11 @@ Design a modern Unix shell that can do everything bash/zsh/etc. can do, and more
   - It should be possible to write a busybox in oil.
 - Should be the best language for writing quick command line tools.
   - In particular, replace the getopt interface in bash with something much better.
+- Expand the range of things that can be done with the "polyglot" model.
+  - Coprocesses
+  - Built-in serialization formats like CSV, JSON, maybe HTML
+  - Maybe some binary formats as libraries
+
 
 [bash-parser]: http://www.oilshell.org/blog/2016/11/09.html
 
