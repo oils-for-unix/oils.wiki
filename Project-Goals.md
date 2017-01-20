@@ -78,5 +78,7 @@ Design a modern Unix shell that can do everything bash/zsh/etc. can do, and more
 
 - Expose our toolkit for little languages -- lexing, parsing, AST representation, etc.  So that other languages can be built in the same way.
 - Metaprogramming with ASTs as first class data structures.
+- FastCGI Scripts on shared hosting (using strict input validation and hygienic text generation).
+
 
 
