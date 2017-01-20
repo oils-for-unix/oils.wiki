@@ -60,9 +60,11 @@ Design a modern Unix shell that can do everything bash/zsh/etc. can do, and more
   - Built-in serialization formats like CSV, JSON, maybe HTML
   - Maybe some binary formats as libraries
 
-
 [bash-parser]: http://www.oilshell.org/blog/2016/11/09.html
 
+### Language Design Style
+
+- Imperative on the scale of code, but declarative/functional/concurrent on scale of architecture, not unlike `sh` itself.
 
 ### Implementation Goals
 
