@@ -1,6 +1,6 @@
-I was asked what the project goals were, so I dumped the 10,000 foot view on this page.  It look like 5-10 years of work, so it will have to be pruned.
+I was asked what the project goals were, so I dumped the 10,000 foot view on this page.  This list is large and will be pruned and prioritized.
 
-For a more immediate view of the project goals, see the [Oil blog](http://www.oilshell.org/blog/).
+For a more immediate view of the project goals, see the [Oil blog](http://www.oilshell.org/blog/).  In particular, this [blog entry](http://www.oilshell.org/blog/2017/01/19.html) was written at the same time as this page.
 
 ### High level Goals
 
@@ -59,6 +59,8 @@ Design a modern Unix shell that can do everything bash/zsh/etc. can do, and more
   - Coprocesses
   - Built-in serialization formats like CSV, JSON, maybe HTML
   - Maybe some binary formats as libraries
+- No extra "macro processing" on top of the parser.  History substitution will be built in, but disabled in batch mode.  procs can be used instead of aliases.
+
 
 [bash-parser]: http://www.oilshell.org/blog/2016/11/09.html
 
