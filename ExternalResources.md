@@ -14,7 +14,7 @@ Oh is a new implementation of the [[Choc Shell|https://scholar.google.com/schola
 
 [[Mash Shell|http://mash-shell.org/]] ([[Github|https://github.com/mdr/mash]]) -- An object shell.  Dealing with structured data.  Written in Scala.
 
-[EShell in Emacs|https://www.gnu.org/software/emacs/manual/eshell.html] -- A bash-like shell embedded in Emacs.  [[Example Syntax|https://www.emacswiki.org/emacs/EshellForLoop]], [[Mastering EShell|https://www.masteringemacs.org/article/complete-guide-mastering-eshell]].
+[[EShell in Emacs|https://www.gnu.org/software/emacs/manual/eshell.html]] -- A bash-like shell embedded in Emacs.  [[Example Syntax|https://www.emacswiki.org/emacs/EshellForLoop]], [[Mastering EShell|https://www.masteringemacs.org/article/complete-guide-mastering-eshell]].
 
 [[PowerShell|https://github.com/PowerShell/PowerShell]] -- Microsoft's shell that deals with structured data, and has "workflows".  Not a Unix shell.  Depends on a big VM.  850K lines of C# code.
 
