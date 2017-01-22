@@ -23,6 +23,8 @@ Welcome to the oil wiki!
 
 [[Language Data Models]]
 
+[[Language Design and Theory of Computation]]
+
 ## Programming Patterns
 
 [[Exhaustive Test Suite]]
