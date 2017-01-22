@@ -11,6 +11,10 @@ Deciding whether to print "syntax error" shouldn't require simulating a Turing m
 - Shell wasn't Turing complete when first designed.
 - Make wasn't Turing complete when first designed.  See [[Example Code in Shell, Awk, and Make|http://www.oilshell.org/blog/2016/11/14.html]].
 
+- [[CSS3 proven to be Turing Complete|http://my-codeworks.com/blog/2015/css3-proven-to-be-turing-complete]] -- 
+  - https://github.com/elitheeli/stupid-machines
+  - http://eli.fox-epste.in/rule110/
+
 - printf is Turing complete.  `%n` specifier writes to memory?
   - [[printbf|https://github.com/HexHive/printbf]] -- Brainfuck interpreter in printf
   - Section 6.2.1 of http://nebelwelt.net/publications/files/15SEC.pdf
