@@ -11,6 +11,14 @@ Deciding whether to print "syntax error" shouldn't require simulating a Turing m
 - Shell wasn't Turing complete when first designed.
 - Make wasn't Turing complete when first designed.  See [[Example Code in Shell, Awk, and Make|http://www.oilshell.org/blog/2016/11/14.html]].
 
+- [[Accidentally Turing Complete|http://beza1e1.tuxen.de/articles/accidentally_turing_complete.html]] -- nice comprehensive list, including some games which we don't care about here
+  - Apache rewrite rules
+  - sendmail
+  - MediaWiki templates
+
+- what about TeX and PostScript?  I suspect those were both intended to be Turing Complete, although the syntax is odd.
+
+
 - [[CSS3 proven to be Turing Complete|http://my-codeworks.com/blog/2015/css3-proven-to-be-turing-complete]] -- 
   - https://github.com/elitheeli/stupid-machines
   - http://eli.fox-epste.in/rule110/
@@ -30,7 +38,6 @@ Deciding whether to print "syntax error" shouldn't require simulating a Turing m
 > various processor control tables. After this code has executed, the CPU computes by attempting to fault without 
 > ever executing a single instruction. 
 
-- sendmail?
 
 ### Related Issues
 
