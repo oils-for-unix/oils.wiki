@@ -10,6 +10,9 @@ Deciding whether to print "syntax error" shouldn't require simulating a Turing m
 
 - Shell wasn't Turing complete when first designed.
 - Make wasn't Turing complete when first designed.  See [[Example Code in Shell, Awk, and Make|http://www.oilshell.org/blog/2016/11/14.html]].
+  - [[makelisp|https://github.com/shinh/makelisp]]
+
+- [[sedlisp|https://github.com/shinh/sedlisp]] is proof that sed is Turing complete.  Not sure what constructs are used.
 
 - [[Accidentally Turing Complete|http://beza1e1.tuxen.de/articles/accidentally_turing_complete.html]] -- nice comprehensive list, including some games which we don't care about here
   - Apache rewrite rules
