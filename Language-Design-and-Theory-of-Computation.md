@@ -10,3 +10,10 @@
 - x86 page tables
 - sendmail?
 
+### Related Issues
+
+- Turing completeness vs. side effects.
+- Whether there is abstraction power like functions.  I think Awk was Turing complete at first, but it didn't have functions.  [[Related lobsters thread|https://lobste.rs/s/bqjhuv/fac_build_system/comments/yozbxt#c_yozbxt]].
+
+
+
