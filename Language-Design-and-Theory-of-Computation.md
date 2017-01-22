@@ -18,7 +18,14 @@ Deciding whether to print "syntax error" shouldn't require simulating a Turing m
 > When we control the arguments to printf(), it is possible to obtain Turing-complete computation.  We show this
 > formally in Appendix B by giving calls to printf() which create logic gates.
 
-- x86 page tables
+- x86 MMU Fault Handling
+  - [[trapcc|https://github.com/jbangert/trapcc]] -- Compute with 0 instructions on Intel!
+
+> This is a proof by construction that the Intel MMU's fault handling mechanism is Turing complete. We have 
+> constructed an assembler that translates 'Move, Branch if Zero, Decrement' instructions to C source that sets up 
+> various processor control tables. After this code has executed, the CPU computes by attempting to fault without 
+> ever executing a single instruction. 
+
 - sendmail?
 
 ### Related Issues
