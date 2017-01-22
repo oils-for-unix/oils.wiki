@@ -8,8 +8,8 @@ Deciding whether to print "syntax error" shouldn't require simulating a Turing m
 
 ### Accidentally Turing Complete
 
-- Shell wasn't turing complete when first designed.
-- Neither was Make.  See [[Example Code in Shell, Awk, and Make|http://www.oilshell.org/blog/2016/11/14.html]].
+- Shell wasn't Turing complete when first designed.
+- Make wasn't Turing complete when first designed.  See [[Example Code in Shell, Awk, and Make|http://www.oilshell.org/blog/2016/11/14.html]].
 
 - printf
 - x86 page tables
