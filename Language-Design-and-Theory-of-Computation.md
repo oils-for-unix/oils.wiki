@@ -13,8 +13,7 @@ Deciding whether to print "syntax error" shouldn't require simulating a Turing m
 
 - printf is Turing complete.  `%n` specifier writes to memory?
   - [[printbf|https://github.com/HexHive/printbf]] -- Brainfuck interpreter in printf
-
-- Section 6.2.1 of http://nebelwelt.net/publications/files/15SEC.pdf
+  - Section 6.2.1 of http://nebelwelt.net/publications/files/15SEC.pdf
 
 > When we control the arguments to printf(), it is possible to obtain Turing-complete computation.  We show this
 > formally in Appendix B by giving calls to printf() which create logic gates.
