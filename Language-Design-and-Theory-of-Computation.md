@@ -13,7 +13,9 @@ Deciding whether to print "syntax error" shouldn't require simulating a Turing m
   - [[makelisp|https://github.com/shinh/makelisp]]
 - [[sedlisp|https://github.com/shinh/sedlisp]] is proof that sed is Turing complete.  Not sure what constructs are used.
 - [[Accidentally Turing Complete|http://beza1e1.tuxen.de/articles/accidentally_turing_complete.html]] -- nice comprehensive list, including some games which we don't care about here
-  - *However, with the features Common Table Expressions and Windowing, SQL is Turing Complete.*
+  - SQL
+    - *However, with the features Common Table Expressions and Windowing, SQL is Turing Complete.*
+    - https://wiki.postgresql.org/wiki/Cyclic_Tag_System     
   - Apache rewrite rules
   - sendmail
   - MediaWiki templates
