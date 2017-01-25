@@ -10,7 +10,7 @@ Oh is a new implementation of the [[Choc Shell|https://scholar.google.com/schola
 
 [[NGS|https://github.com/ilyash/ngs]] ([[Blog by Ilya Sher|https://ilya-sher.org/]])-- Next Generation Unix Shell.  Idempotent actions.  Interactivity (browser UI).  Written in C.
 
-[[Elvish|https://github.com/elves/elvish]] -- Goal: good programming features.  Written in Go.
+[[Elvish|https://github.com/elves/elvish]] -- Goal: shell as a real programming language; structured data like lists and maps.  Similar syntax to sh.  Interactive shell enhancements.  Written in Go.
 
 [[Mash Shell|http://mash-shell.org/]] ([[Github|https://github.com/mdr/mash]]) -- An object shell.  Dealing with structured data.  Written in Scala.
 
