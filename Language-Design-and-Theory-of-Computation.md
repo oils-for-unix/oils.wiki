@@ -60,6 +60,9 @@ GLR: Pure Declarative Syntax Lost and Regained.
 
 Langsec: this is a different issue.
 
+Alternative idea: parsers should be architected as pure functions from tokens to AST... (Doesn't matter what computational model)  And then you can instrument them and  empirically determine backtracking/efficiency ?
+
+
 TODO:
 
 Sweet spot : Turing complete , linear time , and statically parse able 
