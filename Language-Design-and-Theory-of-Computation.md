@@ -56,15 +56,16 @@ To-do: collect instances of people arguing for grammars .  For tools, IDEs?
 - Perl/C++/Make : not really on the table because they're not statically parseable.
 - Ruby: experience with writing a full Ruby parser in Ruby https://news.ycombinator.com/item?id=13041646
 
-GLR: Pure Declarative Syntax Lost and Regained.
 
-Langsec: this is a different but related issue.
 
 Alternative idea: parsers should be architected as pure functions from tokens to AST... (Doesn't matter what computational model)  And then you can instrument them and  empirically determine backtracking/efficiency ?
 
 * TODO Review/Summarize papers
   * Yakker -- scannerless, code available in OCaml
   * Niall -- for data formats, length prefixes and checksums, etc.
+  * Pure Declarative Syntax Lost and Regained (GLR).  From Nix authors.
+  * Langsec: this is a different but related issue.  CFG is the wrong model.  Models should be based on reality.
+    * finite vs infinite languages.  Length prefixes.
 
 Sweet spot?  Context-sensitive / Turing complete, linear time lexing, and statically parseable 
 
