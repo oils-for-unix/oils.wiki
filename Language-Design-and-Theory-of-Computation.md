@@ -58,14 +58,16 @@ To-do: collect instances of people arguing for grammars .  For tools, IDEs?
 
 GLR: Pure Declarative Syntax Lost and Regained.
 
-Langsec: this is a different issue.
+Langsec: this is a different but related issue.
 
 Alternative idea: parsers should be architected as pure functions from tokens to AST... (Doesn't matter what computational model)  And then you can instrument them and  empirically determine backtracking/efficiency ?
 
+* TODO Review/Summarize papers
+  * Yakker -- scannerless, code available in OCaml
+  * Niall -- for data formats, length prefixes and checksums, etc.
 
-TODO:
+Sweet spot?  Context-sensitive / Turing complete, linear time lexing, and statically parseable 
 
-Sweet spot : Turing complete , linear time , and statically parse able 
 
 ### Lexing and Parsing should be Separate.
 
