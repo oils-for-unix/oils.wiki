@@ -38,6 +38,37 @@ Deciding whether to print "syntax error" shouldn't require simulating a Turing m
   > various processor control tables. After this code has executed, the CPU computes by attempting to fault without 
   > ever executing a single instruction. 
 
+### Context-Free Grammars are not Powerful Enough in Practice
+
+Humans are better than computers at parsing programming languages.
+
+To-do: collect instances of people arguing for grammars .  For tools, IDEs?
+
+- Nice series by Trevor Jim
+  - [Python is not context-free?](http://trevorjim.com/python-is-not-context-free/) by Trevor Jim
+    - https://news.ycombinator.com/item?id=5184022
+  - [Is Java context-free?](http://trevorjim.com/is-java-context-free/) by Trevor Jim.
+    - two grammars is a sign that context-free
+  - about 4 or 5 other posts
+- [The Context-Sensitivity of C's Grammar](http://eli.thegreenplace.net/2007/11/24/the-context-sensitivity-of-cs-grammar)
+  - [Revisited](http://eli.thegreenplace.net/2011/05/02/the-context-sensitivity-of-cs-grammar-revisited)
+- CoffeeScript video: "Rise of Transpilers": "cheating"
+- Perl/C++/Make : not really on the table because they're not statically parseable.
+- Ruby: experience with writing a full Ruby parser in Ruby https://news.ycombinator.com/item?id=13041646
+
+GLR: Pure Declarative Syntax Lost and Regained.
+
+Langsec: this is a different issue.
+
+TODO:
+
+Sweet spot : Turing complete , linear time , and statically parse able 
+
+### Lexing and Parsing should be Separate.
+
+PEGs combine them, only for reasons of presentation.
+
+Had this discussion twice: at work about GLR, and maybe about Gazelle.  And on HN: https://news.ycombinator.com/item?id=13042835
 
 ### Related Issues
 
