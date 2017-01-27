@@ -17,9 +17,9 @@ Design a modern Unix shell that can do everything bash/zsh/etc. can do, and more
 - Data Science / Scientific Computing
   - Heterogeneous "big data" and small data pipelines.  The language should scale down as well as scale up, i.e. low startup latency for small jobs.
   - Incorporate features of "workflow languages" and systems in the MapReduce family.
-  - Concise data cleaning, transformation, and metrics.  Non-goal: mathematical modeling.  That should be left to
-    specialized languages like R, Julia, and Matlab.
+  - Concise data cleaning, transformation, and summarization.
   - [Reproducible Research](https://en.wikipedia.org/wiki/Reproducibility#Reproducible_research).
+  - Non-goal: mathematical modeling.  That should be left to specialized languages like R, Julia, and Matlab.  Communicate with those languages through **coprocesses** (to avoid startup overhead and concurrency.)
 - Interactive Computing 
   - A general purpose REPL (terminal and probably a Jupyter kernel).
 - Document Publishing
