@@ -25,7 +25,6 @@ Design a modern Unix shell that can do everything bash/zsh/etc. can do, and more
 - Document Publishing
   - http://oilshell.org/ and many programming books are built and orchestrated with shell scripts / Makefiles
 
-
 ### Oil Language Design Goals
 
 - Easy upgrade path from bash, the most popular shell in the world.
@@ -43,7 +42,7 @@ Design a modern Unix shell that can do everything bash/zsh/etc. can do, and more
 - Reduce language cacophony in shell programming by reimplementing tools closely related to the shell.
   - Example: combine [shell, awk, and make](http://oilshell.org/blog/2016/11/13.html).
   - Also combine tools like find (which has its own expression parser and starts processes), and xargs/GNU parallel, 
-    which both start processes.  GNU parallel is actually mentioned in the bash manual.
+    which start processes in parallel.  GNU parallel is actually mentioned in the bash manual.
 - Richer constructs for concurrency and parallelism.
   - Folding in `make -j` and `xargs -P` goes a long way.
 - Allow secure programs to be written.
