@@ -23,7 +23,7 @@
 ### IDEs
 
 - [[RStudio|https://www.rstudio.com/products/rstudio/features/]] -- Has a REPL and different types of panes for displaying an interacting with data.  Notably, the entire IDE runs on the desktop and it runs in a browser.  I think this is done with Google Web Toolkit.
-  - Oil will borrow the model of R data frames (and dplyr, data.table)
+  - Oil will borrow the model of R data frames (as well as borrowing from enhancements like dplyr, data.table)
 
 
 ### Protocols
