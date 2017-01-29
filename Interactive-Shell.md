@@ -20,6 +20,10 @@
 - [[Oberon|http://ignorethecode.net/blog/2009/04/22/oberon/]] -- An operating system that more tightly integrated text and graphics
 - [[A Tour of Acme|https://research.swtch.com/acme]] -- Acme was inspired by Oberon.
 
+### IDEs
+
+- [[RStudio|https://www.rstudio.com/products/rstudio/features/]] -- Has a REPL and different types of panes for displaying an interacting with data.  Notably, the entire IDE runs on the desktop and it runs in a browser.  I think this is done with Google Web Toolkit.
+
 ### Protocols
 
 - List of [[Jupyter Kernels|https://github.com/jupyter/jupyter/wiki/Jupyter-kernels]] -- how do they work?  There is a bash kernel.  How does it do completion?  What hooks does oil need to support kernels?
