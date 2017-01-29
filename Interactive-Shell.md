@@ -4,3 +4,4 @@
 
 - [[Adventures in Terminal Emulators|http://neugierig.org/software/blog/2016/07/terminal-emulators.html]] -- terminal emulators involve parsing, keyboard/graphics, and Unix/libc interaction
 
+- List of [[Jupyter Kernels|https://github.com/jupyter/jupyter/wiki/Jupyter-kernels]]
