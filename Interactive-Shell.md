@@ -13,16 +13,14 @@
 ### Rich Terminals
 
 - [[Terminus: A Terminal Supporting Inline HTML|https://github.com/breuleux/terminus]]
-
 - [[Schirm|https://github.com/hoeck/schirm]] -- nice screenshot / animation
 
 
 ### Protocols
 
 - List of [[Jupyter Kernels|https://github.com/jupyter/jupyter/wiki/Jupyter-kernels]] -- how do they work?  There is a bash kernel.  How does it do completion?  What hooks does oil need to support kernels?
-
 - Microsoft's [[Language Server Protocol|https://github.com/Microsoft/language-server-protocol]]
-  - [[Protocol Historyl|https://github.com/Microsoft/language-server-protocol/wiki/Protocol-History]] -- Is this suitable for shell?  Oil will have functions, so at the very least we want to complete function arguments, as well as command line arguments.  I think common queries are for declarations and uses, which apply in big shell programs as well.
+  - [[Protocol History|https://github.com/Microsoft/language-server-protocol/wiki/Protocol-History]] -- Is this suitable for shell?  Oil will have functions, so at the very least we want to complete function arguments, as well as command line arguments.  I think common queries are for declarations and uses, which apply in big shell programs as well.
 
 ### Implementation Issues
 
