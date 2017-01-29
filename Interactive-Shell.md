@@ -12,7 +12,7 @@
 
 ### Rich Terminals
 
-- [[https://github.com/breuleux/terminus|Terminus: A Terminal Supporting Inline HTML]]
+- [[Terminus: A Terminal Supporting Inline HTML|https://github.com/breuleux/terminus]]
 
 
 ### Protocols
