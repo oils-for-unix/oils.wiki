@@ -9,7 +9,7 @@
 - [[TermKit|https://github.com/unconed/TermKit]] -- Interesting but defunct project that makes the Unix paradigm graphical.
 
 
-- [[pigshell|http://pigshell.com/v/0.6.4/]] -- "unix the web".  Type "cat /usr/doc/README.html" there.  Pretty interesting.
+- [[pigshell|http://pigshell.com/v/0.6.4/]] ([[Github repo|https://github.com/pigshell/pigshell]]) -- "unix the web".  Type "cat /usr/doc/README.html" there.  Pretty interesting.
 
 ### Protocols
 
