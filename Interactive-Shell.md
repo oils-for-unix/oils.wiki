@@ -1,16 +1,26 @@
 [[Project Goals]]
 
+### Rich Command Shells
+
 - [[Rich Command Shells|http://waywardmonkeys.org/2014/10/10/rich-command-shells]] ([[Hacker News Comments|https://news.ycombinator.com/item?id=8436309]]) -- Nice article with screenshots!
+
+
+
+- [[TermKit|https://github.com/unconed/TermKit]] -- Interesting but defunct project that makes the Unix paradigm graphical.
+
+
+- [[pigshell|http://pigshell.com/v/0.6.4/]] -- "unix the web".  Type "cat /usr/doc/README.html" there.  Pretty interesting.
+
+### Protocols
+
+- List of [[Jupyter Kernels|https://github.com/jupyter/jupyter/wiki/Jupyter-kernels]] -- how do they work?  There is a bash kernel.  How does it do completion?  What hooks does oil need to support kernels?
+
+
+- [[History of Microsoft's Language Server Protocol|https://github.com/Microsoft/language-server-protocol/wiki/Protocol-History]] -- Is this suitable for shell?  Oil will have functions, so at the very least we want to complete function arguments, as well as command line arguments.  I think common queries are for declarations and uses, which apply in big shell programs as well.
+
+### Implementation Issues
+
 
 - [[Buttery Smooth Emacs|https://www.facebook.com/notes/daniel-colascione/buttery-smooth-emacs/10155313440066102/]] -- nice observations about legacy architectural decisions and fixes for them!
 
 - [[Adventures in Terminal Emulators|http://neugierig.org/software/blog/2016/07/terminal-emulators.html]] -- terminal emulators involve parsing, keyboard/graphics, and Unix/libc interaction
-
-- List of [[Jupyter Kernels|https://github.com/jupyter/jupyter/wiki/Jupyter-kernels]] -- how do they work?  There is a bash kernel.  How does it do completion?  What hooks does oil need to support kernels?
-
-- [[TermKit|https://github.com/unconed/TermKit]] -- Interesting but defunct project that makes the Unix paradigm graphical.
-
-- [[History of Microsoft's Language Server Protocol|https://github.com/Microsoft/language-server-protocol/wiki/Protocol-History]] -- Is this suitable for shell?  Oil will have functions, so at the very least we want to complete function arguments, as well as command line arguments.  I think common queries are for declarations and uses, which apply in big shell programs as well.
-
-- [[pigshell|http://pigshell.com/v/0.6.4/]] -- "unix the web".  Type "cat /usr/doc/README.html" there.  Pretty interesting.
-
