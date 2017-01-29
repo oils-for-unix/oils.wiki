@@ -1,2 +1,5 @@
+
 - [[Buttery Smooth Emacs|https://www.facebook.com/notes/daniel-colascione/buttery-smooth-emacs/10155313440066102/]] -- nice observations about legacy architectural decisions and fixes for them!
+
+- [[Adventures in Terminal Emulators|http://neugierig.org/software/blog/2016/07/terminal-emulators.html]] -- terminal emulators involve parsing, keyboard/graphics, and Unix/libc interaction
 
