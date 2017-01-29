@@ -10,6 +10,10 @@
 
 - [[Xiki|http://xsh.org/|Xiki]] -- nice screencast.  You can interactively navigate the output of "ls".  This project actually had a Kickstarter campaign, although some people seem to [[complaining about the lack of status updates|https://groups.google.com/forum/#!topic/xiki/JNDedZmRr-Q]].
 
+### Rich Terminals
+
+- [[https://github.com/breuleux/terminus|Terminus: A Terminal Supporting Inline HTML]]
+
 
 ### Protocols
 
