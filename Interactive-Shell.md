@@ -10,3 +10,5 @@
 
 - [[History of Microsoft's Language Server Protocol|https://github.com/Microsoft/language-server-protocol/wiki/Protocol-History]] -- Is this suitable for shell?  Oil will have functions, so at the very least we want to complete function arguments, as well as command line arguments.  I think common queries are for declarations and uses, which apply in big shell programs as well.
 
+- [[pigshell|http://pigshell.com/v/0.6.4/]] -- "unix the web".  Type "cat /usr/doc/README.html" there.  Pretty interesting.
+
