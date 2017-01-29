@@ -25,5 +25,5 @@
 
 - [[Adventures in Terminal Emulators|http://neugierig.org/software/blog/2016/07/terminal-emulators.html]] -- terminal emulators involve parsing, keyboard/graphics, and Unix/libc interaction
 
-- [[Typing with Pleasure|https://pavelfatin.com/typing-with-pleasure/#machine-side]] -- Nice article about typing latency.  I can feel the difference in typing latency when I hit Ctrl-F1 for a text mode terminal vs. when I'm in an Ubuntu desktop.
+- [[Typing with Pleasure|https://pavelfatin.com/typing-with-pleasure/#machine-side]] -- Nice article about typing latency.  I can feel the difference in typing latency when I hit Ctrl-Alt-F1 for a text mode terminal vs. when I'm in an Ubuntu desktop.
 
