@@ -1,6 +1,6 @@
 [[Project Goals]]
 
-- [[http://waywardmonkeys.org/2014/10/10/rich-command-shells|Rich Command Shells]] ([[Hacker News Comments|https://news.ycombinator.com/item?id=8436309]] -- Nice article with screenshots!
+- [[Rich Command Shells|http://waywardmonkeys.org/2014/10/10/rich-command-shells]] ([[Hacker News Comments|https://news.ycombinator.com/item?id=8436309]] -- Nice article with screenshots!
 
 - [[Buttery Smooth Emacs|https://www.facebook.com/notes/daniel-colascione/buttery-smooth-emacs/10155313440066102/]] -- nice observations about legacy architectural decisions and fixes for them!
 
