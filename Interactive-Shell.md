@@ -32,8 +32,11 @@
 - Microsoft's [[Language Server Protocol|https://github.com/Microsoft/language-server-protocol]]
   - [[Protocol History|https://github.com/Microsoft/language-server-protocol/wiki/Protocol-History]] -- Is this suitable for shell?  Oil will have functions, so at the very least we want to complete function arguments, as well as command line arguments.  I think common queries are for declarations and uses, which apply in big shell programs as well.
 
-### Implementation Issues
+### JavaScript Libraries for the Browser
 
+- [[TerminalJS|http://dailyjs.com/2015/01/22/terminaljs/]] -- Terminal emulator in JavaScript
+
+### Implementation Issues
 
 - [[Buttery Smooth Emacs|https://www.facebook.com/notes/daniel-colascione/buttery-smooth-emacs/10155313440066102/]] -- nice observations about legacy architectural decisions and fixes for them!
 
