@@ -14,6 +14,8 @@
 
 - [[Terminus: A Terminal Supporting Inline HTML|https://github.com/breuleux/terminus]]
 
+- [[Schirm|https://github.com/hoeck/schirm]] -- nice screenshot / animation
+
 
 ### Protocols
 
