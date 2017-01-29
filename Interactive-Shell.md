@@ -15,6 +15,9 @@
 - [[Terminus: A Terminal Supporting Inline HTML|https://github.com/breuleux/terminus]]
 - [[Schirm|https://github.com/hoeck/schirm]] -- nice screenshot / animation
 
+### Models for Integrating Commands and Graphics
+
+- [[A Tour of Acme|https://research.swtch.com/acme]] -- Acme was inspired by Oberon.
 
 ### Protocols
 
