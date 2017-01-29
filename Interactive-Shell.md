@@ -17,6 +17,7 @@
 
 ### Models for Integrating Commands and Graphics
 
+- [[Oberon|http://ignorethecode.net/blog/2009/04/22/oberon/]] -- An operating system that more tightly integrated text and graphics
 - [[A Tour of Acme|https://research.swtch.com/acme]] -- Acme was inspired by Oberon.
 
 ### Protocols
