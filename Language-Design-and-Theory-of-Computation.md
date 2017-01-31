@@ -52,11 +52,13 @@ To-do: collect instances of people arguing for grammars .  For tools, IDEs?
   - about 4 or 5 other posts
 - [The Context-Sensitivity of C's Grammar](http://eli.thegreenplace.net/2007/11/24/the-context-sensitivity-of-cs-grammar)
   - [Revisited](http://eli.thegreenplace.net/2011/05/02/the-context-sensitivity-of-cs-grammar-revisited)
-- CoffeeScript video: "Rise of Transpilers": "cheating"
 - Perl/C++/Make : not really on the table because they're not statically parseable.
 - Ruby: experience with writing a full Ruby parser in Ruby https://news.ycombinator.com/item?id=13041646
 
+#### Yacc isn't Powerful Enough in Practice
 
+- Zinc Abstract Machine paper for CamlLight: the yacc parser had ~50 reduce/reduce conflicts  and ~500 shift/reduce conflicts, or it had to be written in a convoluted style.  Problem: Caml doesn't have closing delimiters.
+- CoffeeScript video: "Rise of Transpilers": "cheating"
 
 Alternative idea: parsers should be architected as pure functions from tokens to AST... (Doesn't matter what computational model)  And then you can instrument them and  empirically determine backtracking/efficiency ?
 
