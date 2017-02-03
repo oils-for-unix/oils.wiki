@@ -8,7 +8,6 @@ Welcome to the oil wiki!
 
 [[Interactive Shell]] -- Ideas about the interactive shell and possibly graphical shell.
 
-
 ## Shell Problems
 
 [[Shell Security Problems]]
@@ -24,6 +23,20 @@ Welcome to the oil wiki!
 [[Language Data Models]]
 
 [[Language Design and Theory of Computation]]
+
+## Oil Language Design
+
+Blog planning:
+
+- Leadup: syntactic puns.  List a bunch of examples.
+- Recap: shell the good parts.  Shell the bad parts (everyone agreed on this.)
+- There is no more room to add features to shell: bash 4.4.  The Literal Anti-Pattern.
+- Important point: oil seems like a CoffeeScript-style project, except that we're actually implementing
+  an interpreter too, not just "transpiling" to another language.  And it's true that one of the goals is to make
+  the syntax nicer.  Syntax matters.  You wouldn't write shell in Python.
+  - But the more important point is that we are adding new features to shell.
+  - Surprisingly few people have questioned oil, but I might as well address this head on: Why?
+
 
 ## Programming Patterns
 
