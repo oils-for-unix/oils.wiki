@@ -1,3 +1,13 @@
+oil: Lexical State.
+
+elvish: prefix syntax for arithmetic.  So there's only one mode?  Code can get lispy because () is command substitution.
+
+
+[[Oh Syntax Comparison|https://htmlpreview.github.io/?https://raw.githubusercontent.com/michaelmacinnis/oh/master/doc/comparison.html]]
+
+The shell language for single commands is almost identical, but the rest is homoiconic syntax?  There is a `math` command for infix, e.g. `math '1.2 + 3.4'`.
+
+
 [[NGS Manual|https://ilyash.github.io/ngs-doc/ngslang.1.html]]
 
 *Switching between syntaxes*
