@@ -1,4 +1,4 @@
-oil: Lexical State.
+oil: Lexical State.  RHS of = is expression mode.  TODO: Fill out the the rule: = ( ) [ ], vs [ first.
 
 elvish: prefix syntax for arithmetic.  So there's only one mode?  Code can get lispy because () is command substitution.
 
