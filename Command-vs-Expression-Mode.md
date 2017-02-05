@@ -14,6 +14,16 @@ The shell language for single commands is almost identical, but the rest is homo
 
 *In command syntax it is possible to switch to code syntax in one of the following ways:*
 
+- Simple switching (for a lack of better name)
+- Single argument substitution switch
+- Multiple arguments substitution switch
+
+*In code syntax it is possible to switch to command syntax in one of the following ways:*
+
+- Capture switch
+- Capture and parse switch
+- Command switch
+
 [[Mash Shell Quick Reference|http://mash-shell.org/quick-reference-guide/]]
 
 *Mish is a sublanguage within Mash for launching processes, with a similar syntax to a traditional shell.*
