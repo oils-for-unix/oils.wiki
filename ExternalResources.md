@@ -16,8 +16,6 @@ Oh is a new implementation of the [[Choc Shell|https://scholar.google.com/schola
 
 [[Another Mash Shell|http://web.mit.edu/~svalente/src/mash/mash.html]] -- *Mash is the "Make Shell." It is a simple scripting language used to build programs (and other files) from source files.*  No source code?
 
-[[EShell in Emacs|https://www.gnu.org/software/emacs/manual/eshell.html]] -- A bash-like shell embedded in Emacs.  [[Example Syntax|https://www.emacswiki.org/emacs/EshellForLoop]], [[Mastering EShell|https://www.masteringemacs.org/article/complete-guide-mastering-eshell]].
-
 [[PowerShell|https://github.com/PowerShell/PowerShell]] -- Microsoft's shell that deals with structured data, and has "workflows".  Not a Unix shell.  Depends on a big VM.  850K lines of C# code.
 
 [[execline|http://skarnet.org/software/execline/]] -- execline is a — _**non-interactive**_ — scripting language, like sh ; but its syntax is quite different from a traditional shell syntax. The `execlineb` program is meant to be used as an interpreter for a text file; the other commands are essentially useful inside an execlineb script.
@@ -57,6 +55,8 @@ This section is for shells which are only interactive -- they do not define a ne
 ## Internal Shell DSLs in Various Languages
 
 Every language seems to have an internal DSL for shell commands.  This approach is probably OK for small things, but I haven't seen it in the wild in major pieces of software.
+
+[[EShell in Emacs Lisp|https://www.gnu.org/software/emacs/manual/eshell.html]] -- A bash-like shell embedded in Emacs.  [[Example Syntax|https://www.emacswiki.org/emacs/EshellForLoop]], [[Mastering EShell|https://www.masteringemacs.org/article/complete-guide-mastering-eshell]].
 
 [[plumbum in Python|https://github.com/tomerfiliba/plumbum]]  -- *The motto of the library is "Never write shell scripts again", and thus it attempts to mimic the shell syntax ("shell combinators") where it makes sense, while keeping it all Pythonic and cross-platform.*
 
