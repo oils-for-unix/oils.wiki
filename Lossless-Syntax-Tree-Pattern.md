@@ -16,8 +16,11 @@
 - [[Haskell GHC AST Annotations|https://ghc.haskell.org/trac/ghc/wiki/GhcAstAnnotations]] -- *Simplify the roundtripping and modification of source by explicitly capturing the missing location information for the syntactic markers*
 
 - [[Making Tools Kythe-Compatible|https://kythe.io/docs/kythe-compatible-compilers.html]] -- I would have thought that Kythe had the LST concept, because it's basically an IDE, but I don't see it.  I guess that is because it's read-only?
-
 - [[What to do about comments?|http://lambda-the-ultimate.org/node/2908#comment-64891]] on Lambda the Ultimate
+
+### Lossless Representations
+
+- [[cst for JavaScript|https://github.com/cst/cst]] -- *CST means Concrete Syntax Tree. Unlike an AST (Abstract Syntax Tree), a CST contains all the information from the JavaScript source file: whitespace, punctuators, comments. This information is extremely useful for code style checkers and other code linters. CST is also useful for cases when you need to apply modifications to existing JavaScript files while preserving the initial file formatting.*
 
 
 ### Style-Preserving Source Translators
