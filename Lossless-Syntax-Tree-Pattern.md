@@ -1,5 +1,7 @@
 
-[[Making Tools Kythe-Compatible|https://kythe.io/docs/kythe-compatible-compilers.html]] -- I would have thought that Kythe had the LST concept, because it's basically an IDE, but I don't see it.  I guess that is because it's read-only?
+
+[[Hacker News Comments on "From AST to Lossless Syntax Tree"|https://news.ycombinator.com/item?id=13628412]]
+
 
 ### Other Names
 
@@ -11,6 +13,7 @@
 ### Design Docs
 
 - [[Roslyn|https://github.com/dotnet/roslyn/wiki/Roslyn-Overview]] -- Microsoft's C# compiler platform
+- [[Making Tools Kythe-Compatible|https://kythe.io/docs/kythe-compatible-compilers.html]] -- I would have thought that Kythe had the LST concept, because it's basically an IDE, but I don't see it.  I guess that is because it's read-only?
 
 
 ### Style-Preserving Source Translators
