@@ -6,6 +6,8 @@
 - RedBaron: Full Syntax Tree
 - Go: AST
 - Roslyn: Syntax Tree
+  - [[Red-Green Trees|https://ericlippert.com/2012/06/08/red-green-trees/]]?  TODO: read this
+
 
 ### Style-Preserving Source Translators
 
