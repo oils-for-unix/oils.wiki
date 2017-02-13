@@ -1,14 +1,14 @@
 
-
 [[Hacker News Comments on "From AST to Lossless Syntax Tree"|https://news.ycombinator.com/item?id=13628412]]
-
 
 ### Other Names
 
 - RedBaron: Full Syntax Tree
 - Go: AST
 - Roslyn: Syntax Tree
-  - [[Red-Green Trees|https://ericlippert.com/2012/06/08/red-green-trees/]]?  TODO: read this
+  - [[Red-Green Trees|https://ericlippert.com/2012/06/08/red-green-trees/]]?  This term is more about how to
+    handle insertions in an IDE, which change the position of every node after the insertion.  Red tree is a wrapper
+    around the green tree.
 
 ### IDE Architecture
 
