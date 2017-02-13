@@ -5,7 +5,8 @@
 
 - RedBaron: Full Syntax Tree
 - Go: AST
-- Roslyn: Syntax Tree
+- JavaScript: AST
+- Roslyn: Syntax Tree --  makes the explicit claim of being round-trippable
   - [[Red-Green Trees|https://ericlippert.com/2012/06/08/red-green-trees/]]?  This term is more about how to
     handle insertions in an IDE, which change the position of every node after the insertion.  Red tree is a wrapper
     around the green tree.
