@@ -1,9 +1,17 @@
 
 [[Making Tools Kythe-Compatible|https://kythe.io/docs/kythe-compatible-compilers.html]] -- I would have thought that Kythe had the LST concept, because it's basically an IDE, but I don't see it.  I guess that is because it's read-only?
 
+### Names
+
+- RedBaron: Full Syntax Tree
+- Go: AST
+- Roslyn: Syntax Tree
+
+
 ### Style-Preserving Source Translators
 
 - 2to3 -- for Python 2 to Python 3
+- [[RedBaron|http://redbaron.readthedocs.io/en/latest/tuto.html]] -- *RedBaron, by relying on Baron, uses a Full Syntax Tree (FST). It’s like an AST except it keeps every information, included formatting, and is then a lossless representation of the source code.*
 
 ### Source Reformatters
 
