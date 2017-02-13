@@ -24,7 +24,7 @@ TODO: What data structures do these use?
 
 - clang-format -- Clang AST, which is huge
 - gofmt -- uses the [[Go AST package|https://golang.org/pkg/go/ast/]], which is reputed to be messy
-- dartfmt
+- dartfmt -- [[The Hardest Program I've Ever Written|http://journal.stuffwithstuff.com/2015/09/08/the-hardest-program-ive-ever-written/]]
 - yapf for Python
 - [[scalafmt|https://olafurpg.github.io/scalafmt/]]
 - [[prettier|http://jlongster.com/A-Prettier-Formatter]] for JavaScript
