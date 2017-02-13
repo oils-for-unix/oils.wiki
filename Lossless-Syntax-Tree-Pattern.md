@@ -12,11 +12,22 @@
 
 ### Relevant Docs / Designs / Discussions
 
-- [[Roslyn|https://github.com/dotnet/roslyn/wiki/Roslyn-Overview]] -- Microsoft's C# compiler platform
 - [[Haskell GHC AST Annotations|https://ghc.haskell.org/trac/ghc/wiki/GhcAstAnnotations]] -- *Simplify the roundtripping and modification of source by explicitly capturing the missing location information for the syntactic markers*
 
-- [[Making Tools Kythe-Compatible|https://kythe.io/docs/kythe-compatible-compilers.html]] -- I would have thought that Kythe had the LST concept, because it's basically an IDE, but I don't see it.  I guess that is because it's read-only?
 - [[What to do about comments?|http://lambda-the-ultimate.org/node/2908#comment-64891]] on Lambda the Ultimate
+
+### IDE Architecture
+
+- [[Roslyn|https://github.com/dotnet/roslyn/wiki/Roslyn-Overview]] -- Microsoft's C# compiler platform
+
+[[JetBrains Implementing Parser and PSI|http://www.jetbrains.org/intellij/sdk/docs/reference_guide/custom_language_support/implementing_parser_and_psi.html]] -- *The AST nodes have a direct mapping to text ranges in the underlying document. The bottom-most nodes of the AST match individual tokens returned by the lexer, and higher level nodes match multiple-token fragments. Operations performed on nodes of the AST tree, such as inserting, removing, reordering nodes and so on, are immediately reflected as changes to the text of the underlying document.*
+  - *There is currently no ready way to reuse existing language grammars, for example, from ANTLR, for creating custom language parsers. The parsers need to be coded manually.* -- this should go in my meta-language rant
+  - *Custom language parser and PSI classes can be generated from grammars using Grammar-Kit plugin. Besides code generation it provides various features for editing grammar files: syntax highlighting, quick navigation, refactorings and more. The Grammar-Kit plugin is built using its own engine and its source code can be found on GitHub.*
+
+- [[Making Tools Kythe-Compatible|https://kythe.io/docs/kythe-compatible-compilers.html]] -- I would have thought that Kythe had the LST concept, because it's basically an IDE, but I don't see it.  I guess that is because it's read-only?
+
+
+
 
 ### Lossless Representations
 
