@@ -16,8 +16,8 @@
 
 TODO: What data structures do these use?
 
-- clang-format -- Clang AST
-- gofmt -- Go AST module
+- clang-format -- Clang AST, which is huge
+- gofmt -- uses the [[Go AST package|https://golang.org/pkg/go/ast/]], which is reputed to be messy
 - dartfmt
 - yapf for Python
 - [[scalafmt|https://olafurpg.github.io/scalafmt/]]
