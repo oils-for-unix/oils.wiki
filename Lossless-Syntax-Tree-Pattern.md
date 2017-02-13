@@ -20,8 +20,6 @@
 - [[What to do about comments?|http://lambda-the-ultimate.org/node/2908#comment-64891]] on Lambda the Ultimate
 
 
-
-
 ### Style-Preserving Source Translators
 
 - 2to3 -- for Python 2 to Python 3
@@ -32,6 +30,7 @@
 TODO: What data structures do these use?
 
 - clang-format -- Clang AST, which is huge
+  - http://clang.llvm.org/docs/LibFormat.html -- design is undocumented
 - gofmt -- uses the [[Go AST package|https://golang.org/pkg/go/ast/]], which is reputed to be messy
 - dartfmt -- [[The Hardest Program I've Ever Written|http://journal.stuffwithstuff.com/2015/09/08/the-hardest-program-ive-ever-written/]]
 - yapf for Python
