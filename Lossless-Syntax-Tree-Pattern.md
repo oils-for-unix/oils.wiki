@@ -26,8 +26,8 @@
 - [[RedBaron|http://redbaron.readthedocs.io/en/latest/tuto.html]] -- *RedBaron, by relying on Baron, uses a Full Syntax Tree (FST). It’s like an AST except it keeps every information, included formatting, and is then a lossless representation of the source code.*
 - [[Facebook's jscodeshift|https://github.com/facebook/jscodeshift]] -- uses the recast library
   - [[recast|https://github.com/benjamn/recast]] - *JavaScript syntax tree transformer, nondestructive pretty-printer, and automatic source map generator*
-- [[Facebook's Spatch for PHP|https://github.com/facebook/pfff/wiki/Spatch]], based on the pfff toolkit, which I think is basically LSTs for a bunch  of languages?
-
+- [[Facebook's pfff|https://github.com/facebook/pfff]] -- *Tools for code analysis, visualizations, or style-preserving source transformation*
+  - [[Facebook's Spatch for PHP|https://github.com/facebook/pfff/wiki/Spatch]], based on the pfff toolkit
 
 ### Source Reformatters
 
