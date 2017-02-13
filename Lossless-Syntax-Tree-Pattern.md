@@ -8,6 +8,10 @@
 - Roslyn: Syntax Tree
   - [[Red-Green Trees|https://ericlippert.com/2012/06/08/red-green-trees/]]?  TODO: read this
 
+### Design Docs
+
+- [[Roslyn|https://github.com/dotnet/roslyn/wiki/Roslyn-Overview]] -- Microsoft's C# compiler platform
+
 
 ### Style-Preserving Source Translators
 
