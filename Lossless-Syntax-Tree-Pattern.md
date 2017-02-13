@@ -10,12 +10,16 @@
 - Roslyn: Syntax Tree
   - [[Red-Green Trees|https://ericlippert.com/2012/06/08/red-green-trees/]]?  TODO: read this
 
-### Design Docs
+### Relevant Docs / Designs / Discussions
 
 - [[Roslyn|https://github.com/dotnet/roslyn/wiki/Roslyn-Overview]] -- Microsoft's C# compiler platform
 - [[Haskell GHC AST Annotations|https://ghc.haskell.org/trac/ghc/wiki/GhcAstAnnotations]] -- *Simplify the roundtripping and modification of source by explicitly capturing the missing location information for the syntactic markers*
 
 - [[Making Tools Kythe-Compatible|https://kythe.io/docs/kythe-compatible-compilers.html]] -- I would have thought that Kythe had the LST concept, because it's basically an IDE, but I don't see it.  I guess that is because it's read-only?
+
+- [[What to do about comments?|http://lambda-the-ultimate.org/node/2908#comment-64891]] on Lambda the Ultimate
+
+
 
 
 ### Style-Preserving Source Translators
