@@ -29,6 +29,8 @@
 - [[Facebook's pfff|https://github.com/facebook/pfff]] -- *Tools for code analysis, visualizations, or style-preserving source transformation*
   - [[Facebook's Spatch for PHP|https://github.com/facebook/pfff/wiki/Spatch]], based on the pfff toolkit
 
+- [[External Clang Examples|http://clang.llvm.org/docs/ExternalClangExamples.html]] -- has clang-mutate, but it's dormant
+
 ### Source Reformatters
 
 TODO: What data structures do these use?
