@@ -36,6 +36,7 @@ TODO: What data structures do these use?
 - yapf for Python
 - [[scalafmt|https://olafurpg.github.io/scalafmt/]]
 - [[prettier|http://jlongster.com/A-Prettier-Formatter]] for JavaScript
+- [[rustfmt Design|https://github.com/rust-lang-nursery/rustfmt/blob/master/Design.md#operate-on-the-ast]] -- [[Blog Post|http://kamalmarhubi.com/blog/2016/06/02/playing-with-the-rust-ast/]]
 
 ### Transpilers
 
