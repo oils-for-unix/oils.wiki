@@ -20,6 +20,7 @@ TODO: What data structures do these use?
 - gofmt -- Go AST module
 - dartfmt
 - yapf for Python
+- [[scalafmt|https://olafurpg.github.io/scalafmt/]]
 - [[prettier|http://jlongster.com/A-Prettier-Formatter]] for JavaScript
 
 ### Transpilers
