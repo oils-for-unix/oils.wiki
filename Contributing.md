@@ -1,7 +1,16 @@
+Requirements
+------------
+
+Right now **development** is best done on Linux.  This is mainly because
+the tests run against four other shells (bash/dash/zsh/mksh), and I personally
+haven't ever run those shells on OS X.
+
 Quick Start
 -----------
 
     git clone git@github.com:oilshell/oil.git    # or use your own fork
+
+    bin/osh                                      # sanity check to make sure it works.  Ctrl-D to quit.
 
     ./unit.sh one core/lexer_test.py  # Run an individual unit test
 
@@ -13,33 +22,10 @@ Quick Start
     ./spec.sh all             # run all spec tests in parallel
 
 
+After you've run these tests, you're ready to work on Oil!  Details below.
 
-Details below.
-
-Try It
-------
-
-Clone the repo and run `bin/osh`.  Basic things like pipelines, variables,
-functions, etc. should work.
-
-    bash$ bin/osh
-    osh$ name=world
-    osh$ echo "hello $name"
-    hello world
-
-
-
-Requirements
-------------
-
-The above example should work on any Unix, including OS X.
-
-But right now **development** is best done on Linux.  This is mainly because
-the tests run against four other shells (bash/dash/zsh/mksh), and I personally
-haven't ever run those shells on OS X.
-
-Building It and Running Tests
------------------------------
+Building It
+-----------
 
 Python's builtin `glob` and `fnmatch` modules don't match libc in some cases
 (e.g. character classes).  To fix that, build the `core/libc.c` wrapper:
@@ -47,8 +33,6 @@ Python's builtin `glob` and `fnmatch` modules don't match libc in some cases
     $ ./build.sh pylibc
 
 Now `bin/osh` will use libc's globbing.
-
-(This has only been tested on Linux.)
 
 Running Three Kinds of Tests
 ----------------------------
