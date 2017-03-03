@@ -13,6 +13,7 @@ Quick Start
     git clone https://github.com/oilshell/oil.git    # or use your own fork
 
     bin/osh                   # sanity check to make sure it works. 
+                              # Make sure you have Python 3 installed.
                               # Ctrl-D to quit.
 
     mkdir -p _tmp             # This directory tree is used by tests.
