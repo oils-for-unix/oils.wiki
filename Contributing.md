@@ -12,9 +12,10 @@ Quick Start
 
     bin/osh     # sanity check to make sure it works.  Ctrl-D to quit.
 
-    ./unit.sh one core/lexer_test.py     # Run an individual unit test
+    mkdir -p _tmp             # This directory tree is used by tests.
 
     ./build.sh pylibc         # build the core/libc.c Python extension
+    ./unit.sh one core/lexer_test.py     # Run an individual unit test
     ./unit.sh all             # run all unit tests
 
     ./spec.sh install-shells  # Uses sudo apt-get, so it's for Ubuntu/Debian.
