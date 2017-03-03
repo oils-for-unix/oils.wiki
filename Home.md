@@ -2,7 +2,7 @@ Welcome to the oil wiki!
 
 [[Project Goals]] 
 
-[[Git Tips|GitTips]] -- Patterns for using Git on this project.
+
 
 [[External Resources|ExternalResources]] -- External Resources on Unix shells, programming language design, and implementation
 
@@ -11,6 +11,13 @@ Welcome to the oil wiki!
 ## Shell Problems
 
 [[Shell Security Problems]]
+
+### Oil Dev
+
+[[Git Tips|GitTips]] -- Patterns for using Git on this project.
+
+[[Contributing]]
+
 
 ## Programming Language Implementation
 
