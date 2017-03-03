@@ -9,6 +9,8 @@ Quick Start
     ./spec.sh install-shells  # works on Ubuntu/Debian.  Makes symlink for busybox ash.
     ./spec.sh all             # run all spec tests in parallel
 
+Details below.
+
 Try It
 ------
 
@@ -43,8 +45,8 @@ Now `bin/osh` will use libc's globbing.
 
 (This has only been tested on Linux.)
 
-Running Tests
--------------
+Running Three Kinds of Tests
+----------------------------
 
 There are three kinds of tests: unit tests, spec tests, and "wild tests".
 
@@ -61,6 +63,8 @@ Spec tests are written with the `sh_spec.py` framework:
     $ ./spec.sh all     # all in parallel
     $ ./spec.sh smoke   # a single file -- look at the list of functions
 
+Output is in `_tmp/spec`.
+
 "Wild tests" test the parser against code in the wild.  We don't have any
 golden data to compare against, but whether the parse succeeds or fails is
 useful for shaking out bugs, sort of like a fuzz test.
@@ -74,4 +78,11 @@ What Are Spec Tests?
 --------------------
 
 TODO
+
+TODO
+----
+
+Right now the tests pollute your working directory with some temp files!
+
+
 
