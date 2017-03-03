@@ -3,11 +3,16 @@ Quick Start
 
     git clone git@github.com:oilshell/oil.git    # or use your own fork
 
-    ./build.sh pylibc         # build the Python extension
+    ./unit.sh one core/lexer_test.py  # Run an individual unit test
+
+    ./build.sh pylibc         # build the core/libc.c Python extension
     ./unit.sh all             # run all unit tests
 
-    ./spec.sh install-shells  # works on Ubuntu/Debian.  Makes symlink for busybox ash.
+    ./spec.sh install-shells  # works on Ubuntu/Debian.  Makes a symlink for busybox ash.
+    ./spec.sh smoke           # run a single file -- see spec tests in parallel
     ./spec.sh all             # run all spec tests in parallel
+
+
 
 Details below.
 
