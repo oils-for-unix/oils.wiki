@@ -10,7 +10,8 @@ Quick Start
 
     git clone git@github.com:oilshell/oil.git    # or use your own fork
 
-    bin/osh     # sanity check to make sure it works.  Ctrl-D to quit.
+    bin/osh                   # sanity check to make sure it works. 
+                              # Ctrl-D to quit.
 
     mkdir -p _tmp             # This directory tree is used by tests.
 
