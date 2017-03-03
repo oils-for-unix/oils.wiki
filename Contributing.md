@@ -16,11 +16,11 @@ Quick Start
 
     ./build.sh pylibc         # build the core/libc.c Python extension
     ./unit.sh one core/lexer_test.py     # Run an individual unit test
-    ./unit.sh all             # run all unit tests
+    ./unit.sh all             # run all unit tests, less than a second
 
     ./spec.sh install-shells  # Uses sudo apt-get, so it's for Ubuntu/Debian.
     ./spec.sh smoke           # run a single file -- see spec tests in parallel
-    ./spec.sh all             # run all spec tests in parallel
+    ./spec.sh all             # run all spec tests in parallel, ~11 seconds on a fast i7 desktop
 
 
 After you've run these tests, you're ready to work on Oil!  Details below.
