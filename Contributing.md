@@ -17,7 +17,7 @@ Quick Start
     ./build.sh pylibc         # build the core/libc.c Python extension
     ./unit.sh all             # run all unit tests
 
-    ./spec.sh install-shells  # works on Ubuntu/Debian.  Makes a symlink for busybox ash.
+    ./spec.sh install-shells  # Uses sudo apt-get, so it's for Ubuntu/Debian.
     ./spec.sh smoke           # run a single file -- see spec tests in parallel
     ./spec.sh all             # run all spec tests in parallel
 
