@@ -1,8 +1,8 @@
 Requirements
 ------------
 
-Right now **development** is best done on Linux.  This is mainly because
-the tests run against four other shells (bash/dash/zsh/mksh), and I personally
+I want Oil to work on any Unix including OS X, but right now **development** is best done on Linux.
+This is mainly because the tests run against four other shells (bash/dash/zsh/mksh), and I personally
 haven't ever run those shells on OS X.
 
 Quick Start
