@@ -10,9 +10,9 @@ Quick Start
 
     git clone git@github.com:oilshell/oil.git    # or use your own fork
 
-    bin/osh                                      # sanity check to make sure it works.  Ctrl-D to quit.
+    bin/osh     # sanity check to make sure it works.  Ctrl-D to quit.
 
-    ./unit.sh one core/lexer_test.py  # Run an individual unit test
+    ./unit.sh one core/lexer_test.py     # Run an individual unit test
 
     ./build.sh pylibc         # build the core/libc.c Python extension
     ./unit.sh all             # run all unit tests
