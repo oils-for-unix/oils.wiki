@@ -5,8 +5,6 @@ I want Oil to work on any Unix including OS X, but right now **development** is 
 This is mainly because the tests run against four other shells (bash/dash/zsh/mksh), and I personally
 haven't ever run those shells on OS X.
 
-Building the libc python extension relies on having access to Python.h for python 3. If your system doesn't have that, installing a python 3 development package should resolve it (apt-get python3-dev on Ubunutu 14.04 and similar)
-
 Quick Start
 -----------
 
