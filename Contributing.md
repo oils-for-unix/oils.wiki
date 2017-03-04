@@ -21,6 +21,7 @@ Quick Start
     ./build.sh install-deps   # Python 3 headers, etc.
                               # Uses sudo apt-get, so it's for Ubuntu/Debian.
     ./build.sh pylibc         # build the core/libc.c Python extension
+
     ./unit.sh one core/lexer_test.py     # Run an individual unit test
     ./unit.sh all             # run all unit tests, less than a second
 
