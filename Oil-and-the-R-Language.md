@@ -26,14 +26,13 @@ Data frames are just like SQL tables, but they're in memory, and the query langu
 
 Another way I think of it is that **R is the only language without the ORM problem.**.  In many languages, it's common to map SQL tables, which use the relational model, to native objects in the language.
 
-In R there is no impedance mismatch, because data frames look just like SQL tables.  There's even a popular R package called [[sqldf|https://cran.r-project.org/web/packages/sqldf/index.html]] that lets you use SQL syntax on data frames.
+In R there is no impedance mismatch.  There's even a popular R package called [[sqldf|https://cran.r-project.org/web/packages/sqldf/index.html]] that lets you use SQL syntax on data frames.
 
-SQL is bad at composing.  Syntax like this is supported, but ugly:
+SQL syntax doesn't compose.  Syntax like this is supported, but ugly:
 
     SELECT name, age from (SELECT name, age from (SELECT name, age, from inner_table) where ...) where ...)
 
 It would be nicer to write this in a left-to-right fashion, like a pipeline.
-
 
 ## Interactivity
 
