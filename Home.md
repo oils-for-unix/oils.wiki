@@ -48,7 +48,7 @@ Blog planning:
 
 - Why add tables to Oil?  Because the output of "ls" and "ps" are both tables.
 - Why add ADTs to Oil?  Because we want to actually parse things rather than relying on regexes and macro processing.  Sometimes that approach is good enough, but sometimes it isn't.
-  - Related: `Oil and R`
+  - Related: [[Oil and the R Language]]
 
 
 
