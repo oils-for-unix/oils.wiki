@@ -23,7 +23,9 @@ R has good completion of function names, function arguments, and path names in i
 
 ## Related
 
-- Links
+- Hadleyverse
+  - ggplot2 -- best plotting by a mile, although quite abstract.  Grammar of Graphics.  ggvis is the newer interactive
+    version.
   - tidy data
   - Pandas
   - data.table, plyr, dplyr .  data frame.
@@ -33,4 +35,17 @@ R has good completion of function names, function arguments, and path names in i
 
 Design idea: have a convention of foo_data.csv and foo_metadata.csv/foo_schema.csv.  This gets around the R problem where it has to guess about the data type of a CSV column.  It often does a bad job (`stringsAsFactors=FALSE` should be the default).
 
+## Comparison to Shell
+
+R is like shell in that it's a somewhat crappy language that has good parts, and gets A LOT of work done.
+
+The syntax of R is pretty good, but there are a lot of warts in the semantics.  The lack of distinction between scalars and vectors is one problem.
+
+## Appendix: Silly ways to select fields
+
+- `sort -k 1,1`
+- `cut -f 1 -d ','`
+- `awk '{print $1}'`
+
+- ps, ls -- have lots of flags for controlling the fields
 
