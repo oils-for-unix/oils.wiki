@@ -48,5 +48,7 @@ The syntax of R is pretty good, but there are a lot of warts in the semantics.  
 - `awk '{print $1}'`
 
 - ps, ls -- have lots of flags for controlling the fields
-- `find`, `stat`, `time`, etc. have printf-style format strings.  This is similar to selecting columns and formatting them.
+- `find`, `stat`, `time`, etc. have printf-style format strings.  This is similar to selecting columns and formatting them.  `xargs` is missing `--format`.
+
+
 
