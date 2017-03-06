@@ -31,6 +31,18 @@ Oh is a new implementation of the [[Choc Shell|https://scholar.google.com/schola
 
 [[rc shell|https://scholar.google.com/scholar?cluster=8039020473461085552]] -- The Plan 9 Shell.  No word splitting.  Feature set is very similar to Bourne shell or bash, but the syntax is entirely different.  "Nobody really knows what the Bourne shell's grammar is".
 
+[[v6 shell|https://github.com/JNeitzel/v6shell]] -- *Osh(1) is an enhanced, backward-compatible port of the Sixth Edition Thompson shell.*
+
+## Shell parsers
+
+[[ShellCheck|https://github.com/koalaman/shellcheck]] -- Written in Haskell.
+
+[[shfmt|https://github.com/mvdan/sh]] -- Shell auto-formatter like `gofmt`, written in Go.
+
+## Interesting Shell Libraries
+
+[[modernish|https://github.com/modernish/modernish]] -- Looks very ambitious, still need to understand it!
+
 ## Awk/Sed-Like Languages
 
 [[Tab Language|http://tkatchev.bitbucket.org/tab/]] -- An interesting statically-typed, non Turing complete language that apparently fills the niche of Awk.  Written in C++.
