@@ -6,7 +6,7 @@ Why will they be influenced by R?  Because R is a language built around tables (
 
 Although data frames have a scientific metaphor (rows are observations and columns are variables), they're still applicable to the shell.  Oil won't have advanced statistical functions, but it will very good at manipulating data.
 
-Another way to think about it is that the Unix [[cut, join, paste, etc.|https://code.snipcademy.com/tutorials/linux-command-line/text-processing/cut-paste-join]] tools are all gross hacks that we'll subsume with a proper table data structure in Oil.
+Another way to think about it is that the Unix [[cut, join, paste, etc.|https://code.snipcademy.com/tutorials/linux-command-line/text-processing/cut-paste-join]] tools are **annoying hacks** that we'll subsume with a proper table data structure.
 
 ## SQL?
 
