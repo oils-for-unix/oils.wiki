@@ -1,6 +1,6 @@
 I've mentioned to several people that Oil will have a **table data structure** influenced by the [[R language|https://www.r-project.org/about.html]] for statistical computing.
 
-Why add tables to Oil?  The slogan I'm using is that **the output of "ls" and "ps" are both tables**.  It would be nice to have a uniform way of selecting columns, filtering rows with boolean expression, sorting by a column, making histograms, etc.
+Why add tables to Oil?  The slogan I'm using is that **the output of "ls" and "ps" are both tables**.  It would be nice to have a uniform way of selecting columns, filtering rows with boolean expression, sorting by a columns, making histograms, etc.
 
 Why will they be influenced by R?  Because R is a language built around tables (**data frames** in R terminology).  That is, it uses the data model of **heterogeneous typed columns** (contrast with Matlab, which is based on homogeneous vectors/matrices, and Mathematica, which is based on Lisp-like symbols).
 
@@ -55,9 +55,11 @@ R has good completion of function names, function arguments, and path names in i
 
 
 
-## CSV
+## Serialization
 
 Design idea: have a convention of foo_data.csv and foo_metadata.csv/foo_schema.csv.  This gets around the R problem where it has to guess about the data type of a CSV column.  It often does a bad job (`stringsAsFactors=FALSE` should be the default).
+
+Are there any other serialization formats?  TODO: Link to new ones.
 
 ## Comparison to Shell
 
