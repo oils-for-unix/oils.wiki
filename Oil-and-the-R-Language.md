@@ -8,11 +8,30 @@ Although data frames have a scientific metaphor (rows are observations and colum
 
 Another way to think about it is that the Unix [[cut, join, paste, etc.|https://code.snipcademy.com/tutorials/linux-command-line/text-processing/cut-paste-join]] tools are **annoying hacks** that we'll subsume with a proper table data structure.
 
+### Examples
+
+[[Data Frames Cheat Sheet||https://github.com/ajkl/dataframes-cheatsheet]]
+
+It's not clear exactly what syntax I'll use.  R has at least 3 different syntaxes:
+
+1. base R data frames: `df[df$age > 30,]`
+1. [[data.table|https://cran.r-project.org/web/packages/data.table/index.html]] package: `dt[age > 30,]` (I like this better)
+1. [[dplyr|http://genomicsclass.github.io/book/pages/dplyr_tutorial.html]] package: explicit `select()`, filter()` composed using the `%>%` pipeline operator.
+  - `dt[row_expr, col_expr, by=...]`
+
+
 ## SQL?
 
 Another way I think of it is that **R is the only language without the ORM problem.**.  In many languages, it's common to map SQL tables, which use the relational model, to native objects in the language.
 
 In R there is no impedance mismatch, because data frames look just like SQL tables.  There's even a popular R package called [[sqldf|https://cran.r-project.org/web/packages/sqldf/index.html]] that lets you use SQL syntax on data frames.
+
+SQL is bad at composing.  Syntax like this is supported, but ugly:
+
+    SELECT name, age from (SELECT name, age from (SELECT name, age, from inner_table) where ...) where ...)
+
+It would be nicer to write this in a left-to-right fashion, like a pipeline.
+
 
 ## Interactivity
 
@@ -21,14 +40,19 @@ Another interesting thing about R is that it's primarily an interactive language
 R has good completion of function names, function arguments, and path names in its default REPL, unlike Python.
 
 
-## Related
+## Related Links
 
-- Hadleyverse
-  - ggplot2 -- best plotting by a mile, although quite abstract.  Grammar of Graphics.  ggvis is the newer interactive
-    version.
-  - tidy data
-  - Pandas
-  - data.table, plyr, dplyr .  data frame.
+- [[tidyverse|https://blog.rstudio.org/2016/09/15/tidyverse-1-0-0/]] by Hadley Wickham (sometimes Hadleyverse)
+  - [[Tidy Data|http://vita.had.co.nz/papers/tidy-data.html]] -- A good paper explaining the philosophy.  It's basically an algebra of tables, similar to the relational algebra,
+    but geared toward data analysis and numerical data.
+  - ggplot2 -- most powerful and concise plotting library by a mile, using the Grammar of Graphics, although it's quite abstract.
+  - ggvis is the newer interactive version.
+  - plyr, dplyr .  dplyr reads left-to-right like shell pipelines.   It has the **pipe operator** `%>%`.  Oil
+    should just use `|`.
+
+- [[Pandas|http://pandas.pydata.org/]] imports the R model of data frames in to Python.
+
+
 
 
 ## CSV
