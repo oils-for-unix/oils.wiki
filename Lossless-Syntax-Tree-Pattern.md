@@ -14,6 +14,7 @@
 ### IDE Architecture
 
 - [[Roslyn|https://github.com/dotnet/roslyn/wiki/Roslyn-Overview]] -- Microsoft's C# compiler platform
+  - [[Anders Hejlsberg on Modern Compiler Construction|https://news.ycombinator.com/item?id=11685317]]
 
 - [[JetBrains Implementing Parser and PSI|http://www.jetbrains.org/intellij/sdk/docs/reference_guide/custom_language_support/implementing_parser_and_psi.html]] -- *The AST nodes have a direct mapping to text ranges in the underlying document. The bottom-most nodes of the AST match individual tokens returned by the lexer, and higher level nodes match multiple-token fragments. Operations performed on nodes of the AST tree, such as inserting, removing, reordering nodes and so on, are immediately reflected as changes to the text of the underlying document.*
     - *There is currently no ready way to reuse existing language grammars, for example, from ANTLR, for creating custom language parsers. The parsers need to be coded manually.* -- this should go in my meta-language rant
