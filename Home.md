@@ -2,8 +2,6 @@ Welcome to the oil wiki!
 
 [[Project Goals]] 
 
-
-
 [[External Resources|ExternalResources]] -- External Resources on Unix shells, programming language design, and implementation
 
 [[Interactive Shell]] -- Ideas about the interactive shell and possibly graphical shell.
@@ -12,7 +10,7 @@ Welcome to the oil wiki!
 
 [[Shell Security Problems]]
 
-### Oil Dev
+## Oil Dev
 
 [[Git Tips|GitTips]] -- Patterns for using Git on this project.
 
@@ -47,6 +45,11 @@ Blog planning:
   the syntax nicer.  Syntax matters.  You wouldn't write shell in Python.
   - But the more important point is that we are adding new features to shell.
   - Surprisingly few people have questioned oil, but I might as well address this head on: Why?
+
+- Why add tables to Oil?  Because the output of "ls" and "ps" are both tables.
+- Why add ADTs to Oil?  Because we want to actually parse things rather than relying on regexes and macro processing.  Sometimes that approach is good enough, but sometimes it isn't.
+  - Related: `Oil and R`
+
 
 
 ## Programming Patterns
