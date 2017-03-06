@@ -1,4 +1,4 @@
-I've mentioned to several people that Oil will have **tables**, and they will be influenced by the [[R language|https://www.r-project.org/about.html]] for statistical computing.
+I've mentioned to several people that Oil will have a **table data structure** influenced by the [[R language|https://www.r-project.org/about.html]] for statistical computing.
 
 Why add tables to Oil?  The slogan I'm using is that **the output of "ls" and "ps" are both tables**.  It would be nice to have a uniform way of selecting columns, filtering rows with boolean expression, sorting by a column, making histograms, etc.
 
