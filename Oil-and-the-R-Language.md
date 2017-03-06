@@ -61,9 +61,11 @@ Design idea: have a convention of foo_data.csv and foo_metadata.csv/foo_schema.c
 
 ## Comparison to Shell
 
-R is like shell in that it's a somewhat crappy language that has good parts, and gets A LOT of work done.
+R is like shell in that it's a somewhat crappy language, but **a lot of work gets done with it**.  They're both interactive languages for non-programmers.
 
-The syntax of R is pretty good, but there are a lot of warts in the semantics.  The lack of distinction between scalars and vectors is one problem.
+The syntax of R is pretty good, but has semantics can be surprising and cause bugs.  The lack of distinction between scalars and vectors is a big problem.
+
+The implementation is also slow, memory-hungry, and otherwise naive (lots of globals).
 
 ## Appendix: Silly ways to select fields
 
@@ -73,6 +75,7 @@ The syntax of R is pretty good, but there are a lot of warts in the semantics.  
 
 - ps, ls -- have lots of flags for controlling the fields
 - `find`, `stat`, `time`, etc. have printf-style format strings.  This is similar to selecting columns and formatting them.  `xargs` is missing `--format`.
+
 
 
 
