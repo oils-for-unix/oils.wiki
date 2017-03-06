@@ -22,6 +22,8 @@ It's not clear exactly what syntax I'll use.  R has at least 3 different syntaxe
 
 ## SQL?
 
+Data frames are just like SQL tables, but they're in memory, and the query language is more like a mathematical expression than English (`SELECT * FROM ... WHERE ... GROUP BY`).
+
 Another way I think of it is that **R is the only language without the ORM problem.**.  In many languages, it's common to map SQL tables, which use the relational model, to native objects in the language.
 
 In R there is no impedance mismatch, because data frames look just like SQL tables.  There's even a popular R package called [[sqldf|https://cran.r-project.org/web/packages/sqldf/index.html]] that lets you use SQL syntax on data frames.
