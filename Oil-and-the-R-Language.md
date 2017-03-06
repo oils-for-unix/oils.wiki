@@ -16,8 +16,8 @@ It's not clear exactly what syntax I'll use.  R has at least 3 different syntaxe
 
 1. base R data frames: `df[df$age > 30,]`
 1. [[data.table|https://cran.r-project.org/web/packages/data.table/index.html]] package: `dt[age > 30,]` (I like this better)
-1. [[dplyr|http://genomicsclass.github.io/book/pages/dplyr_tutorial.html]] package: explicit `select()`, `filter()` composed using the `%>%` pipeline operator.
   - `dt[row_expr, col_expr, by=...]`
+1. [[dplyr|http://genomicsclass.github.io/book/pages/dplyr_tutorial.html]] package: explicit `select()`, `filter()` composed using the `%>%` pipeline operator.
 
 
 ## SQL?
