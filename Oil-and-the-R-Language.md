@@ -10,7 +10,7 @@ Another way to think about it is that the Unix [[cut, join, paste, etc.|https://
 
 ### Examples
 
-[[Data Frames Cheat Sheet||https://github.com/ajkl/dataframes-cheatsheet]]
+[[Data Frames Cheat Sheet|https://github.com/ajkl/dataframes-cheatsheet]]
 
 It's not clear exactly what syntax I'll use.  R has at least 3 different syntaxes:
 
