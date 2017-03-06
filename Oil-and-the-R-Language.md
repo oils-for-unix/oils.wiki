@@ -58,7 +58,7 @@ R has good completion of function names, function arguments, and path names in i
 
 ## Serialization
 
-Design idea: have a convention of foo_data.csv and foo_metadata.csv/foo_schema.csv.  This gets around the R problem where it has to guess about the data type of a CSV column.  It often does a bad job (`stringsAsFactors=FALSE` should be the default).
+Design idea: have a convention of `foo_data.csv` and `foo_metadata.csv` / `foo_schema.csv`.  This gets around the R problem where it has to guess about the data type of a CSV column.  It often does a bad job (e.g. `stringsAsFactors=FALSE` should be the default).
 
 Are there any other serialization formats?  TODO: Link to new ones.
 
