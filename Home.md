@@ -40,11 +40,6 @@ Blog planning:
   - shell the good parts.
   - Shell the bad parts (everyone agreed on this.)
 - There is no more room to add features to shell: bash 4.4.  The Literal Anti-Pattern.
-- Important point: oil seems like a CoffeeScript-style project, except that we're actually implementing
-  an interpreter too, not just "transpiling" to another language.  And it's true that one of the goals is to make
-  the syntax nicer.  Syntax matters.  You wouldn't write shell in Python.
-  - But the more important point is that we are adding new features to shell.
-  - Surprisingly few people have questioned oil, but I might as well address this head on: Why?
 
 - Why add tables to Oil?  Because the output of "ls" and "ps" are both tables.
 - Why add ADTs to Oil?  Because we want to actually parse things rather than relying on regexes and macro processing.  Sometimes that approach is good enough, but sometimes it isn't.
