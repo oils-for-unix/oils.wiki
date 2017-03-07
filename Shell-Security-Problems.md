@@ -11,5 +11,6 @@ TODO: Link to good resources on the web.
 Motivation for Oil: get rid of pedantic style.  ShellCheck enforces it.
 
 - double quote everything (except it's not necessary for RHS of assignment)
-- add -- after everything, e.g. `cd -- $dir` not `cd $dir`
+- add -- after everything, e.g. `cd -- $dir` not `cd $dir`.  Except echo and others which don't support it.
+
 
