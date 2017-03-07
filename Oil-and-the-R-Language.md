@@ -66,9 +66,11 @@ The syntax of R is pretty good, but has semantics can be surprising and cause bu
 
 The implementation is also slow, memory-hungry, and otherwise naive (lots of globals).
 
-## Language Model
+## Language Design
 
-Scheme / JavaScript-like, with lazy evaluation, so it has `Metaprogramming` everywhere.
+[[Evaluating the design of the R language|https://scholar.google.com/scholar?cluster=7289073113769360932&hl=en&as_sdt=0,5&sciodt=0,5]] -- fantastic paper
+
+- Scheme / JavaScript-like, with lazy evaluation, so it has [[Metaprogramming]] everywhere.
 
 ## Appendix: Silly ways to select fields
 
