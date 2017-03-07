@@ -40,7 +40,6 @@ Another interesting thing about R is that it's primarily an interactive language
 
 R has good completion of function names, function arguments, and path names in its default REPL, unlike Python.
 
-
 ## Related Links
 
 - [[tidyverse|https://blog.rstudio.org/2016/09/15/tidyverse-1-0-0/]] by Hadley Wickham (sometimes Hadleyverse)
@@ -52,9 +51,6 @@ R has good completion of function names, function arguments, and path names in i
     should just use `|`.
 
 - [[Pandas|http://pandas.pydata.org/]] imports the R model of data frames in to Python.
-
-
-
 
 ## Serialization
 
@@ -69,6 +65,10 @@ R is like shell in that it's a somewhat crappy language, but **a lot of work get
 The syntax of R is pretty good, but has semantics can be surprising and cause bugs.  The lack of distinction between scalars and vectors is a big problem.
 
 The implementation is also slow, memory-hungry, and otherwise naive (lots of globals).
+
+## Language Model
+
+Scheme / JavaScript-like, with lazy evaluation, so it has `Metaprogramming` everywhere.
 
 ## Appendix: Silly ways to select fields
 
