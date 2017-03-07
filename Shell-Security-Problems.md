@@ -5,3 +5,9 @@ TODO: Link to good resources on the web.
 - escaping from generating programs (shell, HTML, what else?)
 
 - bash shellshock: this was storing code in environment variables.  code as data is an anti-pattern.
+
+## Paranoid Style
+
+- double quote everything (except it's not necessary for RHS of assignment)
+- add -- after everything, e.g. `cd -- $dir` not `cd $dir`
+
