@@ -6,7 +6,9 @@ TODO: Link to good resources on the web.
 
 - bash shellshock: this was storing code in environment variables.  code as data is an anti-pattern.
 
-## Paranoid Style
+## Pedantic Style
+
+Motivation for Oil: get rid of pedantic style.  ShellCheck enforces it.
 
 - double quote everything (except it's not necessary for RHS of assignment)
 - add -- after everything, e.g. `cd -- $dir` not `cd $dir`
