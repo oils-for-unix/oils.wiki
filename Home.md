@@ -52,7 +52,7 @@ Blog planning:
 * Why Awk?  Because once you add hash tables and regexes to shell, which bash/zsh have already done, then it's almost an Awk already.  The only difference is the implicit outer loop of awk (for each file, for each line, for each field).
 * Why Make?  Because 90% of the lines in a Makefile are either variable assignments or **literal** shell.
 
-`Metaprogramming`
+[[Metaprogramming]]
 
 
 
