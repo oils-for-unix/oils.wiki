@@ -5,12 +5,11 @@ Idea: Use "Lisp-like AST metaprogramming, but with Syntax".
   - https://en.wikibooks.org/wiki/Introducing_Julia/Metaprogramming
 - Elixir metaprogramming uses `quote/end` for quotation, and `unquote` for interpolation. (In fact the entire Elixir language appears to be done with AST metaprogramming, since it's on top of Erlang.)
 - [[scalameta.org|http://scalameta.org/]] -- q"" for quotation, `$var` for interpolation.
-- R metaprogramming -- `eval`, `substitute`, `deparse`, etc.  Need to look at examples.
+- R metaprogramming -- everything is quoted implicitly because it's lazily evaluated
+  - `substitute`, `deparse`, `eval`, etc.  Need to look at examples.
   - R is unique in that has lazy evaluation?  So everything can be metaprogrammed before using it?
   - [[Non-standard evaluation|http://adv-r.had.co.nz/Computing-on-the-language.html]] by Hadley Wickham
   - [[Oil and the R Language]]
-
-
 
 - Clang AST
 
