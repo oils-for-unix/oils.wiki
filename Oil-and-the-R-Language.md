@@ -70,7 +70,7 @@ The implementation is also slow, memory-hungry, and otherwise naive (lots of glo
 
 [[Evaluating the design of the R language|https://scholar.google.com/scholar?cluster=7289073113769360932&hl=en&as_sdt=0,5&sciodt=0,5]] -- fantastic paper
 
-- Scheme / JavaScript-like, with lazy evaluation, so it has [[Metaprogramming]] everywhere.
+- Scheme / JavaScript-like, with lazy evaluation, so it has the potential for [[Metaprogramming]] everywhere.  Instead of evaluating expression, you can compute on it.
 
 ## Appendix: Silly ways to select fields
 
