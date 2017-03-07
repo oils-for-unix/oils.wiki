@@ -8,9 +8,10 @@ TODO: Link to good resources on the web.
 
 ## Pedantic Style
 
-Motivation for Oil: get rid of pedantic style.  ShellCheck enforces it.
+Motivation for Oil: get rid of pedantic style.  The simple code should be correct, not be riddled with subtle bugs.
+
+ShellCheck enforces pedantic style.  Modernish developers a new pedantic style.
 
 - double quote everything (except it's not necessary for RHS of assignment)
 - add -- after everything, e.g. `cd -- $dir` not `cd $dir`.  Except echo and others which don't support it.
-
 
