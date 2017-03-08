@@ -18,10 +18,11 @@ Oh is a new implementation of the [[Choc Shell|https://scholar.google.com/schola
 
 [[PowerShell|https://github.com/PowerShell/PowerShell]] -- Microsoft's shell that deals with structured data, and has "workflows".  Not a Unix shell.  Depends on a big VM.  850K lines of C# code.
 
+[[Shill|http://shill.seas.harvard.edu/]] -- *Scripting with Least Privilege*.  Built on Racket, but it appears to be making its way from research into production?  The language looks more like JavaScript than a shell.
+
 [[execline|http://skarnet.org/software/execline/]] -- execline is a — _**non-interactive**_ — scripting language, like sh ; but its syntax is quite different from a traditional shell syntax. The `execlineb` program is meant to be used as an interpreter for a text file; the other commands are essentially useful inside an execlineb script.
 
 [[Ergonomica|https://github.com/ergonomica/ergonomica]] -- A shell written in Python using some libraries like python-prompt-toolkit.  I'm including it in this section rather than grouping it with `xonsh` below because it appears to have its own language.  It has map and filter, not sure about other constructs.
-
 
 #### Dormant/Historical
 
@@ -33,7 +34,7 @@ Oh is a new implementation of the [[Choc Shell|https://scholar.google.com/schola
 
 [[v6 shell|https://github.com/JNeitzel/v6shell]] -- *Osh(1) is an enhanced, backward-compatible port of the Sixth Edition Thompson shell.*
 
-[[PLASH Shell|http://www.cs.jhu.edu/~seaborn/plash/html/]] -- Principle of Least Authority Shell.  Very interesting!
+[[PLASH Shell|http://www.cs.jhu.edu/~seaborn/plash/html/]] -- Principle of Least Authority Shell.  Very interesting!  Would be nice to take some lessons from this.
 
 ## Shell parsers
 
