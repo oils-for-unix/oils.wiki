@@ -33,6 +33,8 @@ Oh is a new implementation of the [[Choc Shell|https://scholar.google.com/schola
 
 [[v6 shell|https://github.com/JNeitzel/v6shell]] -- *Osh(1) is an enhanced, backward-compatible port of the Sixth Edition Thompson shell.*
 
+[[PLASH Shell|http://www.cs.jhu.edu/~seaborn/plash/html/]] -- Principle of Least Authority Shell.  Very interesting!
+
 ## Shell parsers
 
 [[ShellCheck|https://github.com/koalaman/shellcheck]] -- Written in Haskell.
