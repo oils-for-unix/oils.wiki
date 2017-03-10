@@ -57,7 +57,9 @@ Blog planning:
 
 [[Language Subsets]]
 
-## Blog Post Ideas
+## Blog Themes / Post Ideas 
+
+[[Parsing is Difficult]]
 
 * Other languages: Clang AST, TypeScript external visitors with "switch", TableGen language in LLVM, sh/awk/C code gen in most shells.
 
