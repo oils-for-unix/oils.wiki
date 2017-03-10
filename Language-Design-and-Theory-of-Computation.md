@@ -40,6 +40,8 @@ Deciding whether to print "syntax error" shouldn't require simulating a Turing m
 
 ### Context-Free Grammars are not Powerful Enough in Practice
 
+[[Parsing is Difficult]] 
+
 Humans are better than computers at parsing programming languages.
 
 To-do: collect instances of people arguing for grammars .  For tools, IDEs?
