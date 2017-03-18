@@ -4,7 +4,7 @@
 
 [[Fish Shell|https://fishshell.com/]] -- Probably the most popular non-POSIX shell.  Focused on the interactive use case, but also has a new programming language.  Written in C++.
 
-[[Ion Shell|https://github.com/redox-os/ion]] -- Part of Redox OS, written in Rust.  This looks like a pretty conservative but cleaned-up design, similar to Oil, which I like.  But it doesn't have the bash compatibility features.
+[[Ion Shell|https://github.com/redox-os/ion]] -- Part of Redox OS, written in Rust.  This looks like a pretty conservative but cleaned-up design, similar to Oil, which I like.  But it doesn't have the goal of bash compatibility.
 
 [[Oh Shell|https://github.com/michaelmacinnis/oh]] -- Goal: combine good programming features and an interactive shell. Influenced by Lisp, has prototypical inheritance, CSP with channels and threads.
 
