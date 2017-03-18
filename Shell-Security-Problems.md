@@ -6,6 +6,11 @@ TODO: Link to good resources on the web.
 
 - bash shellshock: this was storing code in environment variables.  code as data is an anti-pattern.
 
+## Examples
+
+- [[Untrusted git branch name in prompt|https://news.ycombinator.com/item?id=13897742]]
+
+
 ## Pedantic Style
 
 Motivation for Oil: get rid of pedantic style.  The simple code should be correct, not be riddled with subtle bugs.
