@@ -55,6 +55,8 @@ TODO: What data structures do these use?
 - [[Haskell GHC AST Annotations|https://ghc.haskell.org/trac/ghc/wiki/GhcAstAnnotations]] -- *Simplify the roundtripping and modification of source by explicitly capturing the missing location information for the syntactic markers*
 - [[What to do about comments?|http://lambda-the-ultimate.org/node/2908#comment-64891]] on Lambda the Ultimate
 
+- https://news.ycombinator.com/item?id=13914218 -- From C# compiler dev -- *Resilient parsing. This is the big one! If you give our parser a string that is illegal according to the grammar, our parser will still give you a syntax tree! (We'll also spit errors out). But getting a syntax tree regardless of the actual validity of the program being passed in means that the IDE can give autocomplete and report type-checking error messages. As an example, the code "var x = velocity." is invalid C#. However, in order to give autocomplete on "velocity", that code needs to be parsed into an AST, and then typechecked, and then we can extract the members on the type in order to provide a good user experience.*
+
 ### Transpilers
 
 These don't need to use the Lossless Syntax Tree because the resulting code won't be edited by a human.
