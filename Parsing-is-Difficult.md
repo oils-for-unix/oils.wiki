@@ -9,3 +9,9 @@ https://news.ycombinator.com/item?id=13630686 -- my own metalanguage
 
 [[Language Design and Theory of Computation]] -- CFGs aren't powerful enough.  Java has two grammars.
 
+Note about error messages: are parse errors really hard?  They all seem similar, as long as you have location info?  Python doesn't seem to have any special handling of parse errors.  It uses a grammmar.  
+
+I think type-checking error messages are hard, like Clang diagnostics.  And runtime errors to an extent.  But parse errors may be easy if the language is straightforward enough.
+
+The one place I might want an advanced error message is for `$((`.  You want to know where it started thinking of things as arithmetic.  The place you fix is different than **the place the error occurred**.
+
