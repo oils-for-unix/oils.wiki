@@ -26,6 +26,8 @@
 
 - [[cst for JavaScript|https://github.com/cst/cst]] -- *CST means Concrete Syntax Tree. Unlike an AST (Abstract Syntax Tree), a CST contains all the information from the JavaScript source file: whitespace, punctuators, comments. This information is extremely useful for code style checkers and other code linters. CST is also useful for cases when you need to apply modifications to existing JavaScript files while preserving the initial file formatting.*
 
+- [[JRuby Parser|https://github.com/jruby/jruby-parser]] -- *JRuby once had a parser which kept track of all sorts of extra information when it built it's Abstract Syntax Tree (AST). Stuff like character offsets where a particular element started or ended. The impact of this extra information was a more than noticeable amount of memory and a bit of a perf impact. At the time we decided to discontinue having this sort of parser in JRuby we created JRubyParser.** -- related to [[Parsing Is Difficult]]
+
 ### Style-Preserving Source Translators
 
 - 2to3 -- for Python 2 to Python 3
