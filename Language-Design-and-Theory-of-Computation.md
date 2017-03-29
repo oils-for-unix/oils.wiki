@@ -42,6 +42,8 @@ Deciding whether to print "syntax error" shouldn't require simulating a Turing m
 
 [[Parsing is Difficult]] 
 
+TODO: Move to [[Parsing Is Difficult]] page?
+
 Humans are better than computers at parsing programming languages.
 
 To-do: collect instances of people arguing for grammars .  For tools, IDEs?
@@ -61,6 +63,8 @@ To-do: collect instances of people arguing for grammars .  For tools, IDEs?
 
 - Zinc Abstract Machine paper for CamlLight: the yacc parser had ~50 reduce/reduce conflicts  and ~500 shift/reduce conflicts, or it had to be written in a convoluted style.  Problem: Caml doesn't have closing delimiters.
 - CoffeeScript video: "Rise of Transpilers": "cheating"
+
+- [[How Clang handles the type/variable name ambiguity of C++|http://eli.thegreenplace.net/2012/07/05/how-clang-handles-the-type-variable-name-ambiguity-of-cc]] -- *My gripe is not with the grammar itself (although I admit it's needlessly complex), it's with the inability of Yacc-generated LALR(1) parsers to parse it without considerable hacks. As I've mentioned numerous times before, industrial-strength compilers for C/C++ exist after all, so they do manage to somehow parse these languages.*
 
 Alternative idea: parsers should be architected as pure functions from tokens to AST... (Doesn't matter what computational model)  And then you can instrument them and  empirically determine backtracking/efficiency ?
 
