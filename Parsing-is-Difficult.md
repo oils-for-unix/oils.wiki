@@ -2,10 +2,9 @@ Blog Theme
 
 https://news.ycombinator.com/item?id=13821829 -- Real parsers are hand-written; they use code generators or meta-languages.
 
-https://news.ycombinator.com/item?id=13041646 -- metalanguage feedback in response to old META II paper.
+https://news.ycombinator.com/item?id=13041646 -- metalanguage feedback in response to old META II paper.  Ruby parser is complex.  JRuby parser is an example of writing two parsers.
 
 https://news.ycombinator.com/item?id=13630686 -- my own metalanguage
-
 
 [[Language Design and Theory of Computation]] -- CFGs aren't powerful enough.  Java has two grammars.
 
@@ -14,4 +13,17 @@ Note about error messages: are parse errors really hard?  They all seem similar,
 I think type-checking error messages are hard, like Clang diagnostics.  And runtime errors to an extent.  But parse errors may be easy if the language is straightforward enough.
 
 The one place I might want an advanced error message is for `$((`.  You want to know where it started thinking of things as arithmetic.  The place you fix is different than **the place the error occurred**.
+
+### Real Languages have at least Two Parsers
+
+- Python: CPython parser, lib2to3, redbaron
+- Ruby: MRI parser, JRuby parser
+- Go: C parser, Go parser
+- Scala: seems like scala-meta might have another parser
+- JavaScript: many different parsers
+
+- Unified parsers:
+  - Clang
+  - Roslyn
+
 
