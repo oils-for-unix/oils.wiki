@@ -51,6 +51,7 @@ TODO: What data structures do these use?
 - [[scalafmt|https://olafurpg.github.io/scalafmt/]]
 - [[prettier|http://jlongster.com/A-Prettier-Formatter]] for JavaScript
 - [[rustfmt Design|https://github.com/rust-lang-nursery/rustfmt/blob/master/Design.md#operate-on-the-ast]] -- [[Blog Post|http://kamalmarhubi.com/blog/2016/06/02/playing-with-the-rust-ast/]]
+- [[dfmt|https://github.com/Hackerpilot/dfmt]] First uses a parsers to generate [[lists of locations with special meanings|https://github.com/Hackerpilot/dfmt/blob/019d42a4dcaf07fcb8b98039bdbf482b211d9d84/src/dfmt/ast_info.d#L35]]. Then goes through a lossless token stream to format.
 
 ### Other Docs / Designs / Discussions
 
