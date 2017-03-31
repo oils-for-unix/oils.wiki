@@ -38,9 +38,11 @@ PowerShell?
 
 - Python
    - hand-coded lexer with indentation stack
-   - generated parser
+   - parser generated with bespoke pgen.c
    - generated AST, with Zephyr ASDL
 - Ruby
+   - big yacc grammar
+   - JRuby: Jay, yacc for Java
 - Perl
 - PHP
 - Lua: hand-coded lexer and recursive descent parser in C.  There is no AST because it generates code while parsing!
@@ -55,20 +57,16 @@ PowerShell?
 - Swift
 - OCaml
 - Haskell
-
 - Awk: sort of a poster child for yacc.
-
 - Scientific languages
    - Julia: lexer and parser are hand-written in femtolisp!  Enables Julia macros.
    - R
    - Mathematica?
-
 - JavaScript
     - v8
     - duktape
     - mujs
-    - narcissus (JS - Awkin JS)
-
+    - narcissus (JS )
 
 Tiny Languages
 
