@@ -62,7 +62,8 @@ To-do: collect instances of people arguing for grammars .  For tools, IDEs?
 #### Yacc isn't Powerful Enough in Practice
 
 - Zinc Abstract Machine paper for CamlLight: the yacc parser had ~50 reduce/reduce conflicts  and ~500 shift/reduce conflicts, or it had to be written in a convoluted style.  Problem: Caml doesn't have closing delimiters.
-- CoffeeScript video: "Rise of Transpilers": "cheating"
+- CoffeeScript video: "Rise of Transpilers": "cheating" by adding fake tokens in the input
+- JRuby: cheating by massaging output
 
 - [[How Clang handles the type/variable name ambiguity of C++|http://eli.thegreenplace.net/2012/07/05/how-clang-handles-the-type-variable-name-ambiguity-of-cc]] -- *My gripe is not with the grammar itself (although I admit it's needlessly complex), it's with the inability of Yacc-generated LALR(1) parsers to parse it without considerable hacks. As I've mentioned numerous times before, industrial-strength compilers for C/C++ exist after all, so they do manage to somehow parse these languages.*
 
