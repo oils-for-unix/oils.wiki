@@ -1,10 +1,11 @@
-I was asked what the project goals were, so I dumped the 10,000 foot view on this page.  This list is large and will be pruned and prioritized.
+### Goals
 
-For a more immediate view of the project goals, see the [Oil blog](http://www.oilshell.org/blog/).  In particular, this [blog entry](http://www.oilshell.org/blog/2017/01/19.html) was written at the same time as this page.
+- Immediate goal: Implement a bash-compatible shell called OSH.
+- Long term goal: Design a modern Unix shell language called Oil that can do everything bash/zsh/etc. can do, and more.
 
-### High level Goals
+For a more immediate view of the project, see the [Oil blog](http://www.oilshell.org/blog/).  In particular, this [blog entry](http://www.oilshell.org/blog/2017/01/19.html) was written at the same time as this page.
 
-Design a modern Unix shell that can do everything bash/zsh/etc. can do, and more:
+### Use Cases
 
 - System Administration
   - Building Linux distributions (e.g. Arch Linux uses bash for PKGBUILD).
