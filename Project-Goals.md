@@ -3,6 +3,8 @@
 - Immediate goal: Implement a bash-compatible shell called OSH.
 - Long term goal: Design a modern Unix shell language called Oil that can do everything bash/zsh/etc. can do, and more.
 
+Oil treats shell seriously as a programming language, in terms of both its implementation and defining its semantics.
+
 For a more immediate view of the project, see the [Oil blog](http://www.oilshell.org/blog/).  In particular, this [blog entry](http://www.oilshell.org/blog/2017/01/19.html) was written at the same time as this page.
 
 ### Use Cases
