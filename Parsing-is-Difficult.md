@@ -27,3 +27,15 @@ The one place I might want an advanced error message is for `$((`.  You want to 
   - Roslyn
 
 
+From coverage.py.  The Python stdlib tokenizer isn't good enough, because it's not lossless!  It's also a second tokenizer, since the C one is not wrapped.
+
+```
+def phys_tokens(toks):
+    """Return all physical tokens, even line continuations.
+
+    tokenize.generate_tokens() doesn't return a token for the backslash that
+    continues lines.  This wrapper provides those tokens so that we can
+    re-create a faithful representation of the original source.
+
+    Returns the same values as generate_tokens()
+```
