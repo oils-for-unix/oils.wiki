@@ -60,7 +60,7 @@ PowerShell?
 - Awk: sort of a poster child for yacc.
 - Scientific languages
    - Julia: lexer and parser are hand-written in femtolisp!  Enables Julia macros.
-   - R
+   - R: `src/main/gram.y` is 3500 lines
    - Mathematica?
 - JavaScript
     - v8
