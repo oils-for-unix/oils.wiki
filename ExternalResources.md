@@ -38,6 +38,8 @@ Oh is a new implementation of the [[Choc Shell|https://scholar.google.com/schola
 
 [[PLASH Shell|http://www.cs.jhu.edu/~seaborn/plash/html/]] -- Principle of Least Authority Shell.  Very interesting!  Would be nice to take some lessons from this.
 
+[[Inferno mash shell|http://www.vitanuova.com/inferno/man/1/mash.html]] -- with [[builtin make functionality|http://www.vitanuova.com/inferno/man/1/mash-make.html]]
+
 ## Shell parsers
 
 [[ShellCheck|https://github.com/koalaman/shellcheck]] -- Written in Haskell.
