@@ -49,3 +49,9 @@
 [[Learning from Terminals to Design the Future of User Interfaces|https://news.ycombinator.com/item?id=13733777]] -- I agree with almost all these ideas.  Current UIs are bloated and slow.  Terminals are good but limited.  They need graphics, images, tables, mouse interactivity, etc.
 
 
+### Projects
+
+- [[AWS Shell – An integrated shell for working with the AWS CLI - Hacker News|https://news.ycombinator.com/item?id=10803698]] 
+  - *I'm not sure if this particular tool makes use of it but saws uses the python-prompt-toolkit* - https://github.com/jonathanslenders/python-prompt-toolkit
+  - This is interesting, although shoul should interactivity be built into the shell itself.  Programmability of Python is a plus.
+
