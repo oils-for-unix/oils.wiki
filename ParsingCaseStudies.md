@@ -73,3 +73,12 @@ Tiny Languages
 - TCC 
 - tinypy -- Pratt parsing in Python.
 
+## Parser Generator Success Stories
+
+As counter point:
+
+- R uses yacc
+- Ruby uses yacc.  JRuby uses it too.
+
+(bash uses yacc, but it's not a success story.)
+
