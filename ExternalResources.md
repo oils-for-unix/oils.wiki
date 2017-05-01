@@ -100,6 +100,10 @@ Every language seems to have an internal DSL for shell commands.  This approach 
 
 [[Caml-Shcaml: an OCaml Library for Unix Shell Programming|https://scholar.google.com/scholar?cluster=16784460611035264561&hl]]
 
+### Internal Awk DSLs
+
+[[https://news.ycombinator.com/item?id=14236830|FuncShell – A Haskell-based alternative to awk]] -- Also has linkes to [[https://github.com/dbohdan/sqawk|sqawk]] in SQL, [[https://github.com/HeinrichHartmann/luawk|luawk]] in Lua,
+
 ### Internal Build Tool DSLs
 
 As with shells, each language community has explored idea of using their language to express build rules.
