@@ -102,7 +102,7 @@ Every language seems to have an internal DSL for shell commands.  This approach 
 
 ### Internal Awk DSLs
 
-[[https://news.ycombinator.com/item?id=14236830|FuncShell – A Haskell-based alternative to awk]] -- Also has linkes to [[https://github.com/dbohdan/sqawk|sqawk]] in SQL, [[https://github.com/HeinrichHartmann/luawk|luawk]] in Lua,
+[[FuncShell – A Haskell-based alternative to awk|https://news.ycombinator.com/item?id=14236830]] -- Also has links to [[sqawk|https://github.com/dbohdan/sqawk]] in SQL, [[luawk|https://github.com/HeinrichHartmann/luawk]] in Lua.
 
 ### Internal Build Tool DSLs
 
