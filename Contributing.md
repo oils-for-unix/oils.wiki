@@ -10,21 +10,21 @@ Quick Start
 
     git clone https://github.com/oilshell/oil.git    # or use your own fork
 
-    bin/osh                   # sanity check to make sure it works. 
-                              # Make sure you have Python 3 installed.
-                              # Ctrl-D to quit.
-
     mkdir -p _tmp             # This directory tree is used by tests.
 
-    ./build.sh install-deps   # Python 3 headers, etc.
+    ./deps.sh install-ubuntu  # Python 3 headers, etc.
                               # Uses sudo apt-get, so it's for Ubuntu/Debian.
-    ./build.sh pylibc         # build the core/libc.c Python extension
+    build/pylib.sh build      # build the core/libc.c Python extension
 
-    ./unit.sh one core/lexer_test.py     # Run an individual unit test
-    ./unit.sh all             # run all unit tests, less than a second
+    bin/osh                   # sanity check to make sure it works. 
+                              # Make sure you have Python 2 installed.
+                              # Ctrl-D to quit.
 
-    ./spec.sh smoke           # run a single file -- see spec tests in parallel
-    ./spec.sh all             # run all spec tests in parallel, ~11 seconds on 
+    test/unit.sh one core/lexer_test.py     # Run an individual unit test
+    test/unit.sh all          # run all unit tests, less than a second
+
+    test/spec.sh smoke        # run a single file -- see spec tests in parallel
+    test/spec.sh all          # run all spec tests in parallel, ~11 seconds on 
                               # a fast i7 desktop
 
 After you've run these tests, you're ready to work on Oil!  Details below.
