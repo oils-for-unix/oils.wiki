@@ -14,7 +14,7 @@ Quick Start
 
     ./deps.sh install-ubuntu  # Python 3 headers, etc.
                               # Uses sudo apt-get, so it's for Ubuntu/Debian.
-    build/pylib.sh build      # build the core/libc.c Python extension
+    build/pylibc.sh build      # build the core/libc.c Python extension
 
     bin/osh                   # sanity check to make sure it works. 
                               # Make sure you have Python 2 installed.
