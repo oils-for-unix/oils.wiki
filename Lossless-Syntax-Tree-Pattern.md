@@ -28,6 +28,12 @@
 
 - [[JRuby Parser|https://github.com/jruby/jruby-parser]] -- *JRuby once had a parser which kept track of all sorts of extra information when it built it's Abstract Syntax Tree (AST). Stuff like character offsets where a particular element started or ended. The impact of this extra information was a more than noticeable amount of memory and a bit of a perf impact. At the time we decided to discontinue having this sort of parser in JRuby we created JRubyParser.** -- related to [[Parsing Is Difficult]]
 
+- For configuration files:
+  - https://kev.inburke.com/kevin/more-comment-preserving-configuration-parsers/
+  - https://github.com/kevinburke/ssh_config
+    - *This is the second comment-preserving configuration parser I've written, after an /etc/hosts parser. Eventually, I will write one for every Linux file format.*
+
+
 ### Style-Preserving Source Translators
 
 - 2to3 -- for Python 2 to Python 3
