@@ -14,7 +14,7 @@ Oh is a new implementation of the [[Choc Shell|https://scholar.google.com/schola
 
 [[Elvish|https://github.com/elves/elvish]] -- Goal: shell as a real programming language; structured data like lists and maps.  Similar syntax to sh.  Interactive shell enhancements.  Written in Go.
 
-[[Murex|https://github.com/lmorg/murex]] -- *Murex is a cross-platform shell like Bash but with greater emphasis on writing safe shell scripts and powerful one-liners while maintaining readability.  To achieve this the language employs a relatively simple syntax modelled loosely on functional and stack-based programming paradigms*.  [[Syntax Guide|https://github.com/lmorg/murex/blob/master/GUIDE.syntax.md]].
+[[Murex|https://github.com/lmorg/murex]] -- *Murex is a cross-platform shell like Bash but with greater emphasis on writing safe shell scripts and powerful one-liners while maintaining readability.*  Written in Go.  [[Syntax Guide|https://github.com/lmorg/murex/blob/master/GUIDE.syntax.md]].
 
 [[Mash Shell|http://mash-shell.org/]] ([[Github|https://github.com/mdr/mash]]) -- An object shell.  Dealing with structured data.  Written in Scala.  See [[Command vs Expression Mode]]
 
