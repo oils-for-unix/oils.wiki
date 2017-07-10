@@ -20,7 +20,7 @@ Oh is a new implementation of the [[Choc Shell|https://scholar.google.com/schola
 
 [[Another Mash Shell|http://web.mit.edu/~svalente/src/mash/mash.html]] -- *Mash is the "Make Shell." It is a simple scripting language used to build programs (and other files) from source files.*  No source code?
 
-[[PowerShell|https://github.com/PowerShell/PowerShell]] -- Microsoft's shell that deals with structured data, and has "workflows".  Not a Unix shell.  Depends on a big VM.  850K lines of C# code.
+[[PowerShell|https://github.com/PowerShell/PowerShell]] -- Microsoft's shell that deals with structured data, and has "workflows".  Even works on Unix.  Depends on a big VM.  850K lines of C# code.
 
 [[Shill|http://shill.seas.harvard.edu/]] -- *Scripting with Least Privilege*.  Built on Racket, but it appears to be making its way from research into production?  The language looks more like JavaScript than a shell.
 
