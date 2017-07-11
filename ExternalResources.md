@@ -12,7 +12,7 @@ Oh is a new implementation of the [[Choc Shell|https://scholar.google.com/schola
 
 [[NGS|https://github.com/ilyash/ngs]] ([[Blog by Ilya Sher|https://ilya-sher.org/]])-- Next Generation Unix Shell.  Idempotent actions.  Interactivity (browser UI).  Written in C.
 
-[[Elvish|https://github.com/elves/elvish]] -- Goal: shell as a real programming language; structured data like lists and maps.  Similar syntax to sh.  Interactive shell enhancements.  Written in Go.
+[[Elvish|https://github.com/elves/elvish]] -- Goal: shell as a real programming language; structured data like lists and maps.  Relies on lambdas for e.g. control structures.  Extends output capture and pipelines to support structured data.  Non-POSIX syntax, but generally looks familiar to POSIX shell users (barewords as strings, prefix syntax, etc.).  Interactive shell enhancements.  Written in Go.
 
 [[Murex|https://github.com/lmorg/murex]] -- *Murex is a cross-platform shell like Bash but with greater emphasis on writing safe shell scripts and powerful one-liners while maintaining readability.*  Written in Go.  [[Syntax Guide|https://github.com/lmorg/murex/blob/master/GUIDE.syntax.md]].
 
@@ -197,4 +197,3 @@ See http://www.oilshell.org/cross-ref.html
 [[libc manual: Implementing a Job Control Shell|https://www.gnu.org/software/libc/manual/html_node/Implementing-a-Shell.html]]
 
 [[Notes on coprocesses|http://www.ict.griffith.edu.au/anthony/info/co-processing/general_hints.txt]]
-
