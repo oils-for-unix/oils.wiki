@@ -44,6 +44,8 @@
 
 - [[Typing with Pleasure|https://pavelfatin.com/typing-with-pleasure/#machine-side]] -- Nice article about typing latency.  I can feel the difference in typing latency when I hit Ctrl-Alt-F1 for a text mode terminal vs. when I'm in an Ubuntu desktop, and especially a web browser.
 
+- [[Terminal and Shell Performance|https://news.ycombinator.com/item?id=14798211]] -- Latency distribution for different terminal emulators.  How did he measure it?
+
 ### Essays / Articles
 
 [[Learning from Terminals to Design the Future of User Interfaces|https://news.ycombinator.com/item?id=13733777]] -- I agree with almost all these ideas.  Current UIs are bloated and slow.  Terminals are good but limited.  They need graphics, images, tables, mouse interactivity, etc.
