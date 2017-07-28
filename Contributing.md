@@ -29,16 +29,6 @@ Quick Start
 
 After you've run these tests, you're ready to work on Oil!  Details below.
 
-Building It
------------
-
-Python's builtin `glob` and `fnmatch` modules don't match libc in some cases
-(e.g. character classes).  To fix that, build the `core/libc.c` wrapper:
-
-    $ ./build.sh pylibc
-
-Now `bin/osh` will use libc's globbing.
-
 Running Three Kinds of Tests
 ----------------------------
 
@@ -72,11 +62,5 @@ What Are Spec Tests?
 --------------------
 
 TODO
-
-TODO
-----
-
-Right now the tests pollute your working directory with some temp files!
-
 
 
