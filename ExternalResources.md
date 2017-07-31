@@ -28,6 +28,8 @@ Oh is a new implementation of the [[Choc Shell|https://scholar.google.com/schola
 
 [[Ergonomica|https://github.com/ergonomica/ergonomica]] -- A shell written in Python using some libraries like python-prompt-toolkit.  I'm including it in this section rather than grouping it with `xonsh` below because it appears to have its own language.  It has map and filter, not sure about other constructs.
 
+[[Batsh|https://github.com/BYVoid/Batsh]] -- *A language that compiles to Bash and Windows Batch*.  Written in OCaml.  Not that active.  Looks a bit like JavaScript, i.e. not a shell-like syntax.
+
 #### Dormant/Historical
 
 [[shok|http://shok.io/]] ([[Github|https://github.com/nfomon/shok]]) -- Cross-platform shell, appears to be dormant as of 2014.  [[Hacker News Thread|https://news.ycombinator.com/item?id=6978496]].  Written in C++ (with Boost), and some Python.
