@@ -10,8 +10,6 @@ Quick Start
 
     git clone https://github.com/oilshell/oil.git    # or use your own fork
 
-    mkdir -p _tmp             # This directory tree is used by tests.
-
     build/dev.sh ubuntu-deps  # Python 3 headers, etc.
                               # Uses sudo apt-get, so it's for Ubuntu/Debian.
     build/dev.sh all          # build help, native/libc.c Python extension
