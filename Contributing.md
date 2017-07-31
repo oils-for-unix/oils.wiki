@@ -18,6 +18,8 @@ Quick Start
                               # Make sure you have Python 2 installed.
                               # Ctrl-D to quit.
 
+    mkdir -p _tmp             # This directory tree is used by tests.
+
     test/unit.sh one core/lexer_test.py     # Run an individual unit test
     test/unit.sh all          # run all unit tests, less than a second
 
