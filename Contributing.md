@@ -67,7 +67,14 @@ Three Kinds of Builds
 
 2a. **Release tarball**.  This step is architecture-**independent** and occurs on the developer machine.  This process may change, but it's roughly as follows:
 
-1.
+```
+# First we need to build a raw Python interpreter, in order to dynamically discover depdencies.
+build/prepare.sh configure  # configure CPython
+build/prepare.sh build-python
+scripts/release.sh oil  # builds _release/oil.tar
+```
+
+NOTE: This step is likely to be Linux-centric for awhile.  The end-user build, step 2b, should not be Linux-centric.  Ideally it would only require a POSIX environment.
 
 2b. **Oil app bundle build**.  This step is architecture-**dependent** and occurs on the machine of the system packager or end user.  To perform this step, follow the instructions in the INSTALL file at the root of the tarball.
 
