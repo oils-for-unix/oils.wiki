@@ -68,10 +68,10 @@ Three Kinds of Builds
 2a. **Release tarball**.  This step is architecture-**independent** and occurs on the developer machine.  This process may change, but it's roughly as follows:
 
 ```
-# First we need to build a raw Python interpreter, in order to dynamically discover depdencies.
-build/prepare.sh configure  # configure CPython
-build/prepare.sh build-python
-scripts/release.sh oil  # builds _release/oil.tar
+# First we need to build a raw Python interpreter, in order to dynamically discover Python dependencies.
+build/prepare.sh configure      # configure CPython
+build/prepare.sh build-python   # compile CPython
+scripts/release.sh oil          # build _release/oil.tar with the Makefile and build/*.{sh,py}
 ```
 
 NOTE: This step is likely to be Linux-centric for awhile.  The end-user build, step 2b, should not be Linux-centric.  Ideally it would only require a POSIX environment.
