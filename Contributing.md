@@ -69,6 +69,7 @@ Three Kinds of Builds
 
 ```
 # First we need to build a raw Python interpreter, in order to dynamically discover Python dependencies.
+build/dev.sh ubuntu-deps        # or equivalent for other distros
 build/prepare.sh configure      # configure CPython
 build/prepare.sh build-python   # compile CPython
 scripts/release.sh oil          # build _release/oil.tar with the Makefile and build/*.{sh,py}
