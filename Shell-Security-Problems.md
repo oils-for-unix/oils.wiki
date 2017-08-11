@@ -10,6 +10,8 @@ TODO: Link to good resources on the web.
 
 - [[Untrusted git branch name in prompt|https://news.ycombinator.com/item?id=13897742]]
 
+- [[https://news.ycombinator.com/item?id=14987853|Critical security updates for Git, Subversion and Mercurial]]
+
 
 ## Pedantic Style
 
