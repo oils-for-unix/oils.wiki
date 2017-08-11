@@ -10,7 +10,7 @@ TODO: Link to good resources on the web.
 
 - [[Untrusted git branch name in prompt|https://news.ycombinator.com/item?id=13897742]]
 
-- [[https://news.ycombinator.com/item?id=14987853|Critical security updates for Git, Subversion and Mercurial]]
+- [[Critical security updates for Git, Subversion and Mercurial|https://news.ycombinator.com/item?id=14987853]] -- *A "ssh://..." URL can result in a "ssh" command line with a hostname that begins with a dash "-", which would cause the "ssh" command to instead (mis)treat it as an option.*
 
 
 ## Pedantic Style
