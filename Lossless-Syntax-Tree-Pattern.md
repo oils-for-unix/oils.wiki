@@ -5,6 +5,7 @@
 
 - RedBaron: Full Syntax Tree
 - Go: AST
+  * [[Issue 20744: Free-floating comments are single-biggest issue when manipulating the AST|https://github.com/golang/go/issues/20744]]
 - JavaScript: AST or CST
 - Roslyn: Syntax Tree --  makes the explicit claim of being round-trippable
   - [[Red-Green Trees|https://ericlippert.com/2012/06/08/red-green-trees/]]?  This term is more about how to
