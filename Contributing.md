@@ -77,7 +77,7 @@ scripts/release.sh oil          # build _release/oil.tar with the Makefile and b
 
 NOTE: This step is likely to be Linux-centric for awhile.  The end-user build, step 2b, should not be Linux-centric.  Ideally it would only require a POSIX environment.
 
-2b. **Oil app bundle build**.  This step is architecture-**dependent** and occurs on the machine of the system packager or end user.  To perform this step, follow the instructions in the INSTALL file at the root of the tarball.
+2b. **Oil app bundle build**.  This step is architecture-**dependent** and occurs on the machine of the system packager or end user.  To perform this step, follow the instructions in the `INSTALL.txt` file at the root of the tarball.
 
 What Are Spec Tests?
 --------------------
