@@ -10,6 +10,12 @@ Idea: Use "Lisp-like AST metaprogramming, but with Syntax".
   - R is unique in that has lazy evaluation?  So everything can be metaprogrammed before using it?
   - [[Non-standard evaluation|http://adv-r.had.co.nz/Computing-on-the-language.html]] by Hadley Wickham
   - [[Oil and the R Language]]
+  - [[Programming with dplyr|https://cran.r-project.org/web/packages/dplyr/vignettes/programming.html]]
+    - *quo() returns a quosure, which is a special type of formula*
+    - *enquo() uses some dark magic to look at the argument, see what the user typed, and return that value as a quosure.*
+    - *we quote the variable with quo(), then unquoting it in the dplyr call with !!. Notice that we can unquote anywhere inside a complicated expression.*
+  - [[Tidy evaluation, most common actions|https://edwinth.github.io/blog/dplyr-recipes/]]
+  - [[Non-standard evaluation, how tidy eval builds on base R|https://edwinth.github.io/blog/nse/]]
 
 - Clang AST
 
