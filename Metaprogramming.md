@@ -13,6 +13,7 @@ Idea: Use "Lisp-like AST metaprogramming, but with Syntax".
   - [[Programming with dplyr|https://cran.r-project.org/web/packages/dplyr/vignettes/programming.html]]
     - *quo() returns a quosure, which is a special type of formula*
     - *enquo() uses some dark magic to look at the argument, see what the user typed, and return that value as a quosure.*
+    - *If you’re familiar with quote() and substitute() in base R, quo() is equivalent to quote() and enquo() is equivalent to substitute().)*
     - *we quote the variable with quo(), then unquoting it in the dplyr call with !!. Notice that we can unquote anywhere inside a complicated expression.*
     - *Use quos() to capture all the `...` as a list of formulas.*
     - *Use `!!!` instead of `!!` to splice the arguments into group_by().*
