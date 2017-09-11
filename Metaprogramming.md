@@ -14,8 +14,8 @@ Idea: Use "Lisp-like AST metaprogramming, but with Syntax".
     - *quo() returns a quosure, which is a special type of formula*
     - *enquo() uses some dark magic to look at the argument, see what the user typed, and return that value as a quosure.*
     - *we quote the variable with quo(), then unquoting it in the dplyr call with !!. Notice that we can unquote anywhere inside a complicated expression.*
-    - *Use quos() to capture all the ... as a list of formulas.*
-    - *Use !!! instead of !! to splice the arguments into group_by().*
+    - *Use quos() to capture all the `...` as a list of formulas.*
+    - *Use `!!!` instead of `!!` to splice the arguments into group_by().*
   - [[Tidy evaluation, most common actions|https://edwinth.github.io/blog/dplyr-recipes/]]
   - [[Non-standard evaluation, how tidy eval builds on base R|https://edwinth.github.io/blog/nse/]]
 
