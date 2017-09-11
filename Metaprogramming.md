@@ -19,6 +19,7 @@ Idea: Use "Lisp-like AST metaprogramming, but with Syntax".
     - *Automatic quoting makes dplyr very convenient for interactive use. But if you want to program with dplyr, you need some way to refer to variables indirectly. The solution to this problem is quasiquotation, which allows you to evaluate directly inside an expression that is otherwise quoted.*
     - *The first important operation is the basic unquote, which comes in a functional form, `UQ()`, and as syntactic-sugar, `!!`*
     - *Its functional form is `UQS()` and the syntactic shortcut is `!!!`*
+    - *The final unquote operation is setting argument names. You’ve seen one way to do that above, but you can also use the definition operator := instead of =. := supports unquoting on both the LHS and the RHS.*
   - [[Tidy evaluation, most common actions|https://edwinth.github.io/blog/dplyr-recipes/]]
   - [[Non-standard evaluation, how tidy eval builds on base R|https://edwinth.github.io/blog/nse/]]
 
