@@ -16,6 +16,9 @@ Idea: Use "Lisp-like AST metaprogramming, but with Syntax".
     - *we quote the variable with quo(), then unquoting it in the dplyr call with !!. Notice that we can unquote anywhere inside a complicated expression.*
     - *Use quos() to capture all the `...` as a list of formulas.*
     - *Use `!!!` instead of `!!` to splice the arguments into group_by().*
+    - *Automatic quoting makes dplyr very convenient for interactive use. But if you want to program with dplyr, you need some way to refer to variables indirectly. The solution to this problem is quasiquotation, which allows you to evaluate directly inside an expression that is otherwise quoted.*
+    - *The first important operation is the basic unquote, which comes in a functional form, `UQ()`, and as syntactic-sugar, `!!`*
+    - *Its functional form is `UQS()` and the syntactic shortcut is `!!!`*
   - [[Tidy evaluation, most common actions|https://edwinth.github.io/blog/dplyr-recipes/]]
   - [[Non-standard evaluation, how tidy eval builds on base R|https://edwinth.github.io/blog/nse/]]
 
