@@ -4,10 +4,15 @@ Idea: Use "Lisp-like AST metaprogramming, but with Syntax".
   - http://docs.julialang.org/en/stable/manual/metaprogramming/
   - https://en.wikibooks.org/wiki/Introducing_Julia/Metaprogramming
 - Elixir metaprogramming uses `quote/end` for quotation, and `unquote` for interpolation. (In fact the entire Elixir language appears to be done with AST metaprogramming, since it's on top of Erlang.)
+  - `defmacro` for macros, arguments unevaluated
+  - Monkey language macro system is based on Elixir's system: 
+    - [[https://interpreterbook.com/lost/|https://interpreterbook.com/lost/]]
+    - `quote`, `unquote`, and `macro() { }`
 - [[scalameta.org|http://scalameta.org/]] -- q"" for quotation, `$var` for interpolation.
 - R metaprogramming -- everything is quoted implicitly because it's lazily evaluated
-  - `substitute`, `deparse`, `eval`, etc.  Need to look at examples.
+  - `substitute`, `deparse`, `eval`, etc.  Need to look at examples.  
   - R is unique in that has lazy evaluation?  So everything can be metaprogrammed before using it?
+    - macros are just functions?  what about scope?
   - [[Non-standard evaluation|http://adv-r.had.co.nz/Computing-on-the-language.html]] by Hadley Wickham
   - [[Oil and the R Language]]
   - [[Programming with dplyr|https://cran.r-project.org/web/packages/dplyr/vignettes/programming.html]]
