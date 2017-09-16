@@ -53,11 +53,13 @@ https://news.ycombinator.com/item?id=13630134
 - before compiler -- AST metaprogramming.
 - at runtime, after compiler -- reflection.
 
-### Idea for Oil
+### Oil Design
 
 - Do template-like metaprogramming with auto-escaping?  That means you need to lex languages rather than parse them?  You can do this with HTML, but I'm not sure about other languages.
 - Philosophy: Oil is about metaprogramming **other languages** (primarily), not metaprogramming itself!
-
-
+- But we do need a syntax for lazy evaluation, for R-like expressions.  (I don't think we need statements).
+  - I think this can just be quotation and interpolation.  AST nodes can be opaque/immutable.
+  - syntax: `filter(df, \uri == uri)`, or `filter(df, \(uri == $$uri)`.  `$$` or `%` could be interpolation.
+- And we do have `eval()` -- for feature detection, at the very least.
 
 
