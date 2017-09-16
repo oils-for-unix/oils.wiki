@@ -53,6 +53,11 @@ https://news.ycombinator.com/item?id=13630134
 - before compiler -- AST metaprogramming.
 - at runtime, after compiler -- reflection.
 
-Idea for Oil: do template-like metaprogramming with auto-escaping?  That means you need to lex languages rather than parse them?  You can do this with HTML, but I'm not sure about other languages.
+### Idea for Oil:
+
+- Do template-like metaprogramming with auto-escaping?  That means you need to lex languages rather than parse them?  You can do this with HTML, but I'm not sure about other languages.
+- Philosophy: Oil is about metaprogramming **other languages** (primarily), not metaprogramming itself!
+
+
 
 
