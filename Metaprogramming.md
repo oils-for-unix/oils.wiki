@@ -10,6 +10,7 @@ Idea: Use "Lisp-like AST metaprogramming, but with Syntax".
     - `quote`, `unquote`, and `macro() { }`
     - requires an AST walker because you have to do multiple walks:
       - search for `unquote()` within unevaluated AST subtrees
+      - define macros
       - expand macros
 - [[scalameta.org|http://scalameta.org/]] -- q"" for quotation, `$var` for interpolation.
 - R metaprogramming -- everything is quoted implicitly because it's lazily evaluated
