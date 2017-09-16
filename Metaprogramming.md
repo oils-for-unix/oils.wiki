@@ -17,7 +17,7 @@ Idea: Use "Lisp-like AST metaprogramming, but with Syntax".
       - debugging
       - modifying token positions -- [[Lossless Syntax Tree Pattern]]
     - limitations:
-      - what about lexical modification?  like `c=n; echo -e "\$$c"
+      - what about lexical modification?  like `c=n; echo -e "\$$c"`.  Need `eval(string, ctx)` too?
       - statements vs. expressions: *Currently, we only allow passing expressions to quote and unquote. One consequence of that is that we can't use a `return` statement or a `let` statement as an argument in a `quote()` call, for example. The parser won't let us, simply because arguments in call expression can only be of type `ast.Expression`.*
 - [[scalameta.org|http://scalameta.org/]] -- q"" for quotation, `$var` for interpolation.
 - R metaprogramming -- everything is quoted implicitly because it's lazily evaluated
