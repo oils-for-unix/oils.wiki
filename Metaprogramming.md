@@ -45,3 +45,14 @@ Idea: Use "Lisp-like AST metaprogramming, but with Syntax".
 I saw a video where people asked why Clang source tools generate textual changes rather than AST changes... and this is a good example. People for some reason think that ASTs are "cleaner" or more usable, but they can be a pain. 
 
 https://news.ycombinator.com/item?id=13630134
+
+### Types of Metaprogramming
+
+- before lexer -- code generation
+- before parser -- not sure this exists?  Generate tokens?
+- before compiler -- AST metaprogramming.
+- at runtime, after compiler -- reflection.
+
+Idea for Oil: do template-like metaprogramming with auto-escaping?  That means you need to lex languages rather than parse them?  You can do this with HTML, but I'm not sure about other languages.
+
+
