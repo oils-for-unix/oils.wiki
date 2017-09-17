@@ -11,7 +11,7 @@ Idea: Use "Lisp-like AST metaprogramming, but with Syntax".
   - `defmacro` for macros, arguments unevaluated
   - Monkey language macro system is based on Elixir's system: 
     - [[https://interpreterbook.com/lost/|https://interpreterbook.com/lost/]]
-    - `quote`, `unquote`, and `macro() { }`
+    - `quote`, `unquote`, `macro() { }`, and `mymacro()`  (macro invocation isn't distinguished from function call)
     - requires an AST walker because you have to do multiple walks:
       - search for `unquote()` within unevaluated AST subtrees
       - define macros
