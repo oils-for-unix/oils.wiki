@@ -4,7 +4,7 @@ Idea: Use "Lisp-like AST metaprogramming, but with Syntax".
   - `:(expr)` or `quote/end` for quotation
   -  `$var` for interpolation
   - `macro sayhello() ... end` for macro definition
-  - `@sayhello` for macro invocation
+  - `@sayhello()` for macro invocation
   - http://docs.julialang.org/en/stable/manual/metaprogramming/
   - https://en.wikibooks.org/wiki/Introducing_Julia/Metaprogramming
 - Elixir metaprogramming uses `quote/end` for quotation, and `unquote` for interpolation. (In fact the entire Elixir language appears to be done with AST metaprogramming, since it's on top of Erlang.)
