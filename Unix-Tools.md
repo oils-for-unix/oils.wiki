@@ -25,10 +25,11 @@ Languages with lexers:
 
 #### That Use Regexes
 
-- `grep`
-- `sed`
-- `awk`
+- `grep`, `grep -E`
+- `sed`, `sed --regexp-extended` in GNU sed
+- `awk` (extended only)
 - `expr`
+- `find -regex`
 - `bash` itself
 
 ### That Receive Code Snippets (Remote Evaluation)
