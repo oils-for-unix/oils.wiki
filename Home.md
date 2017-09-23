@@ -63,7 +63,12 @@ Blog planning:
 
 [[Parsing is Difficult]]
 
-* Other languages: Clang AST, TypeScript external visitors with "switch", TableGen language in LLVM, sh/awk/C code gen in most shells.
+- Interesting facts about other language implementations:
+  - Clang AST, TypeScript external visitors with "switch", TableGen language in LLVM, sh/awk/C code gen in most shells.
+
+- Breaking abstractions -- the `git log | python` pipeline is like the Go-style of unicode handling with utf-8.  You don't always have to parse, operate, serialize.  Sometimes you can just massage the input.
+
+- Remote evaluation.  `ssh user@host find -type f -a -executable` sends an expression over the wire, just like SQL does.  Or `sh`, `awk`, etc.
 
 
 
