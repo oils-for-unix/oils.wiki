@@ -27,6 +27,8 @@ Languages with lexers:
 - `grep`
 - `sed`
 - `awk`
+- `expr`
+- `bash` itself
 
 ### That Receive Code Snippets (Remote Evaluation)
 
@@ -49,5 +51,13 @@ See Appendix A: [[How to Quickly and Correctly* Generate a Git Log in HTML|http:
   - the prompt string: `\h \W`
 
 - `ps --format`
+
+### With Tabular Output
+
+- `find` / `ls`
+- `ps`
+- `df` (has `-h` and `-H` human-readable option, but no format string)
+
+
 
 
