@@ -51,7 +51,6 @@ See Appendix A: [[How to Quickly and Correctly* Generate a Git Log in HTML|http:
   - the `printf` builtin
   - the `time` builtin and the `TIMEFORMAT` string -- mostly numbers
   - the prompt string: `\h \W`
-
 - `ps --format`
 
 ### With Tabular Output
