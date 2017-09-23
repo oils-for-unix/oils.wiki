@@ -28,7 +28,7 @@ Languages with lexers:
 - `sed`
 - `awk`
 
-### That Receive Code Snippets
+### That Receive Code Snippets (Remote Evaluation)
 
 - `tar` has a --sed option
 
