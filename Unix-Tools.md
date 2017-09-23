@@ -7,6 +7,7 @@ Unix Tools ...
 - `make` and other build tools.  `make -j` for parallel builds.
 - `xargs`, `-P` for parallel execution, `-I {}` for substitution
   - Also GNU Parallel, which is mentioned in the bash manual
+- `find -exec` and `-exec +`
 
 ### That Have Expression Languages
 
@@ -58,6 +59,7 @@ See Appendix A: [[How to Quickly and Correctly* Generate a Git Log in HTML|http:
 - `ps`
 - `df` (has `-h` and `-H` human-readable option, but no format string)
 
+### The Worst Offender
 
-
+`find` starts processes (in parallel), it has regexes (and globs), and it has field substitution.  It should be part of the shell!
 
