@@ -1,0 +1,53 @@
+The shell has interacts with a set of Unix tools in `/bin` and so forth.  However, in many cases, those tools have grown functionality that overlaps with shell.
+
+Unix Tools ...
+
+### That Start Processes (in parallel)
+
+- `make` and other build tools.  `make -j` for parallel builds.
+- `xargs`, `-P` for parallel execution, `-I {}` for substitution
+  - Also GNU Parallel, which is mentioned in the bash manual
+
+### That Have Expression Languages
+
+Expression languages must be fully recursive to count here.
+
+With no lexer:
+
+- `find` -- `-a -o ! ( )`
+- `test` -- `-a -o ! ( )`
+- `expr` -- arithmetic, subsumed by `$(())`
+
+Languages with lexers:
+
+- `awk`
+
+#### That Use Regexes
+
+- `grep`
+- `sed`
+- `awk`
+
+### That Receive Code Snippets
+
+- `tar` has a --sed option
+
+### That Have Printf-Style Formatting
+
+See Appendix A: [[How to Quickly and Correctly* Generate a Git Log in HTML|http://www.oilshell.org/blog/2017/09/19.html]]
+
+- `find -printf` (arbitrary filenames)
+- `stat -c` (arbitrary filenames)
+- `git log --pretty=format:` (arbitrary descriptions)
+- `curl --write-out %{response_code}` -- URLs can't have arbitrary characters?
+- `printf` itself (coreutils)
+- `time` (`/usr/bin/time`) -- mostly numbers
+- `date` -- mostly numbers
+- `bash`
+  - the `printf` builtin
+  - the `time` builtin and the `TIMEFORMAT` string -- mostly numbers
+  - the prompt string: `\h \W`
+
+- `ps --format`
+
+
