@@ -62,3 +62,10 @@ See Appendix A: [[How to Quickly and Correctly* Generate a Git Log in HTML|http:
 ### The Worst Offender
 
 `find` starts processes (in parallel), it a recursive boolean expression language, it has regexes (and globs), and it has field substitution.  It should be part of the shell!
+
+## Families of Unix Tools
+
+* CSV, JSON, HTML, XML, recfile, 1991 paper!
+  * https://www.reddit.com/r/oilshell/comments/719p6c/how_to_quickly_and_correctly_generate_a_git_log/dndp9uq/
+
+
