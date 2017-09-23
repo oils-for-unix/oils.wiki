@@ -22,6 +22,10 @@ With no lexer:
 Languages with lexers:
 
 - `awk`
+- `dtrace` -- modelled after awk.
+
+- `strace` also has a little expression language, but it's not fully recursive
+
 
 #### That Use Regexes
 
