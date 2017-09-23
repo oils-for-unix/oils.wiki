@@ -25,6 +25,8 @@ Welcome to the oil wiki!
 
 [[Lossless Syntax Tree Pattern]]
 
+[[Language Subsets]] -- an abstract but practical way of specifying a language
+
 ## Programming Language Design
 
 [[Language Data Models]]
@@ -55,7 +57,6 @@ Blog planning:
 
 [[Exhaustive Test Suite]]
 
-[[Language Subsets]]
 
 ## Blog Themes / Post Ideas 
 
