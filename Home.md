@@ -4,18 +4,19 @@ Welcome to the oil wiki!
 
 [[External Resources|ExternalResources]] -- External Resources on Unix shells, programming language design, and implementation
 
-[[Interactive Shell]] -- Ideas about the interactive shell and possibly graphical shell.
-
-## Shell Problems
+## Shell
 
 [[Shell Security Problems]]
+
+[[Interactive Shell]] -- Ideas about the interactive shell and possibly graphical shell.
+
+[[Unix Tools]] -- notes on the things that a shell interacts with.  The shell "standard library".
 
 ## Oil Dev
 
 [[Git Tips|GitTips]] -- Patterns for using Git on this project.
 
 [[Contributing]]
-
 
 ## Programming Language Implementation
 
