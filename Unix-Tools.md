@@ -61,5 +61,4 @@ See Appendix A: [[How to Quickly and Correctly* Generate a Git Log in HTML|http:
 
 ### The Worst Offender
 
-`find` starts processes (in parallel), it has regexes (and globs), and it has field substitution.  It should be part of the shell!
-
+`find` starts processes (in parallel), it a recursive boolean expression language, it has regexes (and globs), and it has field substitution.  It should be part of the shell!
