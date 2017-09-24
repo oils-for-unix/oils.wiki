@@ -15,7 +15,8 @@ See [[Unix Tools]] for tools that have some of these languages
 - bash uses `\h \W` for the prompt
 - Swift uses `\(var)`
 - Python `.format()` uses `{var}`.  And I think `{{` for escaping.
-- Most template languages (e.g. Django, Go) use `{{var}}`
+- Most web template languages (e.g. Django, Go) use `{{var}}`
+
 
 
 
