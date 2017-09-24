@@ -58,6 +58,9 @@ See Appendix A: [[How to Quickly and Correctly* Generate a Git Log in HTML|http:
   - the prompt string: `\h \W`
 - `ps --format`
 
+NOTE: `grep` should have a syntax for captures, like `$1 $2 name: $name age: $age`
+
+
 ### With Tabular Output
 
 - `find` / `ls`
