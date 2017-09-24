@@ -12,6 +12,8 @@ Welcome to the oil wiki!
 
 [[Unix Tools]] -- notes on the things that a shell interacts with.  The shell "standard library".
 
+[[Little Languages]] 
+
 ## Oil Dev
 
 [[Git Tips|GitTips]] -- Patterns for using Git on this project.
