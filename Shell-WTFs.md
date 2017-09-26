@@ -1,11 +1,36 @@
+Blogged about many of these:
+
+- `${}` language ambiguity
+- `test` builtin ambiguity
+
+Other:
+
+
 - `getopts` builtin is implemented in all shells, but `OPTIND` is a global variable with wildly diverging behavior.  There's no reliable way to tell when it should be reset, because `getopts` is called in a loop.  This is a fundamental design flaw.
   - it also sets globals `OPTARG` and the second `opt` argument
 - issue #3, arithmetic parsing at runtime
+- `eval` and `echo` shouldn't implicitly join multiple args -- this is a confusion of strings and arrays
+- `trap` shouldn't take a string to be eval'd?  Why not the name of a function?
 
 # Too Many Methods of Negation
 
 * `set -e` vs `set +e`, `declare -a` vs. declare +a`
 * `shopt -s` vs `shopt +s`
 * `set` and `unset` aren't opposites!  One sets options and argv.  The other unsets variables.
+* `alias` and `unalias` are opposites
 * `export` vs. `export -n` -- remove the export bit
+
+# Too Many methods of Printing
+
+* `set` -- prints functions
+* `readonly`, `export` -- prints vars with those properties
+* `shopt -p` -- prints both `set` and `shopt` options
+
+# Builtins that Take Variable Names
+
+A questionable Pattern?
+
+- `read varname`
+- `getopts SPEC varname`
+
 
