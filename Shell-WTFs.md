@@ -23,8 +23,10 @@ Other:
 # Too Many methods of Printing
 
 * `set` -- prints functions
-* `readonly`, `export` -- prints vars with those properties
-* `shopt -p` -- prints both `set` and `shopt` options
+  * `readonly`, `export` -- prints vars with those properties
+* `declare -p`
+  * `shopt -p` -- prints both `set` and `shopt` options
+
 
 # Builtins that Take Variable Names
 
