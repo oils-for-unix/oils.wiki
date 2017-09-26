@@ -66,6 +66,12 @@ NOTE: `grep` should have a syntax for captures, like `$1 $2 name: $name age: $ag
 - `ps`
 - `df` (has `-h` and `-H` human-readable option, but no format string)
 
+### Misc Experssion Languages
+
+- `getopts`  builtin spec, and `/usr/bin/getopt`
+  - leading `:` means to do different error handling!  Instead of the arg.  Gah.
+
+
 ### The Worst Offender
 
 `find` starts processes (in parallel), it a recursive boolean expression language, it has regexes (and globs), and it has field substitution.  It should be part of the shell!
