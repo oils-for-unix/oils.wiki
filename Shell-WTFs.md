@@ -2,6 +2,7 @@ Blogged about many of these:
 
 - word splitting as a hack for lack of arrays
 - `${}` language ambiguity
+- `exec {fd}<& input.txt` is a terrible syntax for `fd = open('input.txt')`
 - `test` builtin ambiguity
 
 Other:
