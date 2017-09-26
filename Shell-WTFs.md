@@ -2,3 +2,10 @@
   - it also sets globals `OPTARG` and the second `opt` argument
 - issue #3, arithmetic parsing at runtime
 
+# Too Many Methods of Negation
+
+* `set -e` vs `set +e`, `declare -a` vs. declare +a`
+* `shopt -s` vs `shopt +s`
+* `set` and `unset` aren't opposites!  One sets options and argv.  The other unsets variables.
+* `export` vs. `export -n` -- remove the export bit
+
