@@ -14,8 +14,8 @@ Other:
 
 # Too Many Methods of Negation
 
-* `set -e` vs `set +e`, `declare -a` vs. declare +a`
-* `shopt -s` vs `shopt +s`
+* `set -e` vs `set +e`, `declare -a` vs. `declare +a`
+* `shopt -s` vs `shopt -u`
 * `set` and `unset` aren't opposites!  One sets options and argv.  The other unsets variables.
 * `alias` and `unalias` are opposites
 * `export` vs. `export -n` -- remove the export bit
