@@ -33,6 +33,8 @@ Other:
 - `read` shouldn't return 1 on lack of newline -- it still modified the variable
 - `[[ foo.py == *.py ]]` shouldn't do globbing, should be a different operator
 - bash WTF: a different lex state for `[[ foo =~ (.*) ]]` -- no quotes needed, in fact no quotes allowed!
+  - the `( ) |` chars are special
+
 
 # Too Many Methods of Negation
 
