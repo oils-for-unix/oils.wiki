@@ -51,12 +51,11 @@ Other:
 - `time` -- because it should be a block?  But you could do this with a more general mechanism
 - `kill` -- for job specs
 - `printf` -- don't see a reason for this
-- `getopts` -- because we want to mutate shell variables I guess
-
+- `getopts` -- tighter integration, because we want to mutate shell variables.  Doesn't behave like a builtin, but has the syntax of one.
 
 # Builtins that Take Variable Names
 
-A questionable Pattern?
+A questionable Pattern?  These builtins don't behave like external commands because they can mutate memory.
 
 - `read varname`
 - `getopts SPEC varname`
