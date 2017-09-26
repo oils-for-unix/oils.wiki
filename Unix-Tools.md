@@ -66,7 +66,7 @@ NOTE: `grep` should have a syntax for captures, like `$1 $2 name: $name age: $ag
 - `ps`
 - `df` (has `-h` and `-H` human-readable option, but no format string)
 
-### Misc Experssion Languages
+### Misc Expression Languages
 
 - `getopts`  builtin spec, and `/usr/bin/getopt`
   - leading `:` means to do different error handling!  Instead of the arg.  Gah.
@@ -80,5 +80,6 @@ NOTE: `grep` should have a syntax for captures, like `$1 $2 name: $name age: $ag
 
 * CSV, JSON, HTML, XML, recfile, 1991 paper!
   * https://www.reddit.com/r/oilshell/comments/719p6c/how_to_quickly_and_correctly_generate_a_git_log/dndp9uq/
+
 
 
