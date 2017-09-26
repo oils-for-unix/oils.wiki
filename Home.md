@@ -8,6 +8,8 @@ Welcome to the oil wiki!
 
 [[Shell Security Problems]]
 
+[[Shell WTFs]]
+
 [[Interactive Shell]] -- Ideas about the interactive shell and possibly graphical shell.
 
 [[Unix Tools]] -- notes on the things that a shell interacts with.  The shell "standard library".
