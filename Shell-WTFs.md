@@ -35,6 +35,11 @@ Other:
 - `[[ foo.py == *.py ]]` shouldn't do globbing, should be a different operator
 - bash WTF: a different lex state for `[[ foo =~ (.*) ]]` -- no quotes needed, in fact no quotes allowed!
   - the `( ) |` chars are special
+- arrays:
+  - `${myarray}` is the same as `${myarray[0]}`
+  - `${mystr[@]}` is silently allowed
+
+
 
 
 # Too Many Methods of Negation
