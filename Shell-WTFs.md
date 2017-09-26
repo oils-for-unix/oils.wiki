@@ -26,7 +26,13 @@ Other:
   - there is a fundamental redundancy between literals like `a=()` and `declare +a myarray=()`
 - runtime globbing -- it shouldn't happen after variable substitution.  Then you can end up globbing untrusted data?
   - TODO: OSH needs a fix for this
-
+- `$* "$*" $@ "$@"` are not orthogonal.  You never need `$*` and `$@`.  `"$*"` joins by IFS?
+- hacky syntax rules
+  - here doc `EOF` vs `'EOF'` / `"EOF"` / `\EOF` -- this is a very hacky rule.  The thing that's easiest to implement.
+  - `getopts` leading `:` for error handling is hacky
+- `read` shouldn't return 1 on lack of newline -- it still modified the variable
+- `[[ foo.py == *.py ]]` shouldn't do globbing, should be a different operator
+- bash WTF: a different lex state for `[[ foo =~ (.*) ]]` -- no quotes needed, in fact no quotes allowed!
 
 # Too Many Methods of Negation
 
