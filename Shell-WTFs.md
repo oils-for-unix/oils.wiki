@@ -30,11 +30,13 @@ Other:
 
 # Too Many Methods of Negation
 
-* `set -e` vs `set +e`, `declare -a` vs. `declare +a`
-* `shopt -s` vs `shopt -u`
-* `set` and `unset` aren't opposites!  One sets options and argv.  The other unsets variables.
-* `alias` and `unalias` are opposites
-* `export` vs. `export -n` -- remove the export bit
+* Different leading char for flag: `set -e` vs `set +e`, `declare -a` vs. `declare +a`
+* Different flags: `shopt -s` vs `shopt -u`
+* An Extra Flag:
+  * `export` vs. `export -n` -- remove the export bit
+* Different builtin: `alias` and `unalias` are opposites
+  * `set` and `unset` aren't opposites!  One sets options and argv.  The other unsets variables.
+* capitalization: `echo -e` vs `echo -E`
 
 # Too Many methods of Printing
 
