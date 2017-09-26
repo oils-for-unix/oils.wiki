@@ -6,7 +6,7 @@ Blogged about many of these:
 
 Other:
 
-
+- `errexit` problems -- subshell/command sub, local -- two different issues
 - `getopts` builtin is implemented in all shells, but `OPTIND` is a global variable with wildly diverging behavior.  There's no reliable way to tell when it should be reset, because `getopts` is called in a loop.  This is a fundamental design flaw.
   - it also sets globals `OPTARG` and the second `opt` argument
 - issue #3, arithmetic parsing at runtime
@@ -17,11 +17,15 @@ Other:
   - `(( a == b ))` is equality of variable names
   - `[[ a = b ]]` is equality of strings, like `[[ 'a' == 'b' ]]`
   - `[[ a == b ]]` is equality of strings, like `[[ 'a' == 'b' ]]`
+- undefined variables `0` in the arithmetic context
 - multiple += operators
   - `a+=b` vs. `(( a += b ))`
 - until bash 4.4, lack of ability to use empty arrays and set -u
+  - fundamental confusion between unset variables and empty arrays.  present in `mksh`.
 - `type-compat.test.sh` -- horrible runtime parsing of array declarations pointed out by Nix authors
   - there is a fundamental redundancy between literals like `a=()` and `declare +a myarray=()`
+- runtime globbing -- it shouldn't happen after variable substitution.  Then you can end up globbing untrusted data?
+  - TODO: OSH needs a fix for this
 
 
 # Too Many Methods of Negation
