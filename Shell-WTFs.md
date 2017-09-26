@@ -46,12 +46,14 @@ Other:
   * `set` and `unset` aren't opposites!  One sets options and argv.  The other unsets variables.
 * capitalization: `echo -e` vs `echo -E`
 
-# Too Many methods of Printing
+# Too Many Methods of Showing Internal State
 
-* `set` -- prints functions
+* No args: `set` -- prints functions
   * `readonly`, `export` -- prints vars with those properties
-* `declare -p`
+* `-p` arg:
+  * `declare -p`
   * `shopt -p` -- prints both `set` and `shopt` options
+  * `alias -p`
 
 # Duplicated External Builtins
 
