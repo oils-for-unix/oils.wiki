@@ -11,6 +11,14 @@ Other:
 - issue #3, arithmetic parsing at runtime
 - `eval` and `echo` shouldn't implicitly join multiple args -- this is a confusion of strings and arrays
 - `trap` shouldn't take a string to be eval'd?  Why not the name of a function?
+- multiple expression languages per type, leads to WTFs
+  - `(( a = b ))` is assignment of variable names
+  - `(( a == b ))` is equality of variable names
+  - `[[ a = b ]]` is equality of strings, like `[[ 'a' == 'b' ]]`
+  - `[[ a == b ]]` is equality of strings, like `[[ 'a' == 'b' ]]`
+
+
+  
 
 # Too Many Methods of Negation
 
