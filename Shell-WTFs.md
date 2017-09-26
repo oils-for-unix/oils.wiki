@@ -1,5 +1,6 @@
 Blogged about many of these:
 
+- word splitting as a hack for lack of arrays
 - `${}` language ambiguity
 - `test` builtin ambiguity
 
@@ -16,8 +17,7 @@ Other:
   - `(( a == b ))` is equality of variable names
   - `[[ a = b ]]` is equality of strings, like `[[ 'a' == 'b' ]]`
   - `[[ a == b ]]` is equality of strings, like `[[ 'a' == 'b' ]]`
-
-
+- until bash 4.4, lack of ability to use empty arrays and set -u
   
 
 # Too Many Methods of Negation
