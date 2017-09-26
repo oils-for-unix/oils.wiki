@@ -45,6 +45,14 @@ Other:
 * `declare -p`
   * `shopt -p` -- prints both `set` and `shopt` options
 
+# Duplicated External Builtins
+
+- `test` -- no reason for this other than speed?
+- `time` -- because it should be a block?  But you could do this with a more general mechanism
+- `kill` -- for job specs
+- `printf` -- don't see a reason for this
+- `getopts` -- because we want to mutate shell variables I guess
+
 
 # Builtins that Take Variable Names
 
