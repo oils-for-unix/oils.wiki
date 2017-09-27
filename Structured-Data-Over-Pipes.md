@@ -2,16 +2,17 @@ Takeaway from http://www.oilshell.org/blog/2017/09/19.html
 
 ## Minimal Solution, That Basically Exists
 
-- Use `%` format strings.  This allows you to select fields.
-- Implement `%x00` like `git log` or `\0` like `find` to insert NUL bytes
-- Use utf-8 encoding for strings
+- Use `%` format strings, as is a common convention.
+- Implement a way to output the `NUL` byte.   `git log` uses `%x00`, and `find -printf` uses `\0`.
+- Use UTF-8 encoding for strings.  `\0` can't appear in UTF-8 strings, except as a terminator.
 
 Advantages:
 
 - It's already a common practice.  See [[Unix Tools]].
   - Works with `xargs -0` (which was meant for `find -print0`)
   - `%x00` is a trivial patch if it exists.
-- You can save serialization cost by selecting the fields you want
+- You can save serialization cost by selecting the fields you want.
+- In an escaping context, you can make this safe against against adversarial input.
 
 Disadvantages:
 
