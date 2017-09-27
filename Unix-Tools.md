@@ -57,6 +57,8 @@ See Appendix A: [[How to Quickly and Correctly* Generate a Git Log in HTML|http:
   - the prompt string: `\h \W`
 - `ps --format`
 
+Non-standard tools:
+
 - `git log --pretty=format:` (arbitrary descriptions)
 - `hg log --template` -- http://hgbook.red-bean.com/read/customizing-the-output-of-mercurial.html (doesn't have `\0` as far as I can tell.)  Mercurial has its own template language like `date: {date|isodate}\n\n` (no `$`).
 
