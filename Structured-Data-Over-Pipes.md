@@ -8,7 +8,15 @@ Takeaway from http://www.oilshell.org/blog/2017/09/19.html
 
 Advantages:
 
-- Works with `xargs -0` (which was meant for `find -print0`
+- Works with `xargs -0` (which was meant for `find -print0`)
+- You can save serialization cost by selecting the fields you want
+- It's already a common practice, and `%x00` is a trivial patch.
+
+Disadvantages:
+
+- `%s` is not that readable.  But this can be mitigated by Oil [[Metaprogramming]].  That is, turning it into `"hash: $hash commit: $commit"`.
+
+
 
 ## Other Solutions
 
