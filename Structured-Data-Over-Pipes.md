@@ -8,9 +8,10 @@ Takeaway from http://www.oilshell.org/blog/2017/09/19.html
 
 Advantages:
 
-- Works with `xargs -0` (which was meant for `find -print0`)
+- It's already a common practice.  See [[Unix Tools]].
+  - Works with `xargs -0` (which was meant for `find -print0`)
+  - `%x00` is a trivial patch if it exists.
 - You can save serialization cost by selecting the fields you want
-- It's already a common practice, and `%x00` is a trivial patch.
 
 Disadvantages:
 
