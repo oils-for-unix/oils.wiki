@@ -16,6 +16,8 @@ Welcome to the oil wiki!
 
 [[Little Languages]] 
 
+[[Structured Data Over Pipes]]
+
 ## Oil Dev
 
 [[Git Tips|GitTips]] -- Patterns for using Git on this project.
