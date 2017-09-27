@@ -1,4 +1,6 @@
-# Minimal Solution, That Basically Exists
+Takeaway from http://www.oilshell.org/blog/2017/09/19.html
+
+## Minimal Solution, That Basically Exists
 
 - Use `%` format strings.  This allows you to select fields.
 - Implement `%x00` like `git log` or `\0` like `find` to insert NUL bytes
@@ -8,7 +10,7 @@ Advantages:
 
 - Works with `xargs -0` (which was meant for `find -print0`
 
-# Other Solutions
+## Other Solutions
 
 - JSON for structured (and proper escaping)
 - CSV for tabular data (and proper escaping)
