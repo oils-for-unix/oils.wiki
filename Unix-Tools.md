@@ -58,7 +58,7 @@ See Appendix A: [[How to Quickly and Correctly* Generate a Git Log in HTML|http:
 - `ps --format`
 
 - `git log --pretty=format:` (arbitrary descriptions)
-- `hg log --template` -- http://hgbook.red-bean.com/read/customizing-the-output-of-mercurial.html (doesn't have `\0` as far as I can tell.)  Mercurial has its own template language.
+- `hg log --template` -- http://hgbook.red-bean.com/read/customizing-the-output-of-mercurial.html (doesn't have `\0` as far as I can tell.)  Mercurial has its own template language like `date: {date|isodate}` (no `$`).
 
 NOTE: `grep` should have a syntax for captures, like `$1 $2 name: $name age: $age`.  `sed` just has `&` for the matched group.
 
