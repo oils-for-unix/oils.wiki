@@ -47,7 +47,6 @@ See Appendix A: [[How to Quickly and Correctly* Generate a Git Log in HTML|http:
 
 - `find -printf` (arbitrary filenames)
 - `stat -c` (arbitrary filenames)
-- `git log --pretty=format:` (arbitrary descriptions)
 - `curl --write-out %{response_code}` -- URLs can't have arbitrary characters?
 - `printf` itself (coreutils)
 - `time` (`/usr/bin/time`) -- mostly numbers
@@ -57,6 +56,9 @@ See Appendix A: [[How to Quickly and Correctly* Generate a Git Log in HTML|http:
   - the `time` builtin and the `TIMEFORMAT` string -- mostly numbers
   - the prompt string: `\h \W`
 - `ps --format`
+
+- `git log --pretty=format:` (arbitrary descriptions)
+- `hg log --template` -- http://hgbook.red-bean.com/read/customizing-the-output-of-mercurial.html (doesn't have `\0` as far as I can tell.)  Mercurial has its own template language.
 
 NOTE: `grep` should have a syntax for captures, like `$1 $2 name: $name age: $age`.  `sed` just has `&` for the matched group.
 
