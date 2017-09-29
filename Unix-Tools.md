@@ -64,11 +64,26 @@ Non-standard tools:
 
 NOTE: `grep` should have a syntax for captures, like `$1 $2 name: $name age: $age`.  `sed` just has `&` for the matched group.
 
+###
+
 ### With Tabular Output
 
 - `find` / `ls`
 - `ps`
-- `df` (has `-h` and `-H` human-readable option, but no format string)
+- `df` (has `-h` and `-H` human-readable option, `--output[=FIELD_LIST]` but no format string)
+- `du` -- has `-0` for `NUL` output
+- TODO: look at netstat, iostat, lsof, etc.  Brendan Gregg's pages.
+
+
+### With File System Path Matching
+
+- `du --exclude`
+- `rsync --include --exclude`
+- `find -name`, `-regex`, `-wholename`, etc.
+
+
+
+
 
 ### Misc Expression Languages
 
