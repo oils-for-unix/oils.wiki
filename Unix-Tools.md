@@ -64,7 +64,12 @@ Non-standard tools:
 
 NOTE: `grep` should have a syntax for captures, like `$1 $2 name: $name age: $age`.  `sed` just has `&` for the matched group.
 
-###
+### With Single Field Substitution
+
+These should be replaced with `$_` or `@_` ("it").
+
+- `xargs -I {} -- echo {}`
+- `find -exec {} +`
 
 ### With Tabular Output
 
