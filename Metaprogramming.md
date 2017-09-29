@@ -47,12 +47,15 @@ Idea: Use "Lisp-like AST metaprogramming, but with Syntax".
   - [[Non-standard evaluation, how tidy eval builds on base R|https://edwinth.github.io/blog/nse/]]
 
 - C++ Proposal led by Herb Sutter: Metaprogramming in C++ https://www.youtube.com/watch?v=4AfRAVcThyA&t=1649s
-  - this is a proposal, so syntax may change
-  - `constexpr { }` blocks for compile time values
-  - `-> { }` blocks for runtime code
+  - syntax (this is a proposal, so syntax may change):
+    - `constexpr { }` blocks for compile time values
+    - `-> { }` blocks for runtime code
+    - $ syntax for compile time variables.  For types only, not expressions or statements?
   - Example: getting string names from an enum.  Very relevant to lexing/parsing!  Many languages have a tiny
     code generator for tokens and AST nodes.
   - He is selling it pretty hard, saying "this is already what we do", "we're not turning C++ into Lisp", etc.
+  - "constexpr all the things" -- e.g. STL algorithms and data types
+
 
 
 - Clang AST
