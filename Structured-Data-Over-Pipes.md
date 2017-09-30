@@ -24,7 +24,7 @@ Disadvantages:
 
 - JSON for structured (and proper escaping)
 - CSV for tabular data (and proper escaping)
-  - Also need a foo.csv_schema for the types.  JSON has types in the encoding.
+  - Also need a foo.csv_schema for the types.  JSON has types in the data encoding, but CSV doesn't.
 - Provide `%#s` for a length prefix, for truly binary data.  What use cases exist?
   - Alternative: base64 encode
   - Alternative: pass the file system path of the file (could be in memory on `tmpfs`).
