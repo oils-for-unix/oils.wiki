@@ -35,6 +35,7 @@ Other:
 - shell generating shell
 - sed generating C
 - awk generating C: TODO: Python build system had a sed example I rewrote in Awk.  Shell
+- C preprocessor generating C
 
 - cmake generating Makefiles
 - autoconf
