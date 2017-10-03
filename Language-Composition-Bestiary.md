@@ -7,8 +7,8 @@ There are two ways that languages are composed using strings.
 
 ### Eval
 
-- `sh` in `sh`: eval 'echo hi'
-- `sh in `awk`: `system('ls | wc -l')`
+- `sh` in `sh`: `eval 'echo hi'`
+- `sh` in `awk`: `system('ls | wc -l')`
 - `sh` in `make`: `$(shell find /)`
 - `make` in `make`: `$(eval $(mycode))`
 
