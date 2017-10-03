@@ -62,6 +62,8 @@ Blog planning:
 
 ## Programming Patterns
 
+[[Language Composition Bestiary]]
+
 [[Exhaustive Test Suite]]
 
 
