@@ -44,13 +44,16 @@ Other:
 
 ### Web
 
-- JS in HTML: `<script>`, `<onload="">`
-- CSS in HTML: `<style>`, `<p style="">`
+- JS in HTML: 
+  - `<script></script>`
+  - `<onload="">`
+- CSS in HTML:
+  - `<style></style>`
+  - `<p style="">`
 - HTML in JS:
   - `document.innerHTML = '<p>hi</p>'`
   - special extension: JSX, which is PHP-like
 - CSS in JS:
   - `element.style = 'font-size: large;'`
   - `document.querySelectorAll('#id')`
-
 
