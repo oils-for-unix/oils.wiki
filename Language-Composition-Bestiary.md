@@ -35,3 +35,10 @@ Other:
 - sed generating C
 - awk generating C: TODO: Python build system had a sed example I rewrote in Awk.  Shell
 
+- cmake generating Makefiles
+- autoconf
+  - m4 generating things that generate shell, make, C headers (config.h)
+  - `Makefile.pre.in`, `config.h.in`, etc.
+
+
+
