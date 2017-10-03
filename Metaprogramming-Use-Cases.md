@@ -9,4 +9,5 @@ Back to [[Metaprogramming]] -- language mechanisms
   - OPy parse tables using pgen2 (but not the Oil parser)
   - ASDL schema
   - Builtin Flags and Help could be frozen
+  - misc regexes: to validate variable names, etc.
 
