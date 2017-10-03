@@ -7,18 +7,31 @@ There are two ways that languages are composed using strings.
 
 ### Eval
 
+Shell:
+
 - `sh` in `sh`: `eval 'echo hi'`
 - `sh` in `awk`: `system('ls | wc -l')`
-- `sh` in `make`: `$(shell find /)`
+- `sh` in `make`
+  - every single line in the actions in `sh` in `make` !!!  `.ONESHELL` changes the semantics a bit.
+  - `$(shell find /)` -- capturing it in a variable rather than an action.
+- `sh` in Python/C, etc. `os.system()`
+
+Make:
+
 - `make` in `make`: `$(eval $(mycode))`
 
+Other:
 
+- X in `sh`.  Shell is special, because more binaries have something like `-e`
+  - `python -c`
+  - `perl -c`
+  - `awk '{print $1}'`
+  - `sed -e`
 
 
 ### Code Generation
 
 - shell generating shell
-
-
 - sed generating C
 - awk generating C: TODO: Python build system had a sed example I rewrote in Awk.  Shell
+
