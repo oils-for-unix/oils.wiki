@@ -44,9 +44,13 @@ Other:
 
 ### Web
 
-- JS in HTML `<script>`, `<onload="">`
-- CSS in HTML `<style>`, `<p style="">`
+- JS in HTML: `<script>`, `<onload="">`
+- CSS in HTML: `<style>`, `<p style="">`
 - HTML in JS: `document.innerHTML = '<p>hi</p>'`
-- CSS in JS: `element.style = 'font-size: large;'`
+- CSS in JS:
+  - `element.style = 'font-size: large;'`
+  - `document.querySelectorAll('#id')`
+
+
 
 
