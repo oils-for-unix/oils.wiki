@@ -42,3 +42,11 @@ Other:
   - m4 generating things that generate shell, make, C headers (config.h)
   - `Makefile.pre.in`, `config.h.in`, etc.
 
+### Web
+
+- JS in HTML `<script>`, `<onload="">`
+- CSS in HTML `<style>`, `<p style="">`
+- HTML in JS: `document.innerHTML = '<p>hi</p>'`
+- CSS in JS: `element.style = 'font-size: large;'`
+
+
