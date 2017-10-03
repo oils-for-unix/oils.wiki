@@ -46,11 +46,11 @@ Other:
 
 - JS in HTML: `<script>`, `<onload="">`
 - CSS in HTML: `<style>`, `<p style="">`
-- HTML in JS: `document.innerHTML = '<p>hi</p>'`
+- HTML in JS:
+  - `document.innerHTML = '<p>hi</p>'`
+  - special extension: JSX, which is PHP-like
 - CSS in JS:
   - `element.style = 'font-size: large;'`
   - `document.querySelectorAll('#id')`
-
-
 
 
