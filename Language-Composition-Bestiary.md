@@ -24,7 +24,7 @@ Other:
 
 - X in `sh`.  Shell is special, because more binaries have something like `-e`
   - `python -c`
-  - `perl -c`
+  - `perl -e`
   - `awk '{print $1}'`
   - `sed -e`
 
