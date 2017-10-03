@@ -5,7 +5,7 @@ There are two ways that languages are composed using strings.
 - One language can accept a string in another language (eval)
 - One language can generate another: The most basic form of [[Metaprogramming]]
 
-### Eval
+### Eval (Runtime)
 
 Shell:
 
@@ -30,7 +30,7 @@ Other:
 - python in python: `eval('1+2')`, `exec 'print "hi"'`
 
 
-### Code Generation
+### Code Generation (Build Time)
 
 - shell generating shell
 - sed generating C
@@ -40,6 +40,4 @@ Other:
 - autoconf
   - m4 generating things that generate shell, make, C headers (config.h)
   - `Makefile.pre.in`, `config.h.in`, etc.
-
-
 
