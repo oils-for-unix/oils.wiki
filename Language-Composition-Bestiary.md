@@ -27,6 +27,7 @@ Other:
   - `perl -e`
   - `awk '{print $1}'`
   - `sed -e`
+- python in python: `eval('1+2')`, `exec 'print "hi"'`
 
 
 ### Code Generation
