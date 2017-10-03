@@ -14,7 +14,7 @@ Shell:
 - `sh` in `make`
   - every single line in the actions in `sh` in `make` !!!  `.ONESHELL` changes the semantics a bit.
   - `$(shell find /)` -- capturing it in a variable rather than an action.
-- `sh` in Python/C, etc. `os.system()`
+- `sh` in Python/C, etc: `os.system()`
 
 Make:
 
