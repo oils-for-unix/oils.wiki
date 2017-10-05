@@ -60,6 +60,8 @@ Blog planning:
 
 [[Metaprogramming Use Cases]]
 
+[[Partial Evaluation]]
+
 ## Programming Patterns
 
 [[Language Composition Bestiary]]
