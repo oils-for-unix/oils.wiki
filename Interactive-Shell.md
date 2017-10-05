@@ -57,3 +57,6 @@
   - *I'm not sure if this particular tool makes use of it but saws uses the python-prompt-toolkit* - https://github.com/jonathanslenders/python-prompt-toolkit
   - This is interesting, although shoul should interactivity be built into the shell itself.  Programmability of Python is a plus.
 
+- [[tmux-xpanes|https://github.com/greymd/tmux-xpanes]] - *Awesome way to create multiple tmux panes.* - Interesting idea.  Like a graphical xargs.
+
+
