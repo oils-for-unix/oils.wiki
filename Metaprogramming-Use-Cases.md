@@ -5,7 +5,11 @@ Back to [[Metaprogramming]] -- language mechanisms
   - Python 2.7 `namedtuple`
     - uses `exec class_definition in namespace`
   - Python 3.6 `namedtuple`
-    - uses `operator.itemgetter`, with type() constructor, etc.
+    - each field is an `operator.itemgetter`,
+    - put on the class dict with with `type()` constructor
+    - itemgetter calls:
+      - `item = PyTuple_GET_ITEM(ig->item, i);`
+      - `val = PyObject_GetItem(obj, item);`
   - interesting change!!!
 
 
