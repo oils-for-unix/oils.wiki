@@ -2,6 +2,8 @@ Back to [[Metaprogramming]] -- language mechanisms
 
 - Matrix of use case vs. metaprogramming technique: https://lobste.rs/s/aqdixr/gentle_introduction_compile_time#c_0cuoc9
 - Notes about metaprogramming use cases, e.g. polyglot type systems and partial evaluation: https://www.reddit.com/r/ProgrammingLanguages/comments/73ldwj/the_lux_programming_language_strange_loop_2017/dnx309q/
+  - another one: Python's `namedtuple`, uses `exec codestr in namespace`, `operator.itemgetter`, etc.
+
 
 
 - Oil Startup
