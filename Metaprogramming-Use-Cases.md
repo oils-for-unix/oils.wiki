@@ -11,6 +11,8 @@ Back to [[Metaprogramming]] -- language mechanisms
       - `item = PyTuple_GET_ITEM(ig->item, i);`
       - `val = PyObject_GetItem(obj, item);`
   - interesting change!!!
+    - ASDL could use this style.  Since we don't have the parser, we want to use itemgetter. what about setter?
+
 
 
 - Oil Startup
