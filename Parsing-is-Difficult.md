@@ -39,3 +39,9 @@ def phys_tokens(toks):
 
     Returns the same values as generate_tokens()
 ```
+
+### Gaps Between Theory and Practice
+
+- https://www.reddit.com/r/ProgrammingLanguages/comments/74ktjg/what_compromises_have_you_made/do0rsku/ -- In theory, parsing is about testing whether a language is in a set.  In practice, it's also about creating an AST/LST structure.  This is where the concept of "ambiguity" arises -- more than one possible sequence of productions can lead to the same string.
+  - It's also analogous to the "group capture" problem in regular expressions.  We want to retain linear time performance and specify greedy/nongreedy behavior when extracting substrings: https://swtch.com/~rsc/regexp/
+
