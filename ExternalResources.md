@@ -46,6 +46,10 @@ Oh is a new implementation of the [[Choc Shell|https://scholar.google.com/schola
 
 [[Inferno mash shell|http://www.vitanuova.com/inferno/man/1/mash.html]] -- with [[builtin make functionality|http://www.vitanuova.com/inferno/man/1/mash-make.html]]
 
+### Distributed Shells
+
+[[DSH / Dancer's Shell|https://www.netfort.gr.jp/~dancer/software/dsh.html.en]] -- circa 2003, doesn't seem active.  ''dsh is an implementation of a wrapper for executing multiple remote shell (rsh/remsh/ssh) commands. rsh/remsh/ssh are wrappers for executing shell (ksh/bash/zsh/tcsh/sh .. etc... ) on remote hosts.''
+
 ## Shell parsers
 
 [[ShellCheck|https://github.com/koalaman/shellcheck]] -- Written in Haskell.
