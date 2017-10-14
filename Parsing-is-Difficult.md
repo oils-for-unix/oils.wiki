@@ -66,5 +66,7 @@ def phys_tokens(toks):
   - Matters for shell's equal-precedence `||` and `&&`
 - backtracking or predictive recursive descent?
   - lookahead?
+- C's context sensitivity (types vs. identifiers)
+- dangling else problem (is this a shift-reduce conflict?)
 
 
