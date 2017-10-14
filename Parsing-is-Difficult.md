@@ -74,3 +74,15 @@ def phys_tokens(toks):
 
 Contrast with paper: Pure Declarative Syntax Lost and Regained.
 
+### Idea for Parsing Tool
+
+- Stateful lexer -- generalization of regular lexer.
+- LL(k) for efficiency
+- pratt parsing (or shunting yard) for efficiency and compact description of a grammar
+- LR(k) for C, Awk, maybe Ruby, R, etc.
+  - TODO: research the ways in which LL(k) is not sufficient for those languages?
+  - we know about C prototypes declarations vs. definitions.  This is LR(k), but requires infinite k for LL(k).
+  - JavaScript `=>` function.
+- Zephyr ASDL for abstract syntax and [[Lossless Syntax Tree Pattern]]
+- what language for semantic actions?  Maybe reuse the OVM library?  
+
