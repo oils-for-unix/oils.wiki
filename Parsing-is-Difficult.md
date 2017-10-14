@@ -85,5 +85,8 @@ Contrast with paper: Pure Declarative Syntax Lost and Regained.
   - we know about C prototypes declarations vs. definitions.  This is LR(k), but requires infinite k for LL(k).
   - JavaScript `=>` function.
 - Zephyr ASDL for abstract syntax and [[Lossless Syntax Tree Pattern]]
-- what language for semantic actions?  Maybe reuse the OVM library?  
+- what language for semantic actions?  Maybe reuse the OVM data structures and library?  OVM could be based on
+  algebraic data types?
+
+
 
