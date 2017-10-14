@@ -66,9 +66,11 @@ def phys_tokens(toks):
   - Matters for shell's equal-precedence `||` and `&&`
   - this is the difference between treating a parsing as set membership vs. creating a useful tree structure
 - Parse Tree vs. AST vs. LST ([[Lossless Syntax Tree Pattern]])
+  - these are punted onto semantic actions
 - backtracking or predictive recursive descent?
   - lookahead?
 - C's context sensitivity (types vs. identifiers)
-- dangling else problem (is this a shift-reduce conflict?)
+- dangling else problem (the canonical example of a shift-reduce conflict)
 
+Contrast with paper: Pure Declarative Syntax Lost and Regained.
 
