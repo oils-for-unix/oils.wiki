@@ -64,6 +64,8 @@ def phys_tokens(toks):
 - Operator Precedence Parsing, even though C grammars can manually encode it (https://news.ycombinator.com/item?id=15470988)
 - Handling left-recursive rules in a recursive descent parser: https://tavianator.com/bfs-from-the-ground-up-2/
   - Matters for shell's equal-precedence `||` and `&&`
+  - this is the difference between treating a parsing as set membership vs. creating a useful tree structure
+- Parse Tree vs. AST vs. LST ([[Lossless Syntax Tree Pattern]])
 - backtracking or predictive recursive descent?
   - lookahead?
 - C's context sensitivity (types vs. identifiers)
