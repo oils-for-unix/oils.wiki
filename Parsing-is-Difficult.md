@@ -59,3 +59,12 @@ def phys_tokens(toks):
 - https://www.reddit.com/r/ProgrammingLanguages/comments/74ktjg/what_compromises_have_you_made/do0rsku/ -- In theory, parsing is about testing whether a language is in a set.  In practice, it's also about creating an AST/LST structure.  This is where the concept of "ambiguity" arises -- more than one possible sequence of productions can lead to the same string.
   - It's also analogous to the "group capture" problem in regular expressions.  We want to retain linear time performance and specify greedy/nongreedy behavior when extracting substrings: https://swtch.com/~rsc/regexp/
 
+### Parsing Requires Little Tricks
+
+- Operator Precedence Parsing, even though C grammars can manually encode it (https://news.ycombinator.com/item?id=15470988)
+- Handling left-recursive rules in a recursive descent parser: https://tavianator.com/bfs-from-the-ground-up-2/
+  - Matters for shell's equal-precedence `||` and `&&`
+- backtracking or predictive recursive descent?
+  - lookahead?
+
+
