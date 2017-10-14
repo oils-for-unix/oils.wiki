@@ -77,6 +77,7 @@ Contrast with paper: Pure Declarative Syntax Lost and Regained.
 ### Idea for Parsing Tool
 
 - Stateful lexer -- generalization of regular lexer.
+  - it's meant to handle `\n` in strings,  1.0e100 in numbers, etc.
 - LL(k) for efficiency
 - pratt parsing (or shunting yard) for efficiency and compact description of a grammar
 - LR(k) for C, Awk, maybe Ruby, R, etc.
