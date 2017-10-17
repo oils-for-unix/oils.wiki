@@ -60,9 +60,8 @@ TODO: What data structures do these use?
 - [[rustfmt Design|https://github.com/rust-lang-nursery/rustfmt/blob/master/Design.md#operate-on-the-ast]] -- [[Blog Post|http://kamalmarhubi.com/blog/2016/06/02/playing-with-the-rust-ast/]]
 - [[dfmt|https://github.com/Hackerpilot/dfmt]] First uses a parsers to generate [[lists of locations with special meanings|https://github.com/Hackerpilot/dfmt/blob/019d42a4dcaf07fcb8b98039bdbf482b211d9d84/src/dfmt/ast_info.d#L35]]. Then goes through a lossless token stream to format.
 - [[FemtoCleaner - A bot to automatically upgrade your Julia syntax|https://juliacomputing.com/blog/2017/08/17/femtocleaner.html]] (August 2017)
-  - ''Unfortunately, while julia’s parser is accessible from within the language and can be used to find these instances of deprecated syntax, it cannot be used for our purposes. This is because it does not support our second goal - style preservation.'' -- [[Parsing Is Difficult]]
-  - ''There are several names of this concept, “round-tripable representation”, “Concrete Syntax Tree (CST)” or “Lossless Syntax Tree” being perhaps the most common. Luckily, in the Julia ecosystem we have not one, but two choices for such a parser''
-
+  - *Unfortunately, while julia’s parser is accessible from within the language and can be used to find these instances of deprecated syntax, it cannot be used for our purposes. This is because it does not support our second goal - style preservation.* -- [[Parsing Is Difficult]]
+  - *There are several names of this concept, “round-tripable representation”, “Concrete Syntax Tree (CST)” or “Lossless Syntax Tree” being perhaps the most common. Luckily, in the Julia ecosystem we have not one, but two choices for such a parser*
 
 ### Other Docs / Designs / Discussions
 
