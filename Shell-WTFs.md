@@ -39,9 +39,12 @@ Other:
 - arrays:
   - `${myarray}` is the same as `${myarray[0]}`
   - `${mystr[@]}` is silently allowed
-
-
-
+- extended glob
+  - overloading of `*` in `*(a*|b)`
+  - bash specific: 'shopt -s extglob; echo @(a|b)` gives a syntax error, but if you change the ; to a newline, it
+    doesn't.  It does dynamic parsing!!!
+  - use case: unable to match `*.py` without `*_test.py` with extended glob.  Does it really have the
+    full power of regular expressions?
 
 # Too Many Methods of Negation
 
