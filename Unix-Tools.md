@@ -105,11 +105,13 @@ It also doesn't give good parse error messages.  Sometimes it just says "find: i
 Wow this is crazy too:
 
 ```
+The regular expressions understood by find are by default Emacs Regular Expressions, but this can be changed with the -regextype option.
+
 $ find -regextype -help
 find: Unknown regular expression type ‘-help’; valid types are ‘findutils-default’, ‘awk’, ‘egrep’, ‘ed’, ‘emacs’, ‘gnu-awk’, ‘grep’, ‘posix-awk’, ‘posix-basic’, ‘posix-egrep’, ‘posix-extended’, ‘posix-minimal-basic’, ‘sed’.
 ```
 
-I didn't know there were that many regex types!
+I didn't know there were that many regex types!  And emacs is a really bad default!
 
 ## Families of Unix Tools
 
