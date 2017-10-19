@@ -102,6 +102,15 @@ These should be replaced with `$_` or `@_` ("it").
 
 It also doesn't give good parse error messages.  Sometimes it just says "find: invalid expression" with no location information.
 
+Wow this is crazy too:
+
+```
+$ find -regextype -help
+find: Unknown regular expression type ‘-help’; valid types are ‘findutils-default’, ‘awk’, ‘egrep’, ‘ed’, ‘emacs’, ‘gnu-awk’, ‘grep’, ‘posix-awk’, ‘posix-basic’, ‘posix-egrep’, ‘posix-extended’, ‘posix-minimal-basic’, ‘sed’.
+```
+
+I didn't know there were that many regex types!
+
 ## Families of Unix Tools
 
 * CSV, JSON, HTML, XML, recfile, 1991 paper!
