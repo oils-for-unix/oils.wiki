@@ -47,6 +47,20 @@ Other:
     * this syntax is confusing!  not at all like regexes!
     * I guess `!(*_test)` is like a negative lookahead and then `.*` ?
 
+Categories
+----------
+
+TODO: organize the criticisms in these categories:
+
+- syntactic puns: the same character is used to mean different things
+- opposite problem: different characters/conventions are used to mean the same thing (negation, etc.)
+  - `(( a == b ))` vs `[[ a == b ]]` (although they differ slightly)
+- sloppiness with types: string, array, undefined vs. empty
+- dynamic parsing -- confusing data and code.
+  - arithmetic inside strings: `s=1+2; [[ $s -eq 3 ]]`
+  - `echo -e '\n'` vs `$'\n'`
+  - local, declare, etc. and array syntax (`type-compat.test.sh`)
+
 
 # Too Many Methods of Negation
 
