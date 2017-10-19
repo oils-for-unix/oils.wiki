@@ -43,7 +43,7 @@ Other:
   - overloading of `*` in `*(a*|b)`
   - bash specific: 'shopt -s extglob; echo @(a|b)` gives a syntax error, but if you change the ; to a newline, it
     doesn't.  It does dynamic parsing!!!
-  - ambiguity of `[[ !(a == a) ]]` -- is it a negation of an equality test, or an extended glob?  See [[doc/osh-manual.md]].
+  - ambiguity of `[[ !(a == a) ]]` -- is it a negation of an equality test, or an extended glob?  See [doc/osh-manual.md](doc/osh-manual.md).
   - use case: matching  `*.py` without `*_test.py` with extended glob: `echo */!(*_test).py`
     * this syntax is confusing!  not at all like regexes!
     * I guess `!(*_test)` is like a negative lookahead and then `.*` ?
