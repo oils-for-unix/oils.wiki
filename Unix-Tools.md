@@ -100,6 +100,8 @@ These should be replaced with `$_` or `@_` ("it").
 
 `find` starts processes (in parallel), it a recursive boolean expression language, it has regexes (and globs), and it has field substitution.  It should be part of the shell!
 
+It also doesn't give good parse error messages.  Sometimes it just says "find: invalid expression" with no location information.
+
 ## Families of Unix Tools
 
 * CSV, JSON, HTML, XML, recfile, 1991 paper!
