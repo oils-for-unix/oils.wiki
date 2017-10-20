@@ -18,6 +18,8 @@ Welcome to the oil wiki!
 
 [[Structured Data Over Pipes]]
 
+[[OSH Parser]]
+
 ## Oil Dev
 
 [[Git Tips|GitTips]] -- Patterns for using Git on this project.
