@@ -20,7 +20,7 @@ These facts are useful for the parsing contest.
 
 ### Other Parser Components That Do String Manipulation
 
-- Brace detection -- this is a separate metaprogramming pass (doesn't depend on input).  This is a recursive parser.
+- Brace detection -- this is a separate metaprogramming pass (doesn't depend on input).  This is a recursive parser, although it operates entirely on token types and not chars/strings?
 - `core/glob_.py` -- escape and unescape
 - TODO: regex escape, for passing to regcomp()
 
