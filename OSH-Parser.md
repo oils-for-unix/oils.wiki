@@ -1,7 +1,7 @@
 ### Facts
 
 - 15 lexer modes (lexical state)
-- 233 IDs (token types / node types) in 23 kinds? (`core/id_kind_test.py` shows this)
+- 233 IDs (token types / node types) in 23 kinds (`core/id_kind_test.py` shows this)
 - 3 recursive descent parsers (command, word, `[[`)
 - 1 Pratt parser (arithmetic)
 - `[` fallback reuses `osh/bool_parser`
