@@ -10,12 +10,13 @@ These facts are useful for the parsing contest.
 - TODO: modify asdl.py to show these stats?
   - X product types
   - X sum types with X alternatives
-- TODO:  Dynamic instrumentation:
-  - what CPython opcodes does it use?
-  - how many lines of code does it use in CPython?  (Compare with execution.)  
-- TODO:
-  - What is the distribution of ASDL string and array lengths per node type?  
-    - note: there are several uses of string, not just token.  Is this a good or bad optimization?
+
+### Facts Requiring Dynamic Instrumentation
+
+- what CPython opcodes does it use?
+- how many lines of code does it use in CPython?  (Compare with execution.)  
+- What is the distribution of ASDL string and array lengths per node type?  
+  - note: there are several uses of string, not just token.  Is this a good or bad optimization?
 
 ### Other Parser Components That Do String Manipulation
 
@@ -28,4 +29,5 @@ These facts are useful for the parsing contest.
 - `core/word_eval.py` -- after evaluating VarOp arguments, we compile globs to Python regexes, e.g. for `${x%foo*}`
 - IFS splitting
 - `core/args.py` -- this is not a recursive parser
+
 
