@@ -10,6 +10,12 @@ These facts are useful for the parsing contest.
 - TODO: modify asdl.py to show these stats?
   - X product types
   - X sum types with X alternatives
+- TODO:  Dynamic instrumentation:
+  - what CPython opcodes does it use?
+  - how many lines of code does it use in CPython?  (Compare with execution.)  
+- TODO:
+  - What is the distribution of ASDL string and array lengths per node type?  
+    - note: do you even need strings?  Maybe you just have integer indexes into lines.
 
 ### Other Parser Components That Do String Manipulation
 
