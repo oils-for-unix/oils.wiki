@@ -5,6 +5,9 @@
 - 3 recursive descent parsers (command, word, `[[`)
 - 1 Pratt parser (arithmetic)
 - `[` fallback reuses `osh/bool_parser`
+- TODO: modify asdl.py to show these stats?
+  - X product types
+  - X sum types with X alternatives
 
 ### Other Parser Components That Do String Manipulation
 
