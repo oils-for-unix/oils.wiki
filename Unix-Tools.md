@@ -118,5 +118,6 @@ I didn't know there were that many regex types!  And emacs is a really bad defau
 * CSV, JSON, HTML, XML, recfile, 1991 paper!
   * https://www.reddit.com/r/oilshell/comments/719p6c/how_to_quickly_and_correctly_generate_a_git_log/dndp9uq/
 
+### Misc Problems
 
-
+- coreutils `time` doesn't have millisecond resolution!  https://stackoverflow.com/questions/16959337/usr-bin-time-format-output-elapsed-time-in-milliseconds
