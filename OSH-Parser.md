@@ -15,7 +15,7 @@ These facts are useful for the parsing contest.
   - how many lines of code does it use in CPython?  (Compare with execution.)  
 - TODO:
   - What is the distribution of ASDL string and array lengths per node type?  
-    - note: do you even need strings?  Maybe you just have integer indexes into lines.
+    - note: there are several uses of string, not just token.  Is this a good or bad optimization?
 
 ### Other Parser Components That Do String Manipulation
 
