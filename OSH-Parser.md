@@ -1,3 +1,5 @@
+These facts are useful for the parsing contest.
+
 ### Facts
 
 - 15 lexer modes (lexical state)
