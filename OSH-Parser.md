@@ -13,6 +13,7 @@
 
 - Brace detection -- this is a separate metaprogramming pass (doesn't depend on input).  This is a recursive parser.
 - `core/glob_.py` -- escape and unescape
+- TODO: regex escape, for passing to regcomp()
 
 ### Runtime String Manipulation
 
