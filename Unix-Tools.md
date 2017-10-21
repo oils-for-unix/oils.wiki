@@ -120,4 +120,6 @@ I didn't know there were that many regex types!  And emacs is a really bad defau
 
 ### Misc Problems
 
-- coreutils `time` doesn't have millisecond resolution!  https://stackoverflow.com/questions/16959337/usr-bin-time-format-output-elapsed-time-in-milliseconds
+- coreutils `time` doesn't have millisecond resolution!  https://stackoverflow.com/questions/16959337/usr-bin-time-format-output-elapsed-time-in-milliseconds.  It's hard-coded right in time.c --- usecs/10000.  very arbitrary.
+- bash TIMEFORMAT has precision like `%3R`, but it doesn't have the exit code!  Annoying.
+
