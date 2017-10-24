@@ -1,6 +1,6 @@
 Idea: Use "Lisp-like AST metaprogramming, but with Syntax".
 
-- Python-like languages with metaprogramming (TODO: transcribe examples:
+- Python-like languages with metaprogramming (TODO: transcribe examples)
   * [[Mython|http://mython.org/]] -- and the associated Basil framework.  Some of this ended up in PyPy!
   * [[Converge Guide to Compile-Time Metaprogramming|http://convergepl.org/documentation/2.0/ctmp/]] -- uses `$`
 - Julia -- 
