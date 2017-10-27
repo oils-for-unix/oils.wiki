@@ -4,6 +4,8 @@ Welcome to the oil wiki!
 
 [[External Resources|ExternalResources]] -- External Resources on Unix shells, programming language design, and implementation
 
+[[Oil Deployments]]
+
 ## Shell
 
 [[Shell Security Problems]]
