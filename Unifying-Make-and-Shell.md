@@ -7,3 +7,5 @@ General problem: do they support build variants in multiple output dirs?  For ex
 - [[setup.shl|https://github.com/lih/setup]] - *A simple Bash library for setting up a directory structure using Makefile-like definitions*
 
 - [[akkartik/basic-build|https://www.reddit.com/r/tinycode/comments/6md2l8/make_gmake_cmake_ninja_minimal_build_system_in_50/]] -- *A minimal build system using Bourne sh*.  I believe one person pointed out the fact that the author has to topologically sort the definitions themselves.
+
+I also ranted here a bit about the overlap between Make and shell: https://lobste.rs/s/azldgm/oil_comments_about_shell_awk_make
