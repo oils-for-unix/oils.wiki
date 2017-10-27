@@ -1,5 +1,7 @@
 # Resources on Unix Shells, Programming Language Design, and Implementation
 
+Related: [[Unifying Make and Shell]]
+
 ## Active Alternative Shell Languages
 
 [[Fish Shell|https://fishshell.com/]] -- Probably the most popular non-POSIX shell.  Focused on the interactive use case, but also has a new programming language.  Written in C++.
