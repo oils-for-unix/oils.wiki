@@ -2,7 +2,7 @@ This page is for linking to places where Oil is used, e.g. its packages on Linux
 
 - Nix: https://github.com/NixOS/nixpkgs/tree/master/pkgs/shells/oil
 - Arch User Repository: https://aur.archlinux.org/packages/osh/
-- Windows Subsystem for Linux - https://msdn.microsoft.com/en-us/commandline/wsl/about
+- Windows Subsystem for Linux (follow OSH install instructions) - https://msdn.microsoft.com/en-us/commandline/wsl/about
 
 
 
