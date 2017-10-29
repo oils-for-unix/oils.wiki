@@ -1,7 +1,9 @@
 This page is for linking to places where Oil is used, e.g. its packages on Linux Distros.  Feel free to edit it!
 
 - Nix: https://github.com/NixOS/nixpkgs/tree/master/pkgs/shells/oil
-- Arch:
+- Arch User Repository: https://aur.archlinux.org/packages/osh/
+
+
 
 
 
