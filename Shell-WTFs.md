@@ -8,6 +8,7 @@ Blogged about many of these:
 
 Other:
 
+- dynamic scope
 - word elision is confusing and can result in command elision, e.g. `$(true)`.  From `help-bash@`.
 - `errexit` problems -- subshell/command sub, local -- two different issues
 - `getopts` builtin is implemented in all shells, but `OPTIND` is a global variable with wildly diverging behavior.  There's no reliable way to tell when it should be reset, because `getopts` is called in a loop.  This is a fundamental design flaw.
