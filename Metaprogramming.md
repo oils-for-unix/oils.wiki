@@ -1,6 +1,6 @@
 Idea: Use "Lisp-like AST metaprogramming, but with Syntax".
 
-- Scheme: `,foo` is `(unquote foo)`, `` `(a b)`` is quasiquote
+- Scheme: `,foo` is `(unquote foo)`, `,@foo` is unquote-splicing, `` `(a b)`` is quasiquote
 - Clojure: `~foo` is `(unquote foo)`
 - Python-like languages with metaprogramming (TODO: transcribe examples)
   * [[Mython|http://mython.org/]] -- and the associated Basil framework.  Some of this ended up in PyPy!
