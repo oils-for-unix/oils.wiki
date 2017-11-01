@@ -119,6 +119,8 @@ Every language seems to have an internal DSL for shell commands.  This approach 
 
 [[Caml-Shcaml: an OCaml Library for Unix Shell Programming|https://scholar.google.com/scholar?cluster=16784460611035264561&hl]]
 
+[[closh|https://github.com/dundalek/closh]] -- *Bash-like shell based on Clojure*.  This may have some of its own syntax, but it also uses Clojure syntax.
+
 ### Internal Awk DSLs
 
 [[FuncShell – A Haskell-based alternative to awk|https://news.ycombinator.com/item?id=14236830]] -- Also has links to [[sqawk|https://github.com/dbohdan/sqawk]] in SQL, [[luawk|https://github.com/HeinrichHartmann/luawk]] in Lua.
