@@ -60,9 +60,9 @@ Idea: Use "Lisp-like AST metaprogramming, but with Syntax".
     code generator for tokens and AST nodes.
   - He is selling it pretty hard, saying "this is already what we do", "we're not turning C++ into Lisp", etc.
   - "constexpr all the things" -- e.g. STL algorithms and data types
-
-
 - Clang AST
+  * [[Understanding the Clang AST|https://jonasdevlieghere.com/understanding-the-clang-ast/]]
+
 
 I saw a video where people asked why Clang source tools generate textual changes rather than AST changes... and this is a good example. People for some reason think that ASTs are "cleaner" or more usable, but they can be a pain. 
 
@@ -83,5 +83,4 @@ https://news.ycombinator.com/item?id=13630134
   - I think this can just be quotation and interpolation.  AST nodes can be opaque/immutable.
   - syntax: `filter(df, \uri == uri)`, or `filter(df, \(uri == $$uri)`.  `$$` or `%` could be interpolation.
 - And we do have `eval()` -- for feature detection, at the very least.
-
 
