@@ -61,7 +61,7 @@ TODO: organize the criticisms in these categories:
 - sloppiness with types: string, array, undefined vs. empty
 - dynamic parsing -- confusing data and code.
   - arithmetic inside strings: `s=1+2; [[ $s -eq 3 ]]`
-  - `echo -e '\n'` vs `$'\n'`
+  - `echo -e '\n'` and `printf '\n' "\n"` vs. `$'\n'`
   - local, declare, etc. and array syntax (`type-compat.test.sh`)
   - `shopt -s extglob` changes the parsing algorithm, and it doesn't work on the same line!!!
     * `bash -c 'shopt -s extglob; echo @(a|b)'`
