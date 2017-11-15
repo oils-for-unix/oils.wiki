@@ -49,6 +49,8 @@ Other:
   - use case: matching  `*.py` without `*_test.py` with extended glob: `echo */!(*_test).py`
     * this syntax is confusing!  not at all like regexes!
     * I guess `!(*_test)` is like a negative lookahead and then `.*` ?
+* escaping: `\n` outside of double quotes evalutes to `n`.  Inside double quotes, it's `\n` (which is the same as the behavior inside single quotes).  Note that neither evalutes to a newline!  That only happens with `$'\n'`.
+
 
 Categories
 ----------
