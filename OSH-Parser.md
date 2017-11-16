@@ -1,6 +1,6 @@
 These facts are useful for the parsing contest.
 
-`Shell WTFs`
+[[Shell WTFs]]
 
 ### Facts
 
