@@ -23,6 +23,10 @@ These facts are useful for the parsing contest.
 - Brace detection -- this is a separate metaprogramming pass (doesn't depend on input).  This is a recursive parser, although it operates entirely on token types and not chars/strings?
 - `core/glob_.py` -- escape and unescape
 - TODO: regex escape, for passing to regcomp()
+- checking validity of names:
+  - `for invalid-var in a b; do ...`
+  - `readonly invalid-var`
+
 
 ### Runtime String Manipulation
 
