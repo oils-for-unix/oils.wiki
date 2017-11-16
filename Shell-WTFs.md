@@ -49,8 +49,6 @@ Other:
   - use case: matching  `*.py` without `*_test.py` with extended glob: `echo */!(*_test).py`
     * this syntax is confusing!  not at all like regexes!
     * I guess `!(*_test)` is like a negative lookahead and then `.*` ?
-* escaping: `\n` outside of double quotes evalutes to `n`.  Inside double quotes, it's `\n` (which is the same as the behavior inside single quotes).  Note that neither evalutes to a newline!  That only happens with `$'\n'`.
-
 
 Categories
 ----------
@@ -70,9 +68,12 @@ TODO: organize the criticisms in these categories:
 
 # Too Many Escaping Algorithms
 
+Escaping constructs: `\`, `'single quotes'`, `"double quotes"`, and `$'C-style strings'`
+
 - arbitrary `CompoundWord` to `glob()` or `fnmatch()` input, which allows `\` escaping but not double quoting.
 - arbitrary `CompoundWord` to `regcomp()` input, where characters like `[` are special too
 - respect `\` escape in `read` without `-r`
+* `\n` outside of double quotes evalutes to `n`.  Inside double quotes, it's `\n` (which is the same as the behavior inside single quotes).  Note that neither evalutes to a newline!  That only happens with `$'\n'`.
 
 # Too Many Lexer Modes
 
