@@ -21,8 +21,12 @@ These facts are useful for the parsing contest.
 ### Other Parser Components That Do String Manipulation
 
 - Brace detection -- this is a separate metaprogramming pass (doesn't depend on input).  This is a recursive parser, although it operates entirely on token types and not chars/strings?
-- `core/glob_.py` -- escape and unescape
-- TODO: regex escape, for passing to regcomp()
+- Per-Word Algorithms
+  - `core/glob_.py` 
+     - `LooksLikeGlob`
+     - `GlobEscape`
+     - `GlobUnescape` (in case of no matches, may not be necessary)     
+  - regex escape, for passing to `regcomp()` (not done yet)
 - checking validity of names:
   - `for invalid-var in a b; do ...`
   - `readonly invalid-var`
