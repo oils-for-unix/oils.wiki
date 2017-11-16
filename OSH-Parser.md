@@ -27,7 +27,7 @@ These facts are useful for the parsing contest.
 ### Runtime String Manipulation
 
 - `core/word_eval.py` -- after evaluating VarOp arguments, we compile globs to Python regexes, e.g. for `${x%foo*}`
-- IFS splitting
+- IFS splitting (this is quite slow and needs to be sped up!)
 - `core/args.py` -- this is not a recursive parser
 - `echo -e` -- backslash escapes (and `printf` if it turns out we need it as a builtin)
 - `read` without -r -- backslash escapes are parsed
