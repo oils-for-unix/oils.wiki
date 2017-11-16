@@ -49,6 +49,8 @@ Other:
   - use case: matching  `*.py` without `*_test.py` with extended glob: `echo */!(*_test).py`
     * this syntax is confusing!  not at all like regexes!
     * I guess `!(*_test)` is like a negative lookahead and then `.*` ?
+- Double quotes within double quotes is an awkward syntax, but sometimes necessary: `echo "${x:-"a*b"}"`
+
 
 Categories
 ----------
