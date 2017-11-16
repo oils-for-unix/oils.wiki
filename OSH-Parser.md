@@ -29,5 +29,11 @@ These facts are useful for the parsing contest.
 - `core/word_eval.py` -- after evaluating VarOp arguments, we compile globs to Python regexes, e.g. for `${x%foo*}`
 - IFS splitting
 - `core/args.py` -- this is not a recursive parser
+- `echo -e` -- backslash escapes (and `printf` if it turns out we need it as a builtin)
+- `read` without -r -- backslash escapes are parsed
 
+### Other Notes on Porting to C++
 
+- Polymorphism:
+  - FileLineReader, StringLineReader, VirtualLineReader for here docs.
+  - `BoolParser` can take `test_builtin._StringWordEmitter` or `WordParser`
