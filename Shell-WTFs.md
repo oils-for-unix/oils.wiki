@@ -68,6 +68,20 @@ TODO: organize the criticisms in these categories:
   - `shopt -s extglob` changes the parsing algorithm, and it doesn't work on the same line!!!
     * `bash -c 'shopt -s extglob; echo @(a|b)'`
 
+# Too Many Escaping Algorithms
+
+- arbitrary `CompoundWord` to `glob()` or `fnmatch()` input, which allows `\` escaping but not double quoting.
+- arbitrary `CompoundWord` to `regcomp()` input, where characters like `[` are special too
+- respect `\` escape in `read` without `-r`
+
+# Too Many Lexer Modes
+
+- `BASH_REGEX` and `REGEX_CHARS` lexer modes.  This is orthogonal to the `regcomp()` algorithm
+  - Pathological example: `[[ foo =~ [ab]<>(foo|bar) ]]`  ???
+
+
+
+
 
 # Too Many Methods of Negation
 
