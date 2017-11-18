@@ -45,6 +45,13 @@ def phys_tokens(toks):
 - TODO: Look at the list of linters here: https://github.com/mcandre/linters
   - what parsers do they use?
 
+### Parsing is Slow
+
+- Binary AST format proposal: https://github.com/syg/ecmascript-binary-ast
+- v8 has eager and lazy parsers (see YouTube video)
+
+Well another takeaway is that people ship a lot of JavaScript over the wire that they never use!!!
+
 ### Blog Outline
 
 - The state of the art is hand-written parsers
