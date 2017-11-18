@@ -6,6 +6,8 @@ https://news.ycombinator.com/item?id=13041646 -- metalanguage feedback in respon
 
 https://news.ycombinator.com/item?id=13630686 -- my own metalanguage
 
+https://news.ycombinator.com/item?id=15713825 -- someone who thinks parsing languages is simpler than it actually is (regarding language server protocol)
+
 [[Language Design and Theory of Computation]] -- CFGs aren't powerful enough.  Java has two grammars.
 
 Note about error messages: are parse errors really hard?  They all seem similar, as long as you have location info?  Python doesn't seem to have any special handling of parse errors.  It uses a grammmar.  
