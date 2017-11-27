@@ -13,7 +13,8 @@ This section is a record of how OSH was optimized.
     - generate Python code with `asdl/gen_python.py` (rather than Python metaprogramming)
     - TODO: 
       - Id equality optimization
-  - added virtual memory benchmarks
+  - Benchmarks
+    - added virtual memory benchmarks
 
 (release notes: my somewhat risky style of metaprogramming feels like it's working.  I'm trading off this risk for the risk of having "a huge pile of C code that nobody can modify")
 
