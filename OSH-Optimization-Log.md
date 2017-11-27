@@ -11,6 +11,8 @@ This section is a record of how OSH was optimized.
   - Optimization
     - generate C code with `core/lexer_gen.py` and re2c (double code generation)
     - generate Python code with `asdl/gen_python.py` (rather than Python metaprogramming)
+    - TODO: 
+      - Id equality optimization
   - added virtual memory benchmarks
 
 (release notes: my somewhat risky style of metaprogramming feels like it's working.  I'm trading off this risk for the risk of having "a huge pile of C code that nobody can modify")
@@ -27,8 +29,10 @@ Because these are FAQs:
 - ASDL could be C extension instead of Python.  Inline integers instead of having PyObject pointers for them.
 - Coalescing tokens more aggressively -- will save space.
 - combine span and token structs.
+- later: rewrite LineLexer/Lexer so `Read()` isn't so hot?
 
 ### Benchmark Ideas
 
 - Python heap stats (revive "pry")
+
 
