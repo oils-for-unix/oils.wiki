@@ -2,6 +2,8 @@ These facts are useful for the parsing contest.
 
 [[Shell WTFs]]
 
+[[OSH Optimization Log]]
+
 ### Facts
 
 - 15 lexer modes (lexical state)
