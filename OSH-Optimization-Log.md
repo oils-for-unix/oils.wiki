@@ -18,6 +18,11 @@ This section is a record of how OSH was optimized.
 
 (release notes: my somewhat risky style of metaprogramming feels like it's working.  I'm trading off this risk for the risk of having "a huge pile of C code that nobody can modify")
 
+### Performance Regressions
+
+- For some reason, CPython on Ubuntu is faster than my OVM build.  I'm compiling with `-O3`. Is this because of profile-guided optimization?
+- Probably will regress: when switching to OPy bytecode.  The compiler doesn't generate exactly the same bytecode.
+
 ### Discarded Ideas
 
 Because these are FAQs:
