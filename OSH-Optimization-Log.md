@@ -14,7 +14,7 @@ This section is a record of how OSH was optimized.
     - TODO: 
       - Id equality optimization
   - Benchmarks
-    - added virtual memory benchmarks
+    - added virtual memory benchmarks.  NOTE: This caught a regression due to making new Id instances!!!
 
 (release notes: my somewhat risky style of metaprogramming feels like it's working.  I'm trading off this risk for the risk of having "a huge pile of C code that nobody can modify")
 
