@@ -37,9 +37,12 @@ Because these are FAQs:
 
 ### Benchmark Ideas
 
-- Python heap stats (revive "pry")
-- More oheap benchmarks.  Including compressed files.
-- Compressed address space!!!
+- Size benchmarks for parser / LST
+  - Python heap stats (revive "pry") 
+  - More oheap benchmarks.  Including compressed files.
+  - Compressed address space!!!
 
-
+- Runtime Benchmarks
+  - abuild -h -- easy
+  - find a configure script that executes in like 10 seconds?  dash?
 
