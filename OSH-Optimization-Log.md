@@ -37,7 +37,7 @@ Because these are FAQs:
 - combine span and token structs.
 - later: rewrite LineLexer/Lexer so `Read()` isn't so hot?
 - OHeap size optimization Ideas:
- - empty array can be encoded as `Ref(0)` rather than a Ref to something with length 0.
+  - empty array can be encoded as `Ref(0)` rather than a Ref to something with length 0.
 
 ### Benchmark Ideas
 
