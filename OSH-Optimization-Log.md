@@ -36,7 +36,6 @@ Because these are FAQs:
 - Coalescing tokens more aggressively -- will save space.
 - combine span and token structs.
 - later: rewrite LineLexer/Lexer so `Read()` isn't so hot?
-
 - OHeap size optimization Ideas:
  - empty array can be encoded as `Ref(0)` rather than a Ref to something with length 0.
 
@@ -46,7 +45,6 @@ Because these are FAQs:
   - Python heap stats (revive "pry") 
   - More oheap benchmarks.  Including compressed files.
   - Compressed address space!!!
-
 - Runtime Benchmarks
   - abuild -h -- easy
   - find a configure script that executes in like 10 seconds?  dash?
