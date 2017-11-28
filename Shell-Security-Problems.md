@@ -12,6 +12,13 @@ TODO: Link to good resources on the web.
 
 - [[Critical security updates for Git, Subversion and Mercurial|https://news.ycombinator.com/item?id=14987853]] -- *A "ssh://..." URL can result in a "ssh" command line with a hostname that begins with a dash "-", which would cause the "ssh" command to instead (mis)treat it as an option.*
 
+## String Hygiene Problems
+
+https://www.reddit.com/r/oilshell/comments/7fjl5t/any_idea_on_the_completeness_of_shellchecks_parser/
+
+> 2) Its smartness around find. e.g.: find .... -exec sh -c 'foo {}' ... gets suggested to be corrected to find ... -exec sh -c 'foo "$1' -- {} 
+
+TODO: Construct an example like this that's a security problem?
 
 ## Pedantic Style
 
