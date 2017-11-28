@@ -45,4 +45,6 @@ Because these are FAQs:
 - Runtime Benchmarks
   - abuild -h -- easy
   - find a configure script that executes in like 10 seconds?  dash?
+    - OCaml's hand-written configure.  3.5 seconds with OSH.  2.7 seconds with bash.  same with dash.
+    - OK so OSH is sort of usable.
 
