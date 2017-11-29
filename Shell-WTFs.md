@@ -50,6 +50,7 @@ Other:
     * this syntax is confusing!  not at all like regexes!
     * I guess `!(*_test)` is like a negative lookahead and then `.*` ?
 - Double quotes within double quotes is an awkward syntax, but sometimes necessary: `echo "${x:-"a*b"}"`
+- argumenting parsing: `set -eou pipefail` is a very confusing syntax to parse.  `set -oo` or `set -ee`.
 
 
 Categories
