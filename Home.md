@@ -20,7 +20,7 @@ Welcome to the oil wiki!
 
 [[Structured Data Over Pipes]]
 
-[[OSH Parser]]
+[[OSH Parser]] / [[OSH Optimization Log]]
 
 ## Oil Dev
 
@@ -37,6 +37,8 @@ Welcome to the oil wiki!
 [[Lossless Syntax Tree Pattern]]
 
 [[Language Subsets]] -- an abstract but practical way of specifying a language
+
+[[Compact AST Representation]]
 
 ## Programming Language Design
 
