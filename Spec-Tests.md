@@ -2,6 +2,8 @@ Back to  [[Contributing]].
 
 Spec Tests are written with the [[sh_spec.py|https://github.com/oilshell/oil/blob/master/test/sh_spec.py]] framework.  There are some comments at the top of that file.
 
+NOTE: Spec tests don't run in an isolated environment, but they should.  Right now I run them on Ubuntu 16.04.
+
 Quick start:
 
     $ ./spec.sh install-shells
