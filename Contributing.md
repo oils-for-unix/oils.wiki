@@ -41,7 +41,7 @@ Unit tests are in Python:
 
 (`unit.sh` is a simple wrapper that sets `PYTHONPATH`)
 
-Spec tests are written with the `sh_spec.py` framework:
+[[Spec Tests]] are written with the `sh_spec.py` framework:
 
     $ ./spec.sh install-shells
     $ ./spec.sh all     # all in parallel
