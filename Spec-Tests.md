@@ -4,7 +4,7 @@ Spec Tests are written with the [[sh_spec.py|https://github.com/oilshell/oil/blo
 
 NOTE: Spec tests don't run in an isolated environment, but they should ([issue 42][]).  Right now I run them on Ubuntu 16.04.
 
-[issue 42]: https://github.com/oilshell/oil/issues/42.
+[issue 42]: https://github.com/oilshell/oil/issues/42
 
 Quick start:
 
