@@ -13,6 +13,8 @@ Also:
   - [[Conference Presentation on YouTube|https://www.youtube.com/watch?v=YDa60NpXp6Q]] 
   - This is much more ambitious, but also more limited.  Not only are there no pointers, but the tree traversal is equivalent to a linear scan through memory.  It compiles a custom programming language and rearranges the operations so this is true.
   - See limitations at the end of the paper.
+- Good references in that papers:
+  - The Lattner/Advce paper below
 
 
 ### Compressed Pointers
