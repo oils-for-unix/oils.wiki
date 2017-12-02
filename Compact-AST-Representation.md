@@ -27,6 +27,6 @@ This is related: more general, but more complex.
 - [[Jai Demo: Relative Pointers|https://www.reddit.com/r/programming/comments/6d9usf/jai_demo_relative_pointers/]]
 - [[Object-Relative Addressing: Compressed Pointers in 64-bit Java Virtual Machines|http://users.elis.ugent.be/~leeckhou/papers/ecoop07.pdf]]
 
-### Reducing the Garbage Collection Workload
+### Reducing Garbage Collection Pressure
 
 - [[Span, Slices, string_view, StringPiece, etc.|https://www.reddit.com/r/ProgrammingLanguages/comments/7e32j8/span_slices_string_view_stringpiece_etc/]]
