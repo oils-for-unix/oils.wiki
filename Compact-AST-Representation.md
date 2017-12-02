@@ -7,6 +7,13 @@
 - Ken Thompson's postfix encoding for regexes (no pointers) is mentioned here: https://swtch.com/~rsc/regexp/regexp1.html
 - paper on on totally recompiling the code to make it a linear pass.
 
+Also:
+
+- [[Compiling tree transforms to operate on packed representations|https://2017.ecoop.org/event/ecoop-2017-papers-compiling-tree-transforms-to-operate-on-packed-representations]] at ECOOPLDI 2017
+  - [[Conference Presentation on YouTube|https://www.youtube.com/watch?v=YDa60NpXp6Q]] 
+  - This is much more ambitious, but also more limited.  Not only are there no pointers, but the tree traversal is equivalent to a linear scan through memory.  It compiles a custom programming language and rearranges the operations so this is true.
+  - See limitations at the end of the paper.
+
 
 ### Compressed Pointers
 
