@@ -97,5 +97,10 @@ Contrast with paper: Pure Declarative Syntax Lost and Regained.
 - what language for semantic actions?  Maybe reuse the OVM data structures and library?  OVM could be based on
   algebraic data types?
 
+### Papers
+
+- A Simple, Possibly Correct Parser for C11.  They use OCaml lex, menhir, and a Context object to do the "lexical feedback".  The **Related Work** section at the end is very good.
+
+
 
 
