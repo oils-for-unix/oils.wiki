@@ -24,8 +24,10 @@ Other:
 - undefined variables `0` in the arithmetic context
 - multiple += operators
   - `a+=b` vs. `(( a += b ))`
-- until bash 4.4, lack of ability to use empty arrays and set -u
-  - fundamental confusion between unset variables and empty arrays.  present in `mksh`.
+- arrays
+  - decays to string upon quality `[[ "${a[@}" == "${b[@]}" ]]` doesn't work
+  - until bash 4.4, lack of ability to use empty arrays and set -u
+    - fundamental confusion between unset variables and empty arrays.  present in `mksh`.
 - `type-compat.test.sh` -- horrible runtime parsing of array declarations pointed out by Nix devs
   - there is a fundamental redundancy between literals like `a=()` and `declare +a myarray=()`
 - runtime globbing -- it shouldn't happen after variable substitution.  Then you can end up globbing untrusted data?
