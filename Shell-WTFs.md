@@ -114,11 +114,20 @@ Escaping constructs: `\`, `'single quotes'`, `"double quotes"`, and `$'C-style s
 - `printf` -- don't see a reason for this
 - `getopts` -- tighter integration, because we want to mutate shell variables.  Doesn't behave like a builtin, but has the syntax of one.
 
+### Too many Single Letters
+
+- all the flags: `read -n`, `echo -n`, etc.
+- not shell, but a common pattern: `date +%m` vs `date +%M` -- I can never remember which.  I don't know what `+` means either.
+- `tar xvzf foo.tar.gz` can just be `tar -x -v -z < foo.tar.gz` 
+  - or `tar --verbose --extract --gzip < foo.tar.gz`
+
+
 # Builtins that Take Variable Names
 
 A questionable Pattern?  These builtins don't behave like external commands because they can mutate memory.
 
 - `read varname`
 - `getopts SPEC varname`
+
 
 
