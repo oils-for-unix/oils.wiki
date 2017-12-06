@@ -122,6 +122,7 @@ Escaping constructs: `\`, `'single quotes'`, `"double quotes"`, and `$'C-style s
 - `tar xvzf foo.tar.gz` can just be `tar -x -v -z < foo.tar.gz` 
   - or `tar --verbose --extract --gzip < foo.tar.gz`
 
+See [[Unix Tools]]
 
 # Builtins that Take Variable Names
 
