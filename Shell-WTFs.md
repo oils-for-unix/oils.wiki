@@ -24,10 +24,6 @@ Other:
 - undefined variables `0` in the arithmetic context
 - multiple += operators
   - `a+=b` vs. `(( a += b ))`
-- arrays
-  - decays to string upon quality `[[ "${a[@}" == "${b[@]}" ]]` doesn't work
-  - until bash 4.4, lack of ability to use empty arrays and set -u
-    - fundamental confusion between unset variables and empty arrays.  present in `mksh`.
 - `type-compat.test.sh` -- horrible runtime parsing of array declarations pointed out by Nix devs
   - there is a fundamental redundancy between literals like `a=()` and `declare +a myarray=()`
 - runtime globbing -- it shouldn't happen after variable substitution.  Then you can end up globbing untrusted data?
@@ -43,6 +39,9 @@ Other:
 - arrays:
   - `${myarray}` is the same as `${myarray[0]}`
   - `${mystr[@]}` is silently allowed
+  - decays to string upon quality `[[ "${a[@}" == "${b[@]}" ]]` doesn't work
+  - until bash 4.4, lack of ability to use empty arrays and set -u
+    - fundamental confusion between unset variables and empty arrays.  present in `mksh`.
 - extended glob
   - overloading of `*` in `*(a*|b)`
   - bash specific: 'shopt -s extglob; echo @(a|b)` gives a syntax error, but if you change the ; to a newline, it
@@ -130,6 +129,4 @@ A questionable Pattern?  These builtins don't behave like external commands beca
 
 - `read varname`
 - `getopts SPEC varname`
-
-
 
