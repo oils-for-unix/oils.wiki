@@ -84,3 +84,14 @@ https://news.ycombinator.com/item?id=13630134
   - syntax: `filter(df, \uri == uri)`, or `filter(df, \(uri == $$uri)`.  `$$` or `%` could be interpolation.
 - And we do have `eval()` -- for feature detection, at the very least.
 
+### Language Pairs
+
+- Lua/Terra -- one is dynamic and one is static.
+- C preprocessor and C (same "lexical context")
+- "C with classes" and C++ template metaprogramming -- two different languages
+  * new "Meta" proposal: C++ and C++
+- Oil implementation: Python + C (and C++), via textual code generation.
+- Python and TensorFlow -- both are dynamic?
+- Scala?
+- OCaml and MetaOCaml -- both are static?  I think it's not possible to generate a program that doesn't pass the "normal" OCaml type checker?
+
