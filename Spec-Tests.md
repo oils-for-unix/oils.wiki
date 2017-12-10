@@ -18,10 +18,9 @@ The idea behind the test specs to **figure out how OSH should behave** by taking
    1. Shells may implement the same feature differently.  For example, `pushd` in bash prints the stack to stdout, but `pushd` in `zsh` doesn't.
 1. Write code in OSH to make the tests pass.
 
+### Notes
 
----
-
-NOTE: Spec tests don't run in an isolated environment, but they should ([issue 42][]).  Right now I run them on Ubuntu 16.04.
+1. Spec tests don't run in an isolated environment, but they should ([issue 42][]).  Right now I run them on Ubuntu 16.04.
 
 [issue 42]: https://github.com/oilshell/oil/issues/42
 
