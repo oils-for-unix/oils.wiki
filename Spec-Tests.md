@@ -10,7 +10,7 @@ Spec Tests are written with the [[sh_spec.py|https://github.com/oilshell/oil/blo
 
 ### Test-Driven Development
 
-The idea behind the spec tests to **figure out how OSH should behave** (the spec) by taking an **automated survey** of the behavior of other shells.  You can follow a test-driven process like this:
+The idea behind the spec tests to **figure out how OSH should behave** (the spec) by taking an **automated survey** of the behavior of other shells.  I follow a test-driven process like this:
 
 1. Write spec tests for a new feature.
 1. Make the spec tests pass on every shell except OSH.  If shells differ in behavior, this may require annotations on the expected results.
