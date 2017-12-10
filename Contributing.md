@@ -12,7 +12,7 @@ Quick Start
 
     build/dev.sh ubuntu-deps  # Python 2 dev headers, etc.
                               # Uses sudo apt-get, so it's for Ubuntu/Debian.
-    build/dev.sh all          # build help, native/libc.c Python extension
+    build/dev.sh minimal      # build help, native/libc.c Python extension
 
     bin/osh                   # sanity check to make sure it works. 
                               # Make sure you have Python 2 installed.
