@@ -22,7 +22,11 @@ After step 2, all columns should be green or yellow, except OSH.  After step 3, 
 
 ### Notes
 
-1. Spec tests don't run in an isolated environment, but they should ([issue 42][]).  Right now I run them on Ubuntu 16.04.
+* Spec tests don't run in an isolated environment, but they should ([issue 42][]).  Right now I run them on Ubuntu 16.04.
+* It's OK to check in tests that don't pass on OSH yet.  This helps because it specifies the behavior we want to implement.  However, spec tests should not be submitted until they are green/yellow on OTHER shells.  (They can be disabled if the feature isn't implemented at all in a shell.)
+   * To prevent failing test runs, adjust `--allowed-failures` in `test/spec.sh`.  For example, `--allowed-failures 3`
+ will make the `sh_spec.py` framework exit `0` if there are exactly 3 errors.  A failure with code `1` blocks the release of OSH.
+
 
 [issue 42]: https://github.com/oilshell/oil/issues/42
 
