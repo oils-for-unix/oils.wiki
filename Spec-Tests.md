@@ -2,6 +2,17 @@ Back to  [[Contributing]].
 
 Spec Tests are written with the [[sh_spec.py|https://github.com/oilshell/oil/blob/master/test/sh_spec.py]] framework.  There are some comments at the top of that file.
 
+The idea behind the test specs to **figure out how OSH should behave** by taking an **automated survey** of other shells.  For example, you can follow a test-driven process.
+
+1. Write spec tests for a new feature.
+1. Make the spec tests pass on every shell except OSH.  If shells differ in behavior, this may require annotations on the expected results.
+  1. Shells may not implement a certain feature.  For example, `bash` and `zsh` both implement the `dirs` builtin, but `mksh` and `dash` don't.
+  2. Shells may implement the same feature differently.  For example, `pushd` in bash prints the stack to stdout, but `pushd` in `zsh` doesn't.
+1. Write core in OSH to make the tests pass.
+
+
+---
+
 NOTE: Spec tests don't run in an isolated environment, but they should ([issue 42][]).  Right now I run them on Ubuntu 16.04.
 
 [issue 42]: https://github.com/oilshell/oil/issues/42
