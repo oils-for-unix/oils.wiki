@@ -18,6 +18,8 @@ The idea behind the spec tests to **figure out how OSH should behave** (the spec
    1. Shells may implement the same feature differently.  For example, `pushd` in bash prints the stack to stdout, but `pushd` in `zsh` doesn't.
 1. Write code in OSH to make the tests pass.
 
+After step 2, all columns should be green or yellow, except OSH.  After step 3, the OSH column should be green or yellow as well.
+
 ### Notes
 
 1. Spec tests don't run in an isolated environment, but they should ([issue 42][]).  Right now I run them on Ubuntu 16.04.
