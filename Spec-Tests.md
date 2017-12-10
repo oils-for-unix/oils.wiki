@@ -2,6 +2,14 @@ Back to  [[Contributing]].
 
 Spec Tests are written with the [[sh_spec.py|https://github.com/oilshell/oil/blob/master/test/sh_spec.py]] framework.  There are some comments at the top of that file.
 
+### Quick Start
+
+    $ ./spec.sh install-shells
+    $ ./spec.sh smoke   # a single file -- look at the list of functions
+    $ ./spec.sh all     # all in parallel
+
+### Test-Driven Development
+
 The idea behind the test specs to **figure out how OSH should behave** by taking an **automated survey** of other shells.  For example, you can follow a test-driven process.
 
 1. Write spec tests for a new feature.
@@ -16,11 +24,4 @@ The idea behind the test specs to **figure out how OSH should behave** by taking
 NOTE: Spec tests don't run in an isolated environment, but they should ([issue 42][]).  Right now I run them on Ubuntu 16.04.
 
 [issue 42]: https://github.com/oilshell/oil/issues/42
-
-Quick start:
-
-    $ ./spec.sh install-shells
-    $ ./spec.sh smoke   # a single file -- look at the list of functions
-    $ ./spec.sh all     # all in parallel
-
 
