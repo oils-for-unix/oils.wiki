@@ -36,6 +36,7 @@ Disadvantages:
 - Elm: `Understanding Pipes in Elm`https://www.dailydrip.com/blog/understanding-pipes-in-elm.html` -- ''In Elm we have the pipe operator (<| or |>). The pipes can be |> (pipe forward) and <|(pipe backward). It represents how the data is being passed.''
 - Elixir
 - R -- with `%>%` and `->` and magritter
+- Tulip shell-like / Haskell-like language
 - Clojure ?
 - Haskell ?
 
