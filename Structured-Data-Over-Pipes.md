@@ -31,3 +31,13 @@ Disadvantages:
 - Netstrings -- for fixed formats
 
 
+## Languages with Pipe-Like Features
+
+- Elm: `Understanding Pipes in Elm`https://www.dailydrip.com/blog/understanding-pipes-in-elm.html` -- ''In Elm we have the pipe operator (<| or |>). The pipes can be |> (pipe forward) and <|(pipe backward). It represents how the data is being passed.''
+- Elixir
+- R -- with `%>%` and `->` and magritter
+- Clojure ?
+- Haskell ?
+
+I don't think Julia has it.
+
