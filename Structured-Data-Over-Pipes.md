@@ -33,7 +33,7 @@ Disadvantages:
 
 ## Languages with Pipe-Like Features
 
-- Elm: `Understanding Pipes in Elm`https://www.dailydrip.com/blog/understanding-pipes-in-elm.html` -- ''In Elm we have the pipe operator (<| or |>). The pipes can be |> (pipe forward) and <|(pipe backward). It represents how the data is being passed.''
+- Elm: [Understanding Pipes in Elm](https://www.dailydrip.com/blog/understanding-pipes-in-elm.html) -- *In Elm we have the pipe operator (<| or |>). The pipes can be |> (pipe forward) and <|(pipe backward). It represents how the data is being passed.*
 - Elixir
 - R -- with `%>%` and `->` and magritter
 - [Tulip](https://gitlab.com/tulip-lang/tulip/blob/master/doc/intro.md) shell-like / Haskell-like language
