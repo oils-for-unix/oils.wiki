@@ -52,6 +52,14 @@ Other:
     * I guess `!(*_test)` is like a negative lookahead and then `.*` ?
 - Double quotes within double quotes is an awkward syntax, but sometimes necessary: `echo "${x:-"a*b"}"`
 - argumenting parsing: `set -eou pipefail` is a very confusing syntax to parse.  `set -oo` or `set -ee`.
+- Too many sublanguages, most of them fully recursive:
+  - command
+  - word
+  - arithmetic
+  - `[[`, and then at runtime `test` / `[`
+  - brace expansion -- this is recursive
+  - glob -- non-recursive, but extended glob is recursive
+  - regular expressions -- recursive
 
 
 Categories
