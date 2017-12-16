@@ -20,6 +20,10 @@
 
 - [[Oberon|http://ignorethecode.net/blog/2009/04/22/oberon/]] -- An operating system that more tightly integrated text and graphics
 - [[A Tour of Acme|https://research.swtch.com/acme]] -- Acme was inspired by Oberon.
+- [[Integrated development window manager|http://acha.ninja/integrated_development_window_manager.html]] -- A simple
+  shell script.
+  - https://github.com/andrewchambers/godothecorrectthing
+
 
 ### IDEs
 
