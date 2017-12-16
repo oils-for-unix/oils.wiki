@@ -12,6 +12,10 @@ TODO: Link to good resources on the web.
 
 - [[Critical security updates for Git, Subversion and Mercurial|https://news.ycombinator.com/item?id=14987853]] -- *A "ssh://..." URL can result in a "ssh" command line with a hostname that begins with a dash "-", which would cause the "ssh" command to instead (mis)treat it as an option.*
 
+- [[Busybox Shell Autocompletion Vulnerability|https://www.twistlock.com/2017/11/20/cve-2017-16544-busybox-autocompletion-vulnerability/]]
+  - *Busybox has code to check for escape sequences and replace them.*
+  - *when using the shell’s autocompletion feature, the filename was not sanitized.*
+
 ## String Hygiene Problems
 
 https://www.reddit.com/r/oilshell/comments/7fjl5t/any_idea_on_the_completeness_of_shellchecks_parser/
