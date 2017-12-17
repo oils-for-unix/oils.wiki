@@ -18,6 +18,8 @@ I think type-checking error messages are hard, like Clang diagnostics.  And runt
 
 The one place I might want an advanced error message is for `$((`.  You want to know where it started thinking of things as arithmetic.  The place you fix is different than **the place the error occurred**.
 
+Summary of some points from this page: [[Parsing Is Not Solved|https://www.reddit.com/r/ProgrammingLanguages/comments/7k9qni/what_do_you_think_about_structured_editing/drdd1y3/]]
+
 ### Real Languages have at least Two Parsers
 
 - Python: CPython parser, lib2to3, redbaron
