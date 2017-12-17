@@ -80,6 +80,8 @@ Well another takeaway is that people ship a lot of JavaScript over the wire that
   - lookahead?
 - C's context sensitivity (types vs. identifiers)
 - dangling else problem (the canonical example of a shift-reduce conflict)
+  - Is Java Context Free?  [My comments on Reddit](https://www.reddit.com/r/ProgrammingLanguages/comments/7gvdje/any_advice_on_how_to_implement_the_pythonindent/drd3v0u/)
+
 
 Contrast with paper: Pure Declarative Syntax Lost and Regained.
 
