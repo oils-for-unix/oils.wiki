@@ -49,12 +49,13 @@ Humans are better than computers at parsing programming languages.
 To-do: collect instances of people arguing for grammars .  For tools, IDEs?
 
 - Nice series by Trevor Jim
-  - [Python is not context-free?](http://trevorjim.com/python-is-not-context-free/) by Trevor Jim
+  - [Python is not context-free?](http://trevorjim.com/python-is-not-context-free/) by Trevor Jim   
     - https://news.ycombinator.com/item?id=5184022
+    - [My Reddit Comments](https://www.reddit.com/r/ProgrammingLanguages/comments/7gvdje/any_advice_on_how_to_implement_the_pythonindent/drd47q9/)
   - [Is Java context-free?](http://trevorjim.com/is-java-context-free/) by Trevor Jim.
     - two grammars is a sign that context-free
   - about 4 or 5 other posts
-- [The Context-Sensitivity of C's Grammar](http://eli.thegreenplace.net/2007/11/24/the-context-sensitivity-of-cs-grammar)
+- [The Context-Sensitivity of C's Grammar](http://eli.thegreenplace.net/2007/11/24/the-context-sensitivity-of-cs grammar)
   - [Revisited](http://eli.thegreenplace.net/2011/05/02/the-context-sensitivity-of-cs-grammar-revisited)
 - Perl/C++/Make : not really on the table because they're not statically parseable.
 - Ruby: experience with writing a full Ruby parser in Ruby https://news.ycombinator.com/item?id=13041646
