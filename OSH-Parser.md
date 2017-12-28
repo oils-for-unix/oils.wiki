@@ -47,5 +47,9 @@ These facts are useful for the parsing contest.
 ### Other Notes on Porting to C++
 
 - Polymorphism:
-  - FileLineReader, StringLineReader, VirtualLineReader for here docs.
+  - FileLineReader (file system e.g. `source`, `stdin`), StringLineReader (`eval`, `-c` and `PS4`), VirtualLineReader for here docs.
   - `BoolParser` can take `test_builtin._StringWordEmitter` or `WordParser`
+  - Arena instances?  Not sure that requires polymorphism, since there is one type right now.  We might
+    have different policies for tools vs. the runtime though.
+
+
