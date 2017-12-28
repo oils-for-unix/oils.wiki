@@ -20,6 +20,56 @@ The idea behind the spec tests to **figure out how OSH should behave** (the spec
 
 After step 2, all columns should be green or yellow, except OSH.  After step 3, the OSH column should be green or yellow as well.
 
+### Format of the Tests
+
+The `spec/foo.test.sh` files are designed to be syntax-highlighted like normal shell scripts.
+
+Each line is a "token".  Lines with three hashes `###` begin a test case.  Lines with two hashes `##` add metadata to the test case, e.g. assertions to make on status/stdout/stderr.  (Legacy: sometimes we use one hash.)
+
+Basic Test:
+
+```
+### test for echo
+echo 1
+## status: 0
+## stdout: 1
+```
+
+Test with multiline assertion:
+
+```
+### test for echo
+echo 1
+echo 2
+## status: 0
+## STDOUT:
+1
+2
+## END
+```
+
+You can also add **qualifiers** to tests, to account for the different behavior of different shells.  Example:
+
+```
+### test for echo
+echo 1
+echo 2
+if test $SH -eq dash; then
+  echo 3
+fi
+## status: 0
+## STDOUT:
+1
+2
+## OK dash STDOUT:
+1
+2
+3
+## END
+```
+
+
+
 ### Notes
 
 * Spec tests don't run in an isolated environment, but they should ([issue 42][]).  Right now I run them on Ubuntu 16.04.
