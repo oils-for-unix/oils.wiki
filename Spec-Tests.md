@@ -68,6 +68,15 @@ fi
 ## END
 ```
 
+You can also write assertions as JSON:
+
+```
+### test for echo with tab
+echo -e '1\t2'
+## status: 0
+## stdout-json: "1\t2\n"
+```
+
 
 
 ### Notes
