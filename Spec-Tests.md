@@ -28,7 +28,7 @@ Each line is a "token".  Lines with three hashes `###` begin a test case.  Lines
 
 Basic Test:
 
-```
+```sh
 ### test for echo
 echo 1
 ## status: 0
@@ -37,7 +37,7 @@ echo 1
 
 Test with multiline assertion:
 
-```
+```sh
 ### multiline test
 echo 1
 echo 2
@@ -50,7 +50,7 @@ echo 2
 
 You can also add **qualifiers** to tests, to account for the different behavior of different shells.  Example:
 
-```
+```sh
 ### multiline test with qualifier
 echo 1
 echo 2
@@ -70,7 +70,7 @@ fi
 
 You can also write assertions as JSON:
 
-```
+```sh
 ### test for echo with tab
 echo -e '1\t2'
 ## status: 0
