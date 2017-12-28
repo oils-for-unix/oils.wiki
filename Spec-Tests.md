@@ -38,7 +38,7 @@ echo 1
 Test with multiline assertion:
 
 ```
-### test for echo
+### multiline test
 echo 1
 echo 2
 ## status: 0
@@ -51,7 +51,7 @@ echo 2
 You can also add **qualifiers** to tests, to account for the different behavior of different shells.  Example:
 
 ```
-### test for echo
+### multiline test with qualifier
 echo 1
 echo 2
 if test $SH -eq dash; then
