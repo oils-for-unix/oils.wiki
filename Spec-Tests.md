@@ -54,7 +54,7 @@ You can also add **qualifiers** to tests, to account for the different behavior 
 ### multiline test with qualifier
 echo 1
 echo 2
-if test $SH -eq dash; then
+if test $SH = dash; then
   echo 3
 fi
 ## status: 0
