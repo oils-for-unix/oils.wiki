@@ -8,6 +8,9 @@ Blogged about many of these:
 
 Other:
 
+- programming errors are confused with runtime errors:
+  - trying to assign to or `unset`  a readonly variable just causes a status 1, which can be ignored.  Need `errexit`
+    to make it a hard failure.
 - dynamic scope
 - word elision is confusing and can result in command elision, e.g. `$(true)`.  From `help-bash@`.
 - `errexit` problems -- subshell/command sub, local -- two different issues
