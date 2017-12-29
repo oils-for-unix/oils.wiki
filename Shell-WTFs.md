@@ -64,6 +64,10 @@ Other:
   - glob -- non-recursive, but extended glob is recursive
   - regular expressions -- recursive
 
+Bash-Specific
+-------------
+
+- The stack doesn't line up!  `BASH_SOURCE` is off by one from `FUNCNAME` and `BASH_LINENO`  This is documented but makes no sense!  Sort of like the parsing of regexes after `=~`.
 
 Categories
 ----------
