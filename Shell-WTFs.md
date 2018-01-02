@@ -63,6 +63,11 @@ Other:
   - brace expansion -- this is recursive
   - glob -- non-recursive, but extended glob is recursive
   - regular expressions -- recursive
+* `IFS` is used with two different algorithms: splitting a line for `read`, and "splicing" an unquoted word into
+   an argv array.  POSIX says thay are related, but in practice they seem different?  At the very least, one supports
+   backslash escaping and the other doesn't (`read -r`).  Or you can look at it a different way: one supports
+   quotes AND backslashes; the other supports just backslashes.
+
 
 Bash-Specific
 -------------
@@ -98,9 +103,6 @@ Escaping constructs: `\`, `'single quotes'`, `"double quotes"`, and `$'C-style s
 
 - `BASH_REGEX` and `REGEX_CHARS` lexer modes.  This is orthogonal to the `regcomp()` algorithm
   - Pathological example: `[[ foo =~ [ab]<>(foo|bar) ]]`  ???
-
-
-
 
 
 # Too Many Methods of Negation
