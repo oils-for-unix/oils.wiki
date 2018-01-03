@@ -89,6 +89,11 @@ TODO: organize the criticisms in these categories:
   - local, declare, etc. and array syntax (`type-compat.test.sh`)
   - `shopt -s extglob` changes the parsing algorithm, and it doesn't work on the same line!!!
     * `bash -c 'shopt -s extglob; echo @(a|b)'`
+- lack of error checking
+  - `echo -e \x` is `NUL` in mksh and zsh, but `\x` in bash.  It's a syntax error in C.  Shell generally has
+     the "keep going" mindset of JavaScript/PHP/Perl, which makes it hard to use.
+  - likewise with `\1` -- should be a syntax error.  Or even `\d` should be `\\d`.
+
 
 # Too Many Escaping Algorithms
 
