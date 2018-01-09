@@ -67,6 +67,8 @@ Other:
    an argv array.  POSIX says thay are related, but in practice they seem different?  At the very least, one supports
    backslash escaping and the other doesn't (`read -r`).  Or you can look at it a different way: one supports
    quotes AND backslashes; the other supports just backslashes.
+* two different syntaxes for octal C escapes: `echo -e '\0377' and echo $'\377'`.  FWIW C is the latter -- don't need
+  a leading zero, and Python uses it.
 
 
 Bash-Specific
