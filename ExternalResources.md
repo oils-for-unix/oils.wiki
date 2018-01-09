@@ -86,7 +86,6 @@ Oh is a new implementation of the [[Choc Shell|https://scholar.google.com/schola
    - *Built-in concurrency, including cross-machine concurrency.*
    - *Strong type checking at stream-header-read time.*
 
-
 ## Interactive Shells
 
 This section is for shells which are only interactive -- they do not define a new syntax for programming, i.e. they borrow the syntax from another language or combination of languages.
@@ -94,7 +93,6 @@ This section is for shells which are only interactive -- they do not define a ne
 [[xonsh|http://xon.sh/index.html]] -- *Xonsh is a Python-ish, BASHwards-looking shell language and command prompt. The language is a superset of Python 3.4+ with additional shell primitives that you are used to from Bash and IPython*.  This is focused on the interactive use case, and isn't its own programming language.  It's written in Python and exposes Python to the user.
 
 [[xiki|http://xiki.org/]] -- xsh tries to bring the wiki structure to the command line. *Type Ctrl+X in your favorite shell (bash or zsh etc), and youll expand the command in xsh (Xiki Shell). Then you can type to filter down the output. No need to pipe to grep. Xiki runs in your text editor, so everything is editable text. Type commands anywhere. Edit the output. (Vs. typing commands at the bottom, and read-only output.) Intermix menus, headings, bullet points, wherever you want. Xiki == executable wiki.* - Written in ruby.
-
 
 ## Internal Shell DSLs in Various Languages
 
@@ -154,7 +152,12 @@ As with shells, each language community has explored idea of using their languag
 
 ## Scientific Workflow Languages
 
-TODO
+- [Cuneiform](https://cuneiform-lang.org/) -- [Cuneiform: Past, Present, and Future](http://unbounded-places.net/journal/cuneiform-past-present-and-future.html).  Integrates with bash, Perl, Python, and R.
+- [Nextflow](https://www.nextflow.io/) -- an external DSL, e.g. `process { }`.  *Nextflow enables scalable and reproducible scientific workflows using software containers. It allows the adaptation of pipelines written in the most common scripting languages.*
+- [Common Workflow Language](http://www.commonwl.org/) -- *The Common Workflow Language (CWL) is a specification for describing analysis workflows and tools in a way that makes them portable and scalable across a variety of software and hardware environments, from workstations to cluster, cloud, and high performance computing (HPC) environments. CWL is designed to meet the needs of data-intensive science, such as Bioinformatics, Medical Imaging, Astronomy, Physics, and Chemistry.*
+- [SciPipe](https://github.com/scipipe/scipipe) -- *SciPipe is a library for writing scientific workflows (sometimes also called "pipelines") of shell commands that depend on each other, in the Go programming language*
+- [HN thread on dgsh](https://news.ycombinator.com/item?id=13352659) mentions many similar systems.
+
 
 ## POSIX Shells
 
