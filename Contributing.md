@@ -20,7 +20,7 @@ Quick Start
 
     mkdir -p _tmp             # This directory tree is used by tests.
 
-    test/unit.sh one core/lexer_test.py     # Run an individual unit test
+    test/unit.sh unit core/lexer_test.py     # Run an individual unit test
     test/unit.sh all          # run all unit tests, less than a second
 
     test/spec.sh smoke        # run a single file -- see spec tests in parallel
