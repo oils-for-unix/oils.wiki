@@ -69,7 +69,11 @@ Other:
    quotes AND backslashes; the other supports just backslashes.
 * two different syntaxes for octal C escapes: `echo -e '\0377' and echo $'\377'`.  FWIW C is the latter -- don't need
   a leading zero, and Python uses it.
+* environment variables with hidden structure
+  * the first char of `$PS4` is treated differently
+  * characters in `$IFS` are treated differently, depending on whether they're whitespace or not.
 
+ 
 
 Bash-Specific
 -------------
