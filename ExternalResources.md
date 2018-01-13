@@ -152,7 +152,7 @@ As with shells, each language community has explored idea of using their languag
 
 ## Scientific Workflow Languages
 
-[Scientific Workflow System](https://en.wikipedia.org/wiki/Scientific_workflow_system]) on Wikipedia has a huge list.
+[Scientific Workflow System](https://en.wikipedia.org/wiki/Scientific_workflow_system) on Wikipedia has a huge list.
 
 - [Cuneiform](https://cuneiform-lang.org/) -- *Cuneiform combines the strong points of functional programming languages, distributed databases, and workflow management systems.*
   - [Cuneiform: Past, Present, and Future](http://unbounded-places.net/journal/cuneiform-past-present-and-future.html).  Integrates with bash, Perl, Python, and R.
