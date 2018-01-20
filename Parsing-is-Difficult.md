@@ -54,6 +54,8 @@ def phys_tokens(toks):
 
 - Binary AST format proposal: https://github.com/syg/ecmascript-binary-ast
 - v8 has eager and lazy parsers (see YouTube video)
+- Streaming Compilation with WebAssembly -- contrast with JavaScript: https://news.ycombinator.com/item?id=16169236
+
 
 Well another takeaway is that people ship a lot of JavaScript over the wire that they never use!!!
 
