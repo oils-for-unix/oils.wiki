@@ -110,6 +110,9 @@ Contrast with paper: Pure Declarative Syntax Lost and Regained.
 
 - A Simple, Possibly Correct Parser for C11.  They use OCaml lex, menhir, and a Context object to do the "lexical feedback".  The **Related Work** section at the end is very good.
 
+### Parsing Network Protocols Is Also Difficult
 
+langsec line of research is using the wrong formalism.  The update on calc-regular languages is immature and can't express things like varint decoding (AFAICT):
 
+https://news.ycombinator.com/item?id=16126234
 
