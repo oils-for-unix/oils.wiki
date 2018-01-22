@@ -71,7 +71,7 @@ https://news.ycombinator.com/item?id=13630134
 ### Types of Metaprogramming
 
 - before lexer -- code generation
-- before parser -- not sure this exists?  Generate tokens?
+- before parser -- not sure this exists?  Generate tokens?  Yes this is how the C preprocessor works!  It has roughly the same lexer as C, but a different parser!
 - before compiler -- AST metaprogramming.
 - at runtime, after compiler -- reflection.
 
