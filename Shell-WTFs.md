@@ -42,7 +42,7 @@ Other:
 - arrays:
   - `${myarray}` is the same as `${myarray[0]}`
   - `${mystr[@]}` is silently allowed
-  - decays to string upon quality `[[ "${a[@}" == "${b[@]}" ]]` doesn't work
+  - decay to strings on equality -- `[[ "${a[@]}" == "${b[@]}" ]]` doesn't work
   - until bash 4.4, lack of ability to use empty arrays and set -u
     - fundamental confusion between unset variables and empty arrays.  present in `mksh`.
 - extended glob
