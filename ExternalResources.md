@@ -61,13 +61,13 @@ Oh is a new implementation of the [[Choc Shell|https://scholar.google.com/schola
 
 ## Shell parsers
 
-[[ShellCheck|https://github.com/koalaman/shellcheck]] -- Written in Haskell.
+[[ShellCheck|https://github.com/koalaman/shellcheck]] -- Written in Haskell, using the parser combinator style.  (No seperate lexer).
 
 [[shfmt|https://github.com/mvdan/sh]] -- Shell auto-formatter like `gofmt`, written in Go.
 
 [[sh-parser|https://github.com/jirutka/sh-parser]] -- parsing POSIX shell with Lua's LPEG
 
-[[morbig|https://github.com/colis-anr/morbig]] -- from Colis project, parsing POSIX shell, [[FOSDEM Talk|https://fosdem.org/2018/schedule/event/code_parsing_posix_s_hell/]]
+[[morbig|https://github.com/colis-anr/morbig]] -- from Colis project, parsing POSIX shell, [[FOSDEM Talk|https://fosdem.org/2018/schedule/event/code_parsing_posix_s_hell/]].  `alias` makes parsing undecidable too!
 
 
 ## Interesting Shell Libraries
