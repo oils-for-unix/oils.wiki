@@ -65,6 +65,8 @@ Oh is a new implementation of the [[Choc Shell|https://scholar.google.com/schola
 
 [[shfmt|https://github.com/mvdan/sh]] -- Shell auto-formatter like `gofmt`, written in Go.
 
+[[sh-parser|https://github.com/jirutka/sh-parser]] -- with Lua's LPEG
+
 ## Interesting Shell Libraries
 
 [[modernish|https://github.com/modernish/modernish]] -- Looks very ambitious, still need to understand it!
