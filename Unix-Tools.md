@@ -2,6 +2,8 @@ The shell has interacts with a set of Unix tools in `/bin` and so forth.  Howeve
 
 Unix Tools ...
 
+Related: [[Ad Hoc Protocols in Unix]]
+
 ### That Start Processes (in parallel)
 
 - `make` and other build tools.  `make -j` for parallel builds.
