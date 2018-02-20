@@ -34,7 +34,8 @@
 ### Protocols
 
 - List of [[Jupyter Kernels|https://github.com/jupyter/jupyter/wiki/Jupyter-kernels]] -- how do they work?  There is a bash kernel.  How does it do completion?  What hooks does oil need to support kernels?
-  - [[IBash Notebook|http://jeroenjanssens.com/2015/02/19/ibash-notebook.html]] -- two problems: buffering, and
+  - [[IBash Notebook|http://jeroenjanssens.com/2015/02/19/ibash-notebook.html]] -- Has the ability to
+    display images inline with the `display` command.  Two problems: buffering, and
     interacting with REPLs you spawn.  These seem like pretty big problems.
 - Microsoft's [[Language Server Protocol|https://github.com/Microsoft/language-server-protocol]]
   - [[Protocol History|https://github.com/Microsoft/language-server-protocol/wiki/Protocol-History]] -- Is this suitable for shell?  Oil will have functions, so at the very least we want to complete function arguments, as well as command line arguments.  I think common queries are for declarations and uses, which apply in big shell programs as well.
