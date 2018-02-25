@@ -72,6 +72,9 @@ Three Kinds of Builds
 build/dev.sh ubuntu-deps        # or equivalent for other distros
 build/prepare.sh configure      # configure CPython
 build/prepare.sh build-python   # compile CPython
+build/codegen.sh download-re2c  
+build/codegen.sh install-re2c
+build/dev.sh all
 scripts/release.sh oil          # build _release/oil.tar with the Makefile and build/*.{sh,py}
 ```
 
