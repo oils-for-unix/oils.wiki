@@ -76,6 +76,7 @@ build/codegen.sh download-re2c
 build/codegen.sh install-re2c
 build/dev.sh all
 scripts/release.sh oil          # build _release/oil.tar with the Makefile and build/*.{sh,py}
+build/test.sh oil-tar           # test that you can build the tarball
 ```
 
 NOTE: This step is likely to be Linux-centric for awhile.  The end-user build, step 2b, should not be Linux-centric.  Ideally it would only require a POSIX environment.
