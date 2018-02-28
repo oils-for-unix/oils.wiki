@@ -6,7 +6,7 @@ Related: [[Ad Hoc Protocols in Unix]]
 
 ### That Start Processes (in parallel)
 
-- `make` and other build tools.  `make -j` for parallel builds.
+- `make` and other build tools.  `make -j` for parallel buiflds.
 - `xargs`, `-P` for parallel execution, `-I {}` for substitution
   - Also GNU Parallel, which is mentioned in the bash manual
 - `find -exec` and `-exec +`
@@ -81,12 +81,14 @@ NOTE: `grep` should have a syntax for captures, like `$1 $2 name: $name age: $ag
 - ` ${var@Q}` which is different than `printf %q`!!!  See `help-bash@` thread.
 
 
-### With Single Field Substitution
+### Arg Substitution
 
-These should be replaced with `$_` or `@_` ("it").
+These are lik `"$@"` in shell.
 
 - `xargs -I {} -- echo {}`
-- `find -exec {} +`
+- `find -exec {} +` 
+
+Could be replaced with `$_` or `@_` ("it").
 
 ### With Tabular Output
 
