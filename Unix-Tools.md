@@ -59,6 +59,14 @@ See Appendix A: [[How to Quickly and Correctly* Generate a Git Log in HTML|http:
   - the prompt string: `\h \W`
 - `ps --format`
 
+### That Have Backslash Escaping
+
+- `awk -F '\t'` -- same as `awk -F $'\t'`
+- `xargs -d '\t'`
+- (GNU cut -d doesn't understand tabs)
+- `find -printf`
+
+
 Non-standard tools:
 
 - `git log --pretty=format:` (arbitrary descriptions)
