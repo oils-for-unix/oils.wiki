@@ -40,6 +40,8 @@ Welcome to the oil wiki!
 
 [[Compact AST Representation]]
 
+[[Interpreter Architectures]]
+
 ## Programming Language Design
 
 [[Language Data Models]]
