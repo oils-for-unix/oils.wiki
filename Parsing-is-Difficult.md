@@ -121,3 +121,9 @@ langsec line of research is using the wrong formalism.  The update on calc-regul
 
 https://news.ycombinator.com/item?id=16126234
 
+### Related Articles
+
+- http://duriansoftware.com/joe/Constructing-human-grade-parsers.html
+
+
+
