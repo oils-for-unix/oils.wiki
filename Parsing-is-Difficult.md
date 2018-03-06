@@ -103,6 +103,9 @@ Contrast with paper: Pure Declarative Syntax Lost and Regained.
   - See `astcompiler/astbuilder.py` module in in PyPy!  It calls `parse_number()` and uses the `parsestring` module.
   - See `parsestring()` and `parsenumber()` functions in `Python/ast.c`.  Wow I can't believe they do this!
   - Better solution: use lexer state.  String literals are their own language with C escapes.
+  - Conclusion: **The Lexer/Parser interface is broken**.  Lexer modes are better!
+    - for string literals
+    - for numeric literals
 - Bash also parsers code twice -- to find the end of `$(`, `$((`, etc. and then to parse what's inside it!
 
 
