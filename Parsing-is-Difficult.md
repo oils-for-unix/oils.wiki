@@ -97,6 +97,13 @@ Well another takeaway is that people ship a lot of JavaScript over the wire that
 
 Contrast with paper: Pure Declarative Syntax Lost and Regained.
 
+### Many Parsers Parse Twice
+
+- Python does this silly thing where it re-parses its own tokens.  For example, strings, multiline strings, raw strings, byte strings, etc.  See "parsestring.py" module in PyPy!
+  - Better solution: use lexer state.  String literals are their own language with C escapes.
+- Bash also parsers code twice -- to find the end of `$(`, `$((`, etc. and then to parse what's inside it!
+
+
 ### Idea for Parsing Tool
 
 - Stateful lexer -- generalization of regular lexer.
