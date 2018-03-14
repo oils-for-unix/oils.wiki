@@ -92,6 +92,12 @@ https://news.ycombinator.com/item?id=13630134
   * new "Meta" proposal: C++ and C++
 - Oil implementation: Python + C (and C++), via textual code generation.
 - Python and TensorFlow -- both are dynamic?
+  - C++ and C++ template metaprogramming -- Eigen
 - Scala?
 - OCaml and MetaOCaml -- both are static?  I think it's not possible to generate a program that doesn't pass the "normal" OCaml type checker?
+
+### Links
+
+- http://wordsandbuttons.online/outperforming_everything_with_anything.html
+  - great link that compares C preprocessor and C, C++ template metaprogramming and C++, then Python + LLVM!
 
