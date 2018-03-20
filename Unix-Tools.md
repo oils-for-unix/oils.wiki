@@ -1,4 +1,4 @@
-The shell has interacts with a set of Unix tools in `/bin` and so forth.  However, in many cases, those tools have grown functionality that overlaps with shell.
+The shell interacts with a set of Unix tools in `/bin` and so forth.  However, in many cases, those tools have grown functionality that overlaps with shell.
 
 Unix Tools ...
 
@@ -6,9 +6,9 @@ Related: [[Ad Hoc Protocols in Unix]]
 
 ### That Start Processes (in parallel)
 
-- `make` and other build tools.  `make -j` for parallel buiflds.
+- `make` and other build tools.  `make -j` for parallel builds.
 - `xargs`, `-P` for parallel execution, `-I {}` for substitution
-  - Also GNU Parallel, which is mentioned in the bash manual
+  - Also GNU Parallel, which is mentioned in the bash manual.
 - `find -exec` and `-exec +`
 
 ### That Have Expression Languages
@@ -28,7 +28,7 @@ Languages with lexers:
 
 Honorable mention:
 
-- `strace` also has a little expression language, but it's not fully recursive
+- `strace` also has a little expression language, but it's not fully recursive.
 
 #### That Use Regexes
 
@@ -37,11 +37,11 @@ Honorable mention:
 - `awk` (extended only)
 - `expr`
 - `find -regex`
-- `bash` itself
+- `bash` itself.
 
 ### That Receive Code Snippets (Remote Evaluation)
 
-- `tar` has a --sed option
+- `tar` has a --sed option.
 
 ### That Have Printf-Style Formatting
 
@@ -83,7 +83,7 @@ NOTE: `grep` should have a syntax for captures, like `$1 $2 name: $name age: $ag
 
 ### Arg Substitution
 
-These are lik `"$@"` in shell.
+These are like `"$@"` in shell.
 
 - `xargs -I {} -- echo {}`
 - `find -exec {} +` 
