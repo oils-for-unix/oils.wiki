@@ -68,6 +68,14 @@ I saw a video where people asked why Clang source tools generate textual changes
 
 https://news.ycombinator.com/item?id=13630134
 
+### Compile-Time Metaprogramming in Systems Languages
+
+* C++ has `constexpr`
+* Zig has `comptime` (I think the whole language can be evaluated at compile time?)
+* Jai also has the ability to evaluate anything at compile time?  It's not released but I think there was a YouTube demo of it.
+* Rust: macros.  However they are still in flux.
+
+
 ### Types of Metaprogramming
 
 - before lexer -- code generation
