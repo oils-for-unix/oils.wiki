@@ -4,7 +4,7 @@ Idea: Use "Lisp-like AST metaprogramming, but with Syntax".
 - Clojure: `~foo` is `(unquote foo)`
 - Python-like languages with metaprogramming (TODO: transcribe examples)
   * [[Mython|http://mython.org/]] -- and the associated Basil framework.  Some of this ended up in PyPy!
-  * [[Converge Guide to Compile-Time Metaprogramming|http://convergepl.org/documentation/2.0/ctmp/]] -- uses `$`
+  * [[Converge Guide to Compile-Time Metaprogramming|http://convergepl.org/documentation/2.0/ctmp/]] -- uses `$<<>>` and `[| x |]`
 - Julia -- 
   - `:(expr)` or `quote/end` for quotation
   -  `$var` for interpolation
@@ -108,4 +108,30 @@ https://news.ycombinator.com/item?id=13630134
 
 - http://wordsandbuttons.online/outperforming_everything_with_anything.html
   - great link that compares C preprocessor and C, C++ template metaprogramming and C++, then Python + LLVM!
+
+### Notes on Converge Paper: Compile-time metaprogramming in a dynamically typed OO language
+
+- based on Template Haskell
+- lexical vs. syntactic (AST) macros
+- Lisp's syntactic minimalism lends itself to metaprgramming
+- Converge language
+  - similar to OPy -- statically analyzable namespaces!  I think this is to distinguish compile-time vs. runtime
+    variables.
+  - has offline compilation and linking step too!
+  - uses `func` keyword
+  - no global scope, just local
+- section on scoping rules, for compile time and runtime variables
+- nice section on error reporting!  One of the most significant unresolved problems.
+- use cases:
+  - conditional compilation
+  - runtime compilation of `printf` (similar to what Python's f-strings now do)
+- user experience: compile-time metaprogramming in its rawest form is not likely to be grasped by every potential developer
+- language design implications
+  - must be able to determine names statically
+- Compiler architecture is no longer linear?  Didn't quite understand this part.  There is quasi-quote mode and splicing mode.
+- AST design
+  - heterogeneous vs. homogeneous -- he chooses heterogeneous, somewhat dismisses homogeneous
+  - ASTs should be immutable!  Because of aliasing I guess.  Python's are mutable.
+- new extension: arbitrary DSLs compiling to converge code!  yes.
+
 
