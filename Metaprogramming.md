@@ -113,6 +113,10 @@ https://news.ycombinator.com/item?id=13630134
 
 - based on Template Haskell
 - lexical vs. syntactic (AST) macros
+  - lexical macros: you need an entirely new language!
+  - Lisp macro systems require the compiler to recognize macros as different than functions
+  - languages such as TemplateHaskell distinguish only the macro call itself.  macros can be any function in the
+    host language.
 - Lisp's syntactic minimalism lends itself to metaprgramming
 - Converge language
   - similar to OPy -- statically analyzable namespaces!  I think this is to distinguish compile-time vs. runtime
@@ -133,5 +137,4 @@ https://news.ycombinator.com/item?id=13630134
   - heterogeneous vs. homogeneous -- he chooses heterogeneous, somewhat dismisses homogeneous
   - ASTs should be immutable!  Because of aliasing I guess.  Python's are mutable.
 - new extension: arbitrary DSLs compiling to converge code!  yes.
-
 
