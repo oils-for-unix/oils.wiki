@@ -138,3 +138,13 @@ https://news.ycombinator.com/item?id=13630134
   - ASTs should be immutable!  Because of aliasing I guess.  Python's are mutable.
 - new extension: arbitrary DSLs compiling to converge code!  yes.
 
+- Another paper: DSL embedding in Converge, which describes DSL blocks.  
+  - src_info concept -- attributing errors to multiple locations
+  - alpha renaming for hygiene
+  - rewriting the tokenizer?  You can use Converge's tokenizer, with a list of optional keywords, or you can
+    provide your own tokenizer
+  - example: ORM!  Translating SQL schemas to Converge type definitions (or the opposite?).
+  - didn't like his terminology of "heterogeneous" and "homogeneous", to mean 2-language vs. 1-language
+    - this was even different than a paper cited
+
+
