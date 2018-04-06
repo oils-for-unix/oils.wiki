@@ -140,7 +140,7 @@ https://news.ycombinator.com/item?id=13630134
 
 ### Second Converge Paper
 
-- Another paper: DSL embedding in Converge, which describes DSL blocks.  
+- DSL embedding in Converge, which describes DSL blocks.  
   - Converge Parsing Kit uses Earley Parsing, inspired by SPARK parser (used in original Python ASDL implementation)
     - quite slow at 1000 lines/second, or 1 line per millisecond!
   - src_info concept -- attributing errors to multiple locations
