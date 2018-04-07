@@ -29,6 +29,17 @@
 
 - [[JRuby Parser|https://github.com/jruby/jruby-parser]] -- *JRuby once had a parser which kept track of all sorts of extra information when it built it's Abstract Syntax Tree (AST). Stuff like character offsets where a particular element started or ended. The impact of this extra information was a more than noticeable amount of memory and a bit of a perf impact. At the time we decided to discontinue having this sort of parser in JRuby we created JRubyParser.** -- related to [[Parsing Is Difficult]]
 
+- [Swift libSyntax](https://github.com/apple/swift/tree/master/lib/Syntax) (thanks to [CAD1997](https://www.reddit.com/r/ProgrammingLanguages/comments/8a9tx7/why_dont_more_languages_come_with_their_own/dwzblg0/) )
+
+> Currently, lib/AST structures don't make a very clear distinction between syntactic and semantic information. Long
+> term, we hope to achieve the following based on work here:  In no particular order, here is a summary of the design
+>  and implementation points for this library:
+> - Represent Swift source with "full fidelity" - parsing a source file and printing the syntax tree should result in the same file.
+> - Provide good structured editing APIs at all granularities.
+> - Accommodate "bad syntax" - humans are imperfect and source code is constantly in a state of flux in an editor. 
+
+
+
 - For configuration files:
   - https://kev.inburke.com/kevin/more-comment-preserving-configuration-parsers/
   - https://github.com/kevinburke/ssh_config
