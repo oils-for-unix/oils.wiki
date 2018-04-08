@@ -85,29 +85,10 @@ NOTE: This step is likely to be Linux-centric for awhile.  The end-user build, s
 
 2b. **Oil app bundle build**.  This step is architecture-**dependent** and occurs on the machine of the system packager or end user.  To perform this step, follow the instructions in the `INSTALL.txt` file at the root of the tarball.
 
-OPy Compiler
-------------
+OPy Compiler and Byterun
+------------------------
 
-TODO: Need details.  Oil is not built with OPy.
-
-Byterun (OPyPy)
----------------
-
-    cd opy/
-    ./build.sh oil-repo  # build with OPy
-    ./test.sh oil-unit  # run with CPython
-    ./test.sh oil-unit-byterun  # run with byterun
-
-Byterun unit tests:
-
-    ./test.sh byterun-unit
-
-Also, another way I test it is like this:
-
-    opy$  testdata/regex_compile.py  # run with CPython
-    opy$  ../bin/opyc run testdata/regex_compile.py
-
-(TODO: Those should be "gold" tests.)
+See [opy/README.md](https://github.com/oilshell/oil/blob/master/opy/README.md).
 
 What Are Spec Tests?
 --------------------
