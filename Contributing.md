@@ -1,3 +1,5 @@
+_NOTE: If anything on this page doesn't work for you, please file a bug!_
+
 Requirements
 ------------
 
