@@ -36,7 +36,7 @@ There are three kinds of tests: unit tests, spec tests, and "wild tests".
 
 Unit tests are in Python:
 
-    $ ./unit.sh all
+    $ ./unit.sh allis 
     $ ./unit.sh one osh/word_parse_test.py
 
 (`unit.sh` is a simple wrapper that sets `PYTHONPATH`)
@@ -82,6 +82,30 @@ build/test.sh oil-tar           # test that you can build the tarball
 NOTE: This step is likely to be Linux-centric for awhile.  The end-user build, step 2b, should not be Linux-centric.  Ideally it would only require a POSIX environment.
 
 2b. **Oil app bundle build**.  This step is architecture-**dependent** and occurs on the machine of the system packager or end user.  To perform this step, follow the instructions in the `INSTALL.txt` file at the root of the tarball.
+
+OPy Compiler
+------------
+
+TODO: Need details.  Oil is not built with OPy.
+
+Byterun (OPyPy)
+---------------
+
+    cd opy/
+    ./build.sh oil-repo  # build with OPy
+    ./test.sh oil-unit  # run with CPython
+    ./test.sh oil-unit-byterun  # run with byterun
+
+Byterun unit tests:
+
+    ./test.sh byterun-unit
+
+Also, another way I test it is like this:
+
+    opy$  testdata/regex_compile.py  # run with CPython
+    opy$  ../bin/opyc run testdata/regex_compile.py
+
+(TODO: Those should be "gold" tests.)
 
 What Are Spec Tests?
 --------------------
