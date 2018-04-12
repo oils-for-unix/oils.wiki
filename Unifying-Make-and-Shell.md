@@ -8,5 +8,7 @@ General problem: do they support build variants in multiple output dirs?  For ex
 
 - [[akkartik/basic-build|https://www.reddit.com/r/tinycode/comments/6md2l8/make_gmake_cmake_ninja_minimal_build_system_in_50/]] -- *A minimal build system using Bourne sh*.  I believe one person pointed out the fact that the author has to topologically sort the definitions themselves.
 
+- [[rain-1/makes|https://github.com/rain-1/makes]]
+
 I also ranted a bitin [[this comment thread|https://lobste.rs/s/azldgm/oil_comments_about_shell_awk_make]] about the overlap between Make and shell.  And what I want from a build tool (build variants to support performance, security, correctness, etc.)
 
