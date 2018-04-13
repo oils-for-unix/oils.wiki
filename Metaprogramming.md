@@ -103,6 +103,8 @@ https://news.ycombinator.com/item?id=13630134
   - C++ and C++ template metaprogramming -- Eigen
 - Scala?
 - OCaml and MetaOCaml -- both are static?  I think it's not possible to generate a program that doesn't pass the "normal" OCaml type checker?
+- Python and RPython -- *The hard to understand part is that Python is a meta-programming language for RPython*
+  - http://rpython.readthedocs.io/en/latest/getting-started.html
 
 ### Links
 
