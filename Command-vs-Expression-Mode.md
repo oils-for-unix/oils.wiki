@@ -30,3 +30,8 @@ The shell language for single commands is almost identical, but the rest is homo
 
 *By default, Mash is in "regular Mash" mode. If a command line starts or ends with !, the entire line is interpreted as a Mish command. If ! is issued by itself as a command, then Mash toggles into Mish by default, and the prompt changes from a $ to a !.*
 
+
+[[Neugram Shell|https://github.com/neugram/ng/blob/master/docs/shell.md]] (Go-based, implemented in Go)
+
+*A $$ ... $$ expression in Neugram is a sequence of shell commands. If used as a top-level statement in the interpreter, commands are executed as they are parsed. Otherwise, shell commands are executed when the $$-expression is evaluated according to standard Neugram rules.*
+
