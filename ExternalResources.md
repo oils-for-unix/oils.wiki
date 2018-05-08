@@ -20,6 +20,8 @@ Oh is a new implementation of the [[Choc Shell|https://scholar.google.com/schola
 
 [[Murex|https://github.com/lmorg/murex]] -- *Murex is a cross-platform shell like Bash but with greater emphasis on writing safe shell scripts and powerful one-liners while maintaining readability.*  Written in Go.  [[Syntax Guide|https://github.com/lmorg/murex/blob/master/GUIDE.syntax.md]].
 
+[[Neugram|https://github.com/neugram/ng/blob/master/docs/shell.md]] -- there is a command language with `$$`, but the control flow looks like Go rather than shell.  Pipes?
+
 [[Mash Shell|http://mash-shell.org/]] ([[Github|https://github.com/mdr/mash]]) -- An object shell.  Dealing with structured data.  Written in Scala.  See [[Command vs Expression Mode]]
 
 [[Another Mash Shell|http://web.mit.edu/~svalente/src/mash/mash.html]] -- *Mash is the "Make Shell." It is a simple scripting language used to build programs (and other files) from source files.*  No source code?
