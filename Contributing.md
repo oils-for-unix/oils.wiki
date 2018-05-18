@@ -38,7 +38,7 @@ There are three kinds of tests: unit tests, spec tests, and "wild tests".
 
 Unit tests are in Python:
 
-    $ ./unit.sh allis 
+    $ ./unit.sh all
     $ ./unit.sh one osh/word_parse_test.py
 
 (`unit.sh` is a simple wrapper that sets `PYTHONPATH`)
