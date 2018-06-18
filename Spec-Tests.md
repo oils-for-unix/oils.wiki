@@ -8,6 +8,12 @@ Spec Tests are written with the [[sh_spec.py|https://github.com/oilshell/oil/blo
     $ ./spec.sh smoke   # a single file -- look at the list of functions
     $ ./spec.sh all     # all in parallel
 
+Useful shortcuts:
+
+    $ ./spec.sh smoke --range 11-12  # just run two tests
+    $ ./spec.sh smoke --range 11-12 --verbose  # show detailed error messages
+
+
 ### Test-Driven Development
 
 The idea behind the spec tests to **figure out how OSH should behave** (the spec) by taking an **automated survey** of the behavior of other shells.  I follow a test-driven process like this:
