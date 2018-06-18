@@ -1,5 +1,7 @@
 Welcome to the oil wiki!
 
+[[Contributing]] / [[Spec Tests]]
+
 [[Project Goals]] 
 
 [[External Resources|ExternalResources]] -- External Resources on Unix shells, programming language design, and implementation
