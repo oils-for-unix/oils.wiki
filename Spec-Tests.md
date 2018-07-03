@@ -30,12 +30,12 @@ After step 2, all columns should be green or yellow, except OSH.  After step 3, 
 
 The `spec/foo.test.sh` files are designed to be syntax-highlighted like normal shell scripts.
 
-Each line is a "token".  Lines with three hashes `###` begin a test case.  Lines with two hashes `##` add metadata to the test case, e.g. assertions to make on status/stdout/stderr.  (Legacy: sometimes we use one hash.)
+Each line is a "token".  Lines with four hashes `####` begin a test case.  Lines with two hashes `##` add metadata to the test case, e.g. assertions to make on status/stdout/stderr.
 
 Basic Test:
 
 ```sh
-### test for echo
+#### test for echo
 echo 1
 ## status: 0
 ## stdout: 1
@@ -44,7 +44,7 @@ echo 1
 Test with multiline assertion:
 
 ```sh
-### multiline test
+#### multiline test
 echo 1
 echo 2
 ## status: 0
@@ -77,7 +77,7 @@ fi
 You can also write assertions as JSON:
 
 ```sh
-### test for echo with tab
+#### test for echo with tab
 echo -e '1\t2'
 ## status: 0
 ## stdout-json: "1\t2\n"
