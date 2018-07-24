@@ -121,6 +121,8 @@ Every language seems to have an internal DSL for shell commands.  This approach 
 
 [[inferior-shell in Common Lisp|http://quickdocs.org/inferior-shell/]] -- *This CL library allows you to spawn local or remote processes and shell pipes. It lets me use CL in many cases where I would previously write shell scripts.*
 
+[[forsh in Forth|https://bitbucket.org/cowile/forsh]] -- *forsh is a shell built on top of gforth. It allows one to easily operate a unix-like operating system without leaving the gforth environment*
+
 [[Ammonite-Ops in Scala|http://www.lihaoyi.com/Ammonite/#Ammonite-Ops]] -- *a library to make common filesystem operations in Scala as concise and easy-to-use as from the Bash shell*
 
 [[HSH in Haskell|https://github.com/jgoerzen/hsh/wiki]] -- *HSH is designed to let you mix and match shell expressions with Haskell programs.*
