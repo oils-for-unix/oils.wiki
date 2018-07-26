@@ -12,6 +12,8 @@ Quick Start
 
     git clone https://github.com/oilshell/oil.git    # or use your own fork
 
+    cd oil # or enter the base directory
+
     build/dev.sh ubuntu-deps  # Python 2 dev headers, etc.
                               # Uses sudo apt-get, so it's for Ubuntu/Debian.
     build/dev.sh minimal      # build help, native/libc.c Python extension
