@@ -25,11 +25,11 @@ Quick Start
     mkdir -p _tmp             # This directory tree is used by tests.
 
     test/unit.sh unit core/lexer_test.py     # Run an individual unit test
-    test/unit.sh all          # run all unit tests, less than a second
+    test/unit.sh all          # run all unit tests, about a second or two
 
     test/spec.sh smoke        # run a single file -- see spec tests in parallel
     test/spec.sh all          # run all spec tests in parallel, ~11 seconds on 
-                              # a fast i7 desktop
+                              # a fast i7 desktop. Should be done in about 30s.
 
 After you've run these tests, you're ready to work on Oil!  Details below.
 
