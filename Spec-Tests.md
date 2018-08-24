@@ -57,7 +57,7 @@ echo 2
 You can also add **qualifiers** to tests, to account for the different behavior of different shells.  Example:
 
 ```sh
-### multiline test with qualifier
+#### multiline test with qualifier
 echo 1
 echo 2
 if test $SH = dash; then
