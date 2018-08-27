@@ -71,6 +71,8 @@ Oh is a new implementation of the [[Choc Shell|https://scholar.google.com/schola
 
 [[morbig|https://github.com/colis-anr/morbig]] -- from Colis project, parsing POSIX shell, [[FOSDEM Talk|https://fosdem.org/2018/schedule/event/code_parsing_posix_s_hell/]].  `alias` makes parsing undecidable too!
 
+[[https://github.com/idank/bashlex]] -- *bashlex is a Python port of the parser used internally by GNU bash.  For the most part it's transliterated from C ... I wrote this library for another project of mine, explainshell which needed a new parsing backend to support complex constructs such as process/command substitutions.*
+
 
 ## Interesting Shell Libraries
 
