@@ -16,20 +16,21 @@ Threads:
 
 Here is a draft of an Oil blog post:
 
-- bash and zsh "boiled the ocean" in parallel.
-- zsh maintains its completions in-tree.  Bash is at least two different projects.
+- bash and zsh "boiled the ocean" in parallel, i.e. developed completions for common and not-so-common Unix commands.
+- zsh maintains many completions in-tree.  Bash is at least two different projects.
   - although there is also the zsh-completions and oh-my-zsh projects.
-- bash does not use its own parser to figure out what the completion context is.  readline parses the line with COMP_WORDBREAKS.
-- Not only that, but bash-completion disregards that, and reparses COMP_LINE.  bash is parsed in bash.
-- bash dynamically greps the output of 'ls' and other commands for flag completion.
+- bash does not use its own parser to figure out what the completion context is.
+  - readline parses the line with COMP_WORDBREAKS.
+  - Not only that, but bash-completion disregards that, and reparses COMP_LINE.  bash is parsed in bash.
+- bash **dynamically greps** the output of 'ls' and other commands for flag completion.
 - git is the biggest completion by a factor of 2 in both bash and zsh.
-- Some commands partially handle their own completion
+- Some commands partially handle their own completion logic.
   - npm
   - clang
   - `git --listcmds`
-- Some Libraries handle their own completion.
-  - python argparse
-  - rust
+- Some libraries handle their own completion.
+  - Python argparse
+  - Rust rs-clap
   - google gflags ?
 - Grammars / pure-declarative approaches are probably good enough for 90% of completions, but not the (IMO) most important use cases like `git`.
 - Grammar-based approaches have been tried in the past
@@ -40,14 +41,7 @@ Here is a draft of an Oil blog post:
   - It doesn't constantly redraw the line like readline! (argh)
 - Thomas Ballinger (contributor to the BPython shell) has a [great blog](http://ballingt.com/blog/) about Terminals.
   - It's easier to draw stuff below the prompt than above the prompt.
-                                                                                                                                                                                                                                                                                                                                                                                                                                                    
-More                                                                                                                                                                                                                                          
----                                                                                                                                                                                                                                           
-                                                                                                                                                                                                                                              
-### zsh has a nicer completion UI                                                                                                                                                                                                             
-                                                                                                                                                                                                                                              
-                                                                                                                                                                                                                                              
-### It's easier to draw stuff below the prompt than above the prompt.       
+
 
 ### Big questions
 
