@@ -12,6 +12,43 @@ Threads:
 
 - [Release of OSH 0.6.pre5](http://www.oilshell.org/blog/2018/10/11.html) -- A long list of the things I had to do to emulate bash!  Not done yet.
 
+### Things I've Learned about Shell Auto-Completion (So Far)
+
+Here is a draft of an Oil blog post:
+
+- bash and zsh "boiled the ocean" in parallel.
+- zsh maintains its completions in-tree.  Bash is at least two different projects.
+  - although there is also the zsh-completions and oh-my-zsh projects.
+- bash does not use its own parser to figure out what the completion context is.  readline parses the line with COMP_WORDBREAKS.
+- Not only that, but bash-completion disregards that, and reparses COMP_LINE.  bash is parsed in bash.
+- bash dynamically greps the output of 'ls' and other commands for flag completion.
+- git is the biggest completion by a factor of 2 in both bash and zsh.
+- Some commands partially handle their own completion
+  - npm
+  - clang
+  - `git --listcmds`
+- Some Libraries handle their own completion.
+  - python argparse
+  - rust
+  - google gflags ?
+- Grammars / pure-declarative approaches are probably good enough for 90% of completions, but not the (IMO) most important use cases like `git`.
+- Grammar-based approaches have been tried in the past
+  - [mbrubeck/compleat on Github](https://github.com/mbrubeck/compleat)
+  - https://github.com/grammy-org
+- zsh has a nicer completion UI.
+  - It gives you help for flags.  
+  - It doesn't constantly redraw the line like readline! (argh)
+- Thomas Ballinger (contributor to the BPython shell) has a [great blog](http://ballingt.com/blog/) about Terminals.
+  - It's easier to draw stuff below the prompt than above the prompt.
+                                                                                                                                                                                                                                                                                                                                                                                                                                                    
+More                                                                                                                                                                                                                                          
+---                                                                                                                                                                                                                                           
+                                                                                                                                                                                                                                              
+### zsh has a nicer completion UI                                                                                                                                                                                                             
+                                                                                                                                                                                                                                              
+                                                                                                                                                                                                                                              
+### It's easier to draw stuff below the prompt than above the prompt.       
+
 ### Big questions
 
 - Should we "boil the ocean" 0, 1, or N times?
