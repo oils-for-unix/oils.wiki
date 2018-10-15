@@ -14,10 +14,19 @@ Threads:
 
 ### Big questions
 
-- Should be "boil the ocean" 0, 1, or N times?
+- Should we "boil the ocean" 0, 1, or N times?
   - 0: emulate bash
   - 1: share autocompletion among shells
   - N: everybody develops their own
 
 - What would a shared completion API / protocol / grammar / data format look like?
+
+### Links
+
+- https://oilshell.zulipchat.com/ advantages:
+  - Write async messages like e-mail, or chat synchronously in real-time.
+  - Organize the conversation into threads (the git use case, grammars, Elvish design, etc.)
+  - Markdown support for code examples
+  - Notify via e-mail with @, but don't spam people's inbox with every message.
+  - Public so new people can view the history (unlike e-mail / IRC)
 
