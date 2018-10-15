@@ -59,5 +59,6 @@ Here is a draft of an Oil blog post:
   - Organize the conversation into threads (the git use case, grammars, Elvish design, etc.)
   - Markdown support for code examples
   - Notify via e-mail with @, but don't spam people's inbox with every message.
-  - Public so new people can view the history (unlike e-mail / IRC)
+  - Public, so new people can view the history (unlike e-mail / IRC) 
+  - Easy login with Github.
 
