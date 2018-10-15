@@ -14,7 +14,8 @@ Welcome to the oil wiki!
 
 [[Shell WTFs]]
 
-[[Interactive Shell]] -- Ideas about the interactive shell and possibly graphical shell.
+- [[Interactive Shell]] -- Ideas about the interactive shell and possibly graphical shell.
+  - [[Shell Autocompletion]]
 
 [[Unix Tools]] -- notes on the things that a shell interacts with.  The shell "standard library".
 
