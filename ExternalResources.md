@@ -133,7 +133,7 @@ Every language seems to have an internal DSL for shell commands.  This approach 
 
 [[closh|https://github.com/dundalek/closh]] -- *Bash-like shell based on Clojure*.  This may have some of its own syntax, but it also uses Clojure syntax.
 
-[[rash|https://docs.racket-lang.org/rash/index.html]] -- Racket
+[[rash|http://rash-lang.org]] -- Racket #lang for shell scripting and interaction.  Allows pipelines to mix processes and Racket functions, has user-definable pipeline operators, lets you embed normal Racket and shell-style Rash code within each other, and inherits all of Racket's features.
 
 
 ### Internal Awk DSLs
