@@ -28,6 +28,7 @@ Here is a draft of an Oil blog post:
   - npm
   - clang
   - `git --listcmds`
+  - Ryan Prior used https://github.com/davetron5000/gli (a Ruby command line parser) for Conjur tools and got completion info from GLI data structures.
 - Some libraries handle their own completion.
   - Python argparse
   - Rust rs-clap
