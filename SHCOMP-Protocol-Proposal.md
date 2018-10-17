@@ -31,8 +31,6 @@ SHCOMP clients request completions, and SHCOMP servers provide them.
   - (You can also call a server that runs in single-shot "batch" mode a *provider*.)
 
 
-
-
 ### Rough Example 1
 
 Let's use the example of busybox ash, which is derived from the dash code.  I've heard some people complain that you have to use bash on Alpine Linux to get completions, because ash/dash have no support for it.  The SHCOMP protocol potentially provides a migration path out of that situation.
@@ -54,9 +52,12 @@ ash will act as a SHCOMP client.  It forms a request that looks something like t
 
 ash just needs way of associating a command with a binary that supports the SHCOMP protocol.  It doesn't need its own completion API.
 
-It invokes the SHCOMP server/provider.   Servers come in two flavors: `SHCOMP_MODE=batch` and `SHCOMP_MODE=coprocess`.  `batch` starts and stops a process every time you hit `<TAB>`, like `complete -C` in bash.  `coprocess` maintains a persistent process that reads and writes from pipes.
+It invokes the SHCOMP server/provider.   Servers come in two flavors: `SHCOMP_MODE=batch` and `SHCOMP_MODE=coprocess`:
 
-In this case, let's say we have a `batch` process.  It can just be the `bash` interpreter itself running `git-completion.bash`! 
+- `batch` starts and stops a process every time you hit `<TAB>`, like `complete -C` in bash.
+- `coprocess` maintains a persistent process that reads and writes from pipes.
+
+In this case, let's say we have a `batch` provider.  It can just be the `bash` interpreter itself running `git-completion.bash`!   We should be able to write a tiny wrapper `shcomp_provider.bash` that adapts between the bash completionAPI and the SHCOMP protocol.
 
 The response is:
 
@@ -64,7 +65,7 @@ The response is:
 { "SHCOMP_REPLY": ["add", "am", "annotate", "apply", "archive"] }
 ```
 
-Then ash displays these alternatives to the user.
+ash displays these alternatives to the user.
 
 NOTE: I've written the protocol like JSON, but the encoding will most likely not be JSON. 
 
