@@ -154,7 +154,9 @@ SHCOMP clients and servers should prefer UTF-8 where possible.  But file system 
 
 #### Why Coprocesses?
 
-#### Why not put one completion per line?  Why not environment variables?
+For low latency responses.  Startup time of processes is large, especially for Python, Ruby, JVM, Julia, etc.
 
+#### Why not put one completion per line?  
 
+Because `touch $'\n'` breaks that protocol.
 
