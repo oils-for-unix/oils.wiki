@@ -8,9 +8,10 @@ SHCOMP Protocol
 There are SHCOMP clients and SHCOMP servers.  Clients request completions, and servers provide them.
 
 - A client is typically a shell like Elvish, ZSH, Oil.
-  - It could also be an editor when editing a shell script!  (VSCode?)
-- A server could be the binary itself (`git`, `npm`, `clang`), or a shell!  (shells are both clients and servers)
+  - It could also be an editor that's editing a shell script!  (Vim, VSCode?)
+- A server is typically the binary itself (`git`, `npm`, `clang`) **OR** a shell!
   - That is, the completion logic could be written in C, JavaScript, or Python -- or it could be written in Elvish, ZSH, or Oil (or a `compleat`-like DSL).
+  - Note that shells are **both** clients and servers.
 
 NOTE: A SHCOMP server can also be called a SHCOMP "provider", because sometimes it runs in batch/CLI mode.
 
@@ -53,6 +54,13 @@ SHCOMP clients and servers should prefer UTF-8 where possible.  But file system 
   variables!
 - If you have something `ls $(echo long-time; sleep 100) --ref=<TAB>`, then the `$(echo)` can be replaced with `DUMMY`  before sending it to the completion server.
 - What about tilde expansion?  That can be done beforehand?  Or the completion provider has to know about it?
+
+### Streaming Responses
+
+- Low latency for shells is important.  A user might want to accept a completion before all candidates are generated (e.g. from a distributed file system or cloud storage service).  So we need to support streaming.
+
+- Instead of length-prefixed arrays, we can have arrays terminated by **sentinels**.  The sentinel could just be an additional `\0` byte?  That is like the empty string.
+
 
 #### Why Coprocesses?
 
