@@ -3,7 +3,7 @@ This is DRAFT.  Don't circulate yet!
 SHCOMP Protocol
 ---------------
 
-SHCOMP is a protocol for **shell-agnostic autocompletion**.  Shells and tools written in any language can communicate with each other.
+SHCOMP is a protocol for **shell-agnostic autocompletion**.  Shells and command line tools written in any language can communicate with each other.
 
 ### Motivation
 
