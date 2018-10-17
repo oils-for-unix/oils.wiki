@@ -84,7 +84,7 @@ problem: you can't have NUL bytes for arrays?  Maybe the request comes on stdin 
 - read -d $'' ?
 
 - `$SHCOMP_VERSION` environment variable for detection.
-- `$SHCOMP_TRANSPORT=cli`. (or coprocess, or JSON-RPC).
+- `$SHCOMP_MODE=batch`, or `coprocess`, or even `JSON-RPC`.  Perhaps text editors that already use the Language Server Protocol will want to use JSON-RPC.  I think the `xi-editor` uses JSON-RPC.
 
 ### Response format
 
