@@ -19,7 +19,7 @@ In addition, existing corpuses of completion logic like the `bash-completion` pr
 
 Roughly speaking, SHCOMP plays the same role for shells as the [Language Server Protocol](https://langserver.org/) does for editors, but it looks more like CGI or FastCGI.
 
-SHCOMP clients request completions, and SHCOMP servers provide them.  (A server that runs in single-shot "batch" mode  can also be called a *provider*.)
+SHCOMP clients request completions, and SHCOMP servers provide them. 
 
 - A **client** is typically a shell like Elvish, ZSH, Oil.
   - It could also be an editor that's editing a shell script!  (Vim, EMacs, VS Code, etc.)
@@ -28,6 +28,10 @@ SHCOMP clients request completions, and SHCOMP servers provide them.  (A server 
   - That is, the completion logic could be written in C, JavaScript, or Python -- or it could be written in Elvish, ZSH, or Oil (or a `compleat`-like DSL).
   - So note that shells are **both** clients and servers.  They may request completions or they may provide them.
   - Servers have logic about the syntax of specific commands.  They may shell out to additional binaries.
+  - (You can also call a server that runs in single-shot "batch" mode a *provider*.)
+
+
+
 
 ### Rough Example
 
