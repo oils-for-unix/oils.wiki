@@ -11,11 +11,12 @@ Roughly speaking, SHCOMP plays the same role for shells as the [Language Server 
 
 SHCOMP clients request completions, and SHCOMP servers provide them.  (A server that runs in single-shot "batch" mode  can also be called a *provider*.)
 
-- A client is typically a shell like Elvish, ZSH, Oil.
-  - It could also be an editor that's editing a shell script!  (Vim, VSCode?)
-- A server is typically the binary itself (`git`, `npm`, `clang`) **OR** a shell!
+- A **client** is typically a shell like Elvish, ZSH, Oil.
+  - It could also be an editor that's editing a shell script!  (Vim, EMacs, VS Code, etc.)
+- A **server** could be the binary itself (`git`, `npm`, `clang`) **OR** a shell!
   - That is, the completion logic could be written in C, JavaScript, or Python -- or it could be written in Elvish, ZSH, or Oil (or a `compleat`-like DSL).
-  - Note that shells are **both** clients and servers.
+  - So note that shells are **both** clients and servers.
+
 
 ### Motivation
 
