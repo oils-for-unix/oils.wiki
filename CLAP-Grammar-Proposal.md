@@ -34,13 +34,13 @@ The following is a sort of example to demonstrate usage
 
 ```
 CLAP 0.0                              # declare grammar specification version
-command cmd = $cmd                    # define grammar for a command's arguments
+command cmd = $args                    # define grammar for a command's arguments
 stdin cmd = $in                       # define grammar for redirection in
 stdout cmd = $out                     # define grammar for redirection out
 stderr cmd = $err                     # define grammar for stderr redirection
 envar VAR = $var                      # define grammar for environment variable value
 
-cmd = $opts => $arg1 => $arg2
+args = $opts => $arg1 => $arg2
 
 opts = {                              # define a named sequence
   <options>:[option]
@@ -63,8 +63,7 @@ opts = {                              # define a named sequence
 
 arg1 = {
   @lowercase()                        # predefined function for mapping lower to upper
-  one
-  first
+  <arg>:[argument]:!"$arg --list-args"  # shell-command to list arguments:descriptions
 }
 
 arg2 = {
