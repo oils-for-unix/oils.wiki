@@ -41,6 +41,13 @@ problem: you can't have NUL bytes for arrays?  Maybe the request comes on stdin 
 - Maybe later: JSON-RPC like the language server protocol.  I don't necessarily see the need for multi-threaded
     servers, but we'll see.
 
+### Issues
+
+- Shells should NOT consult a completion server for `$<TAB>` and `${<TAB>`.  They should complete their own 
+  variables!
+- If you have something `ls $(echo long-time; sleep 100) --ref=<TAB>`, then the `$(echo)` can be replaced with `DUMMY`  before sending it to the completion server.
+- What about tilde expansion?  That can be done beforehand?  Or the completion provider has to know about it?
+
 #### Why Coprocesses?
 
 #### Why not put one completion per line?  Why not environment variables?
