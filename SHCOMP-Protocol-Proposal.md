@@ -47,6 +47,20 @@ problem: you can't have NUL bytes for arrays?  Maybe the request comes on stdin 
 
 SHCOMP clients and servers should prefer UTF-8 where possible.  But file system paths are often the things being completed, and they are just byte strings.  So technically most of the strings in the request and response format are NUL-terminated byte sterings, and UTF-8 is a special case of that.
 
+### Typical Client Algorithm
+
+- Partially parse the shell language
+- Send over `ARGV`
+- Receive `SHCOMP_REPLY`
+- Dequote them into shell syntax, e.g. `${x@Q}` in basvh.
+
+### Typical Server Algorithm
+
+- Receive `ARGV`
+- Options
+  - Run an existing command line parser or use its data structures to figure out what we need to complete
+  - dynamically grep `--help` (or a cached copy of it).  `bash-completion` does this grepping.
+- Send back `SHCOMP_REPLY`
 
 ### Design and Implementation Issues
 
