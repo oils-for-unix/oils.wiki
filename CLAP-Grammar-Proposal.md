@@ -15,16 +15,18 @@ Conceptually, this is similar to Zsh's `_regex_arguments` but the aim is to be a
 
 It therefore will need some sort of macro layer on top so that you can specify the specific form of the parser.
 
-`{ … } blocks of alternatives (no alternation operator)`
-`<…>   delimits tags these correspond to things that might be completed`
-`[…]   descriptions`
-`/…/   regex (will also need lookahead and lookbehind)`
-`\x…x  regex with alternate delimiter`
-`(…)   sentinel conditions`
-`=>    concatenation (continuation in next argument)`
-`->    concatenation (splitting the current argument)`
-`$     named sequence (like <…> in BNF), can be scoped`
-`@     macro or function invocation can also be scoped`
+```
+{ … } blocks of alternatives (no alternation operator)
+<…>   delimits tags these correspond to things that might be completed
+[…]   descriptions
+/…/   regex (will also need lookahead and lookbehind)
+\x…x  regex with alternate delimiter
+(…)   sentinel conditions
+=>    concatenation (continuation in next argument)
+->    concatenation (splitting the current argument)
+$     named sequence (like <…> in BNF), can be scoped
+@     macro or function invocation can also be scoped
+```
 
 Alternation is the default within `{…}` blocks, each alternative can only be  passed once unless followed by `(*)`.
 
