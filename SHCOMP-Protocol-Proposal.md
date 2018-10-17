@@ -7,7 +7,13 @@ SHCOMP is a protocol for **shell-agnostic autocompletion**.  Shells and command 
 
 ### Motivation
 
-The status quo is that you can only expect upstream authors to maintain autocompletions for `bash`, the most popular shell in the world.  SHCOMP is a simple protocol that you can implement to get autocompletion for all shells (that are SHCOMP clients).
+The status quo is that you can only expect upstream authors to maintain autocompletions for `bash`, the most popular shell in the world.
+
+SHCOMP is a simple protocol aims to change this dynamic.  The author of a CLI tool can implement it and their logic will work in all shells that are SHCOMP clients.
+
+The author of a shell can implement SHCOMP and get many common completions "for free".  (These may be basic bash-style completions, or more elaborate zsh/fish style ones.).
+
+
 
 ### Overview
 
