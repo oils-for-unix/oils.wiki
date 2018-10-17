@@ -17,7 +17,7 @@ In addition, existing corpuses of completion logic like the `bash-completion` pr
 
 ### Overview
 
-Roughly speaking, SHCOMP plays the same role for shells as the [Language Server Protocl](https://langserver.org/) does for editors, but it looks more like CGI or FastCGI.
+Roughly speaking, SHCOMP plays the same role for shells as the [Language Server Protocol](https://langserver.org/) does for editors, but it looks more like CGI or FastCGI.
 
 SHCOMP clients request completions, and SHCOMP servers provide them.  (A server that runs in single-shot "batch" mode  can also be called a *provider*.)
 
