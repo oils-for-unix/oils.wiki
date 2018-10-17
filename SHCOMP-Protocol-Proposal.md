@@ -3,7 +3,7 @@ This is DRAFT.  Don't circulate yet!
 SHCOMP Protocol
 ---------------
 
-### Overview.
+### Overview
 
 There are SHCOMP clients and SHCOMP servers.  Clients request completions, and servers provide them.
 
@@ -60,6 +60,12 @@ SHCOMP clients and servers should prefer UTF-8 where possible.  But file system 
 - Low latency for shells is important.  A user might want to accept a completion before all candidates are generated (e.g. from a distributed file system or cloud storage service).  So we need to support streaming.
 
 - Instead of length-prefixed arrays, we can have arrays terminated by **sentinels**.  The sentinel could just be an additional `\0` byte?  That is like the empty string.
+
+
+### Security
+
+- To prevent resource exhaustion attacks, shells may truncate long strings.
+- Completion servers can be sandboxed since they only communicate over stdin and stdout.
 
 
 #### Why Coprocesses?
