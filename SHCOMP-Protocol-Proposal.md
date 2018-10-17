@@ -7,7 +7,7 @@ SHCOMP is a protocol for **shell-agnostic autocompletion**.  Shells and command 
 
 ### Motivation
 
-The status quo is that you can only expect upstream authors to main command completion logic for `bash`, the most popular shell in the world.  SHCOMP is a simple protocol for upstream authors to implement that will provide them with autocompletion for all shells (that are SHCOMP clients).
+The status quo is that you can only expect upstream authors to maintain autocompletions for `bash`, the most popular shell in the world.  SHCOMP is a simple protocol that you can implement to get autocompletion for all shells (that are SHCOMP clients).
 
 ### Overview
 
@@ -17,9 +17,11 @@ SHCOMP clients request completions, and SHCOMP servers provide them.  (A server 
 
 - A **client** is typically a shell like Elvish, ZSH, Oil.
   - It could also be an editor that's editing a shell script!  (Vim, EMacs, VS Code, etc.)
+  - Clients knows how to find server binaries, send them requests, and parse their replies.
 - A **server** could be the binary itself (`git`, `npm`, `clang`) **OR** a shell!
   - That is, the completion logic could be written in C, JavaScript, or Python -- or it could be written in Elvish, ZSH, or Oil (or a `compleat`-like DSL).
   - So note that shells are **both** clients and servers.  They may request completions or they may provide them.
+  - Servers have logic about the syntax of specific commands.  They may shell out to additional binaries.
 
 ### Rough Example
 
@@ -42,7 +44,10 @@ ash will act as a SHCOMP client.  It forms a request that looks something like t
 
 ash just needs way of associating a command with a binary that supports the SHCOMP protocol.  It doesn't need its own completion API.
 
-It invokes the SHCOMP server/provider.  In this case, it could just be bash script running `git-completion.bash`!  You can write your own providers from scratch in any language, or you can wrap up existing bash completion (and zsh / Elvish completion) scripts with this protocol.
+It invokes the SHCOMP server/provider.   Servers come in two flavors: `SHCOMP_MODE=batch` and `SHCOMP_MODE=coprocess`.  `batch` starts and stops a process every time you hit `<TAB>`, like `complete -C` in bash.  `coprocess` maintains a persistent process that reads and writes from pipes.
+
+In this case, let's say we have a `batch` process.  It can just be the `bash` interpreter itself running `git-completion.bash`!  Note that you can also write your own providers from scratch in any language.  You can also wrap up Elvish and ZSH completion scripts and provide them to other shells.
+
 
 The response is:
 
