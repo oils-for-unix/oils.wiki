@@ -15,7 +15,7 @@ SHCOMP clients request completions, and SHCOMP servers provide them.  (A server 
   - It could also be an editor that's editing a shell script!  (Vim, EMacs, VS Code, etc.)
 - A **server** could be the binary itself (`git`, `npm`, `clang`) **OR** a shell!
   - That is, the completion logic could be written in C, JavaScript, or Python -- or it could be written in Elvish, ZSH, or Oil (or a `compleat`-like DSL).
-  - So note that shells are **both** clients and servers.
+  - So note that shells are **both** clients and servers.  They may request completions or they may provide them.
 
 
 ### Motivation
@@ -54,9 +54,16 @@ problem: you can't have NUL bytes for arrays?  Maybe the request comes on stdin 
 
 SHCOMP clients and servers should prefer UTF-8 where possible.  But file system paths are often the things being completed, and they are just byte strings.  So technically most of the strings in the request and response format are NUL-terminated byte sterings, and UTF-8 is a special case of that.
 
+### Dispatch
+
+- Should this be done with the file system?  Or It can be done in the shell itself with registration functions.
+  - `complete -C git_completion_command git` already registers a command.  It could be `complete -S` for SHCOMP.
+
 ### Typical Client Algorithm
 
 - Partially parse the shell language
+- Dispatch to the right binary that implements SHCOMP
+- Detect whether it implements it with `SHCOMP_VERSION` ?
 - Send over `ARGV`
 - Receive `SHCOMP_REPLY`
 - Dequote them into shell syntax, e.g. `${x@Q}` in basvh.
