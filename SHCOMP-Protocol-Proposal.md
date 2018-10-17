@@ -41,7 +41,7 @@ problem: you can't have NUL bytes for arrays?  Maybe the request comes on stdin 
 - Maybe later: JSON-RPC like the language server protocol.  I don't necessarily see the need for multi-threaded
     servers, but we'll see.
 
-### Issues
+### Design and Implementation Issues
 
 - Shells should NOT consult a completion server for `$<TAB>` and `${<TAB>`.  They should complete their own 
   variables!
