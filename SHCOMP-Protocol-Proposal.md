@@ -33,7 +33,7 @@ SHCOMP clients request completions, and SHCOMP servers provide them.
 
 
 
-### Rough Example
+### Rough Example 1
 
 Let's use the example of busybox ash, which is derived from the dash code.  I've heard some people complain that you have to use bash on Alpine Linux to get completions, because ash/dash have no support for it.  The SHCOMP protocol potentially provides a migration path out of that situation.
 
@@ -56,8 +56,7 @@ ash just needs way of associating a command with a binary that supports the SHCO
 
 It invokes the SHCOMP server/provider.   Servers come in two flavors: `SHCOMP_MODE=batch` and `SHCOMP_MODE=coprocess`.  `batch` starts and stops a process every time you hit `<TAB>`, like `complete -C` in bash.  `coprocess` maintains a persistent process that reads and writes from pipes.
 
-In this case, let's say we have a `batch` process.  It can just be the `bash` interpreter itself running `git-completion.bash`!  Note that you can also write your own providers from scratch in any language.  You can also wrap up Elvish and ZSH completion scripts and provide them to other shells.
-
+In this case, let's say we have a `batch` process.  It can just be the `bash` interpreter itself running `git-completion.bash`! 
 
 The response is:
 
@@ -68,6 +67,11 @@ The response is:
 Then ash displays these alternatives to the user.
 
 NOTE: I've written the protocol like JSON, but the encoding will most likely not be JSON. 
+
+### Rough Example 2
+
+Like the above, but perhaps Clang decides to implement SHCOMP.  Then you have ash invoking Clang itself, not ash invoking bash.
+
 
 ### Request format
 
