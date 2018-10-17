@@ -156,7 +156,13 @@ SHCOMP clients and servers should prefer UTF-8 where possible.  But file system 
 
 For low latency responses.  Startup time of processes is large, especially for Python, Ruby, JVM, Julia, etc.
 
+#### Why not Multithreaded Servers?
+
+- Because most CLI tools use global variables, making this difficult.
+- Because shells need to modify global process state, like the descriptor state, calling `wait()`, etc.  It would very difficult to have two threads each running a shell interpreter, both calling `wait()`.  Single-threaded is more robust and easier to implement.
+
 #### Why not put one completion per line?  
 
 Because `touch $'\n'` breaks that protocol.
+
 
