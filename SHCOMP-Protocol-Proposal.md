@@ -13,7 +13,7 @@ SHCOMP is a simple protocol aims to change this dynamic.  The author of a CLI to
 
 The author of a shell can implement SHCOMP and get many common completions "for free".  (These may be basic bash-style completions, or more elaborate zsh/fish style ones.).
 
-In addition, existing corpuses of completion logic like the `bash-completion` project, zsh core, and `zsh-completions` can be wrapped in this protocol, and reused by alternative shells like Oil or Elvish.
+In addition, existing corpuses of completion logic like the `bash-completion` project, the `zsh` core, and `zsh-completions` can be wrapped in this protocol, and reused by alternative shells like Oil or Elvish.
 
 ### Overview
 
