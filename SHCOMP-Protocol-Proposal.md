@@ -42,6 +42,11 @@ problem: you can't have NUL bytes for arrays?  Maybe the request comes on stdin 
 - Maybe later: JSON-RPC like the language server protocol.  I don't necessarily see the need for multi-threaded
     servers, but we'll see.
 
+### Character Encodings
+
+SHCOMP clients and servers should prefer UTF-8 where possible.  But file system paths are often the things being completed, and they are just byte strings.  So technically most of the strings in the request and response format are NUL-terminated byte sterings, and UTF-8 is a special case of that.
+
+
 ### Design and Implementation Issues
 
 - Shells should NOT consult a completion server for `$<TAB>` and `${<TAB>`.  They should complete their own 
