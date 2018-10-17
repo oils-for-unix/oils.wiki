@@ -7,11 +7,12 @@ SHCOMP Protocol
 
 There are SHCOMP clients and SHCOMP servers.  Clients request completions, and servers provide them.
 
-* A client is typically a shell like Elvish, ZSH, Oil.
-* A server could be the binary itself (`git`, `npm`, `clang`), or a shell!  (shells are both clients and servers)
+- A client is typically a shell like Elvish, ZSH, Oil.
+  - It could also be an editor when editing a shell script!  (VSCode?)
+- A server could be the binary itself (`git`, `npm`, `clang`), or a shell!  (shells are both clients and servers)
   - That is, the completion logic could be written in C, JavaScript, or Python -- or it could be written in Elvish, ZSH, or Oil (or a `compleat`-like DSL).
 
-* NOTE: A SHCOMP server can also be called a SHCOMP "rovider", because sometimes it runs in batch/CLI mode.
+NOTE: A SHCOMP server can also be called a SHCOMP "provider", because sometimes it runs in batch/CLI mode.
 
 ### Request format
 
