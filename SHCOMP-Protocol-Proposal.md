@@ -5,7 +5,7 @@ SHCOMP Protocol
 
 ### Overview
 
-SHCOMP is a protocol for **shell-agnostic autocompletion**.  Shells and tools written in any language can communicate with each other.  Roughly speaking, SHCOMP is like CGI or FastCGI.
+SHCOMP is a protocol for **shell-agnostic autocompletion**.  Shells and tools written in any language can communicate with each other.  Roughly speaking, SHCOMP fulfills the same role as the [Language Server Protocl](https://langserver.org/), but it looks more like CGI or FastCGI.
 
 SHCOMP clients request completions, and SHCOMP servers provide them.  (A SHCOMP server can also be called a *provider*, i.e. one that runs only in single-shot "batch" mode.)
 
