@@ -94,12 +94,12 @@ problem: you can't have NUL bytes for arrays?  Maybe the request comes on stdin 
 - How to add complete help?
 - types?  `SHCOMP_REPLY@` is an array?  A string that starts with the ascii length and then a colon?
 
-### Transports
+### Modes
 
-- CLI providers - environment variables
-- Coprocess providers (JSON?)
+- CLI providers - stdin, environment variables, stdout
+- Coprocess providers
 - Maybe later: JSON-RPC like the language server protocol.  I don't necessarily see the need for multi-threaded
-    servers, but we'll see.
+  servers, but we'll see.
 
 ### Character Encodings
 
@@ -112,7 +112,7 @@ SHCOMP clients and servers should prefer UTF-8 where possible.  But file system 
 
 ### Typical Client Algorithm
 
-- **Partially parse** the shell language to `argv`.  The last one may be incomplete or empty.  (TODO: does it make sense to complete in the middle?)
+- **Partially parse** the shell language to `argv`.  Perhaps to variable and tilde subsitution.  The last `argv` entry may be incomplete or empty.  (TODO: does it make sense to complete in the middle?)
 - **Dispatch** to the right binary that implements SHCOMP
 - Start it up with `SHCOMP_VERSION=0.1` to make sure it supports the protocol.
 - Send over `ARGV`, as NUL-terminated strings.  Maybe an array length prefix.
@@ -132,7 +132,7 @@ SHCOMP clients and servers should prefer UTF-8 where possible.  But file system 
 
 ### Design and Implementation Issues
 
-- Shells should NOT consult a completion server for `$<TAB>` and `${<TAB>`.  They should complete their own 
+- Shells should NOT consult a SHCOMP completion server for `$<TAB>` and `${<TAB>`.  They should complete their own 
   variables!
 - If you have something `ls $(echo long-time; sleep 100) --ref=<TAB>`, then the `$(echo)` can be replaced with `DUMMY`  before sending it to the completion server.
 - What about tilde expansion?  That can be done beforehand?  Or the completion provider has to know about it?
