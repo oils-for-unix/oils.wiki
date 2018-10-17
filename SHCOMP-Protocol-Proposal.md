@@ -7,8 +7,6 @@ SHCOMP Protocol
 
 SHCOMP is a protocol for **shell-agnostic autocompletion**.  Shells and tools written in any language can communicate with each other.  Roughly speaking, SHCOMP is like CGI or FastCGI.
 
-The status quo is that you can only expect upstream authors to main command completion logic for `bash`, the most popular shell in the world.  SHCOMP provides something for authors to write to that will work for all shells.
-
 SHCOMP clients request completions, and SHCOMP servers provide them.  (A SHCOMP server can also be called a *provider*, i.e. one that runs only in single-shot "batch" mode.)
 
 - A client is typically a shell like Elvish, ZSH, Oil.
@@ -17,6 +15,9 @@ SHCOMP clients request completions, and SHCOMP servers provide them.  (A SHCOMP 
   - That is, the completion logic could be written in C, JavaScript, or Python -- or it could be written in Elvish, ZSH, or Oil (or a `compleat`-like DSL).
   - Note that shells are **both** clients and servers.
 
+### Motivation
+
+The status quo is that you can only expect upstream authors to main command completion logic for `bash`, the most popular shell in the world.  SHCOMP is a simple protocol for upstream authors to implement that will provide them with autocompletion for all shells (that are SHCOMP clients).
 
 ### Request format
 
