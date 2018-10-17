@@ -5,7 +5,9 @@ SHCOMP Protocol
 
 ### Overview
 
-There are SHCOMP clients and SHCOMP servers.  Clients request completions, and servers provide them.
+SHCOMP is a protocol for shell-agnostic autocompletion.  Shells and tools written in any language can communicate with each other.  Roughly speaking, SHCOMP is like CGI or FastCGI.
+
+SHCOMP clients request completions, and SHCOMP servers provide them.  (A SHCOMP server can also be called a *provider*, i.e. one that runs only in single-shot "batch" mode.)
 
 - A client is typically a shell like Elvish, ZSH, Oil.
   - It could also be an editor that's editing a shell script!  (Vim, VSCode?)
@@ -13,7 +15,6 @@ There are SHCOMP clients and SHCOMP servers.  Clients request completions, and s
   - That is, the completion logic could be written in C, JavaScript, or Python -- or it could be written in Elvish, ZSH, or Oil (or a `compleat`-like DSL).
   - Note that shells are **both** clients and servers.
 
-NOTE: A SHCOMP server can also be called a SHCOMP "provider", because sometimes it runs in batch/CLI mode.
 
 ### Request format
 
