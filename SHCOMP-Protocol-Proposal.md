@@ -3,11 +3,15 @@ This is DRAFT.  Don't circulate yet!
 SHCOMP Protocol
 ---------------
 
-- There are SHCOMP clients and SHCOMP servers.  Clients request completions, and servers provide them.
-  * A server is also called a "provider", because sometimes it runs in batch mode -- a CLI provider.
-  * A client is typically a shell like Elvish, ZSH, Oil.
-    - The binary itself (`git`, `npm`, `clang`) can be a completion server, or a shell could be a completion server!  (shells are both clients and servers)
-    - That is, the completion logic could be written in C, JavaScript, or Python -- or it could be written in Elvish, ZSH, or Oil (or a `compleat`-like DSL).
+### Overview.
+
+There are SHCOMP clients and SHCOMP servers.  Clients request completions, and servers provide them.
+
+* A client is typically a shell like Elvish, ZSH, Oil.
+* A server could be the binary itself (`git`, `npm`, `clang`), or a shell!  (shells are both clients and servers)
+  - That is, the completion logic could be written in C, JavaScript, or Python -- or it could be written in Elvish, ZSH, or Oil (or a `compleat`-like DSL).
+
+* NOTE: A SHCOMP server can also be called a SHCOMP "rovider", because sometimes it runs in batch/CLI mode.
 
 ### Request format
 
@@ -36,4 +40,10 @@ problem: you can't have NUL bytes for arrays?  Maybe the request comes on stdin 
 - Coprocess providers (JSON?)
 - Maybe later: JSON-RPC like the language server protocol.  I don't necessarily see the need for multi-threaded
     servers, but we'll see.
+
+#### Why Coprocesses?
+
+#### Why not put one completion per line?  Why not environment variables?
+
+
 
