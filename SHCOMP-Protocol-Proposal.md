@@ -21,7 +21,38 @@ SHCOMP clients request completions, and SHCOMP servers provide them.  (A server 
   - That is, the completion logic could be written in C, JavaScript, or Python -- or it could be written in Elvish, ZSH, or Oil (or a `compleat`-like DSL).
   - So note that shells are **both** clients and servers.  They may request completions or they may provide them.
 
+### Rough Example
 
+Let's use the example of busybox ash, which is derived from the dash code.  I've heard some people complain that you have to use bash on Alpine Linux to get completions, because ash/dash have no support for it.  The SHCOMP protocol potentially provides a migration path out of that situation.
+
+Type this in ash:
+
+```
+$ git --git-dir . a<TAB>
+```
+
+ash will act as a SHCOMP client.  It forms a request that looks something like this (encoding to be discussed):
+
+```
+{ "SHCOMP_ARGV": ["git", "--git-dir", ".", "a"]
+  "SHCOMP_ARGV_INDEX": 3,
+  "SHCOMP_CHAR_INDEX": 1,
+}
+```
+
+ash just needs way of associating a command with a binary that supports the SHCOMP protocol.  It doesn't need its own completion API.
+
+It invokes the SHCOMP server/provider.  In this case, it could just be bash script running `git-completion.bash`!  You can write your own providers from scratch in any language, or you can wrap up existing bash completion (and zsh / Elvish completion) scripts with this protocol.
+
+The response is:
+
+```
+{ "SHCOMP_REPLY": ["add", "am", "annotate", "apply", "archive"] }
+```
+
+Then ash displays these alternatives to the user.
+
+NOTE: I've written the protocol like JSON, but the encoding will most likely not be JSON. 
 
 ### Request format
 
@@ -62,20 +93,23 @@ SHCOMP clients and servers should prefer UTF-8 where possible.  But file system 
 
 ### Typical Client Algorithm
 
-- Partially parse the shell language
-- Dispatch to the right binary that implements SHCOMP
-- Detect whether it implements it with `SHCOMP_VERSION` ?
-- Send over `ARGV`
-- Receive `SHCOMP_REPLY`
-- Dequote them into shell syntax, e.g. `${x@Q}` in basvh.
+- **Partially parse** the shell language to `argv`.  The last one may be incomplete or empty.  (TODO: does it make sense to complete in the middle?)
+- **Dispatch** to the right binary that implements SHCOMP
+- Start it up with `SHCOMP_VERSION=0.1` to make sure it supports the protocol.
+- Send over `ARGV`, as NUL-terminated strings.  Maybe an array length prefix.
+- Receive `SHCOMP_REPLY`, which is an array, or maybe it can be streaming.
+- Dequote them into shell syntax -- e.g. `${x@Q}` in bash -- and then display to the user.
 
 ### Typical Server Algorithm
 
-- Receive `ARGV`
-- Options
+- Check if you were started with `SHCOMP_VERSION=<non-empty>`.
+- Check if you were started with `SHCOMP_MODE=batch` or `SHCOMP_MODE=coprocess` and behave as appropriate.
+- Receive `ARGV`.
+- Determine completions.  Example strategies:
   - Run an existing command line parser or use its data structures to figure out what we need to complete
   - dynamically grep `--help` (or a cached copy of it).  `bash-completion` does this grepping.
-- Send back `SHCOMP_REPLY`
+- Send back a response header?
+- Send back `REPLY`
 
 ### Design and Implementation Issues
 
@@ -83,6 +117,7 @@ SHCOMP clients and servers should prefer UTF-8 where possible.  But file system 
   variables!
 - If you have something `ls $(echo long-time; sleep 100) --ref=<TAB>`, then the `$(echo)` can be replaced with `DUMMY`  before sending it to the completion server.
 - What about tilde expansion?  That can be done beforehand?  Or the completion provider has to know about it?
+- Are the key-value pairs in arbitrary order?
 
 ### Streaming Responses
 
