@@ -3,9 +3,13 @@ This is DRAFT.  Don't circulate yet!
 SHCOMP Protocol
 ---------------
 
-### Overview
-
 SHCOMP is a protocol for **shell-agnostic autocompletion**.  Shells and tools written in any language can communicate with each other.
+
+### Motivation
+
+The status quo is that you can only expect upstream authors to main command completion logic for `bash`, the most popular shell in the world.  SHCOMP is a simple protocol for upstream authors to implement that will provide them with autocompletion for all shells (that are SHCOMP clients).
+
+### Overview
 
 Roughly speaking, SHCOMP plays the same role for shells as the [Language Server Protocl](https://langserver.org/) does for editors, but it looks more like CGI or FastCGI.
 
@@ -18,9 +22,6 @@ SHCOMP clients request completions, and SHCOMP servers provide them.  (A server 
   - So note that shells are **both** clients and servers.  They may request completions or they may provide them.
 
 
-### Motivation
-
-The status quo is that you can only expect upstream authors to main command completion logic for `bash`, the most popular shell in the world.  SHCOMP is a simple protocol for upstream authors to implement that will provide them with autocompletion for all shells (that are SHCOMP clients).
 
 ### Request format
 
