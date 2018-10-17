@@ -9,7 +9,7 @@ SHCOMP is a protocol for **shell-agnostic autocompletion**.  Shells and tools wr
 
 Roughly speaking, SHCOMP plays the same role for shells as the [Language Server Protocl](https://langserver.org/) does for editors, but it looks more like CGI or FastCGI.
 
-SHCOMP clients request completions, and SHCOMP servers provide them.  (A SHCOMP server can also be called a *provider*, i.e. one that runs only in single-shot "batch" mode.)
+SHCOMP clients request completions, and SHCOMP servers provide them.  (A server that runs in single-shot "batch" mode  can also be called a *provider*.)
 
 - A client is typically a shell like Elvish, ZSH, Oil.
   - It could also be an editor that's editing a shell script!  (Vim, VSCode?)
