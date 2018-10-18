@@ -19,7 +19,9 @@ It therefore will need some sort of macro layer on top so that you can specify t
 { … } blocks of alternatives (no alternation operator unless you count newline)
 <…>   delimits tags these correspond to things that might be completed
 […]   descriptions
-/…/   regex for consumed characters (may also need lookahead and lookbehind, perhaps \…\, |…| and /…/)
+/…/   regex for consumed characters
+&/…/  lookahead
+!/…/  negative lookahead
 \x…x  regex with alternate delimiter
 (…)   sentinel conditions
 =>    concatenation (continuation in next argument)
@@ -28,6 +30,7 @@ $     named sequence (like <…> in BNF), can be scoped
 @     macro or function invocation can also be scoped
 =     assign a sequence to a name, newline terminates but blocks and trailing operators allow continuation
 ```
+& and ! are PEG syntax for lookahead. I also pondered \…\, |…| and /…/ for look behind, consuming text and lookahead.
 
 Alternation is the default within `{…}` blocks, each alternative can only be  passed once unless followed by `(*)`.
 
@@ -76,8 +79,8 @@ arg2 = {
 macros: TBD
 ```
 
-Sentinels:
-* This is the basis for specifying mutual exclusion between options.
+### Sentinels
+This is the basis for specifying mutual exclusion between options.
 * `*` – allow many
 * `^` - exclusive (allow many but not duplicates)
 * `^list` - exclusive, sharing a dedup list between places.
@@ -87,6 +90,7 @@ Sentinels:
 * !opt – require opt counter <=0
 * 0opt – zero counter
 * 1opt – set counter
+When the parser backtracks, it needs to revert changes to the counts. This is mainly notable because it doesn't happen with _regex_arguments. Finding a matching point should not prevent backtracking: if it is ambiguous we complete all cases.
 
 Common list of standard tags (plural names):
 * options
@@ -97,7 +101,9 @@ Common list of standard tags (plural names):
 * hosts
 For common tags, you can elide the description. We'll need ways to provide options to certain tags like file extensions to be completed. Tags also come with predefined regexes for characters to be consumed.
 
-Predefined macros (mostly affecting matching rules):
+Predefined Macros
+
+The following affect matching rules:
 * @quote(start,protected[,end])
 * @shell_quote() - nested level of shell quoting
 * @packed_options() - allow -abc to match -a -b -c
@@ -106,4 +112,4 @@ Predefined macros (mostly affecting matching rules):
 * @map() - character equivalence classes
 * @partial() -  e.g. /u/l/b completing to /usr/local/bin
 * @initial() - initial characters that match nothing, e.g. initial zeroes on a number
-  @camel()   - partial matching of camel case (or some generalisation there-of)
+* @camel()   - partial matching of camel case (or some generalisation there-of)
