@@ -32,10 +32,6 @@ NOTE: If the standard is bash-style completions, then you don't really need to c
 
 See also: [Problems With the test Builtin: What Does -a Mean?](http://www.oilshell.org/blog/2017/08/31.html)
 
-### echo builtin
-
-It doesn't respect `--` according to POSIX.
-
 ### Go flags package
 
 `-strflag str` is allowed, but `-boolflag 0` isn't allowed.  Must be `-boolflag=0` for negation, or `-boolflag` / `-boolflag=1` when it's true.
@@ -50,4 +46,9 @@ It doesn't respect `--` according to POSIX.
 `-s` is not a flag; it's an argument, because `-c` terminates flag parsing.
 
 zsh seems to get this right.  (bash doesn't complete flags at all, so it doesn't apply.)
+
+
+### echo builtin
+
+It doesn't respect `--` according to POSIX.  Maybe this is easy to express?
 
