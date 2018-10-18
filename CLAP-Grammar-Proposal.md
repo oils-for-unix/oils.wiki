@@ -24,7 +24,7 @@ It therefore will need some sort of macro layer on top so that you can specify t
 !/…/  negative lookahead
 \x…x  regex with alternate delimiter
 (…)   sentinel conditions
-=>    concatenation (continuation in next argument)
+=>    concatenation (continuation in next argument (or same of no chars consumed))
 ->    concatenation (splitting the current argument)
 $     named sequence (like <…> in BNF), can be scoped
 @     macro or function invocation can also be scoped
