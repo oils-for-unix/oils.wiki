@@ -20,9 +20,17 @@ Usage:  bash [GNU long option] [option] ...
 
 When I type `set +oeu <TAB>` -- I should complete `pipefail` and not an arg.
 
-### find command
+### find command is a recursive language
 
 `find . -type f -<TAB>` -- what is valid in that case? How do you write a grammar for it?
+
+### expr and test are also recursive languages
+
+In  `expr`, `+` can be the binary arithmetic operator, or it can be **escaping** !!
+
+NOTE: If the standard is bash-style completions, then you don't really need to complete anything for `expr`.  However, `test` should know where filenames are valid.
+
+See also: [Problems With the test Builtin: What Does -a Mean?](http://www.oilshell.org/blog/2017/08/31.html)
 
 ### echo builtin
 
