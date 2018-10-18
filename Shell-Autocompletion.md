@@ -66,11 +66,15 @@ Here is a draft of an Oil blog post:
 - [[Shellac Protocol Proposal]] (renamed from [[SHCOMP Protocol Proposal]])
 - [[Diversity in Command Line Syntax]]
 
-### Declarative/DSL/Grammar vs. Arbitrary Code
+### Declarative/DSL/Grammar vs. Invoking Arbitrary Code Behind a Completion Server Protocol
 
-- Version skew:
+- Power
+  - Is the DSL Turing complete?  Does it need to be?
+- Latency
+  - Something in-process has better latency.
+- Version skew of completion definitions:
   - Querying a binary directly eliminates version skew.  The upstream author adds a flag via `argparse` or `golang/flags`, and everything should work.
   - Otherwise there is an extra step of generating a grammar, and this can get out of date.
     - (There are many different ways to distribute binaries now.  Package managers are only one.  For example, the Rust toolchain is updated with a `curl | sh`-style shell script.)
-
-
+- Version skew of the DSL itself. 
+  - Is it statically linked into every library?
