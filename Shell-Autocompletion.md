@@ -64,6 +64,6 @@ Here is a draft of an Oil blog post:
   - Easy login with Github.
 
 - [[Shellac Protocol Proposal]] (renamed from [[SHCOMP Protocol Proposal]])
-- [[The Diversity of Command Line Syntax]]
+- [[Diversity in Command Line Syntax]]
 
 
