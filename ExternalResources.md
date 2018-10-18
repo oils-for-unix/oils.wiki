@@ -73,10 +73,8 @@ Oh is a new implementation of the [[Choc Shell|https://scholar.google.com/schola
 
 [[https://github.com/idank/bashlex]] -- *bashlex is a Python port of the parser used internally by GNU bash.  For the most part it's transliterated from C ... I wrote this library for another project of mine, explainshell which needed a new parsing backend to support complex constructs such as process/command substitutions.*
 
-- [[tree-sitter-bash|https://github.com/tree-sitter/tree-sitter-bash]] -- grammar.js is 512 lines?  There's also C++ code?
-  - for [[bash-language-server][https://github.com/mads-hartmann/bash-language-server]]
-
-
+[tree-sitter-bash](https://github.com/tree-sitter/tree-sitter-bash) -- grammar.js is 512 lines?  There's also C++ code?
+  - for [bash-language-server](https://github.com/mads-hartmann/bash-language-server])
 
 ## Interesting Shell Libraries
 
