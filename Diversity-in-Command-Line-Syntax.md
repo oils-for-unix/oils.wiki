@@ -12,7 +12,7 @@ Usage:  bash [GNU long option] [option] ...
 `bash --posix -x --<TAB>`  -- This should not complete any long options!
 
 
-### set builtin has +x and -o / +o takes arguments oddly
+### set builtin has +x, and -o / +o takes arguments oddly
 
 `set +oeu pipefail` is equivalent to
 
