@@ -120,6 +120,8 @@ The following affect matching rules:
 * @initial() - initial characters that match nothing, e.g. initial zeroes on a number
 * @camel()   - partial matching of camel case (or some generalisation there-of)
 
+Common pattern constructs. E.g ip subcommands can be abbreviated. So for "table", we want ta(b(le?)?)?. Perhaps we can define a macro @abbrev(ta,ble) for this.
+
 Regular Expressions
 
 It'd be really useful to have certain extensions like matching characters from $IFS and matching the ends of arguments: ideally, ^ and $ might work for that given that we have regexes and not globs.
