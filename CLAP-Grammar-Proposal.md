@@ -113,3 +113,7 @@ The following affect matching rules:
 * @partial() -  e.g. /u/l/b completing to /usr/local/bin
 * @initial() - initial characters that match nothing, e.g. initial zeroes on a number
 * @camel()   - partial matching of camel case (or some generalisation there-of)
+
+Regular Expressions
+
+It'd be really useful to have certain extensions like matching characters from $IFS and matching the ends of arguments.
