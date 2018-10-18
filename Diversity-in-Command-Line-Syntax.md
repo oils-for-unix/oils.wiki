@@ -1,3 +1,24 @@
+### bash itself has two options parsers
+
+The long options have to appear BEFORE the short options.
+
+```
+Usage:  bash [GNU long option] [option] ...
+```
+
+`bash --posix -x --<TAB>`  -- This should not complete any long options!
+
+### python 
+
+`python -c -s <TAB>` -- 
+
+`python -c x -s <TAB>` -- 
+
+`-s` is not a flag; it's an argument, because `-c` terminates flag parsing.
+
+zsh seems to get this right; bash doesn't complete flags.
+
+
 ### set builtin
 
 `set +oeu pipefail` is equivalent to
