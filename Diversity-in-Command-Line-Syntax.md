@@ -1,5 +1,7 @@
-Here I'm picking the worst cases. My point is not that we have to handle them -- it's that the shared grammar shouldn't **prevent** you from handling these cases.
+(Back to `Shell Autocompletion`)
 
+
+Here I'm picking the worst cases. My point is not that we have to handle them -- it's that a  grammar shouldn't **prevent** you from handling these cases.
 
 ### bash itself has two options parsers
 
