@@ -8,16 +8,6 @@ Usage:  bash [GNU long option] [option] ...
 
 `bash --posix -x --<TAB>`  -- This should not complete any long options!
 
-### python 
-
-`python -c -s <TAB>` -- 
-
-`python -c x -s <TAB>` -- 
-
-`-s` is not a flag; it's an argument, because `-c` terminates flag parsing.
-
-zsh seems to get this right; bash doesn't complete flags.
-
 
 ### set builtin
 
@@ -41,4 +31,14 @@ It doesn't respect `--` according to POSIX.
 
 `-strflag str` is allowed, but `-boolflag 0` isn't allowed.  Must be `-boolflag=0` for negation, or `-boolflag` / `-boolflag=1` when it's true.
 
+
+### python -c terminates flag processing
+
+`python -c -s <TAB>` -- 
+
+`python -c x -s <TAB>` -- 
+
+`-s` is not a flag; it's an argument, because `-c` terminates flag parsing.
+
+zsh seems to get this right.  (bash doesn't complete flags at all, so it doesn't apply.)
 
