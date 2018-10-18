@@ -63,5 +63,7 @@ Here is a draft of an Oil blog post:
   - Public, so new people can view the history (unlike e-mail / IRC) 
   - Easy login with Github.
 
-[[SHCOMP Protocol Proposal]]
+- [[Shellac Protocol Proposal]] (renamed from [[SHCOMP Protocol Proposal]])
+
+
 
