@@ -9,7 +9,7 @@ Shellac is a protocol for **shell-agnostic autocompletion**.  Shells and command
 
 The status quo is that you can only expect upstream authors to maintain autocompletions for `bash`, the most popular shell in the world.
 
-Shellac is a simple protocol aims to change this dynamic.  The author of a CLI tool can easily implement it, and their logic will work in all shells that are Shellac clients.
+Shellac is a simple protocol aims to change this dynamic.  The author of a CLI tool can easily implement it, and their completions will work in all shells that are Shellac clients.
 
 The author of a shell can implement Shellac and get many common completions "for free".  (These may be basic bash-style completions, or more elaborate zsh/fish style ones.).
 
