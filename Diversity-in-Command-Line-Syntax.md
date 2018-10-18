@@ -1,3 +1,6 @@
+Here I'm picking the worst cases. My point is not that we have to handle them -- it's that the shared grammar shouldn't **prevent** you from handling these cases.
+
+
 ### bash itself has two options parsers
 
 The long options have to appear BEFORE the short options.
@@ -15,9 +18,7 @@ Usage:  bash [GNU long option] [option] ...
 
 `set +o pipefail +e +u` (try it in bash)
 
-When I type, set +oeu <TAB>, is the declarative way going to know that I should complete pipefail and not an arg?
-
-I'm picking one of the worst cases, but my point is not that we have to handle them. My point is that the shared grammar shouldn't prevent you from handling these cases.
+When I type `set +oeu <TAB>` -- I should complete `pipefail` and not an arg.
 
 ### find command
 
