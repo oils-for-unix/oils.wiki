@@ -78,3 +78,6 @@ Here is a draft of an Oil blog post:
     - (There are many different ways to distribute binaries now.  Package managers are only one.  For example, the Rust toolchain is updated with a `curl | sh`-style shell script.)
 - Version skew of the DSL itself. 
   - Is it statically linked into every library?
+- Killer app: Could you implement the completion server protocol in VimScript?  Yes, as long as it can
+  invoke an arbitrary process.
+  - You probably cannot implement a DSL in VimScript, or it would be very awkward.
