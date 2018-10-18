@@ -46,15 +46,18 @@ envar VAR = $var                      # define grammar for environment variable 
 
 args = $opts => $arg1 => $arg2
 
+
+
 opts = {                              # define a named sequence
   <options>:[option]
+  @optargs()
   /-./                                # match and ignore unknown options
   /--.+/
   -f [option description]             # short option with description
   { -l --long } [synonyms]
   -r [repeatable option] (*)          # repeatable option
   -v [verbose]          (*3)          # repeatable with maximum
-  -x [specify argument] => {          # option taking argument
+  -x [specify argument] (?0arg) => {  # option taking argument
     <users>:[user] /.*/               # defer to shell's user completion
   }
   -y [desc] (!a)                      # option excluded by sentinel
@@ -63,7 +66,6 @@ opts = {                              # define a named sequence
   --do
   --undo
 } (*)
-
 
 arg1 = {
   @lowercase()                        # predefined function for mapping lower to upper
@@ -77,6 +79,10 @@ arg2 = {
 }
 
 macros: TBD
+@optargs, loosely would be defined as
+/-.|--[^=$]*(=|$)/ (1arg)
+That sets arg if we've got 
+parameters could vary this for different parser styles.
 ```
 
 ### Sentinels
@@ -116,4 +122,4 @@ The following affect matching rules:
 
 Regular Expressions
 
-It'd be really useful to have certain extensions like matching characters from $IFS and matching the ends of arguments.
+It'd be really useful to have certain extensions like matching characters from $IFS and matching the ends of arguments: ideally, ^ and $ might work for that given that we have regexes and not globs.
