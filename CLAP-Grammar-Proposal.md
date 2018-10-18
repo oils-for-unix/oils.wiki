@@ -16,16 +16,17 @@ Conceptually, this is similar to Zsh's `_regex_arguments` but the aim is to be a
 It therefore will need some sort of macro layer on top so that you can specify the specific form of the parser.
 
 ```
-{ … } blocks of alternatives (no alternation operator)
+{ … } blocks of alternatives (no alternation operator unless you count newline)
 <…>   delimits tags these correspond to things that might be completed
 […]   descriptions
-/…/   regex (will also need lookahead and lookbehind)
+/…/   regex for consumed characters (may also need lookahead and lookbehind, perhaps \…\, |…| and /…/)
 \x…x  regex with alternate delimiter
 (…)   sentinel conditions
 =>    concatenation (continuation in next argument)
 ->    concatenation (splitting the current argument)
 $     named sequence (like <…> in BNF), can be scoped
 @     macro or function invocation can also be scoped
+=     assign a sequence to a name, newline terminates but blocks and trailing operators allow continuation
 ```
 
 Alternation is the default within `{…}` blocks, each alternative can only be  passed once unless followed by `(*)`.
@@ -78,6 +79,8 @@ macros: TBD
 Sentinels:
 * This is the basis for specifying mutual exclusion between options.
 * `*` – allow many
+* `^` - exclusive (allow many but not duplicates)
+* `^list` - exclusive, sharing a dedup list between places.
 * `+o` – increment o counter
 * `-debug` – decrement debug counter
 * ?opt – require opt counter >0
@@ -92,14 +95,15 @@ Common list of standard tags (plural names):
 * directories
 * users
 * hosts
-For common tags, you can elide the description. We'll need ways to provide options to certain tags like file extensions to be completed.
+For common tags, you can elide the description. We'll need ways to provide options to certain tags like file extensions to be completed. Tags also come with predefined regexes for characters to be consumed.
 
-Predefined macros:
-* @quote(start,end,protected)
+Predefined macros (mostly affecting matching rules):
+* @quote(start,protected[,end])
 * @shell_quote() - nested level of shell quoting
+* @packed_options() - allow -abc to match -a -b -c
 * @uppercase() - lowercase matching uppercase
 * @lowercase() - uppercase matching lowercase
 * @map() - character equivalence classes
 * @partial() -  e.g. /u/l/b completing to /usr/local/bin
 * @initial() - initial characters that match nothing, e.g. initial zeroes on a number
-  @camel()   - camel case (or some generalisation there-of)
+  @camel()   - partial matching of camel case (or some generalisation there-of)
