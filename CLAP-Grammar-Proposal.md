@@ -6,14 +6,7 @@ Conceptually, we want to specify a grammar in much the same way as something lik
 
 Parsing goes left-right up to the cursor. And the set of possible states at this stage indicates things to be completed. Parsing should also proceed to the right of the cursor (perhaps going backwards from the end) which can further limit the sets, mainly by manipulating sentinel values.
 
-Conceptually, this is similar to Zsh's `_regex_arguments` but the aim is to be able to define things as succinctly as `_arguments`. `_arguments` handles common command-line parser variants, including:
-
-* -- terminates options (or not)
-* non-option argument terminates options (or not)
-* option packing: -abc for -a -b -c and -abc arg forms
-* -a arg -a=arg --aa arg --aa=arg
-
-It therefore will need some sort of macro layer on top so that you can specify the specific form of the parser.
+Conceptually, this is similar to Zsh's `_regex_arguments` but the aim is to be able to define things as succinctly as `_arguments`. 
 
 ```
 { … } blocks of alternatives (no alternation operator unless you count newline)
@@ -46,8 +39,6 @@ envar VAR = $var                      # define grammar for environment variable 
 
 args = $opts => $arg1 => $arg2
 
-
-
 opts = {                              # define a named sequence
   <options>:[option]
   @optargs()
@@ -78,13 +69,9 @@ arg2 = {
   joined_words
 }
 
-macros: TBD
-@optargs, loosely would be defined as
-/-.|--[^=$]*(=|$)/ (1arg)
-That sets arg if we've got 
-parameters could vary this for different parser styles.
-```
+desc[de_DE] = "Hilfe ausgeben"        # TBD: mapping of localized descriptions
 
+It therefore will need some sort of macro layer on top so that you can specify the specific form of the parser.
 ### Sentinels
 This is the basis for specifying mutual exclusion between options.
 * `*` – allow many
@@ -98,7 +85,9 @@ This is the basis for specifying mutual exclusion between options.
 * 1opt – set counter
 When the parser backtracks, it needs to revert changes to the counts. This is mainly notable because it doesn't happen with _regex_arguments. Finding a matching point should not prevent backtracking: if it is ambiguous we complete all cases.
 
-Common list of standard tags (plural names):
+### Tags and Descriptions
+
+Common tags might be predefined, e.g.
 * options
 * processes
 * files
@@ -107,6 +96,28 @@ Common list of standard tags (plural names):
 * hosts
 For common tags, you can elide the description. We'll need ways to provide options to certain tags like file extensions to be completed. Tags also come with predefined regexes for characters to be consumed.
 
+The grammar files also have the potential to allow for localization of descriptions.
+Zsh has conventions on how to represent default values and units. These could have explicit syntax.
+May also be useful to be able to tag the key verb in per-match descriptions. Sorting matches by it could be useful.
+
+### Macros: TBD
+
+Where common option parsing occurs, the same sections of grammar will end up being repeated. Applying the DRY principle and also a desire to keep specifications minimal looking. We need a way to reduce this. Some form of macros could serve this purpose.
+
+@optargs, loosely would be defined as
+/-.|--[^=$]*(=|$)/ (1arg)
+That sets arg if we've got 
+parameters could vary this for different parser styles.
+```
+Zsh's `_arguments` handles the following command-line parser variantions, including:
+
+* -- terminates options (or not)
+* non-option argument terminates options (or not)
+* option packing: -abc for -a -b -c and -abc arg forms
+* -a arg -a=arg --aa arg --aa=arg
+* + options
+* optional arguments
+* multiple arguments to an option
 Predefined Macros
 
 The following affect matching rules:
@@ -124,4 +135,5 @@ Common pattern constructs. E.g ip subcommands can be abbreviated. So for "table"
 
 Regular Expressions
 
-It'd be really useful to have certain extensions like matching characters from $IFS and matching the ends of arguments: ideally, ^ and $ might work for that given that we have regexes and not globs.
+^ matches the beginning of a shell argument, $ the end.
+An extension for matching characters from $IFS would be useful.
