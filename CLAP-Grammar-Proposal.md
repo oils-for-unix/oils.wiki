@@ -9,23 +9,22 @@ Parsing goes left-right up to the cursor. And the set of possible states at this
 Conceptually, this is similar to Zsh's `_regex_arguments` but the aim is to be able to define things as succinctly as `_arguments`. 
 
 ```
-{ … } blocks of alternatives (no alternation operator unless you count newline)
-<…>   delimits tags these correspond to things that might be completed
-[…]   descriptions
+{ … } blocks of alternatives (no alternation operator needed)
+<…>   delimits tags these correspond to groups of things that might be completed
+[…]   descriptions and headings
 /…/   regex for consumed characters
 &/…/  lookahead
 !/…/  negative lookahead
 \x…x  regex with alternate delimiter
 (…)   sentinel conditions
-=>    concatenation (continuation in next argument (or same of no chars consumed))
+=>    concatenation (continuation in next argument)
 ->    concatenation (splitting the current argument)
 $     named sequence (like <…> in BNF), can be scoped
-@     macro or function invocation can also be scoped
+@     macro or function invocation, can also be scoped
 =     assign a sequence to a name, newline terminates but blocks and trailing operators allow continuation
 ```
-& and ! are PEG syntax for lookahead. I also pondered \…\, |…| and /…/ for look behind, consuming text and lookahead.
 
-Alternation is the default within `{…}` blocks, each alternative can only be  passed once unless followed by `(*)`.
+Alternation is the default within `{…}` blocks, each alternative can only be passed once unless followed by `(*)`.
 
 The following is a sort of example to demonstrate usage
 
