@@ -95,6 +95,33 @@ problem: you can't have NUL bytes for arrays?  Maybe the request comes on stdin 
 - How to add complete help?
 - types?  `SHELLAC_REPLY@` is an array?  A string that starts with the ascii length and then a colon?
 
+### Rich Completions
+
+The request and response format have a JSON-like data model, so ZSH-like descriptions can also be returned:
+
+```
+ls --a
+--all                                      -- list entries starting with .
+--almost-all                               -- list all except . and ..
+--author                                   -- print the author of each file
+```
+
+```
+{ "SHELL_REPLY": [
+  {"flag": "--all", "desc": "list entires starting with ." }, 
+   ...
+  ]
+}
+```
+
+This kind of structured data should handle the following:
+
+- Per- match descriptions
+- Grouping of matches
+- Per-group descriptions
+- Sorted/unsorted groups
+
+
 ### Modes
 
 - CLI providers - stdin, environment variables, stdout
@@ -145,11 +172,12 @@ Shellac clients and servers should prefer UTF-8 where possible.  But file system
 
 - Instead of length-prefixed arrays, we can have arrays terminated by **sentinels**.  The sentinel could just be an additional `\0` byte?  That is like the empty string.
 
-
 ### Security
 
 - To prevent resource exhaustion attacks, shells may truncate long strings.
 - Completion servers can be sandboxed since they only communicate over stdin and stdout.
+
+
 
 
 #### Why Coprocesses?
