@@ -93,7 +93,9 @@ Types of responses:
 - `{"candidates": ["doc", "doc2"]}`
 - `{"candidates": [ {"value": "--all", "description": "list all"}, ... ]}`
 - candidate stream
-- `{"compgen": { `{"candidates": ["doc", "doc2"]}` -- delegate back
+- `{"compgen": {"what": "file", "prefix": "w"}}` -- delegate back
+
+
 
 #### Response Encoding
 
