@@ -91,7 +91,7 @@ problem: you can't have NUL bytes for arrays?  Maybe the request comes on stdin 
 
 Types of responses:
 - `{"candidates": ["doc", "doc2"]}`
-- `{"candidates": [ {"name": "--all", "description": "list all"}, ... ]}`
+- `{"candidates": [ {"value": "--all", "description": "list all"}, ... ]}`
 - candidate stream
 - `{"compgen": { `{"candidates": ["doc", "doc2"]}` -- delegate back
 
@@ -114,7 +114,7 @@ ls --a
 
 ```
 { "candidates": [
-  {"flag": "--all", "desc": "list entires starting with ." }, 
+  {"value": "--all", "desc": "list entires starting with ." }, 
    ...
   ]
 }
