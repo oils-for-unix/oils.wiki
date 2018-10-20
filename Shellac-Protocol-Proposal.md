@@ -1,4 +1,4 @@
-This is DRAFT.  Don't circulate yet!
+This is a DRAFT.  Don't circulate yet!
 
 Shellac Protocol
 ---------------
@@ -62,7 +62,7 @@ In this case, let's say we have a `batch` provider.  It can just be the `bash` i
 The response is:
 
 ```
-{ "SHELLAC_REPLY": ["add", "am", "annotate", "apply", "archive"] }
+{ "candidates": ["add", "am", "annotate", "apply", "archive"] }
 ```
 
 ash displays these alternatives to the user.
@@ -89,13 +89,19 @@ problem: you can't have NUL bytes for arrays?  Maybe the request comes on stdin 
 
 ### Response format
 
+Types of responses:
+- `{"candidates": ["doc", "doc2"]}`
+- `{"candidates": [ {"name": "--all", "description": "list all"}, ... ]}`
+- candidate stream
+- `{"compgen": { `{"candidates": ["doc", "doc2"]}` -- delegate back
+
+#### Response Encoding
+
 - netstrings are out because bash can't generate the length of a bytestring!
 - Don't want newlines, because newlines can appear in filenames!  `touch $'\n'`.
 - So we use NUL delimited strings.  Maybe we have a length prefix for the array count.  `${#COMPREPLY[@]}`.
-- How to add complete help?
-- types?  `SHELLAC_REPLY@` is an array?  A string that starts with the ascii length and then a colon?
 
-### Rich Completions
+#### Rich Completions
 
 The request and response format have a JSON-like data model, so ZSH-like descriptions can also be returned:
 
@@ -107,7 +113,7 @@ ls --a
 ```
 
 ```
-{ "SHELL_REPLY": [
+{ "candidates": [
   {"flag": "--all", "desc": "list entires starting with ." }, 
    ...
   ]
@@ -120,6 +126,20 @@ This kind of structured data should handle the following:
 - Grouping of matches
 - Per-group descriptions
 - Sorted/unsorted groups
+
+### Delegating Back to the Shell For Rich Completions
+
+Filename completion could be fuzzy or case-insensitive.  Instead of returning candidates, the completion server can specify a type of completion
+
+```
+{ "compgen": { "what": "files", "prefix": "RE" }}  # complete files beginning with RE
+
+{ "compgen": { "what": "dirs", "prefix": "foo/testdata/c" }}  # complete dirs
+```
+
+
+
+This is similar to a bash completion function invoking `compgen`.  It's user-defined code delegating back to the shell.
 
 
 ### Modes
@@ -144,7 +164,7 @@ Shellac clients and servers should prefer UTF-8 where possible.  But file system
 - **Dispatch** to the right binary that implements Shellac
 - Start it up with `SHELLAC_VERSION=0.1` to make sure it supports the protocol.
 - Send over `ARGV`, as NUL-terminated strings.  Maybe an array length prefix.
-- Receive `SHELLAC_REPLY`, which is an array, or maybe it can be streaming.
+- Receive a response.
 - Dequote them into shell syntax -- e.g. `${x@Q}` in bash -- and then display to the user.
 
 ### Typical Server Algorithm
