@@ -30,7 +30,7 @@ The following is a sort of example to demonstrate usage
 
 ```
 CLAP 0.0                              # declare grammar specification version
-command cmd = $args                    # define grammar for a command's arguments
+command cmd = $args                   # define grammar for a command's arguments
 stdin cmd = $in                       # define grammar for redirection in
 stdout cmd = $out                     # define grammar for redirection out
 stderr cmd = $err                     # define grammar for stderr redirection
@@ -69,6 +69,7 @@ arg2 = {
 }
 
 desc[de_DE] = "Hilfe ausgeben"        # TBD: mapping of localized descriptions
+import _file_                        # TBD: some form of inclusion, or import mechanism along with namespacing
 
 It therefore will need some sort of macro layer on top so that you can specify the specific form of the parser.
 ### Sentinels
