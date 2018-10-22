@@ -232,3 +232,7 @@ For low latency responses.  Startup time of processes is large, especially for P
 
 Because `touch $'\n'` breaks that protocol.
 
+### Risks
+
+If there are N different completion servers, does that lead to inconsistent behavior among them?  This can be somewhat mitigated by delegating back to the shell.
+
