@@ -234,5 +234,12 @@ Because `touch $'\n'` breaks that protocol.
 
 ### Risks
 
-If there are N different completion servers, does that lead to inconsistent behavior among them?  This can be somewhat mitigated by delegating back to the shell.
+- If there are N different completion servers, does that lead to an inconsistent user experience?
+  - This can be somewhat mitigated somewhat by delegating back to the shell for more behavior (completion of filenames).
+
+- What about deployment of completions?  Instead of zsh or bash scripts, they're now arbitrary code in other languages.  This could lead to greater requirements for sandboxing.
+  - On the other hand, if the completion is packaged with the binary, it leads to FEWER deployment problems and
+    fewer versioning problems.
+
+- Maybe we can have a Shellac option for a **static descriptions**, like a `--help` or `--helpxml`.
 
