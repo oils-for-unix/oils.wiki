@@ -139,9 +139,25 @@ Filename completion could be fuzzy or case-insensitive.  Instead of returning ca
 { "compgen": { "what": "dirs", "prefix": "foo/testdata/c" }}  # complete dirs
 ```
 
-
-
 This is similar to a bash completion function invoking `compgen`.  It's user-defined code delegating back to the shell.
+
+### Other ZSH Like Features
+
+(from Oliver Kiddle)
+
+- auto-remove: `diff --col` gets completed to `diff --color=`, but you might want to press space and remove the =.
+  - this might also remove commas and trailing slashes
+  - hm not sure I like this feature.  problem: bash redraws the prompt a lot.
+
+- completion of part of a word:
+  - for `diff --color=a<TAB> -C1`, `auto` is a suggestion that replaces `a`, not the whole word.
+  - but why not just complete `--color=auto` then?
+  - TODO: how does this relate to the fact that `readline` redraws the entire command line?
+    - if we send over an argv array and not a shell string, how does this get handled?
+  - how about we just say that only a whole word is completed?
+
+- color highlighting: I think anything that happens on every keypress is out of scope for Shellac ?
+  - we mostly care about things that happen when you hit TAB.
 
 
 ### Modes
@@ -188,6 +204,7 @@ Shellac clients and servers should prefer UTF-8 where possible.  But file system
 - What about tilde expansion?  That can be done beforehand?  Or the completion provider has to know about it?
 - Are the key-value pairs in arbitrary order?
 
+
 ### Streaming Responses
 
 - Low latency for shells is important.  A user might want to accept a completion before all candidates are generated (e.g. from a distributed file system or cloud storage service).  So we need to support streaming.
@@ -214,5 +231,4 @@ For low latency responses.  Startup time of processes is large, especially for P
 #### Why not put one completion per line?  
 
 Because `touch $'\n'` breaks that protocol.
-
 
