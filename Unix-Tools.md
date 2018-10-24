@@ -105,8 +105,13 @@ Could be replaced with `$_` or `@_` ("it").
 - `rsync --include --exclude`
 - `find -name`, `-regex`, `-wholename`, etc.
 
+### That Format Binary Data
 
+- od 
+- xxd
+- hexdump  -- has a % format language.
 
+Honestly I don't understand the difference between these!
 
 ### Misc Expression Languages
 
