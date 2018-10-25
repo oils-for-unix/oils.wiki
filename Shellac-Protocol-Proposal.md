@@ -95,11 +95,11 @@ Types of responses:
 - candidate stream
 - `{"compgen": {"what": "file", "prefix": "w"}}` -- delegate back
 
-#### status/progress communication
+#### Status/Progress communication
 
 (from Ilya Sher)
 
-There must be a status/progress communication. During the response building phase, imagine the completion server needs to talk to all AWS regions (even if it is in parallel, it is not fast). It would be nice to have something like "Listing instances. Found X instances in R out of RR regions". Why all regions? It's a real use case there is a `ec2din.ngs` with `--allreg` switch.
+There must be a status/progress communication. During the response building phase, imagine the completion server needs to talk to all AWS regions (even if it is in parallel, it is not fast). It would be nice to have something like "Listing instances. Found X instances in R out of RR regions". Why all regions? It's a real use case. There is an `ec2din.ngs` with `--allreg` switch.
 
 We can go further into semantic level. Status - an arbitrary string. Progress can be more defined, such as X out of Y items done. This more defined approach will let shells to display the information in a meaningful way, maybe a progress bar.
 
