@@ -133,6 +133,9 @@ The following affect matching rules:
 
 Common pattern constructs. E.g ip subcommands can be abbreviated. So for "table", we want ta(b(le?)?)?. Perhaps we can define a macro @abbrev(ta,ble) for this.
 
+# TBD: Aliases
+Aliases are both matches and, when encountered are expanded when matching the line. backslash escapes like \a might use this along with subcommand aliases. Not yet sure of a syntax.
+
 Regular Expressions
 
 ^ matches the beginning of a shell argument, $ the end.
