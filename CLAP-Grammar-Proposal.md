@@ -130,7 +130,8 @@ Zsh's `_arguments` handles the following command-line parser variantions, includ
 * + options
 * optional arguments
 * multiple arguments to an option
-Predefined Macros
+
+### Predefined Macros
 
 The following affect matching rules:
 * @quote(start,protected[,end])
@@ -145,10 +146,15 @@ The following affect matching rules:
 
 Common pattern constructs. E.g ip subcommands can be abbreviated. So for "table", we want ta(b(le?)?)?. Perhaps we can define a macro @abbrev(ta,ble) for this.
 
-# TBD: Aliases
-Aliases are both matches and, when encountered are expanded when matching the line. backslash escapes like \a might use this along with subcommand aliases. Not yet sure of a syntax.
+### TBD: Aliases
 
-Regular Expressions
+Aliases are both matches and, when encountered, are expanded when matching the line. backslash escapes like \a might use this along with subcommand aliases. Not yet sure of a syntax.
+
+### Regular Expressions
 
 ^ matches the beginning of a shell argument, $ the end.
 An extension for matching characters from $IFS would be useful.
+
+## Plan
+
+The intention is to implement an initial prototype. In the short term, YAML can be used for description which allows the details and functionality to be refined before fixing the syntax of the DSL. The prototype would be in a form that would be usable as a plugin to existing shells or perhaps a Shellac server. Direct integration into other shells would only come later (and would need the code to be ported/rewritten in C or whatever).
