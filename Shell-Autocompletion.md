@@ -1,4 +1,4 @@
-Threads:
+### Threads that started this
 
 - [Survey: What shell completion scripts do you use?](https://lobste.rs/s/z96uyr/survey_what_shell_completion_scripts_do) (September 2018) -- started by Andy, 36 comments on lobste.rs
 
@@ -11,6 +11,16 @@ Threads:
     - [Bash auto-completion in Clang](http://blog.llvm.org/2017/09/clang-bash-better-auto-completion-is.html) -- Oliver brought this up as an example of something limiting.  Doesn't take advantage of zsh features?
 
 - [Release of OSH 0.6.pre5](http://www.oilshell.org/blog/2018/10/11.html) -- A long list of the things I had to do to emulate bash!  Not done yet.
+
+### Design
+
+- Proposals
+  - [[Shellac Protocol Proposal]] (renamed from [[SHCOMP Protocol Proposal]])
+  - [[CLAP Grammar Proposal]]
+- Design Notes
+  - [[Diversity in Command Line Syntax]]
+  - [[Parsing Models Cheatsheet]]
+
 
 ### Things I've Learned about Shell Auto-Completion (So Far)
 
@@ -53,18 +63,16 @@ Here is a draft of an Oil blog post:
 
 - What would a shared completion API / protocol / grammar / data format look like?
 
-### Links
+### Forum
 
-- https://oilshell.zulipchat.com/ advantages:
+- Visit https://oilshell.zulipchat.com/ and sign in with GIthub!
+_ Advantages:
   - Write async messages like e-mail, or chat synchronously in real-time.
   - Organize the conversation into threads (the git use case, grammars, Elvish design, etc.)
   - Markdown support for code examples
   - Notify via e-mail with @, but don't spam people's inbox with every message.
   - Public, so new people can view the history (unlike e-mail / IRC) 
   - Easy login with Github.
-
-- [[Shellac Protocol Proposal]] (renamed from [[SHCOMP Protocol Proposal]])
-- [[Diversity in Command Line Syntax]]
 
 ### Declarative/DSL/Grammar vs. Invoking Arbitrary Code Behind a Completion Server Protocol
 
