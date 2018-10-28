@@ -2,7 +2,10 @@
 
 From Zulip:
 
-Here is my cheatsheat for power vs. complexity:
+### Models and Their Speed
+
+NOTE: speed isn't the most important thing when consideringa  model; I think the more important issues are expressiveness (what can it parse), readability, and debuggability.
+
 
 - Basic regexes (e.g. BRE grep/sed or ERE with awk, egrep): linear time matching, constant space
 - Perl style regexes (now in Python, Ruby, JS, etc.): exponential in the worst case.  (Russ Cox's articles are all about this.)
