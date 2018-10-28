@@ -21,6 +21,9 @@
   - [[Autocompletion Use Cases]]
   - [[Diversity in Command Line Syntax]]
   - [[Parsing Models Cheatsheet]]
+- Andy Questions / Research
+  - Can we reuse fish's man page parser?  It's a Python script.
+  - How is zsh's 7000-line `git` completion generated?  Can we reuse some of that logic?
 
 
 ### Things I've Learned about Shell Auto-Completion (So Far)
