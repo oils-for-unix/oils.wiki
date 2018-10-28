@@ -2,6 +2,7 @@
 
 1. Completing the **shell language** itself.  The knowledge to do this is all in the shell binary.
    - Completing variable names for `${v<TAB>}`.
+   - Completing keywords like `for`, `while`, `etc.
    - Completing the shell's own builtins like `set -o <TAB>`.
    - In zsh: completing various glob modes.
 2. Completing **flags names and arguments**.  This info is inherently "upstream".
@@ -20,4 +21,5 @@
    - `ssh` -- this is equivalent to parsing all of shell!  i.e. the OSH parser.  (from Oliver Kiddle)
    - `awk`   
    - Regexes?  I always forget how spell character classes like `[[:space:]]`.
+
 
