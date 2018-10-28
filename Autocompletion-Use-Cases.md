@@ -1,9 +1,9 @@
 (Back to [[Shell Autocompletion]])
 
 1. Completing the **shell language** itself.  The knowledge to do this is all in the shell binary.
-  - Completing variable names for `${v<TAB>}`.
-  - Completing the shell's own builtins like `set -o <TAB>`.
-  - In zsh: completing various glob modes.
+   - Completing variable names for `${v<TAB>}`.
+   - Completing the shell's own builtins like `set -o <TAB>`.
+   - In zsh: completing various glob modes.
 2. Completing flags **names** and flag **arguments**.  This info is inherently "upstream".
   - ... for **common tools**, which can be grouped:
     - GNU coreutils and family tend to use the same syntax.  `bash_completion` treats them all the same.
