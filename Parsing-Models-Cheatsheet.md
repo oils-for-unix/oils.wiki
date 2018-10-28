@@ -30,7 +30,9 @@ One of the major motivations for OSH it to test this theory that Chet Ramey wrot
 
 Andy: In my opinion, this experiment was a **big success**.  The OSH parser is more maintainable and less buggy than bash's parser (although it's admittedly slower, being in Python).  bash is 20+ years old and they are still fixing corner cases involving matching `{ }` and `( )`.
 
-It's because their code s a **messy mix of yacc and arbitrary code**, and it would be better off as well-structured Turing-complete code.  The interface is messy and ill-defined.  Looking at `parse.y` in bash, there's much more C code there than there is yacc grammar.  The grammar solves maybe 25% of the problems you have.
+It's because their code s a **messy mix of yacc and C code**, and it would be better off as well-structured code (in C, or a higher level language).  The interface between the two models messy and ill-defined (and filled with global variables).
+
+Looking at `parse.y` in bash, there's much more C code there than there is yacc grammar.  The grammar solves maybe 25% of the problems you have.  And `subst.c` has a ton of ad hoc parsing code outside the grammar.
 
 ```
 $ wc -l parse.y
