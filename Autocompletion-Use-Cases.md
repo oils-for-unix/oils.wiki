@@ -23,3 +23,8 @@
    - Regexes?  I always forget how spell character classes like `[[:space:]]`.
 
 
+Notes:
+
+- `Shellac Protocol Proposal` handles #2 and #3.
+- It is not clear to me (andychu) if grammar-based approaches can handle #3 (in general).
+
