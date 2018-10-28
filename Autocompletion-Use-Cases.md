@@ -4,7 +4,7 @@
    - Completing variable names for `${v<TAB>}`.
    - Completing the shell's own builtins like `set -o <TAB>`.
    - In zsh: completing various glob modes.
-2. Completing flags **names** and flag **arguments**.  This info is inherently "upstream".
+2. Completing **flags names and arguments**.  This info is inherently "upstream".
    - ... for **common tools**, which can be grouped:
      - GNU coreutils and family tend to use the same syntax.  `bash_completion` treats them all the same.
      - tools in Go tend to use the `flags` package, which has a consistent syntax.
@@ -15,7 +15,7 @@
      - git
      - clang
      - npm?
-3. Parsing **languages within arguments**
+3. Completing **languages/DSLs within arguments**.
    - `sed -e` -- completing all the one letter commands with descriptions, completing the one letter flags with descriptions (from Oliver Kiddle)
    - `ssh` -- this is equivalent to parsing all of shell!  i.e. the OSH parser.  (from Oliver Kiddle)
    - `awk`   
