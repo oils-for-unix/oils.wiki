@@ -1,16 +1,21 @@
 (Back to [[Shell Autocompletion]])
 
-- Completing flags names and args
-- Families of tools
-  - GNU coreutils and family tend to use the same syntax.  `bash_completion` treats them all the same.
-  - tools in Go tend to use the `flags` package, which has a consistent syntax.
-- Rare tools
-  - [[Diversity in Command Line Syntax]] -- bash itself has a nonstandard flag syntax, `python -c`, `test`, etc.
-- Very Large Command Line Tools -- where it would be nicer to reuse the work from upstream
-  - git
-  - clang
-  - npm?
-- Parsing languages **within** arguments
+1. Completing the **shell language** itself.  The knowledge to do this is all in the shell binary.
+  - Completing variable names for `${v<TAB>}`.
+  - Completing the shell's own builtins like `set -o <TAB>`.
+  - In zsh: completing various glob modes.
+2. Completing flags **names** and flag **arguments**.  This info is inherently "upstream".
+  - ... for **common tools**, which can be grouped:
+    - GNU coreutils and family tend to use the same syntax.  `bash_completion` treats them all the same.
+    - tools in Go tend to use the `flags` package, which has a consistent syntax.
+  - ... for **unusual tools**
+    - [[Diversity in Command Line Syntax]] -- bash itself has a nonstandard flag syntax, `python -c`, `test`, etc.
+  - Completing **file system paths** is a special case of a flag argument.  The behavior here may be configurable **in the shell**, e.g. case-sensitivity.
+  - Very Large Command Line Tools -- it would be nicer to reuse the work from upstream.
+    - git
+    - clang
+    - npm?
+3. Parsing **languages within arguments**
   - `sed -e` -- completing all the one letter commands with descriptions, completing the one letter flags with descriptions (from Oliver Kiddle)
   - `ssh` -- this is equivalent to parsing all of shell!  i.e. the OSH parser.  (from Oliver Kiddle)
   - `awk`   
