@@ -17,6 +17,7 @@
      - npm?
    - NOTE: Completing **file system paths** is a special case of a flag argument.  The behavior here may be configurable **in the shell**, e.g. case-sensitivity.
 3. Completing **languages/DSLs within arguments**.
+   - This is generally a harder problem than completing args, because it may require recursive parsing.
    - `sed -e` -- completing all the one letter commands with descriptions, completing the one letter flags with descriptions (from Oliver Kiddle)
    - `ssh` -- this is equivalent to parsing all of shell!  i.e. the OSH parser.  (from Oliver Kiddle)
    - `awk`   
@@ -27,4 +28,5 @@ Notes:
 
 - `Shellac Protocol Proposal` handles #2 and #3.
 - It is not clear to me (andychu) if grammar-based approaches can handle #3 (in general).
+
 
