@@ -11,11 +11,11 @@
      - tools in Go tend to use the `flags` package, which has a consistent syntax.
    - ... for **unusual tools**
      - [[Diversity in Command Line Syntax]] -- bash itself has a nonstandard flag syntax, `python -c`, `test`, etc.
-   - Completing **file system paths** is a special case of a flag argument.  The behavior here may be configurable **in the shell**, e.g. case-sensitivity.
-   - Very Large Command Line Tools -- it would be nicer to reuse the work from upstream.
+   - **Very large** tools -- it would be nicer to reuse the work from upstream.
      - git
      - clang
      - npm?
+   - NOTE: Completing **file system paths** is a special case of a flag argument.  The behavior here may be configurable **in the shell**, e.g. case-sensitivity.
 3. Completing **languages/DSLs within arguments**.
    - `sed -e` -- completing all the one letter commands with descriptions, completing the one letter flags with descriptions (from Oliver Kiddle)
    - `ssh` -- this is equivalent to parsing all of shell!  i.e. the OSH parser.  (from Oliver Kiddle)
