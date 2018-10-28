@@ -26,7 +26,6 @@
 
 Notes:
 
-- `Shellac Protocol Proposal` handles #2 and #3.
+- [[Shellac Protocol Proposal]] handles #2 and #3.  #1 is up to the shell binary.
 - It is not clear to me (andychu) if grammar-based approaches can handle #3 (in general).
-
 
