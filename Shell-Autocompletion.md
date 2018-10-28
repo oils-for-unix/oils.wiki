@@ -18,6 +18,7 @@
   - [[Shellac Protocol Proposal]] (renamed from [[SHCOMP Protocol Proposal]])
   - [[CLAP Grammar Proposal]]
 - Design Notes
+  - [[Autocompletion Use Cases]]
   - [[Diversity in Command Line Syntax]]
   - [[Parsing Models Cheatsheet]]
 
