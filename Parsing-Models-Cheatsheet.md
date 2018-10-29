@@ -2,9 +2,9 @@
 
 From Zulip:
 
-### Models and Their Speed
+### Parsing Models and Their Computational Complexity
 
-NOTE: speed isn't the most important thing when consideringa  model; I think the more important issues are expressiveness (what can it parse), readability, and debuggability.
+NOTE: Speed isn't the most important thing when considering a model; I think the more important issues are expressiveness (what can it parse), readability, and debuggability.
 
 
 - Basic regexes (e.g. BRE grep/sed or ERE with awk, egrep): linear time matching, constant space
