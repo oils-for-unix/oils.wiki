@@ -14,7 +14,7 @@ Related: [[Unifying Make and Shell]]
 
 Oh is a new implementation of the [[Choc Shell|https://scholar.google.com/scholar?cluster=9993440116444147516]] in Go.  This master's thesis has a great historical overview of shells and a motivation for putting programming language features in a shell.
 
-[[NGS|https://github.com/ilyash/ngs]] ([[Blog by Ilya Sher|https://ilya-sher.org/]])-- Next Generation Unix Shell.  Idempotent actions.  Interactivity (browser UI).  Written in C.
+[[NGS|https://ngs-lang.org/]] ([[Blog by Ilya Sher|https://ilya-sher.org/category/ngs/]]) -- Next Generation Unix Shell.  Modern programming language built ground up for Ops tasks.  Written in C.
 
 [[Elvish|https://github.com/elves/elvish]] -- Goal: shell as a real programming language; structured data like lists and maps.  Relies on lambdas for e.g. control structures.  Extends output capture and pipelines to support structured data.  Non-POSIX syntax, but generally looks familiar to POSIX shell users (barewords as strings, prefix syntax, etc.).  Interactive shell enhancements.  Written in Go.
 
