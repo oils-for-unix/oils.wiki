@@ -87,7 +87,11 @@ echo -e '1\t2'
 
 ### Notes
 
-* Spec tests don't run in an isolated environment, but they should ([issue 42][]).  Right now I run them on Ubuntu 16.04.
+* Spec tests run in a semi-isolated environment.  It could be more isolated ([issue 42][]).
+  * Almost all tests should pass if you run them on an Ubuntu machine with bash 4.4 (e.g. Ubuntu 18.04).
+  * However, the tests tickle changes in **minor versions** of all shells, so to get everything to pass, you
+    should follow the instructions at the top of `test/spec-bin.sh`.  This builds shells from source.
+  * Right now I run them on Ubuntu 16.04.
 * It's OK to check in tests that don't pass on OSH yet.  This helps because it specifies the behavior we want to implement.  However, spec tests should not be submitted until they are green/yellow on OTHER shells.  (They can be disabled if the feature isn't implemented at all in a shell.)
    * To prevent failing test runs, adjust `--allowed-failures` in `test/spec.sh`.  For example, `--allowed-failures 3`
  will make the `sh_spec.py` framework exit `0` if there are exactly 3 red failures in the OSH column.  We only releaes OSH when all spec tests exit `0`.
