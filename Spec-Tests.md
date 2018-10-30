@@ -91,6 +91,7 @@ echo -e '1\t2'
   * Almost all tests should pass if you run them on an Ubuntu machine with bash 4.4 (e.g. Ubuntu 18.04).
   * However, the tests tickle changes in **minor versions** of all shells, so to get everything to pass, you
     should follow the instructions at the top of `test/spec-bin.sh`.  This builds shells from source.
+    * Making this easier is [issue 159](https://github.com/oilshell/oil/issues/159).
   * Right now I run them on Ubuntu 16.04.
 * It's OK to check in tests that don't pass on OSH yet.  This helps because it specifies the behavior we want to implement.  However, spec tests should not be submitted until they are green/yellow on OTHER shells.  (They can be disabled if the feature isn't implemented at all in a shell.)
    * To prevent failing test runs, adjust `--allowed-failures` in `test/spec.sh`.  For example, `--allowed-failures 3`
