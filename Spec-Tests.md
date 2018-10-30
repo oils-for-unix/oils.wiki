@@ -92,7 +92,8 @@ echo -e '1\t2'
   * However, the tests tickle changes in **minor versions** of all shells, so to get everything to pass, you
     should follow the instructions at the top of `test/spec-bin.sh`.  This builds shells from source.
     * Making this easier is [issue 159](https://github.com/oilshell/oil/issues/159).
-  * Right now I run them on Ubuntu 16.04.
+  * Right now I run them on Ubuntu 16.04 with the above binaries, but they should run on any Linux distro.
+  * OS X: TODO.  This has been tried but people are not regularly using it.
 * It's OK to check in tests that don't pass on OSH yet.  This helps because it specifies the behavior we want to implement.  However, spec tests should not be submitted until they are green/yellow on OTHER shells.  (They can be disabled if the feature isn't implemented at all in a shell.)
    * To prevent failing test runs, adjust `--allowed-failures` in `test/spec.sh`.  For example, `--allowed-failures 3`
  will make the `sh_spec.py` framework exit `0` if there are exactly 3 red failures in the OSH column.  We only releaes OSH when all spec tests exit `0`.
