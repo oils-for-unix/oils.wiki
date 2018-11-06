@@ -72,8 +72,11 @@ https://news.ycombinator.com/item?id=13630134
 
 * C++ has `constexpr`
 * Zig has `comptime` (I think the whole language can be evaluated at compile time?)
+  * printf implementation is an example: https://ziglang.org/documentation/0.1.1/#case-study-printf
 * Jai also has the ability to evaluate anything at compile time?  It's not released but I think there was a YouTube demo of it.
 * Rust: macros.  However they are still in flux.
+* Lua/Terra
+
 
 
 ### Types of Metaprogramming
