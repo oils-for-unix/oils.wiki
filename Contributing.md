@@ -92,8 +92,12 @@ OPy Compiler and Byterun
 
 See [opy/README.md](https://github.com/oilshell/oil/blob/master/opy/README.md).
 
-What Are Spec Tests?
---------------------
+Tips for Developing
+-------------------
 
-See [[Spec Tests]]
+- [[Spec Tests]] are very important!  Make sure you know how to run them quickly and maintain a fast, iterative development style.
+- [[Debugging Completion Scripts]] -- Use `--debug-file`!
+
+
+
 
