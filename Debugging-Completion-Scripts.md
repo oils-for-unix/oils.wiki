@@ -9,7 +9,7 @@ It helps to open two tmux panes, or two terminals side-by-side.  Then you can **
 ```
 $ mkfifo _tmp/debug  # named pipe
 
-$ scripts/complete.sh osh-trace  # do this on the LEFT.  
+$ misc/complete.sh osh-trace     # do this on the LEFT.  
                                  # Type commands here like 'source testdata/completion/git'.
 $ cat _tmp/debug                 # do this on the RIGHT.
 ```
