@@ -85,5 +85,11 @@ Because it will be easier for existing command line tools to implement this prot
 
 Process startup time is slow on Windows.  I think it has named pipes, but they might not be on the file system?  They might have their own namespace.
 
+### Advanced Ideas
+
+- If you start a coprocess pool, some requests might have **affinity** for certain replicas, i.e. to try to reuse a certain network connection.  The shell could allow the user to specify this logic in a small shell function.
+
+
+
 
 
