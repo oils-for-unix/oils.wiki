@@ -22,7 +22,7 @@ Suppose we have a Python command line tool that copies files to a cloud file sys
 cloudcopy foo.jpg //remote/myhome/mydir/
 ```
 
-(This could also be an R tool that does a linear regression, but let's use the above example to be concrete.  The idea is that a lot of the work is "startup time", not actually doing work.)
+(This could also be an R tool that does a linear regression, but let's use the above example to be concrete.  The idea is that a lot of the work is "startup time" like initializing libraries, not "actual work".)
 
 It could be converted to a FCLI coprocess by wrapping `main()` in a `while True` loop.
 
