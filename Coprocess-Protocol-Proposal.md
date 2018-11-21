@@ -74,8 +74,11 @@ The process may also just `exit 1` or `exit 123`, and that will be treated as `{
 
 Because it will be easier for existing command line tools to implement this protocol.  Many tools are written with global variables, or they are written in languages that don't freely thread anyway (Python, R, etc.).
 
-### Related
+### Use Cases
 
-[[Shellac Protocol Proposal]] -- this protocol for shell-independent command completion can build on top of the coprocess protocol.
+- I could have used this for [RAPPOR](https://github.com/google/rappor) and several other "data science" projects in R.
+- The [redo](https://redo.readthedocs.io/en/latest/) build system starts many short-lived processes.
+  - it starts many shell processes to intrepret rules, and many "tool" processes.
+- [[Shellac Protocol Proposal]] -- this protocol for shell-independent command completion can build on top of the coprocess protocol.  It has more of a structured request/response flavor than some command line tools, but that's fine.  FCLI works for both use cases.
 
 
