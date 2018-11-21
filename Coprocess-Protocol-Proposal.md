@@ -91,6 +91,20 @@ Because it will be easier for existing command line tools to implement this prot
   - it starts many shell processes to intrepret rules, and many "tool" processes.
 - [[Shellac Protocol Proposal]] -- this protocol for shell-independent command completion can build on top of the coprocess protocol.  It has more of a structured request/response flavor than some command line tools, but that's fine.  FCLI works for both use cases.
 
+### Relation to Bash Coprocesses
+
+Bash coprocesses communicate structured data over two file descriptors / pipes:
+
+http://wiki.bash-hackers.org/syntax/keywords/coproc
+
+They are not drop-in replacements for command line tools.
+
+FCLI uses at least 4 one-way pipes, in order to separate control (argv, status) from data (stdin/stdout).
+
+### stderr
+
+TODO: Should the shell capture stderr?  Or just use it as the normal logging/error stream?  Usage errors could be printed there.
+
 ### Windows?
 
 Process startup time is slow on Windows.  I think it has named pipes, but they might not be on the file system?  They might have their own namespace.
