@@ -8,7 +8,7 @@ The goal is to make shell scripts faster.  It can also make interactive completi
 
 ### Motivation / Analogy
 
-Many language runtimes start up slowly, especially when there are many libraries or a JIT involved: Python, Ruby, R, Julia, the JVM (including Clojure), etc.
+Many language runtimes start up slowly, especially when there are many libraries or a JIT compiler involved: Python, Ruby, R, Julia, the JVM (including Clojure), etc.
 
 Startup times seem to be getting worse in general.  Python 3 is faster than Python 2 in nearly all dimensions **except** startup time.
 
