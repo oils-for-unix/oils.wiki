@@ -10,7 +10,7 @@ The goal is to make shell scripts faster.  It can also make interactive completi
 
 Many language runtimes start up slowly, especially when there are many libraries or a JIT compiler involved: Python, Ruby, R, Julia, the JVM (including Clojure), etc.
 
-Startup times seem to be getting worse in general.  Python 3 is faster than Python 2 in nearly all dimensions **except** startup time.
+Process startup times seem to be getting worse in general.  Python 3 is faster than Python 2 in nearly all dimensions **except** startup time.
 
 Let's call the protocol **FCLI** for now.  There's a rough analogy to FastCGI and CGI.  CGI starts one process per request, while FastCGI handles multiple requests in a process.  (I think FastCGI is threaded unlike FCLI, but let's ignore that for now.)
 
@@ -80,5 +80,10 @@ Because it will be easier for existing command line tools to implement this prot
 - The [redo](https://redo.readthedocs.io/en/latest/) build system starts many short-lived processes.
   - it starts many shell processes to intrepret rules, and many "tool" processes.
 - [[Shellac Protocol Proposal]] -- this protocol for shell-independent command completion can build on top of the coprocess protocol.  It has more of a structured request/response flavor than some command line tools, but that's fine.  FCLI works for both use cases.
+
+### Windows?
+
+Process startup time is slow on Windows.  I think it has named pipes, but they might not be on the file system?  They might have their own namespace.
+
 
 
