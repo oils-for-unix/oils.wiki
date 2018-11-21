@@ -8,6 +8,11 @@ Welcome to the oil wiki!
 
 [[Oil Deployments]]
 
+## Protocol Designs
+
+* [[Coprocess Protocol Proposal]]
+* [[Shellac Protocol Proposal]] -- for shell-independent command-line completion.
+
 ## Shell
 
 [[Shell Security Problems]]
