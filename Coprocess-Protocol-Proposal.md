@@ -38,7 +38,7 @@ For worker #9, the shell might set variables like this:
 ```
 FCLI_REQUEST_FIFO=/tmp/cloudcopy-pool/request-fifo-9 \
 FCLI_RESPONSE_FIFO=/tmp/cloudcopy-pool/response-fifo-9 \
-  cloudcopy  # no args
+  cloudcopy  # no args; they'll be sent as "argv" requests
 ```
 
 The requests and responses will look like this.  Note the actual encoding will likely **not** be JSON, but I'm writing in JSON syntax for convenience.
@@ -55,6 +55,8 @@ The requests and responses will look like this.  Note the actual encoding will l
 # written by the cloudcopy process to response-fifo-9
 { "status": 0 }  # 0 on success, 1 on failure
 ```
+
+`stderr` is for logging.  `stdin` / `stdout` are used as usual.  We probably need to instruct the server to flush its streams in order to properly delimit requests (?).  We won't get an EOF because the pipes are open across multiple  requests.
 
 If you wanted to copy 1,000 files, you could start a pool of 20 or so coprocesses and drive them from an event loop.  You would only pay the startup time 20 times instead of 1000 times.
 
