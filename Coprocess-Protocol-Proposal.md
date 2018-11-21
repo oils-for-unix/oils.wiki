@@ -33,10 +33,12 @@ A shell would invoke such a process with these environment variables:
 - `FCLI_REQUEST_FIFO` -- read requests from this file system path (a named pipe)
 - `FCLI_RESPONSE_FIFO` -- write responses to this file system path (a named pipe)
 
-For worker #9, it would set variables like this:
+For worker #9, the shell might set variables like this:
 
 ```
-FCLI_REQUEST_FIFO=/tmp/cloudcopy-pool/request-fifo-9 FCLI_RESPONSE_FIFO=/tmp/cloudcopy-pool/response-fifo-9 cloudcopy  # no args
+FCLI_REQUEST_FIFO=/tmp/cloudcopy-pool/request-fifo-9 \
+FCLI_RESPONSE_FIFO=/tmp/cloudcopy-pool/response-fifo-9 \
+  cloudcopy  # no args
 ```
 
 The requests and responses will look like this.  Note the actual encoding will likely **not** be JSON, but I'm writing in JSON syntax for convenience.
