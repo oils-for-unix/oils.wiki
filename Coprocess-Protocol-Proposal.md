@@ -73,6 +73,12 @@ The process may also just `exit 1` or `exit 123`, and that will be treated as `{
 - `echo` -- for testing protocol conformance? 
 - `version` -- maybe?
 
+### Note: Shells are servers too!
+
+Shells are usually thought of as **clients** that drive coprocess "tools" in parallel.  But they can also be **servers**, i.e. processing multiple invocations of `sh -c` in a single process.
+
+Shells are often invoked recursively (including by redo).
+
 
 ### Why Coprocesses and not Multi-threaded Servers?
 
@@ -92,8 +98,3 @@ Process startup time is slow on Windows.  I think it has named pipes, but they m
 ### Advanced Ideas
 
 - If you start a coprocess pool, some requests might have **affinity** for certain replicas, i.e. to try to reuse a certain network connection.  The shell could allow the user to specify this logic in a small shell function.
-
-
-
-
-
