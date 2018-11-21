@@ -33,22 +33,34 @@ A shell would invoke such a process with these environment variables:
 - `FCLI_REQUEST_FIFO` -- read requests from this file system path (a named pipe)
 - `FCLI_RESPONSE_FIFO` -- write responses to this file system path (a named pipe)
 
+For worker #9, it would set variables like this:
+
+```
+FCLI_REQUEST_FIFO=/tmp/cloudcopy-pool/request-fifo-9 FCLI_RESPONSE_FIFO=/tmp/cloudcopy-pool/response-fifo-9 cloudcopy  # no args
+```
+
 The requests and responses will look like this.  Note the actual encoding will likely **not** be JSON, but I'm writing in JSON syntax for convenience.
 
 
-
 ```
+# written by the shell to request-fifo-9
 { argv: ["cloudcopy", "bar.jpg", "//remote/myhome/mydir"]
   env: {"PYTHONPATH": "."}   # optional ENV to override actual env.  May be ignored by some processes.
 }
 
 -> 
 
+# written by the cloudcopy process to response-fifo-9
 { "status": 0 }  # 0 on success, 1 on failure
 ```
 
-If you wanted to copy 1,000 files, you could start a pool of 20 or so coprocesses and drive them from an event loop.
+If you wanted to copy 1,000 files, you could start a pool of 20 or so coprocesses and drive them from an event loop.  You would only pay the startup time 20 times instead of 1000 times.
 
+In some cases, it would be possible to add a `--num-threads` option to your `cloudcopy` tool.  But there are many cases where something like FCLI would be easier to implement.  Wrapping `main()` is a fairly basic change.
+
+### Errors
+
+The process may also just `exit 1` or `exit 123`, and that will be treated as `{"status": 123}`.  A new coprocess will be started for the next request.
 
 ### List of Request Types
 
