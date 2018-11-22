@@ -120,6 +120,17 @@ FCLI uses at least 4 one-way pipes, in order to separate control (argv, status) 
 
 It would be nice for adoption to distribute a script like `fcli-lib.sh` or `fcli-lib.bash` that could call coprocesses in a transparent fashion. 
 
+### stdin problems
+
+Don't many tools read until EOF?  Consider a simple Python filter:
+
+```
+for line in sys.stdin:
+  print(line.upper())
+```
+
+It is somewhat hard to turn this into a coprocess, because the iterator wants an EOF event.  Won't it block forever waiting for the next line?  I guess that is why we need the FIFOs.
+
 ### stderr
 
 TODO: Should the shell capture stderr?  Or just use it as the normal logging/error stream?  Usage errors could be printed there.
