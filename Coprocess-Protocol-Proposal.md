@@ -8,9 +8,9 @@ The goal is to make shell scripts faster.  It can also make interactive completi
 
 ### Motivation / Analogy
 
-Many language runtimes start up slowly, especially when they include a JIT compiler or maybe libraries are loaded: Python, Ruby, R, Julia, the JVM (including Clojure), etc.
+Many language runtimes start up slowly, e.g. when they include a JIT compiler or when many libraries are loaded: Python, Ruby, R, Julia, the JVM (including Clojure), etc.
 
-Process startup times seem to be getting worse in general.  Python 3 is faster than Python 2 in nearly all dimensions **except** startup time.
+This problem seems to be getting worse.  Python 3 is faster than Python 2 in nearly all dimensions **except** startup time.
 
 Let's call the protocol **FCLI** for now.  There's a rough analogy to FastCGI and CGI.  CGI starts one process per request, while FastCGI handles multiple requests in a process.  (I think FastCGI is threaded unlike FCLI, but let's ignore that for now.)
 
