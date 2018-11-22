@@ -12,7 +12,7 @@ Many language runtimes start up slowly, e.g. when they include a JIT compiler or
 
 This problem seems to be getting worse.  Python 3 is faster than Python 2 in nearly all dimensions **except** startup time.
 
-Let's call the protocol **FCLI** for now.  There's a rough analogy to FastCGI and CGI.  CGI starts one process per request, while FastCGI handles multiple requests in a process.  (I think FastCGI is threaded unlike FCLI, but let's ignore that for now.)
+Let's call the protocol **FCLI** for now.  There's a rough analogy to FastCGI and CGI:  CGI starts one process per request, while FastCGI handles multiple requests in a process.  (I think FastCGI is threaded unlike FCLI, but let's ignore that for now.)
 
 ### Example / Sketch
 
