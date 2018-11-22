@@ -146,3 +146,19 @@ Process startup time is slow on Windows.  I think it has named pipes, but they m
 ### Advanced Ideas
 
 - If you start a coprocess pool, some requests might have **affinity** for certain replicas, i.e. to try to reuse a certain network connection.  The shell could allow the user to specify this logic in a small shell function.
+
+### Andy's Notes
+
+I wrote something like this a few years ago, but it assumed too much about the process.  It assumed that you controlled all I/O in the process.
+
+Places where you might not:
+
+- On errors, the Python interpreter prints a stack trace to stderr
+- R will randomly print warnings and other info to stderr !!!
+- Some libraries print to stderr on errors.
+
+It seems like this is mostly a problem for stderr.
+
+
+
+
