@@ -81,6 +81,18 @@ Shells are usually thought of as **clients** that drive coprocess "tools" in par
 
 Shells are often invoked recursively (including by redo).
 
+### Shell Implementation Strategy: Proxy Processes
+
+Internally, a shell can use a mechanism similar to subshells like `( myfunc )` and `myfunc | tee foo.txt`.  That is `myfunc` has to be run in a subprocess.
+
+So we can have a proxy process that is passed the file descriptors for a coprocess.  And then the shell can interact with the proxy process normally.  It can `wait()` on it, and it can redirect its output.
+
+Waiting simultaneously for a process exit  and an event from a pipe is somewhat annoying in Unix, requiring DJB's "self-pipe trick".  This turns the exit event into a I/O event.
+
+In a sense, this strategy is the **opposite** here.  We're turning an I/O event (coprocess prints `{"status": 0}` into a process exit event!
+
+The key is that `fork()` is very fast, but starting Python interpreters and JVMs is slow.  So this will still be a big win.
+
 
 ### Why Coprocesses and not Multi-threaded Servers?
 
