@@ -73,6 +73,7 @@ The process may also just `exit 1` or `exit 123`, and that will be treated as `{
 - `echo` -- for testing protocol conformance? 
 - `version` -- maybe?
 - `cd` -- instruct the process to change directories?  This should be straightforward in most (all?) languages.
+- `env` -- should this be a separate request, and not part of the `argv` request?  Not sure.
 
 
 ### Note: Shells are servers too!
