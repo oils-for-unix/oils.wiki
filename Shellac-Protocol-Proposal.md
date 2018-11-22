@@ -253,3 +253,7 @@ Because `touch $'\n'` breaks that protocol.
 
 - Maybe we can have a Shellac option for a **static descriptions**, like a `--help` or `--helpxml`.
 
+### Related
+
+- [[Coprocess Protocol Proposal]] -- This lives underneath.
+
