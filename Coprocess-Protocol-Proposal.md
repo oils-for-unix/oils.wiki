@@ -120,6 +120,24 @@ FCLI uses at least 4 one-way pipes, in order to separate control (argv, status) 
 
 It would be nice for adoption to distribute a script like `fcli-lib.sh` or `fcli-lib.bash` that could call coprocesses in a transparent fashion. 
 
+However bash can't even determine the length of a byte string, which limits the kind of protocols you can construct with it (i.e. length-prefixed).  (It counts unicode characters unreliably.)
+
+So bash will not be a client, but it can easily **invoke** a client, e.g. `fcli-driver`.
+
+Oil can be a "first-class" client.  That is, coprocesses can be substituted for batch processes **without a syntax change**.
+
+```
+foo() { foo-batch "$@"; }
+seq 3 | foo x y z >out.txt 2>err.txt  # runs batch job
+
+foo() { foo-coprocess "$@"; }
+seq 3 | foo x y z >out.txt 2>err.txt  # runs coprocess
+```
+
+
+
+
+
 ### stdin problems
 
 Don't many tools read until EOF?  Consider a simple Python filter:
