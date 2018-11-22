@@ -72,6 +72,8 @@ The process may also just `exit 1` or `exit 123`, and that will be treated as `{
 - `flush` -- flush stdout and stderr.  I think this will make it easier to delimit responses from adjacent commands.
 - `echo` -- for testing protocol conformance? 
 - `version` -- maybe?
+- `cd` -- instruct the process to change directories?  This should be straightforward in most (all?) languages.
+
 
 ### Note: Shells are servers too!
 
@@ -101,9 +103,17 @@ They are not drop-in replacements for command line tools.
 
 FCLI uses at least 4 one-way pipes, in order to separate control (argv, status) from data (stdin/stdout).
 
+### Can bash be a client?
+
+It would be nice for adoption to distribute a script like `fcli-lib.sh` or `fcli-lib.bash` that could call coprocesses in a transparent fashion. 
+
 ### stderr
 
 TODO: Should the shell capture stderr?  Or just use it as the normal logging/error stream?  Usage errors could be printed there.
+
+### cwd
+
+Do processes have to change directories?  It shouldn't be super hard for them to implement a `cd` command.  (The shell can optimize that away in some cases.)
 
 ### Windows?
 
