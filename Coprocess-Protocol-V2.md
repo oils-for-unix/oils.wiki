@@ -3,6 +3,8 @@
 - should support ALL processes.
 - The patches to existing tools should be both small and localized.
 
+The initial `Coprocess Protocol Proposal` was a bit fuzzy on these points.  It was more like my 2012 projects `fly` and `xmap`.
+
 ### Observations
 
 - We do not control every print statement in the program.
