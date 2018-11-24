@@ -1,9 +1,11 @@
 ### Design Constraints
 
-- should support ALL processes.
-- The patches to existing tools should be both small and localized.
+- Command line tools written in any langauge should be convertible to coprocesses.
+- The patches required to do this must be small and localized.
+  - For example, we shouldn't require modifying every print statement in the program and its dependencies!
+  - There shouldn't be any special cases, e.g. for handling `stdin`, `stderr`, EOF, etc.  
 
-The initial [[Coprocess Protocol Proposal]] was a bit fuzzy on these points.  It was more like my 2012 projects `fly` and `xmap`.
+The initial [[Coprocess Protocol Proposal]] would require too much modification to existing tools.  It was more like my 2012 projects `fly` and `xmap`.  That only handled command line tools that behaved in a particular way.
 
 ### Observations
 
@@ -27,4 +29,9 @@ foo.py < in.txt >out-err.txt 2>&1
 In the first case, the process is started with **three** files connected to its 3 descriptors.
 
 In the second case, the process is started with **two** files connected to its 3 descriptors.
+
+
+### TODO
+
+- Signals?  If you Ctrl-C in the client process, can it kill the whole coprocess?
 
