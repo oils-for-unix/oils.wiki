@@ -27,6 +27,9 @@ This is related: more general, but more complex.
 - [[Jai Demo: Relative Pointers|https://www.reddit.com/r/programming/comments/6d9usf/jai_demo_relative_pointers/]]
 - [[Object-Relative Addressing: Compressed Pointers in 64-bit Java Virtual Machines|http://users.elis.ugent.be/~leeckhou/papers/ecoop07.pdf]]
 - Reddit: Idea for [[Tiny Relative Pointers|https://www.reddit.com/r/ProgrammingLanguages/comments/7gzaas/tiny_relative_pointers/]].  Using the LSB for external vs. internal might be a good idea.  I also wanted a bit for const vs. non-const.
+- [Vertical object layout and compression for fixed heaps](https://scholar.google.com/scholar?cluster=18440495171488778499&hl=en&as_sdt=0,5&sciodt=0,5)
+  - TODO: Read this.  Does it take advantage of the fact that the heap is constant?
+
 
 ### Reducing Garbage Collection Pressure
 
