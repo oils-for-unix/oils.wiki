@@ -34,8 +34,11 @@ In the second case, the process is started with **two** files connected to its 3
 ### TODO
 
 - Signals?  If you Ctrl-C in the client process, can it kill the whole coprocess?
-- Do we need a lock file to prevent concurrent requests to the pipe?
-  - Each shell instance  could open its own?
-- What is the command to shut down a coprocess?
-  - I think it should just be ~/fcli/ or something.  or ~/.local/ ?
+- Process Management
+  - Do we need a lock file to prevent concurrent requests to the pipe?
+    - Each shell instance  could open its own?
+  - What is the command to shut down a coprocess?
+    - I think it should just be ~/fcli/ or something.  or ~/.local/ ?
+
+
 
