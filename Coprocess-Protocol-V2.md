@@ -41,3 +41,8 @@ In the second case, the process is started with **two** files connected to its 3
   - What is the command to shut down a coprocess?
     - I think it should just be ~/fcli/ or something.  or ~/.local/ ?
 
+### Prototype
+
+See https://github.com/oilshell/shell-protocols/tree/master/coprocess
+
+
