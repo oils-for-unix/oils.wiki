@@ -32,7 +32,7 @@ In the second case, the process is started with **two** files connected to its 3
 
 ### What Clients Look Like
 
-#### Clients for Shells with No support
+#### Clients for Shells Without FCLI Support
 
 ```
 #!/bin/sh
@@ -48,8 +48,6 @@ exec fcli-invoke --fcli-socket /tmp/redoifchange -- redo-ifchange "$@"
 #### Oil Client
 
 We can save the exec() of fcli-invoke.  Just build it in.  Maybe that should just be a builtin so it can behave both ways?
-
-
 
 
 
