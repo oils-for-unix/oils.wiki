@@ -7,7 +7,7 @@
 
 Maybe:
 
-- In addition to crash dumps, potentially better tracing (`set -x` and `$PS4`).
+- In addition to crash dumps, potentially better **tracing** (`set -x` and `$PS4`).
 
 Not implemented:
 
