@@ -13,7 +13,7 @@ NOTE: Speed isn't the most important thing when considering a model; I think the
   - `LR(1)` grammar (yacc): `O(n)`, accepting all the limitations with shift-reduce conflicts and such
   - `LL` grammar
     - Python's pgen: `LL(1)` which can be matched in `O(n)` time.
-    - ANTLR: started out as `LL(k)` which I believe is also `O(n)`, but ANTLR v4 introduced a more poweful model.
+    - ANTLR: started out as `LL(k)` which I believe is also `O(n)`, but ANTLR v4 introduced a more powerful model `ALL(*)` (“all-star”).
 - PEG: exponential backtracking or linear time memoized packrat parsing.
 - Turing complete code: you can write arbitrarily slow code, but people generally don't, because it's **obvious** when you have an `O(n^2)` loop or are doing exponential backtracking.
 
