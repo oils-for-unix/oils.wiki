@@ -12,13 +12,12 @@ Maybe:
 Not implemented:
 
 - Portable .rc files?  To solve the admin problem on remote servers.
-- Migration path to a better language in Oil!
+- Migration path to a better language: Oil!
 
 [coprocess]: https://github.com/oilshell/shell-protocols/tree/master/coprocess
 
 ### Oil Carrots
 
 It's too early for this since it isn't implemented :-/   There are some potential benefits listed on [Why Create a New Unix Shell?](http://www.oilshell.org/blog/2018/01/28.html)
-
 
 
