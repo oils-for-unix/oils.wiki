@@ -13,6 +13,8 @@ Not implemented:
 
 - Portable .rc files?  To solve the admin problem on remote servers.
 - Migration path to a better language: Oil!
+  - Could write inline function calls and expressions, e.g. `echo $f(x, y)`
+
 
 [coprocess]: https://github.com/oilshell/shell-protocols/tree/master/coprocess
 
