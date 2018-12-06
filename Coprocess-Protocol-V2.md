@@ -30,6 +30,28 @@ In the first case, the process is started with **three** files connected to its 
 
 In the second case, the process is started with **two** files connected to its 3 descriptors.
 
+### What Clients Look Like
+
+#### Clients for Shells with No support
+
+```
+#!/bin/sh
+exec fcli-invoke --fcli-socket /tmp/redoifchange -- redo-ifchange "$@"
+```
+
+- What about configuration?
+  - concurrency?  
+  - falling back to the batch client?  Does the user need the option to use redo-ifchange in batch mode?
+  - the real binary lives in /usr/bin, and wrapper lives somewhere else on $PATH?  Like in ~/bin ?
+
+
+#### Oil Client
+
+We can save the exec() of fcli-invoke.  Just build it in.  Maybe that should just be a builtin so it can behave both ways?
+
+
+
+
 
 ### TODO
 
@@ -40,9 +62,10 @@ In the second case, the process is started with **two** files connected to its 3
     - Each shell instance  could open its own?
   - What is the command to shut down a coprocess?
     - I think it should just be ~/fcli/ or something.  or ~/.local/ ?
+- Configuration for concurrency
+
 
 ### Prototype
 
 See https://github.com/oilshell/shell-protocols/tree/master/coprocess
-
 
