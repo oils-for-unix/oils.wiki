@@ -2,7 +2,23 @@
 
 - Shell crash dumps.  Implemented with `OSH_CRASH_DUMP_DIR` but not documented / deployed.  
 - Lower latency with coprocesses.  [Prototyped][coprocess] but not yet in OSH.
+- Better parse time and runtime error messages.  The infrastructure is there, but it needs more polish.
+- Minor: OSH has a `repr` builtin which may aid in debugging.
 
+Maybe:
+
+- In addition to crash dumps, potentially better tracing (`set -x` and `$PS4`).
+
+Not implemented:
+
+- Portable .rc files?  To solve the admin problem on remote servers.
 
 [coprocess]: https://github.com/oilshell/shell-protocols/tree/master/coprocess
+
+### Oil Carrots
+
+It's too early for this since it isn't implemented :-/   There are some potential benefits listed on [Why Create a New Unix Shell?](http://www.oilshell.org/blog/2018/01/28.html)
+
+
+
 
