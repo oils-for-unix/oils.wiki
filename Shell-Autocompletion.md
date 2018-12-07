@@ -31,10 +31,9 @@
 Are these commonly used?
 
 - Python: [argcomplete](https://github.com/kislyuk/argcomplete) for the stdlib argparse module
+- Go: [cobra](https://github.com/spf13/cobra), has the ability to generate bash completions.
 - Rust: [clap-rs](https://github.com/clap-rs/clap)
 - Haskell: [bash completion for optparse-applicative](https://github.com/pcapriotti/optparse-applicative/wiki/Bash-Completion)
-
-
 
 
 ### Things I've Learned about Shell Auto-Completion (So Far)
