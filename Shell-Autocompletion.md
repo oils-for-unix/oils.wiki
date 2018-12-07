@@ -64,6 +64,9 @@ Here is a draft of an Oil blog post:
   - It doesn't constantly redraw the line like readline! (argh)
 - Thomas Ballinger (contributor to the BPython shell) has a [great blog](http://ballingt.com/blog/) about Terminals.
   - It's easier to draw stuff below the prompt than above the prompt.
+- Emacs and xonsh already do something like Shellac!!!  They shell out to bash.
+  - https://github.com/szermatt/emacs-bash-completion
+  - https://github.com/xonsh/xonsh/blob/master/xonsh/completers/bash_completion.py
 
 
 ### Big questions
