@@ -34,6 +34,7 @@ Are these commonly used?
 - Go: [cobra](https://github.com/spf13/cobra), has the ability to generate bash completions.
 - Rust: [clap-rs](https://github.com/clap-rs/clap)
 - Haskell: [bash completion for optparse-applicative](https://github.com/pcapriotti/optparse-applicative/wiki/Bash-Completion)
+- google gflags for C++, Java, etc. ?
 
 
 ### Things I've Learned about Shell Auto-Completion (So Far)
@@ -53,10 +54,7 @@ Here is a draft of an Oil blog post:
   - clang
   - `git --listcmds`
   - Ryan Prior used https://github.com/davetron5000/gli (a Ruby command line parser) for Conjur tools and got completion info from GLI data structures.
-- Some libraries handle their own completion.
-  - Python argparse
-  - Rust rs-clap
-  - google gflags ?
+- Some libraries handle their own completion.  See the list above.
 - Grammars / pure-declarative approaches are probably good enough for 90% of completions, but not the (IMO) most important use cases like `git`.
 - Grammar-based approaches have been tried in the past
   - [mbrubeck/compleat on Github](https://github.com/mbrubeck/compleat)
