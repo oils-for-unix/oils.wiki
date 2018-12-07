@@ -67,6 +67,7 @@ Here is a draft of an Oil blog post:
 - Emacs and xonsh already do something like Shellac!!!  They shell out to bash.
   - https://github.com/szermatt/emacs-bash-completion
   - https://github.com/xonsh/xonsh/blob/master/xonsh/completers/bash_completion.py
+  - Closh gets completions from bash, zsh, and fish!
 
 
 ### Big questions
