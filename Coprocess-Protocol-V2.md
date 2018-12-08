@@ -41,6 +41,9 @@ exec fcli-invoke --fcli-socket /tmp/redoifchange -- redo-ifchange "$@"
 
 - What about configuration?
   - concurrency?  
+  - env vars to pass
+  - whether we should use descriptor passing or copying with named pipes (e.g. for pure Python 2 processes without
+    recvmsg)
   - falling back to the batch client?  Does the user need the option to use redo-ifchange in batch mode?
   - the real binary lives in /usr/bin, and wrapper lives somewhere else on $PATH?  Like in ~/bin ?
 
@@ -70,6 +73,4 @@ See https://github.com/oilshell/shell-protocols/tree/master/coprocess
 ### Open Issues
 
 - Can JVM call dup2() ?   Can it `recvmsg()` a file descriptor?
-
-
 
