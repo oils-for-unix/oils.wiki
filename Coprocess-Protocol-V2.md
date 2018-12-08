@@ -69,5 +69,7 @@ See https://github.com/oilshell/shell-protocols/tree/master/coprocess
 
 ### Open Issues
 
-- Can JVM call dup2() ?   Can it receive a Unix socket?
+- Can JVM call dup2() ?   Can it `recvmsg()` a file descriptor?
+
+
 
