@@ -67,3 +67,7 @@ We can save the exec() of fcli-invoke.  Just build it in.  Maybe that should jus
 
 See https://github.com/oilshell/shell-protocols/tree/master/coprocess
 
+### Open Issues
+
+- Can JVM call dup2() ?   Can it receive a Unix socket?
+
