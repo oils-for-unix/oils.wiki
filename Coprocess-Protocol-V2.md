@@ -33,6 +33,19 @@ In the first case, the process is started with **three** files connected to its 
 
 In the second case, the process is started with **two** files connected to its 3 descriptors.
 
+
+### Configuration for FCLI Binaries
+
+- concurrency policy
+- env vars to pass -- all, none, or a specific list
+- whether we should use descriptor passing or copying with named pipes (e.g. for pure Python 2 processes without
+  recvmsg)
+  - is there another protocol for JVM and node.js?  i.e. things without `dup2()`?  Or it sounds like you can do
+    `setOut(...)`
+- falling back to the batch client?  Does the user need the option to use redo-ifchange in batch mode?
+  - the real binary lives in /usr/bin, and wrapper lives somewhere else on $PATH?  Like in ~/bin ?
+
+
 ### What Clients Look Like
 
 #### Clients for Shells Without FCLI Support
@@ -41,15 +54,6 @@ In the second case, the process is started with **two** files connected to its 3
 #!/bin/sh
 exec fcli-invoke --fcli-socket /tmp/redoifchange -- redo-ifchange "$@"
 ```
-
-- What about configuration?
-  - concurrency?  
-  - env vars to pass
-  - whether we should use descriptor passing or copying with named pipes (e.g. for pure Python 2 processes without
-    recvmsg)
-  - falling back to the batch client?  Does the user need the option to use redo-ifchange in batch mode?
-  - the real binary lives in /usr/bin, and wrapper lives somewhere else on $PATH?  Like in ~/bin ?
-
 
 #### Oil Client
 
