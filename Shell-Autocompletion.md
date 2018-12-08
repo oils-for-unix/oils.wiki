@@ -21,7 +21,8 @@
   - [[Autocompletion Use Cases]]
   - [[Diversity in Command Line Syntax]]
   - [[Parsing Models Cheatsheet]]
-  - [[Parsing Shell Quotes Requires Parsing the Whole Language]]
+  - [[Parsing Shell Quotes Requires Parsing the Whole Language]] 
+  - [[Startup Time Measurements]]
 - Andy Questions / Research
   - Can we reuse fish's man page parser?  It's a Python script.
   - How is zsh's 7000-line `git` completion generated?  Can we reuse some of that logic?
