@@ -15,4 +15,5 @@ Back to [[Coprocess Protocol V2]]
 - Rust should be able to call libc ?
 - Ruby, Perl, PHP, etc.
 
+Ruby can start slowly and there are many command line tools written with it, so this is a good use case.
 
