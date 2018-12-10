@@ -5,8 +5,8 @@ Back to [[Coprocess Protocol V2]]
   - Python 2 has `dup2()` but **not** `recvmsg()`
   - Python 3 has both
 - R: probably need a C extension for `dup2()`
-- JVM: Jakub D did an experiment in Clojure.  `System.setOut` and `System.setErr` seem to work.
-  - The JVM will print sit stack traces there.
+- JVM: Jakub D did an experiment in Clojure (see #shell-completion thread on Zulip "Closh").  `System.setOut` and `System.setErr` seem to work.
+  - The JVM will prints its stack traces there.
 - node.js: maybe monkey patch `process.stdout` and `process.stderr`?
 
 ### TODO
