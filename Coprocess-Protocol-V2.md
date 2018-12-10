@@ -1,6 +1,6 @@
 (Back to [[Shell Autocompletion]])
 
-Related: [[Coprocess Protocol Language Support]]
+Related: [[Coprocess Language Support]]
 
 ### Design Constraints
 
