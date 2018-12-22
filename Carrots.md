@@ -5,7 +5,7 @@
 - Lower latency with **coprocesses**.  [Prototyped][coprocess], but not yet in OSH.
 - Better parse time and runtime **error messages**.  The infrastructure is there, but it needs more polish.
 - Minor: OSH has a `repr` builtin which may aid in debugging.
-- Simpler configuration
+- Simpler configuration: a single `~/.config/oil/oshrc` file.
   - No rat's nest of startup files.  Easier to put in a `dotfiles` repo.
 
 
@@ -25,5 +25,6 @@ Not implemented:
 ### Oil Carrots
 
 It's too early for this since it isn't implemented :-/   There are some potential benefits listed on [Why Create a New Unix Shell?](http://www.oilshell.org/blog/2018/01/28.html)
+
 
 
