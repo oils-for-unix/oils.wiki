@@ -1,9 +1,13 @@
 ### Why should anyone use OSH over bash?
 
+- More accurate shell completion (TODO: descrbie)
 - Shell **crash dumps**.  Implemented with `OSH_CRASH_DUMP_DIR` but not documented / deployed.  
 - Lower latency with **coprocesses**.  [Prototyped][coprocess] but not yet in OSH.
 - Better parse time and runtime **error messages**.  The infrastructure is there, but it needs more polish.
 - Minor: OSH has a `repr` builtin which may aid in debugging.
+- Simpler configuration
+  - No rat's nest of startup files.  Easier to put in a `dotfiles` repo.
+
 
 Maybe:
 
