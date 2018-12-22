@@ -6,7 +6,6 @@
 - More accurate **interactive completion** (TODO: link to post describing this)
 - Shell **crash dumps**.  Implemented with `OSH_CRASH_DUMP_DIR` but not documented / deployed.  
 - Lower latency with **coprocesses**.  [Prototyped][coprocess], but not yet in OSH.
-
 - Minor: OSH has a `repr` builtin which may aid in debugging.
 - Simpler configuration: a single `~/.config/oil/oshrc` file.
   - No rat's nest of startup files.  Easier to put in a `dotfiles` repo.
