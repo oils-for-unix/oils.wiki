@@ -4,11 +4,13 @@
   - Added options like `set -o strict-array` for even better behavior (sacrificing compatibility)
 - Better parse time and runtime **error messages**.  The infrastructure is there, but it needs more polish.
 - More accurate **interactive completion** (TODO: link to post describing this)
-- Shell **crash dumps**.  Implemented with `OSH_CRASH_DUMP_DIR` but not documented / deployed.  
-- Lower latency with **coprocesses**.  [Prototyped][coprocess], but not yet in OSH.
-- Minor: OSH has a `repr` builtin which may aid in debugging.
-- Simpler configuration: a single `~/.config/oil/oshrc` file.
+- Simpler **configuration**: a single `~/.config/oil/oshrc` file.
   - No rat's nest of startup files.  Easier to put in a `dotfiles` repo.
+- Easier to debug
+  - Shell **crash dumps**.  Implemented with `OSH_CRASH_DUMP_DIR` but not documented / deployed.  
+  - `--debug-file` flag
+  - `repr` builtin 
+- Future: Lower latency with **coprocesses**.  [Prototyped][coprocess], but not yet in OSH.
 
 Maybe:
 
@@ -26,6 +28,4 @@ Not implemented:
 ### Oil Carrots
 
 It's too early for this since it isn't implemented :-/   There are some potential benefits listed on [Why Create a New Unix Shell?](http://www.oilshell.org/blog/2018/01/28.html)
-
-
 
