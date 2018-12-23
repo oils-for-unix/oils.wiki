@@ -1,5 +1,9 @@
 Blog Theme
 
+[[Language Design and Theory of Computation]] -- CFGs aren't powerful enough.  Java has two grammars.
+
+[[Why Lexing and Parsing Should Be Separate]]
+
 https://news.ycombinator.com/item?id=13821829 -- Real parsers are hand-written; they use code generators or meta-languages.
 
 https://news.ycombinator.com/item?id=13041646 -- metalanguage feedback in response to old META II paper.  Ruby parser is complex.  JRuby parser is an example of writing two parsers.
@@ -10,7 +14,7 @@ https://news.ycombinator.com/item?id=15713825 -- someone who thinks parsing lang
 
 https://news.ycombinator.com/item?id=14379114 -- Walter Bright overstating the applicability of CFGs
 
-[[Language Design and Theory of Computation]] -- CFGs aren't powerful enough.  Java has two grammars.
+
 
 Note about error messages: are parse errors really hard?  They all seem similar, as long as you have location info?  Python doesn't seem to have any special handling of parse errors.  It uses a grammmar.  
 
