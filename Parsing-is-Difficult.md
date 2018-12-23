@@ -2,7 +2,7 @@ Blog Theme
 
 [[Language Design and Theory of Computation]] -- CFGs aren't powerful enough.  Java has two grammars.
 
-[[Why Lexing and Parsing Should Be Separate]]
+[[Why Lexing and Parsing Should Be Separate]] -- criticism of PEGs
 
 https://news.ycombinator.com/item?id=13821829 -- Real parsers are hand-written; they use code generators or meta-languages.
 
