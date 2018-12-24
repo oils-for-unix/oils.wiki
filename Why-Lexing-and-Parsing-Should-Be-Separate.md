@@ -18,3 +18,7 @@ Threads/comments:
 - https://www.reddit.com/r/ProgrammingLanguages/comments/a80stl/are_there_any_languages_that_use_a_peg_in_their/ec9lvko/
 - https://www.reddit.com/r/ProgrammingLanguages/comments/9plvqa/question_about_language_creation_tools/e82yvvy/?context=8&depth=9
 
+Not a strawman:
+
+https://fosdem.org/2019/schedule/event/perl6newtool/ - *The great part is that you no longer need to split your language implementation in traditional phases: lexer, parser, etc.* -- IMO this is a mistake, at least for medium/large languages.
+
