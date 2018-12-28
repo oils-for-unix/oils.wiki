@@ -189,7 +189,7 @@ dash / busybox ash (same lineage)
 
 busybox hush -- shell in one file.
 
-yash -- ground up.  Includes line editing library.  Debian package.
+[yash](https://yash.osdn.jp/index.html.en) -- *Yash, yet another shell, is a POSIX-compliant command line shell written in C99 (ISO/IEC 9899:1999). Yash is intended to be the most POSIX-compliant shell in the world while supporting features for daily interactive and scripting use.* 
 
 zsh (not POSIX compatible by default) 
 
