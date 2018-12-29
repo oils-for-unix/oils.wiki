@@ -8,7 +8,7 @@
   - No rat's nest of startup files.  Easier to put in a `dotfiles` repo.
 - Easier to debug
   - Shell **crash dumps**.  Implemented with `OSH_CRASH_DUMP_DIR` but not documented / deployed.  
-  - `--debug-file` flag
+  - `--debug-file` flag (TODO: Add `debug` or `debug-file` builtin for completion scripts.)
   - `repr` builtin 
 - Future: Lower latency with **coprocesses**.  [Prototyped][coprocess], but not yet in OSH.
 
