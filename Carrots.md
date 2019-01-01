@@ -1,7 +1,7 @@
 ### Why should anyone use OSH over bash?
 
 - **Removed many bash warts** (e.g. with arrays and arithmetic) while still maintaining high compatibility
-  - Added options like `set -o strict-array` for even better behavior (sacrificing compatibility)
+  - Added options like `set -o strict-array` for even better behavior (for situations where you don't need bash compatibility)
 - Better parse time and runtime **error messages**.  The infrastructure is there, but it needs more polish.
 - More accurate **interactive completion** (TODO: link to post describing this)
 - Upcoming: better UI for interactive completion.  (It's better than bash, but less fancy than zsh or fish.)
