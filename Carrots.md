@@ -4,6 +4,7 @@
   - Added options like `set -o strict-array` for even better behavior (sacrificing compatibility)
 - Better parse time and runtime **error messages**.  The infrastructure is there, but it needs more polish.
 - More accurate **interactive completion** (TODO: link to post describing this)
+- Upcoming: better UI for interactive completion.  (It's better than bash, but less fancy than zsh or fish.)
 - Simpler **configuration**: a single `~/.config/oil/oshrc` file.
   - No rat's nest of startup files.  Easier to put in a `dotfiles` repo.
 - Easier to debug
