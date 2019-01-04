@@ -76,7 +76,7 @@ Oh is a new implementation of the [[Choc Shell|https://scholar.google.com/schola
 [tree-sitter-bash](https://github.com/tree-sitter/tree-sitter-bash) -- grammar.js is 512 lines?  There's also C++ code?
   - for [bash-language-server](https://github.com/mads-hartmann/bash-language-server])
 
-## Academic Shell Parsers
+## Academic Projects
 
 - The Colis/Morbig project above
 - [Smoosh: The Symbolic, Mechanized, Observable, Operational Shell](http://shell.cs.pomona.edu/) - Formalizing POSIX shell.  Implementation in OCaml.
