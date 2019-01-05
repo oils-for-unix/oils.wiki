@@ -156,3 +156,8 @@ https://news.ycombinator.com/item?id=13630134
   - didn't like his terminology of "heterogeneous" and "homogeneous", to mean 2-language vs. 1-language
     - this was even different than a paper cited
 
+### Use Cases
+
+- [vtparse state machine](https://www.reddit.com/r/ProgrammingLanguages/comments/aazbwp/habermanvtparse_a_library_to_parse_terminal/)
+- [Treesitter grammars](http://tree-sitter.github.io/tree-sitter/creating-parsers#starting-to-define-the-grammar) -- e.g. C++ is defined in terms of C subset, and TypeScript is defined in terms of JavaScript subset
+
