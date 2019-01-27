@@ -77,6 +77,7 @@ https://news.ycombinator.com/item?id=13630134
 * Jai also has the ability to evaluate anything at compile time?  It's not released but I think there was a YouTube demo of it.
 * Rust: macros.  However they are still in flux.
 * Lua/Terra
+* [Spiral Language](https://github.com/mrakgr/The-Spiral-Language) -- functional language for machine learning with "first-class staging"
 
 [Comments on "Outperforming everything with anything Python? Sure, why not?"](https://news.ycombinator.com/item?id=19012369)
 
