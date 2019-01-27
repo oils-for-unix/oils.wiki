@@ -12,6 +12,7 @@ Idea: Use "Lisp-like AST metaprogramming, but with Syntax".
   - `@sayhello()` for macro invocation
   - http://docs.julialang.org/en/stable/manual/metaprogramming/
   - https://en.wikibooks.org/wiki/Introducing_Julia/Metaprogramming
+  - LMS-like technique in Julia: [A practical relational query compiler in 500 lines of code](http://scattered-thoughts.net/blog/2016/10/11/a-practical-relational-query-compiler-in-500-lines/)
 - Elixir metaprogramming uses `quote/end` for quotation, and `unquote` for interpolation. (In fact the entire Elixir language appears to be done with AST metaprogramming, since it's on top of Erlang.)
   - `defmacro` for macros, arguments unevaluated
   - Monkey language macro system is based on Elixir's system: 
