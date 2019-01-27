@@ -77,7 +77,7 @@ https://news.ycombinator.com/item?id=13630134
 * Rust: macros.  However they are still in flux.
 * Lua/Terra
 
-
+[Comments on "Outperforming everything with anything Python? Sure, why not?"](https://news.ycombinator.com/item?id=19012369)
 
 ### Types of Metaprogramming
 
