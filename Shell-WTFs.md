@@ -19,6 +19,7 @@ Other:
 - issue #3, arithmetic parsing at runtime
   - this is actually ShellShock-like behavior in not just bash, but bash and all ksh derivatives!  
 - `eval` and `echo` shouldn't implicitly join multiple args -- this is a confusion of strings and arrays
+  - someone at RC was confused about this
 - `trap` shouldn't take a string to be eval'd?  Why not the name of a function?
 - multiple expression languages per type, leads to WTFs
   - `(( a = b ))` is assignment of variable names
