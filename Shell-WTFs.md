@@ -17,6 +17,7 @@ Other:
 - `getopts` builtin is implemented in all shells, but `OPTIND` is a global variable with wildly diverging behavior.  There's no reliable way to tell when it should be reset, because `getopts` is called in a loop.  This is a fundamental design flaw.
   - it also sets globals `OPTARG` and the second `opt` argument
 - issue #3, arithmetic parsing at runtime
+  - this is actually ShellShock-like behavior in not just bash, but bash and all ksh derivatives!  
 - `eval` and `echo` shouldn't implicitly join multiple args -- this is a confusion of strings and arrays
 - `trap` shouldn't take a string to be eval'd?  Why not the name of a function?
 - multiple expression languages per type, leads to WTFs
