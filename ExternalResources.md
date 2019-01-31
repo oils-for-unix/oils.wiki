@@ -102,6 +102,8 @@ Oh is a new implementation of the [[Choc Shell|https://scholar.google.com/schola
    - *Built-in concurrency, including cross-machine concurrency.*
    - *Strong type checking at stream-header-read time.*
 
+[streem|https://github.com/matz/streem] (by Matz, creator of Ruby) -- *Streem is a stream based concurrent scripting language. It is based on a programming model similar to the shell, with influences from Ruby, Erlang, and other functional programming languages.*
+
 ## Interactive Shells
 
 This section is for shells which are only interactive -- they do not define a new syntax for programming, i.e. they borrow the syntax from another language or combination of languages.
