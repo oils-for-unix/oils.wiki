@@ -110,6 +110,7 @@ Escaping constructs: `\`, `'single quotes'`, `"double quotes"`, and `$'C-style s
 - arbitrary `CompoundWord` to `regcomp()` input, where characters like `[` are special too
 - respect `\` escape in `read` without `-r`
 * `\n` outside of double quotes evalutes to `n`.  Inside double quotes, it's `\n` (which is the same as the behavior inside single quotes).  Note that neither evalutes to a newline!  That only happens with `$'\n'`.
+* The quoting of `$(command subs)` is different than that of `\`backticks\``, e.g. with respect to double quotes.  This is very confusing and shell behaviors diverge once you have 2 or 3 levels of quoting.
 
 # Too Many Lexer Modes
 
