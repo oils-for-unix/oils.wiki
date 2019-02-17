@@ -2,6 +2,8 @@ Welcome to the oil wiki!
 
 [[Contributing]] / [[Spec Tests]]
 
+[[How To Test OSH]]
+
 [[Project Goals]] / [[Carrots]]
 
 [[External Resources|ExternalResources]] -- External Resources on Unix shells, programming language design, and implementation
