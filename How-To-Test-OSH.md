@@ -70,7 +70,10 @@ oil_repo=~/git/oilshell/oil
 
 ```
 
-My ~/.bashrc file loads my own custom completions, as well as the temporary fork of bash-completion in ~/git/oilshell/bash-completion` (URL above).
+The `.bashrc` loads my own custom completions, which fall back on the temporary fork of bash-completion (URL above):
 
+Example:
 
-
+```
+. ~/git/oilshell/bash-completion/osh_completion` # this script is a modified version of bash_completion
+```
