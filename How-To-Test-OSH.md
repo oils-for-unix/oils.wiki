@@ -18,6 +18,7 @@ Run `./configure`, `make`, `sudo ./install` -- as described in the [INSTALL.txt]
 - The startup file is `~/.config/oil/oshrc`
   - Make an `~/.oshrc` symlink if that gets annoying to type.
 -  Our temporary fork of the bash-completion project has some required features: https://github.com/oilshell/bash-completion
+   - Check out branch `dev/osh-release-0.6.pre15`
 
 ### Useful Features for Testing
 
@@ -70,9 +71,7 @@ oil_repo=~/git/oilshell/oil
 
 ```
 
-The `.bashrc` loads my own custom completions, which fall back on the temporary fork of bash-completion (URL above, branch `dev/osh-release-0.6.pre15`):
-
-Example:
+The `.bashrc` loads my own custom completions, which fall back on the temporary fork of bash-completion (URL and branch above).  Example:
 
 ```
 . ~/git/oilshell/bash-completion/osh_completion` # this script is a modified version of bash_completion
