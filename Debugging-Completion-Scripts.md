@@ -2,6 +2,8 @@
 
 Context: [Running Bash Completion Scripts with OSH](http://www.oilshell.org/blog/2018/10/10.html)
 
+Related: [[How To Test OSH]]
+
 Reading and debugging completion scripts is difficult.  Here is a way OSH helps.  This can certainly be improved.
 
 It helps to open two tmux panes, or two terminals side-by-side.  Then you can **type on the left** and see **debug logs on the right**.
