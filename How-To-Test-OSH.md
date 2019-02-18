@@ -21,13 +21,40 @@ Run `./configure`, `make`, `sudo ./install` -- as described in the [INSTALL.txt]
 
 ### Useful Features for Testing
 
-- Run `osh` with `OSH_HIJACK_SHEBANG=/usr/local/bin/osh` 
-- `--debug-file`
-  - Also see [[Debugging Completion Scripts]]
+- Run `osh` with `OSH_HIJACK_SHEBANG=<shell>`
+
+Example:
+
+```
+OSH_HIJACK_SHEBANG=$(which osh) osh -c 'echo hi; ./myscript.sh'
+
+# Now myscript.sh will be excuted with OSH if its shebang looks like #!/bin/sh or #!/bin/bash.
+```
+
+- `--debug-file` is a file to write log messages to.  It's useful to make it a FIFO / named pipe.
+
+In tmux, I open up a shell with `--debug-file tmp/debug`  on the LEFT, and `cat _tmp/debug` on the RIGHT.
+
+Example:
+
+```
+$ mkfifo _tmp/debug  # named pipe
+
+$ osh --debug-file _tmp/debug    # do this on the LEFT.  
+                                 # You can also set -x and PS4='+$LINENO '
+                                 # Type commands here like 'source testdata/completion/git'.
+$ cat _tmp/debug                 # do this on the RIGHT.
+```
+
+Also see [[Debugging Completion Scripts]]
+
 
 ### Channels for Feedbak
 
 - [File issues on Github](https://github.com/oilshell/oil/issues)
 - [oilshell.zulipchat.com](https://oilshell.zulipchat.com/) (log in with Github)
+
+
+### My oshrc file
 
 
