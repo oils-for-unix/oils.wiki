@@ -70,7 +70,7 @@ oil_repo=~/git/oilshell/oil
 
 ```
 
-The `.bashrc` loads my own custom completions, which fall back on the temporary fork of bash-completion (URL above):
+The `.bashrc` loads my own custom completions, which fall back on the temporary fork of bash-completion (URL above, branch `dev/osh-release-0.6.pre15`):
 
 Example:
 
