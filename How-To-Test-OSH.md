@@ -21,7 +21,7 @@ Run `./configure`, `make`, `sudo ./install` -- as described in the [INSTALL.txt]
 
 ### Useful Features for Testing
 
-- Run `osh` with `OSH_HIJACK_SHEBANG=<shell>`
+(1) Run `osh` with `OSH_HIJACK_SHEBANG=<shell>`
 
 Example:
 
@@ -31,9 +31,9 @@ OSH_HIJACK_SHEBANG=$(which osh) osh -c 'echo hi; ./myscript.sh'
 # Now myscript.sh will be excuted with OSH if its shebang looks like #!/bin/sh or #!/bin/bash.
 ```
 
-- `--debug-file` is a file to write log messages to.  It's useful to make it a FIFO / named pipe.
+(2) Run OSH with `--debug-file FIFO`.  The argument is a file to write log messages to.  It's useful to make it a FIFO / named pipe.
 
-In tmux, I open up a shell with `--debug-file tmp/debug`  on the LEFT, and `cat _tmp/debug` on the RIGHT.
+In tmux, I open up a shell with `--debug-file tmp/debug`  on the LEFT, and a shell that cats the debug stream on the RIGHT.
 
 Example:
 
