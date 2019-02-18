@@ -57,4 +57,20 @@ Also see [[Debugging Completion Scripts]]
 
 ### My oshrc file
 
+```
+PS1='[osh] \h \w\$ '  # so I know I'm running OSH
+
+oil_repo=~/git/oilshell/oil
+
+# Load git completion plugin.
+. $oil_repo/testdata/completion/git
+
+# Load my bashrc, which I have patched.  I use the absence of $BASH_VERSION to test for OSH.
+. ~/.bashrc
+
+```
+
+My ~/.bashrc file loads my own custom completions, as well as the temporary fork of bash-completion in ~/git/oilshell/bash-completion` (URL above).
+
+
 
