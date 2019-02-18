@@ -21,7 +21,7 @@ Run `./configure`, `make`, `sudo ./install` -- as described in the [INSTALL.txt]
 
 ### Useful Features for Testing
 
-- `OSH_HIJACK_SHEBANG=/usr/local/bin/osh` 
+- Run `osh` with `OSH_HIJACK_SHEBANG=/usr/local/bin/osh` 
 - `--debug-file`
   - Also see [[Debugging Completion Scripts]]
 
@@ -29,4 +29,5 @@ Run `./configure`, `make`, `sudo ./install` -- as described in the [INSTALL.txt]
 
 - [File issues on Github](https://github.com/oilshell/oil/issues)
 - [oilshell.zulipchat.com](https://oilshell.zulipchat.com/) (log in with Github)
+
 
