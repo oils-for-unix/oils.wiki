@@ -2,7 +2,7 @@ Welcome to the oil wiki!
 
 [[Contributing]] / [[Spec Tests]]
 
-[[How To Test OSH]]
+[[How To Test OSH]] / [[Testing the Interactive Shell]]
 
 [[Project Goals]] / [[Carrots]]
 
