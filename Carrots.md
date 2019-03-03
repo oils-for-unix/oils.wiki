@@ -5,7 +5,7 @@
 - Better parse time and runtime **error messages**.  The infrastructure is there, but it needs more polish.
   - errors have column information!
   - `-e` / `errexit` failure isn't silent (TODO: show this in a post)
-- More accurate **interactive completion** (TODO: link to post describing this)
+- More accurate **interactive completion** (TODO: link to blog post: *The Interactive Shell Needs a Principled Parser*)
 - Better UI for interactive completion.  (It's better than bash, but less fancy than zsh or fish.)
   - conserves vertical space
   - allows showing descriptions of flags (still TODO)
