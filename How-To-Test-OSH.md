@@ -19,6 +19,10 @@ Run `./configure`, `make`, `sudo ./install` -- as described in the [INSTALL.txt]
   - Make an `~/.oshrc` symlink if that gets annoying to type.
 -  Our temporary fork of the bash-completion project has some required features: https://github.com/oilshell/bash-completion
    - Check out branch `dev/osh-release-0.6.pre15`
+   - I also had to fork git-completion.bash and patch it.  Example: [Patch git completion to use compopt +o nospace][1]
+
+[1]: https://github.com/oilshell/oil/commit/565e04b8dc37df930ab106f1a21805d5f25f5a83
+
 
 ### Useful Features for Testing
 
