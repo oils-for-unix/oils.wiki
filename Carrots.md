@@ -6,9 +6,9 @@
   - errors have column information!
   - `-e` / `errexit` failure isn't silent (TODO: show this in a post)
 - More accurate **interactive completion** (TODO: link to post describing this)
-- Upcoming: better UI for interactive completion.  (It's better than bash, but less fancy than zsh or fish.)
+- Better UI for interactive completion.  (It's better than bash, but less fancy than zsh or fish.)
   - conserves vertical space
-  - allows showing descriptions of flags
+  - allows showing descriptions of flags (still TODO)
 - Simpler **configuration**: a single `~/.config/oil/oshrc` file.
   - No rat's nest of startup files.  Easier to put in a `dotfiles` repo.
 - Easier to debug
@@ -21,6 +21,9 @@
 Maybe:
 
 - In addition to crash dumps, potentially better **tracing** (`set -x` and `$PS4`).
+- Allow docstrings for functions ?
+  - show in the autocompletion UI
+  - generate HTML listings?
 
 Not implemented:
 
