@@ -10,6 +10,9 @@ Welcome to the oil wiki!
 
 [[Oil Deployments]]
 
+[[Shell Programs That Run Under OSH]]
+
+
 ## Protocol Designs
 
 * [[Coprocess Protocol Proposal]]
