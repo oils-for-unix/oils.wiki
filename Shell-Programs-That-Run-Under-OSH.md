@@ -6,7 +6,8 @@
 
 Help fill out this page!  See [Issue #161: Test OSH on Real Shell Scripts](https://github.com/oilshell/oil/issues/161)
 
-### Ideas
+### Ideas for Programs That Could Be Tested
+
 
 - Shell scripts from any distro
   - Arch Linux and Gentoo use bash a lot, I believe
