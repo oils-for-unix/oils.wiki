@@ -30,3 +30,7 @@ Also see [Issue #161: Test OSH on Real Shell Scripts](https://github.com/oilshel
 
 - nix-profile ?  You're supposed to `source` it, like you do with `bin/activate` in virtualenv.
 
+### Virtual Machines
+
+- `chsh` to OSH and try to boot Ubuntu or some other distro.
+
