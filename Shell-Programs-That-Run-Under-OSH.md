@@ -19,3 +19,7 @@ Help fill out this page!  See [Issue #161: Test OSH on Real Shell Scripts](https
   - https://warwick.ac.uk/fac/sci/statistics/staff/academic-research/firth/software/pdfjam/ - *PDFjam is a small collection of shell scripts which provide a simple interface to much of the functionality of the excellent pdfpages PDF file package*
   - https://news.ycombinator.com/item?id=18290344 -- *A terminal file manager written in bash*
 
+### Interactive Programs
+
+- nix-profile ?  You're supposed to `source` it, like you do with `bin/activate` in virtualenv.
+
