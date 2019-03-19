@@ -3,9 +3,11 @@ _NOTE: If anything on this page doesn't work for you, please file a bug!_
 Requirements
 ------------
 
-I want Oil to work on any Unix including OS X, but right now **development** is best done on Linux.
-This is mainly because the tests run against four other shells (bash/dash/zsh/mksh), and I personally
-haven't ever run those shells on OS X.
+You should use **Linux for development**.  This is mainly because the spec tests run against four other shells (bash/dash/zsh/mksh), and we don't have a way of building the right versions of those shells on other operating systems.
+
+When I'm on a Mac, I use Ubuntu on Virtualbox to develop.
+
+(Note taht OSH does work on OS X for end users, but development is a different story.)
 
 Quick Start
 -----------
