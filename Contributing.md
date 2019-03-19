@@ -3,7 +3,7 @@ _NOTE: If anything on this page doesn't work for you, please file a bug!_
 Requirements
 ------------
 
-**You should use Linux to make changes to OSH and test them**.  One reason for this is that the spec tests run against four other shells (bash/dash/zsh/mksh), and we don't have a way of building the right versions of these shells on other OSes.
+**You should use Linux to make changes to OSH and test them**.  One reason for this is that the [[spec tests|Spec Tests]] run against four other shells (bash/dash/zsh/mksh), and we don't have a way of building the right versions of these shells on other OSes.
 
 When I'm on a Mac, I use Ubuntu on Virtualbox to develop.
 
