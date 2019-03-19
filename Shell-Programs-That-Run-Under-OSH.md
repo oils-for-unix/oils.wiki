@@ -5,3 +5,14 @@
 - The whole OSH release process
 
 Help fill out this page!  See [Issue #161: Test OSH on Real Shell Scripts](https://github.com/oilshell/oil/issues/161)
+
+### Ideas
+
+- Shell scripts from any distro
+  - Arch Linux and Gentoo use bash a lot, I believe
+- Some interesting shell programs I found on lobste.rs / Reddit
+  - https://github.com/trimstray/htrace.sh -- for HTTP/HTTPS troubleshooting
+  - https://github.com/cfenollosa/bashblog -- static site generator
+  - https://lobste.rs/s/v8kiyh/pranking_bash_binary -- these will probably test many corners of the hsell
+
+
