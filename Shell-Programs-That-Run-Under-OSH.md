@@ -24,7 +24,7 @@ Also see [Issue #161: Test OSH on Real Shell Scripts](https://github.com/oilshel
 
 ### Libraries
 
-- BATS test framework (#238)
+- BATS test framework ([issue 238](https://github.com/oilshell/oil/issues/238))
 
 ### Interactive Programs
 
