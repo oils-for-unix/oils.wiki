@@ -7,7 +7,7 @@ Requirements
 
 When I'm on a Mac, I use Ubuntu on Virtualbox to develop.
 
-(Note taht OSH does work on OS X for end users, but development is a different story.)
+(Note that OSH does work on OS X for end users, but development is a different story.)
 
 Quick Start
 -----------
