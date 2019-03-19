@@ -17,7 +17,7 @@ Also see [Issue #161: Test OSH on Real Shell Scripts](https://github.com/oilshel
 - Some interesting shell programs I found on lobste.rs / Reddit
   - https://github.com/trimstray/htrace.sh -- for HTTP/HTTPS troubleshooting
   - https://github.com/cfenollosa/bashblog -- static site generator
-  - https://lobste.rs/s/v8kiyh/pranking_bash_binary -- these will probably test many corners of the hsell
+  - https://lobste.rs/s/v8kiyh/pranking_bash_binary -- these will probably test many corners of the shell
   - https://news.ycombinator.com/item?id=19237527 -- *Enquire: Everything you wanted to know about your C compiler and machine*
   - https://warwick.ac.uk/fac/sci/statistics/staff/academic-research/firth/software/pdfjam/ - *PDFjam is a small collection of shell scripts which provide a simple interface to much of the functionality of the excellent pdfpages PDF file package*
   - https://news.ycombinator.com/item?id=18290344 -- *A terminal file manager written in bash*
