@@ -4,7 +4,10 @@
   - git-prompt.sh, virtualenv
 - The whole OSH release process
 
-Help fill out this page!  See [Issue #161: Test OSH on Real Shell Scripts](https://github.com/oilshell/oil/issues/161)
+If you manage to run any scripts with OSH, edit this page!
+
+Also see [Issue #161: Test OSH on Real Shell Scripts](https://github.com/oilshell/oil/issues/161)
+
 
 ### Ideas for Programs That Could Be Tested
 
@@ -18,6 +21,10 @@ Help fill out this page!  See [Issue #161: Test OSH on Real Shell Scripts](https
   - https://news.ycombinator.com/item?id=19237527 -- *Enquire: Everything you wanted to know about your C compiler and machine*
   - https://warwick.ac.uk/fac/sci/statistics/staff/academic-research/firth/software/pdfjam/ - *PDFjam is a small collection of shell scripts which provide a simple interface to much of the functionality of the excellent pdfpages PDF file package*
   - https://news.ycombinator.com/item?id=18290344 -- *A terminal file manager written in bash*
+
+### Libraries
+
+- BATS test framework (#238)
 
 ### Interactive Programs
 
