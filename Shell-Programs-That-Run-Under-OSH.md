@@ -14,6 +14,9 @@ Also see [Issue #161: Test OSH on Real Shell Scripts](https://github.com/oilshel
 
 - Shell scripts from any distro
   - Arch Linux and Gentoo use bash a lot, I believe
+
+#### Links
+
 - Some interesting shell programs I found on lobste.rs / Reddit
   - https://github.com/trimstray/htrace.sh -- for HTTP/HTTPS troubleshooting
   - https://github.com/cfenollosa/bashblog -- static site generator
@@ -22,19 +25,19 @@ Also see [Issue #161: Test OSH on Real Shell Scripts](https://github.com/oilshel
   - https://warwick.ac.uk/fac/sci/statistics/staff/academic-research/firth/software/pdfjam/ - *PDFjam is a small collection of shell scripts which provide a simple interface to much of the functionality of the excellent pdfpages PDF file package*
   - https://news.ycombinator.com/item?id=18290344 -- *A terminal file manager written in bash*
 
-### Libraries
+#### Libraries
 
 - BATS test framework ([issue 238](https://github.com/oilshell/oil/issues/238))
 
-### Interactive Programs
+#### Interactive Programs
 
 - nix-profile ?  You're supposed to `source` it, like you do with `bin/activate` in virtualenv.
 
-### Virtual Machines
+#### Virtual Machines
 
 - `chsh` to OSH and try to boot Ubuntu or some other distro.
 
-### Completion Scripts
+#### Completion Scripts
 
 - clang completion
 - npm completion
