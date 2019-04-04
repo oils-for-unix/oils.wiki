@@ -3,8 +3,9 @@
 
 - Oil Blog Post: [[What is oheap?|http://www.oilshell.org/blog/2017/01/09.html]]
   - TODO: publish stats
-- [OHeap2](http://www.oilshell.org/cross-ref.html?tag=OHeap2#OHeap2) was an experiment.
-  - `oheap2.py` wrote the format.
+- [OHeap2](http://www.oilshell.org/cross-ref.html?tag=OHeap2#OHeap2) was read-write.
+  - 4-16-N model: 4 byte refs, 16 byte cells, and N byte slabs.
+  - See `ovm2/oheap2.py` 
 - Reddit Thread: [[Representing ASTs as byte strings with with small integers rather than pointers|https://www.reddit.com/r/ProgrammingLanguages/comments/79fkpu/representing_asts_as_byte_strings_with_with_small/]]
 - Ken Thompson's postfix encoding for regexes (no pointers) is mentioned here: https://swtch.com/~rsc/regexp/regexp1.html
 - paper on on totally recompiling the code to make it a linear pass.
