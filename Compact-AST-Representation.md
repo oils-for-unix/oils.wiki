@@ -2,8 +2,10 @@
 ### Compact AST Representation
 
 - Oil Blog Post: [[What is oheap?|http://www.oilshell.org/blog/2017/01/09.html]]
-  - TODO: publish stats
-- [OHeap2](http://www.oilshell.org/cross-ref.html?tag=OHeap2#OHeap2) was read-write.
+  - Oheap V1 was a read-only format for transporting across the Python/C++ boundary.  Though it turned out there
+    wasn't a single clean boundary in the shell's architecture.    
+- [OHeap2](http://www.oilshell.org/cross-ref.html?tag=OHeap2#OHeap2) was a read-write format, for OVM2.
+  - Meant to replace marshal, pickle, and zipimport.
   - 4-16-N model: 4 byte refs, 16 byte cells, and N byte slabs.
   - See `ovm2/oheap2.py` 
 - Reddit Thread: [[Representing ASTs as byte strings with with small integers rather than pointers|https://www.reddit.com/r/ProgrammingLanguages/comments/79fkpu/representing_asts_as_byte_strings_with_with_small/]]
