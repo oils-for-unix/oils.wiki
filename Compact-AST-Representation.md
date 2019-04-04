@@ -8,6 +8,7 @@
   - Meant to replace marshal, pickle, and zipimport.
   - 4-16-N model: 4 byte refs, 16 byte cells, and N byte slabs.
   - See `ovm2/oheap2.py` 
+  - OHeap2 might still be a good idea, but I judged OVM2 not to be a good idea
 - Reddit Thread: [[Representing ASTs as byte strings with with small integers rather than pointers|https://www.reddit.com/r/ProgrammingLanguages/comments/79fkpu/representing_asts_as_byte_strings_with_with_small/]]
 - Ken Thompson's postfix encoding for regexes (no pointers) is mentioned here: https://swtch.com/~rsc/regexp/regexp1.html
 - paper on on totally recompiling the code to make it a linear pass.
