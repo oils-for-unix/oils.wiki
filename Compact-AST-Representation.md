@@ -2,9 +2,10 @@
 ### Compact AST Representation
 
 - Oil Blog Post: [[What is oheap?|http://www.oilshell.org/blog/2017/01/09.html]]
-  - Oheap V1 was a read-only format for transporting across the Python/C++ boundary.  Though it turned out there
+  - Oheap V1 was a read-only format for transporting an ASDL tree across the Python/C++ boundary.  Though it turned out there
     wasn't a single clean boundary in the shell's architecture.    
-- [OHeap2](http://www.oilshell.org/cross-ref.html?tag=OHeap2#OHeap2) was a read-write format, for OVM2.
+- [OHeap2](http://www.oilshell.org/cross-ref.html?tag=OHeap2#OHeap2) was a read-write format, for OVM2. 
+  - At first I used it to represent .pyc files (Python's `CodeObject`)
   - Meant to replace marshal, pickle, and zipimport.
   - 4-16-N model: 4 byte refs, 16 byte cells, and N byte slabs.
   - See `ovm2/oheap2.py` 
