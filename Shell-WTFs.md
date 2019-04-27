@@ -75,7 +75,12 @@ Other:
   * the first char of `$PS4` is treated differently
   * characters in `$IFS` are treated differently, depending on whether they're whitespace or not.
 
- 
+Glob WTFs
+---------
+
+* `[[]` is a single left bracket.  Conflicts with `[[:alpha:]]`.  User should write `[\[]` instead.
+* `[]]` should be `[\]]`.
+
 
 Bash-Specific
 -------------
