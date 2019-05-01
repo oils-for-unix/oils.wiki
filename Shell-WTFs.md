@@ -11,6 +11,7 @@ Other:
 - programming errors are confused with runtime errors:
   - trying to assign to or `unset`  a readonly variable just causes a status 1, which can be ignored.  Need `errexit`
     to make it a hard failure.
+  - if you pass too many arguments to `continue`, it prints an error, but might continue anyway (dash/mksh/zsh) or exit the shell (bash)
 - dynamic scope
 - `errexit` problems -- subshell/command sub, local -- two different issues
 - `getopts` builtin is implemented in all shells, but `OPTIND` is a global variable with wildly diverging behavior.  There's no reliable way to tell when it should be reset, because `getopts` is called in a loop.  This is a fundamental design flaw.
