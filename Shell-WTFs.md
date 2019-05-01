@@ -12,7 +12,6 @@ Other:
   - trying to assign to or `unset`  a readonly variable just causes a status 1, which can be ignored.  Need `errexit`
     to make it a hard failure.
 - dynamic scope
-- word elision is confusing and can result in command elision, e.g. `$(true)`.  From `help-bash@`.
 - `errexit` problems -- subshell/command sub, local -- two different issues
 - `getopts` builtin is implemented in all shells, but `OPTIND` is a global variable with wildly diverging behavior.  There's no reliable way to tell when it should be reset, because `getopts` is called in a loop.  This is a fundamental design flaw.
   - it also sets globals `OPTARG` and the second `opt` argument
@@ -55,7 +54,6 @@ Other:
   - use case: matching  `*.py` without `*_test.py` with extended glob: `echo */!(*_test).py`
     * this syntax is confusing!  not at all like regexes!
     * I guess `!(*_test)` is like a negative lookahead and then `.*` ?
-- Double quotes within double quotes is an awkward syntax, but sometimes necessary: `echo "${x:-"a*b"}"`
 - argumenting parsing: `set -eou pipefail` is a very confusing syntax to parse.  `set -oo` or `set -ee`.
 - Too many sublanguages, most of them fully recursive:
   - command
@@ -71,9 +69,19 @@ Other:
    quotes AND backslashes; the other supports just backslashes.
 * two different syntaxes for octal C escapes: `echo -e '\0377' and echo $'\377'`.  FWIW C is the latter -- don't need
   a leading zero, and Python uses it.
-* environment variables with hidden structure
+* string variables with hidden structure
   * the first char of `$PS4` is treated differently
   * characters in `$IFS` are treated differently, depending on whether they're whitespace or not.
+
+Word Language
+-------------
+
+- word elision is confusing and can result in command elision, e.g. `$(true)`.  From `help-bash@`.
+- Double quotes within double quotes is an awkward syntax, but sometimes necessary: `echo "${x:-"a*b"}"`
+- single quoted arg to double quoted brace sub  is treated differently based on operator
+  - `"${x:-'default'}"` -- single quotes are literals
+  - `"${x#'glob'}"` and `"${x//'glob'}"` -- single quotes are processed by the shell
+
 
 Glob WTFs
 ---------
