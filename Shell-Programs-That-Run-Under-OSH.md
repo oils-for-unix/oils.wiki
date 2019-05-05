@@ -12,6 +12,8 @@ Also see [Issue #161: Test OSH on Real Shell Scripts](https://github.com/oilshel
 
 ### Ideas for Programs That Could Be Tested
 
+- Any of these bats test suites!  https://github.com/sstephenson/bats/wiki/Projects-Using-Bats
+- Tests suites using any other unit test frameworks
 - Shell scripts from any distro
   - Arch Linux and Gentoo use bash a lot, I believe
 
