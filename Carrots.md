@@ -18,12 +18,14 @@
   - `repr` builtin 
 - Future: Lower latency with **coprocesses**.  [Prototyped][coprocess], but not yet in OSH.
 
-Maybe:
+### Devtools Ideas
 
 - In addition to crash dumps, potentially better **tracing** (`set -x` and `$PS4`).
 - Allow docstrings for functions ?
   - show in the autocompletion UI
   - generate HTML listings?
+- Lightweight testing in the same file or a `-test.sh` file (e.g. Rust has this built in)
+- any shell script could be a "go" script, i.e. with a good error message for an invalid action
 
 Not implemented:
 
