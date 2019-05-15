@@ -82,7 +82,16 @@ Word Language
 - single quoted arg to double quoted brace sub  is treated differently based on operator
   - `"${x:-'default'}"` -- single quotes are literals
   - `"${x#'glob'}"` and `"${x//'glob'}"` -- single quotes are processed by the shell
+- Brace expansion: ascending/descending ranges and positive/negative steps gives too many degrees of freedom.
+  The semantics are inconsistent and confusing.  In bash, `{1..7..2}` and `{1..7..-2}` are the same thing, but not
+  in `zsh`.
 
+
+Builtins
+--------
+
+- `set` without args shows VARIABLES, even though the `set` builtin sets shell options, not variables!
+  - `set -o` shows the options, with confusing/inconsistent syntax
 
 Glob WTFs
 ---------
