@@ -102,7 +102,7 @@ Glob WTFs
 ---------
 
 * `[[]` is a single left bracket.  Conflicts with `[[:alpha:]]`.  User should write `[\[]` instead.
-* `[]]` should be `[\]]`.
+  * Likewise, `[]]` should be `[\]]`.
 
 
 Bash-Specific
