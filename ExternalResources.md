@@ -22,7 +22,9 @@ Oh is a new implementation of the [[Choc Shell|https://scholar.google.com/schola
 
 [[Neugram|https://github.com/neugram/ng/blob/master/docs/shell.md]] -- there is a command language with `$$`, but the control flow looks like Go rather than shell.  Pipes?
 
-[[ABS Language]|https://github.com/abs-lang/abs]] ([abs-lang.org](https://www.abs-lang.org/))-- *ABS is a scripting language that works best when you're scripting on your terminal. It tries to combine the elegance of languages such as Python, or Ruby, to the convenience of Bash.*  Written in Go.
+[[ABS Language|https://github.com/abs-lang/abs]] ([abs-lang.org](https://www.abs-lang.org/))-- *ABS is a scripting language that works best when you're scripting on your terminal. It tries to combine the elegance of languages such as Python, or Ruby, to the convenience of Bash.*  Written in Go.
+
+[[Shell++|https://github.com/alexst07/shell-plus-plus]]  *I wanted a language that runs shell commands like Bash, and manipulate data structure with the ease of Python, I searched, but I did not find any that met my requirements, so I decided to use my free time to create one.*  Written in C++.  (clean code!)
 
 [[Mash Shell|http://mash-shell.org/]] ([[Github|https://github.com/mdr/mash]]) -- An object shell.  Dealing with structured data.  Written in Scala.  See [[Command vs Expression Mode]]
 
