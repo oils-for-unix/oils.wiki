@@ -188,4 +188,6 @@ A questionable Pattern?  These builtins don't behave like external commands beca
 
 - `read varname`
 - `getopts SPEC varname`
+- `printf -v name '%s' value`
+
 
