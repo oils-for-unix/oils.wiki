@@ -103,6 +103,7 @@ Glob WTFs
 Bash-Specific
 -------------
 
+- With `${#s}` or `${s:1:3}`, invalid utf-8 causes nonsensical results to be returned.  No errors are reported.
 - The stack doesn't line up!  `BASH_SOURCE` is off by one from `FUNCNAME` and `BASH_LINENO`  This is documented but makes no sense!  Sort of like the parsing of regexes after `=~`.
 - History substitution syntax is ill-defined, with hacks to avoid conflict with `${!indirect}`, `!(foo|bar)`, etc.
   - there is a horrible code snippet in `bashline.c` I believe
