@@ -92,6 +92,11 @@ Builtins
 
 - `set` without args shows VARIABLES, even though the `set` builtin sets shell options, not variables!
   - `set -o` shows the options, with confusing/inconsistent syntax
+- `printf`
+  - `%c` to get a char doesn't respect unicode; it will slice a UTF-8 character, producing binary garbage
+  - `%6.4s` is overspecified -- `%6s` is the same
+  - `%6.4d` does something weird -- it pads with zeros AND spaces.  It doesn't mean "width" and "precision".
+
 
 Glob WTFs
 ---------
