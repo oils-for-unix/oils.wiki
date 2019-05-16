@@ -74,6 +74,12 @@ Other:
   * the first char of `$PS4` is treated differently
   * characters in `$IFS` are treated differently, depending on whether they're whitespace or not.
 
+Command Language
+----------------
+
+* `break` or `continue` in a subshell in a loop is syntactically valid, but doesn't do what it looks like because of the process boundary.  (from Connor at RC, see `spec/loop.test.sh`)
+
+
 Word Language
 -------------
 
