@@ -1,5 +1,4 @@
-Up: [[Shellac Protocol Proposal]]
-
+Back: [[Shell Autocompletion]] / [[Shellac Protocol Proposal]]
 
 - https://github.com/szermatt/emacs-bash-completion
 - https://github.com/xonsh/xonsh/blob/master/xonsh/completers/bash_completion.py
@@ -8,6 +7,7 @@ Up: [[Shellac Protocol Proposal]]
 - A wrapper around bash completion to export completion to zsh: https://github.com/curusarn/bash-complete-api
   - "openstack does not have a completion for zsh.  This is how I used bash-complete-api to create zsh completion for openstack:"
   - (From Simon Let via e-mail)
+
 
 
 
