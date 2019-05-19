@@ -66,14 +66,7 @@ Here is a draft of an Oil blog post:
 - Thomas Ballinger (contributor to the BPython shell) has a [great blog](http://ballingt.com/blog/) about Terminals.
   - It's easier to draw stuff below the prompt than above the prompt.
 - Emacs and xonsh already do something like Shellac!!!  They shell out to bash.
-  - https://github.com/szermatt/emacs-bash-completion
-  - https://github.com/xonsh/xonsh/blob/master/xonsh/completers/bash_completion.py
-  - Closh (Clojure shell) gets completions from bash, zsh, and fish!  
-    - https://github.com/dundalek/closh/tree/master/scripts/completion
-  - A wrapper around bash completion to export completion to zsh: https://github.com/curusarn/bash-complete-api
-    - "openstack does not have a completion for zsh.  This is how I used bash-complete-api to create zsh completion for openstack:"
-    - (From Simon Let via e-mail)
-
+  - [[Projects Already Doing Something Like Shellac]]
 
 ### Big questions
 
