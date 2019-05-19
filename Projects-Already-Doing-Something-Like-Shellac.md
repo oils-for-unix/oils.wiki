@@ -8,6 +8,6 @@ Back: [[Shell Autocompletion]] / [[Shellac Protocol Proposal]]
   - "openstack does not have a completion for zsh.  This is how I used bash-complete-api to create zsh completion for openstack:"
   - (From Simon Let via e-mail)
 
+Other projects
 
-
-
+- [shell_completion](https://news.ycombinator.com/item?id=19950563) in Rust is not a flag parser, but a shim that allows you to write completion plugins in Rust rather than bash.
