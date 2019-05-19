@@ -1,4 +1,5 @@
-[[Shellac Protocol Proposal]]
+Up: [[Shellac Protocol Proposal]]
+
 
 - https://github.com/szermatt/emacs-bash-completion
 - https://github.com/xonsh/xonsh/blob/master/xonsh/completers/bash_completion.py
