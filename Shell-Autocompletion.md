@@ -23,19 +23,10 @@
   - [[Parsing Models Cheatsheet]]
   - [[Parsing Shell Quotes Requires Parsing the Whole Language]] 
   - [[Startup Time Measurements]]
+  - [[Flag Parsers in Various Languages]]
 - Andy Questions / Research
   - Can we reuse fish's man page parser?  It's a Python script.
   - How is zsh's 7000-line `git` completion generated?  Can we reuse some of that logic?
-
-### Flag Parsers With Completion Hooks in Various Languages
-
-Are these commonly used?
-
-- Python: [argcomplete](https://github.com/kislyuk/argcomplete) for the stdlib argparse module
-- Go: [cobra](https://github.com/spf13/cobra), has the ability to generate bash completions.
-- Rust: [clap-rs](https://github.com/clap-rs/clap)
-- Haskell: [bash completion for optparse-applicative](https://github.com/pcapriotti/optparse-applicative/wiki/Bash-Completion)
-- google gflags for C++, Java, etc. ?
 
 
 ### Things I've Learned about Shell Auto-Completion (So Far)
