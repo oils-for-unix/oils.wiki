@@ -1,6 +1,6 @@
 Up: [[Shell Autocompletion]]
 
-Many of these generate bash completions.  It would be nice if they
+Many of these generate bash completions.  It would be nice if they could target Shellac somehow and get support for bash, zsh, fish, Oil, etc.
 
 - Python: [argcomplete](https://github.com/kislyuk/argcomplete) for the stdlib argparse module
 - Go: [cobra](https://github.com/spf13/cobra), has the ability to generate bash completions.
