@@ -4,8 +4,8 @@
 ### Requirements
 
 - Shell-agnostic.  You can't force zsh to parse bash strings!
-- Compatible with existing completion scripts.  e.g. `_openstack` use case 
-- The minimal thing that solves these requirements.
+- Compatible with existing completion scripts.  e.g. `_openstack` use case.  Most migrations should be a trivial wrapper.
+- Probably: Should be implementable in pure bash and zsh.  
 
 ### Design Sketch
 
