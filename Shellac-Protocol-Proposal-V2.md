@@ -29,11 +29,34 @@ This is printed on stdout as a series of NUL-terminated strings.
 
 * Read with `read -d $'\0'` in bash
 
+### Finding Completions for binaries
+
+Look in `$SHELLAC_HOME_DIR/plugins/openstack/complete` for openstack.
+
+`$SHELLAC_HOME` = `~/.local/shellac` on Linux.
+
+TODO: details.
+
 ### Extensibility
 
 * Input format is extensible with new flags
 * Output format is extensible with new "keys".
   * right now we have `"candidates"` and `"descriptions"`, but we can have more.
+
+### Migration
+
+#### From bash completion
+
+- Easy, just take COMPREPLY and print as "candidates".  Descriptions are left blank.
+
+#### From subcommands
+
+- Easy, just write a shell wrapper:
+
+```
+#!/bin/sh
+exec npm complete "$@"
+```
 
 ### What's Wrong with `complete -C` in bash?
 
