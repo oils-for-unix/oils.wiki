@@ -18,6 +18,7 @@ Compared to the original [[Shellac Protocol Proposal]]
   * { key, value, key, value } in NUL terminated strings
   * Arrays are prefixed with length
 
+
 Example:
 
 ```
@@ -27,6 +28,12 @@ Example:
 This is printed on stdout as a series of NUL-terminated strings.
 
 * Read with `read -d $'\0'` in bash
+
+### Extensibility
+
+* Input format is extensible with new flags
+* Output format is extensible with new "keys".
+  * right now we have `"candidates"` and `"descriptions"`, but we can have more.
 
 ### What's Wrong with `complete -C` in bash?
 
