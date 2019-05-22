@@ -7,7 +7,7 @@
 - Compatible with existing completion scripts.  e.g. `_openstack` use case 
 - The minimal thing that solves these requirements.
 
-## Sketch
+### Design Sketch
 
 Compared to the original [[Shellac Protocol Proposal]]
 
