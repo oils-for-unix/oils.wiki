@@ -2,7 +2,7 @@
 
 This is a DRAFT.  Don't circulate yet!
 
-May 2019: `Shellac Protocol Proposal V2`
+May 2019: [[Shellac Protocol Proposal V2]]
 
 Shellac Protocol
 ---------------
