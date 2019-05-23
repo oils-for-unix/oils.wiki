@@ -1,6 +1,7 @@
 * Back to [[Shell Autocompletion]]
 * Original [[Shellac Protocol Proposal]]
 
+
 ### Requirements
 
 - Shell-agnostic.  You can't force zsh to parse bash strings!
@@ -64,4 +65,10 @@ exec npm complete "$@"
 - COMP_CWORDS is wrong
 
 TODO: Write up more!
+
+### Test Cases
+
+[[Shellac Test Cases]]
+
+
 
