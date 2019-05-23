@@ -2,7 +2,7 @@
 
 Shellac clients are typically shells.  They should handle dequoting / "static" evaluation of the command string into a partial `argv` array, so that the completion plugin doesn't need to parse shell.  The completion plugin is only responsible for understanding the `argv` array.
 
-Here are some important cases:
+Here are some important cases for **POSIX shells**.  Obviously, alternative shells like fish will have their own dequoting / evaluation rules.
 
 ```
 ls | wc -<TAB>
