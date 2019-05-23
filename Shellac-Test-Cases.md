@@ -1,0 +1,35 @@
+* Back to [[Shellac Protocol Proposal V2]]
+
+Shellac clients are typically shells.  They should handle dequoting / "static" evaluation of the command string into a partial `argv` array, so that the Shellac plugin doesn't need to parse shell.
+
+Here are some important cases:
+
+```
+ls | wc -<TAB>
+echo hi && wc -l<TAB>
+echo $(dirname f<TAB>
+echo `dirname f<TAB>
+```
+
+Those should get expanded into:
+
+```
+["wc", "-"]   # lines 1 and 2
+["dirname", "f"]   # lines 3 and 4
+```
+
+The rest of the command line is considered irrelevant for completion.  All shell operators should be removed.
+
+Quoting:
+
+```
+echo 'filename with spac<TGAB>
+echo filename\ with\ spac<TAB>
+```
+
+Should be expanded to:
+
+```
+["echo", "filename with spac"]  # dequoted partial argv
+```
+
