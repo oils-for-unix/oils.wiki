@@ -68,7 +68,4 @@ TODO: Write up more!
 
 ### Test Cases
 
-[[Shellac Test Cases]]
-
-
-
+See [[Shellac Test Cases]].
