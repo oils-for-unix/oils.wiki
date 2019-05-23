@@ -23,7 +23,7 @@ The rest of the command line is considered irrelevant for completion.  All shell
 Quoting:
 
 ```
-echo 'filename with spac<TGAB>
+echo 'filename with spac<TAB>
 echo filename\ with\ spac<TAB>
 ```
 
