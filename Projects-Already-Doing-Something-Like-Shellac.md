@@ -11,3 +11,8 @@ Back: [[Shell Autocompletion]] / [[Shellac Protocol Proposal]]
 Other projects
 
 - [shell_completion](https://news.ycombinator.com/item?id=19950563) in Rust is not a flag parser, but a shim that allows you to write completion plugins in Rust rather than bash.
+
+## Other protocols
+
+- https://shellcomp.github.io/ -- *Shellcomp is a simple standard to perform completion. Completion is implemented in the command about to be run: The shell runs the command with a specific --tabcomplete '<partial_string>' option. The command responds with simple JSON structure that the shell will parse to perform completion or display help messages.* -- There doesn't appear to be much more than a README ?
+
