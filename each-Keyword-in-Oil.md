@@ -41,8 +41,14 @@ cat tasks.tsv2 | each -parallel 4 (...) {
 Is that hard to parse?
 
 
-## Other options
+### Other options
 
 `each --verbose` or `each --ui` -- show progress!  Enable cancellation?
+
+
+### Links
+
+- [[What is xargs -P and When is it Useful]] -- a 5 minute presentation.
+
 
 
