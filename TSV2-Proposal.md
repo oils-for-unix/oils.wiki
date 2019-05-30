@@ -16,8 +16,8 @@ NOTE: &rarr; are tab characters (written in HTML as <code>&amp;rarr;</code>).
 
 <pre>
 name &rarr;             age:int &rarr; checksum:bytes &rarr; ratio:float &rarr; child:boolean
-Homer &rarr;            10 &rarr;      '\xab\xcd' &rarr;     0.12 &rarr;        false
-Marge &rarr;            20 &rarr;      '\xef\xff' &rarr;     0.34 &rarr;        false
+'Homer Simpson'&rarr;   10 &rarr;      '\xab\xcd' &rarr;     0.12 &rarr;        false
+Marge Simpson &rarr;    20 &rarr;      '\xef\xff' &rarr;     0.34 &rarr;        false
 Bart Simpson &rarr;     30 &rarr;      '\xdd\xee' &rarr;     0.56789 &rarr;     true
 'Lisa Simpson' &rarr;   40 &rarr;      '\xdd\xee' &rarr;     0.56789 &rarr;     true
 </pre>
