@@ -8,6 +8,7 @@ TSV2 is a textual representation of a table.  It's most easily described as a [T
 - Every row is exactly one line (unlike CSV and TSV).
 - It can represent any byte or character in a field.  This is done with single quoted strings like `'foo\n'` and `'nul byte: \x00 !'`  and `'\u1234'`.  Most fields should not be quoted.
 
+In canonical form, a TSV2 file is a valid UTF-8 text file.  There may be reasons to use non-canonical forms (e.g. for backward compatibility with old TSV readers).
 
 ### Example
 
