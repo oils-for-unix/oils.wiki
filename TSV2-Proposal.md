@@ -10,6 +10,8 @@ TSV2 is a textual representation of a table.  It's most easily described as a [T
 
 ### Example
 
+&rarr;
+
 NOTE: -> are tab characters.
 ```
 name -> age -> is
