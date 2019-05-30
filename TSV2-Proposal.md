@@ -1,5 +1,9 @@
 Up: [[Structured Data in Oil]]
 
+### Very Short Description
+
+- TSV2
+
 ### What consumes it?
 
 Oil's xargs "dialect" and awk "dialect".
@@ -34,4 +38,11 @@ Because TSV can't represent arbitrary byte strings, e.g. ones with tabs in them.
 ### Why Single Quotes?
 
 Because JSON uses double quotes, and JSON represents unicode strings.  TSV2 represents byte strings, which can be utf-8 encoded.
+
+### Is it compatible with TSV?
+
+Strictly speaking, no.  Hence the "major version number bump".  However:
+
+- A TSV2 reader can always read a TSV file correctly.  Spaces are allowed in raw TSV2 fields, even though a more canonical representation is `'field with spaces surrounded by single quotes'` rather than `no single quotes`.
+- If a TSV reader consumes a TSV2 file, then it will "work", except some fields may have leading `'` characters.  This only happens for "unprintable" characters and tabs, so in the common case there are NO corrections necessary.
 
