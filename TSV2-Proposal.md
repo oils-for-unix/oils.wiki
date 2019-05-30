@@ -55,3 +55,6 @@ Strictly speaking, no.  Hence the "major version number bump".  However:
 - `'fields with spaces have single quotes'` -- this makes TSV readers less likely to work on TSV2 files, but that's OK.  You have the option to emit non-canonical TSV2.
 
 
+### Links
+
+- [uxy](https://github.com/sustrik/uxy), very similar, and scrapes existing tools.  [Discussed on lobste.rs](https://lobste.rs/s/k10sfa/why_did_i_write_my_programming_projects).
