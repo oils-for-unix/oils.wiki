@@ -8,6 +8,15 @@ TSV2 is a textual representation of a table.  It's most easily described as a [T
 - Every row is exactly one line (unlike CSV and TSV).
 - Fields can represent arbitrary characters with single-quoted strings like `'foo\n'` and `'nul byte: \x00 !'`  and `'\u1234'`.  Note that most fields should not be quoted!
 
+### Example
+
+NOTE: -> are tab characters.
+```
+name -> age -> is
+bob &rarr;
+```
+
+###
 
 ### What consumes it?
 
