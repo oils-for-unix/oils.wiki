@@ -17,7 +17,7 @@ cat tasks.tsv2 | each (_, name Str, age Int, _) {
 
 ```
 
-Idea for ad-hoc data with no schema:
+Idea for ad-hoc data with no schema.  This is useful because argv aren't typed!!!
 
 ```
 tasks() {
