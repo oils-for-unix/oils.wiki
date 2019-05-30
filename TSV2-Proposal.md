@@ -85,12 +85,18 @@ Plus:
 
 - bytes (can represent arbitrary bytes like invalid UTF-8)
 
+### Columns Other than String / Bytes Follow JSON Format
+
+See the "regular expressions" at [json.org](http://json.org/).  We use `true`, `false`, and `null`.
+
+
 
 ### Canonicalization
 
 - The TSV2 file is valid UTF-8.
   - `NUL` bytes are written `'\x00'` (only allow `\xAB` in `bytes` columns?)
 - `'fields with spaces have single quotes'` -- this makes TSV readers less likely to work on TSV2 files, but that's OK.  You have the option to emit non-canonical TSV2.
+- empty strings should be `''` !
 
 ### Relationship to Programming Languages
 
@@ -102,4 +108,8 @@ Plus:
 
 - [uxy](https://github.com/sustrik/uxy), very similar, and scrapes existing tools.  [Discussed on lobste.rs](https://lobste.rs/s/k10sfa/why_did_i_write_my_programming_projects).  `align` and `trim` are useful.
 
+### Issues / Notes
 
+- String and Bytes columns can't contain `null`
+  - `int` and `boolean` columns can't either
+- What about `float` columns?  `null` could be useful for `NA`.  It can be represented by IEEE floats.
