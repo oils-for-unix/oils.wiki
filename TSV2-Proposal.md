@@ -15,10 +15,11 @@ In canonical form, a TSV2 file is a valid UTF-8 text file.  There may be reasons
 NOTE: &rarr; are tab characters (written in HTML as &amp;rarr;).
 
 <pre>
-name &rarr;   age:int &rarr; checksum:bytes &rarr; ratio:float &rarr; wears_glasses:boolean
-bob &rarr;    10 &rarr;      '\xab\xcd' &rarr;     0.12 &rarr;        false
-carol &rarr;  20 &rarr;      '\xef\xff' &rarr;     0.34 &rarr;        true
-dave &rarr;   30 &rarr;      '\xdd\xee' &rarr;     0.56789 &rarr;     true
+name &rarr;   age:int &rarr; checksum:bytes &rarr; ratio:float &rarr; child:boolean
+Homer &rarr;  10 &rarr;      '\xab\xcd' &rarr;     0.12 &rarr;        false
+Marge &rarr;  20 &rarr;      '\xef\xff' &rarr;     0.34 &rarr;        false
+Bart &rarr;   30 &rarr;      '\xdd\xee' &rarr;     0.56789 &rarr;     true
+Lisa &rarr;   40 &rarr;      '\xdd\xee' &rarr;     0.56789 &rarr;     true
 </pre>
 
 The default column type is `string`.
