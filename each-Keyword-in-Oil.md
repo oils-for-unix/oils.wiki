@@ -52,3 +52,29 @@ Is that hard to parse?
   - Solution when each process has non-trivial setup time: [[Coprocess Protocol Proposal]]
 
 
+### Oil Builtins
+
+Instead of:
+
+```
+tasks() {
+  echo $'name\tage:int'
+  echo $'one\t000'
+  echo $'two\t555'
+}
+```
+
+In Oil you could write:
+
+```
+proc tasks {
+  tsv2-row 'name' 'age:int'
+  tsv2-row 'one'  000
+  tsv2-row 'two'  555
+}
+```
+
+It's just a nicer syntax.
+
+
+
