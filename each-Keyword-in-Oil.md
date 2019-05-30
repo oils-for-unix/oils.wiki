@@ -17,10 +17,11 @@ cat tasks.tsv2 | each (_, name Str, age Int, _) {  # extract 2 of 4 columns, ass
 * how do you specify parallelism?
 
 ```
-cat tasks.tsv2 | each -parallel $num_procs (...) {
+cat tasks.tsv2 | each -parallel 4 (...) {
   echo $name $age
 }
 ```
 
 Is that hard to parse?
+
 
