@@ -48,7 +48,5 @@ Is that hard to parse?
 
 ### Links
 
-- [[What is xargs -P and When is it Useful]] -- a 5 minute presentation.
-
-
+- [[What is xargs -P?  And When is it Useful?]] -- a 5 minute presentation.
 
