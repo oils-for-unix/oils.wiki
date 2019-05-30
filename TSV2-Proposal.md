@@ -48,3 +48,10 @@ Strictly speaking, no.  Hence the "major version number bump".  However:
   - `no single quotes<TAB>another field`.
 - If a TSV reader consumes a TSV2 file, then it will "work", except some fields may have leading `'` characters.  This only happens for "unprintable" characters and tabs, so in the common case there are NO corrections necessary.
 
+### Canonicalization
+
+- The TSV2 file is valid UTF-8.
+  - `NUL` bytes are written `'\x00`` (only allow `\xAB` in `bytes` columns?)
+- `'fields with spaces have single quotes'` -- this makes TSV readers less likely to work on TSV2 files, but that's OK.  You have the option to emit non-canonical TSV2.
+
+
