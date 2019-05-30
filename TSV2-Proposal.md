@@ -29,7 +29,7 @@ This example is inconsistent to illustrate the principle that **single quotes** 
 
 ### What consumes it?
 
-Oil's xargs "dialect" and awk "dialect".
+Oil's xargs "dialect" ([[each Keyword in Oil]]) and awk "dialect".
 
 - It provides awk with named columns instead of `$1 $2 $3`.
 - It provides awk with *types*.
