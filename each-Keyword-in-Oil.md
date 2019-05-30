@@ -1,4 +1,4 @@
-* Related: [[TSV Proposal]]
+* Related: [[TSV2 Proposal]]
 
 Idea:
 
