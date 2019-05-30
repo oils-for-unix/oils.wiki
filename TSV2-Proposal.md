@@ -10,17 +10,17 @@ TSV2 is a textual representation of a table.  It's most easily described as a [T
 
 ### Example
 
+NOTE: &rarr; are tab characters (written in HTML as &amp;rarr).
 
-NOTE: -> are tab characters.
 <pre>
-&rarr;
-
-name -> age -> is
-bob &rarr;
+name &rarr;   age:int &rarr; checksum:bytes ratio:float 
+bob &rarr;    10 &rarr;      '\xab\xcd'     0.12
+carol &rarr;  20 &rarr;      '\xef\xff'     0.34
+dave &rarr;   30 &rarr;      '\xdd\xee'     0.56
 </pre>
 
+The default column type is `string`.
 
-###
 
 ### What consumes it?
 
