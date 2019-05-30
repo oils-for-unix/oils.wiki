@@ -10,13 +10,13 @@ TSV2 is a textual representation of a table.  It's most easily described as a [T
 
 ### Example
 
-NOTE: &rarr; are tab characters (written in HTML as &amp;rarr).
+NOTE: &rarr; are tab characters (written in HTML as &amp;rarr;).
 
 <pre>
-name &rarr;   age:int &rarr; checksum:bytes ratio:float 
-bob &rarr;    10 &rarr;      '\xab\xcd'     0.12
-carol &rarr;  20 &rarr;      '\xef\xff'     0.34
-dave &rarr;   30 &rarr;      '\xdd\xee'     0.56
+name &rarr;   age:int &rarr; checksum:bytes &rarr; ratio:float 
+bob &rarr;    10 &rarr;      '\xab\xcd' &rarr;     0.12
+carol &rarr;  20 &rarr;      '\xef\xff' &rarr;     0.34
+dave &rarr;   30 &rarr;      '\xdd\xee' &rarr;     0.56789
 </pre>
 
 The default column type is `string`.
@@ -67,6 +67,19 @@ Strictly speaking, no.  Hence the "major version number bump".  However:
   - `'spaces and single quotes'<TAB>'another field'`, rather than
   - `no single quotes<TAB>another field`.
 - If a TSV reader consumes a TSV2 file, then it will "work", except some fields may have leading `'` characters.  This only happens for "unprintable" characters and tabs, so in the common case there are NO corrections necessary.
+
+### Types
+
+JSON primitive types:
+
+- `string` (default)
+- number is split into `int` and `float`, because most languages have that distinction
+- `boolean`
+
+Plus:
+
+- bytes (can represent arbitrary bytes like invalid UTF-8)
+
 
 ### Canonicalization
 
