@@ -49,5 +49,6 @@ Is that hard to parse?
 ### Links
 
 - [What is xargs -P?  And When is it Useful?](https://www.oilshell.org/share/05-24-pres.html) -- a 5 minute presentation.
+  - Solution when each process has non-trivial setup time: [[Coprocess Protocol Proposal]]
 
 
