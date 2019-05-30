@@ -2,7 +2,12 @@ Up: [[Structured Data in Oil]]
 
 ### Very Short Description
 
-- TSV2
+TSV2 is a textual representation of a table.  It's most easily described as a [TSV file](https://en.wikipedia.org/wiki/Tab-separated_values), with a couple changes:
+
+- The header row is required, and may have optional type annotations.
+- Every row is exactly one line (unlike CSV and TSV).
+- Fields can represent arbitrary characters with single-quoted strings like `'foo\n'` and `'nul byte: \x00 !'`  and `'\u1234'`.  Note that most fields should not be quoted!
+
 
 ### What consumes it?
 
@@ -33,7 +38,9 @@ Also, CSV in practice tends to be ill-specified.  (e.g. hardware outputs really 
 
 ### Why not TSV?
 
-Because TSV can't represent arbitrary byte strings, e.g. ones with tabs in them.  It also can't represent `NUL` in ASCII like `'\x00'`, etc.
+You can't have tabs in TSV fields.  If you have newlines, you no longer have the property that a record is a line (same problem as CSV).
+
+TSV also has no printable representation for `NUL` bytes like `'\x00'`.
 
 ### Why Single Quotes?
 
