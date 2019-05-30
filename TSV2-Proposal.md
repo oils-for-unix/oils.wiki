@@ -1,11 +1,11 @@
 ### What consumes it?
 
-xargs enhancement and awk enhancement.
+Oil's xargs "dialect" and awk "dialect".
 
 - It provides awk with named columns instead of `$1 $2 $3`.
 - It provides awk with *types*.
 - It provides xargs with `rows`, rather than faking it with `-n 4` for a row of 4 items.
-  - xargs can similarly use the names in the equivalent of the `-I {}` string.
+  - xargs can similarly use the names.  We could provide some alternative to the `-I {}` string.
 
 
 ### What emits it?
