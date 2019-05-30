@@ -6,13 +6,13 @@ Idea:
 
 ```
 cat tasks.tsv2 | each (...) {
-  echo $name $age
+  run-task $name $age
 }
 
 
 # extract 2 of 4 columns, assert that there are 4
 cat tasks.tsv2 | each (_, name Str, age Int, _) {
-  echo $name $age
+  run-task $name $age
 }
 
 ```
@@ -26,8 +26,9 @@ tasks() {
   echo $'two\t555'
 }
 
-tasks | each [name age] { long-program $name $age }
+tasks | each [name age] { run-task $name $age }
 ```
+
 
 * how do you specify parallelism?
 
@@ -43,4 +44,5 @@ Is that hard to parse?
 ## Other options
 
 `each --verbose` or `each --ui` -- show progress!  Enable cancellation?
+
 
