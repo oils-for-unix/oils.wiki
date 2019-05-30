@@ -12,7 +12,7 @@ In canonical form, a TSV2 file is a valid UTF-8 text file.  There may be reasons
 
 ### Example
 
-NOTE: &rarr; are tab characters (written in HTML as &amp;rarr;).
+NOTE: &rarr; are tab characters (written in HTML as `&amp;rarr;`).
 
 <pre>
 name &rarr;   age:int &rarr; checksum:bytes &rarr; ratio:float &rarr; child:boolean
