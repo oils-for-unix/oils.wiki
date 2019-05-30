@@ -57,4 +57,7 @@ Strictly speaking, no.  Hence the "major version number bump".  However:
 
 ### Links
 
-- [uxy](https://github.com/sustrik/uxy), very similar, and scrapes existing tools.  [Discussed on lobste.rs](https://lobste.rs/s/k10sfa/why_did_i_write_my_programming_projects).
+- [uxy](https://github.com/sustrik/uxy), very similar, and scrapes existing tools.  [Discussed on lobste.rs](https://lobste.rs/s/k10sfa/why_did_i_write_my_programming_projects).  `align` and `trim` are useful.
+
+
+
