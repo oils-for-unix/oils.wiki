@@ -27,3 +27,7 @@ cat tasks.tsv2 | each -parallel 4 (...) {
 Is that hard to parse?
 
 
+## Other options
+
+`each --verbose` or `each --ui` -- show progress!  Enable cancellation?
+
