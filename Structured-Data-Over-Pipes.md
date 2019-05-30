@@ -1,3 +1,5 @@
+Up: [[Structured Data in Oil]]
+
 Takeaway from http://www.oilshell.org/blog/2017/09/19.html
 
 ## Minimal Solution, That Basically Exists
