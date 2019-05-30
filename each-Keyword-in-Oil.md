@@ -10,10 +10,23 @@ cat tasks.tsv2 | each (...) {
 }
 
 
-cat tasks.tsv2 | each (_, name Str, age Int, _) {  # extract 2 of 4 columns, assert that there are 4
+# extract 2 of 4 columns, assert that there are 4
+cat tasks.tsv2 | each (_, name Str, age Int, _) {
   echo $name $age
 }
 
+```
+
+Idea for ad-hoc data with no schema:
+
+```
+tasks() {
+  # note no header line:
+  echo $'one\t000'
+  echo $'two\t555'
+}
+
+tasks | each [name age] { long-program $name $age }
 ```
 
 * how do you specify parallelism?
