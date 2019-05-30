@@ -1,6 +1,6 @@
 Up: [[Structured Data in Oil]]
 
-### Very Short Description
+### Short Description
 
 TSV2 is a textual representation of a table.  It's most easily described as a [TSV file](https://en.wikipedia.org/wiki/Tab-separated_values), with a couple changes:
 
