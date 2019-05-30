@@ -2,6 +2,12 @@
 
 xargs enhancement and awk enhancement.
 
+- It provides awk with named columns instead of `$1 $2 $3`.
+- It provides awk with *types*.
+- It provides xargs with `rows`, rather than faking it with `-n 4` for a row of 4 items.
+  - xargs can similarly use the names in the equivalent of the `-I {}` string.
+
+
 ### What emits it?
 
 - Scripts that scrape coreutils.  `ps` and `ls` are tables.
