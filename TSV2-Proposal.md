@@ -43,6 +43,8 @@ Because JSON uses double quotes, and JSON represents unicode strings.  TSV2 repr
 
 Strictly speaking, no.  Hence the "major version number bump".  However:
 
-- A TSV2 reader can always read a TSV file correctly.  Spaces are allowed in raw TSV2 fields, even though a more canonical representation is `'field with spaces surrounded by single quotes'` rather than `no single quotes`.
+- A TSV2 reader can always read a TSV file correctly.  Spaces are allowed in raw TSV2 fields, even though a more canonical representation is:
+  - `'spaces and single quotes'<TAB>'another field'`, rather than
+  - `no single quotes<TAB>another field`.
 - If a TSV reader consumes a TSV2 file, then it will "work", except some fields may have leading `'` characters.  This only happens for "unprintable" characters and tabs, so in the common case there are NO corrections necessary.
 
