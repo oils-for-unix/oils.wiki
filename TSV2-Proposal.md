@@ -24,7 +24,7 @@ Bart Simpson &rarr;     30 &rarr;      '\xdd\xee' &rarr;     0.56789 &rarr;     
 
 The default column type is `string`.
 
-This example is inconsistent to illustrate the principle that single quotes are optional in some cases but required in others.  They're recommended when a field contains spaces, but **required** when a field contains newlines or tabs.
+This example is inconsistent to illustrate the principle that **single quotes** are optional in some cases but required in others.  They're recommended when a field contains spaces, but **required** when a field contains newlines or tabs.
 
 
 ### What consumes it?
