@@ -89,6 +89,19 @@ Based on JSON primitive types, but less tied to JavaScript:
 
 See the "regular expressions" at [json.org](http://json.org/).  We use `true`, `false`, and `null`.
 
+### Required Validations
+
+- The file must have valid header.
+  - Column names should match `[a-zA-Z_][a-zA-Z0-9_]+`.  (Should we allow spaces?  Language can convert to _ ?)
+- The number of columns in the TSV2 stream is determined the header.  If any row has an invalid number of cells, a fatal error must be raised.
+- Invalid string syntax, e.g.
+  - a field starts with `'` but doesn't end with one.
+  - invalid escape sequences
+- Invalid syntax in any other column:
+  - int
+  - float
+  - boolean
+
 
 ### Canonicalization
 
