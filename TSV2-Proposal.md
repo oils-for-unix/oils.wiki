@@ -29,26 +29,28 @@ This example is inconsistent to illustrate the principle that **single quotes** 
 
 ### What consumes it?
 
-Oil's xargs "dialect" ([[each Keyword in Oil]]) and awk "dialect".
-
-- It provides awk with named columns instead of `$1 $2 $3`.
-- It provides awk with *types*.
-- It provides xargs with `rows`, rather than faking it with `-n 4` for a row of 4 items.
-  - xargs can similarly use the names.  We could provide some alternative to the `-I {}` string.
-
+- Oil's xargs "dialect" ([[each Keyword in Oil]])
+  - It provides xargs with `rows`, rather than faking it with `-n 4` for a row of 4 items.
+    - xargs can similarly use the names.  We could provide some alternative to the `-I {}` string.
+- awk "dialect" (See http://www.oilshell.org/blog/tags.html?tag=awk#awk)
+  - It provides awk with named columns instead of `$1 $2 $3`.
+  - It provides awk with *types*.
 
 ### What emits it?
 
-- Scripts that scrape coreutils.  `ps` and `ls` are tables.
-- our own `find` enhancement.  
+- Scripts that scrape coreutils.  The output of `ps` and `ls` can be messaged into Tables.
+- Oil's augmentation of the `find` command (TBD)
+- ... any other tool that can write text to stdout :)
 
 ### Why not CSV?
 
 A line is not a record in CSV, e.g.
 
+```
 "record
 with
 spaces",10
+```
 
 is a single record.  This doesn't work well with line-oriented shell tools.
 
@@ -56,11 +58,11 @@ Also, CSV in practice tends to be ill-specified.  (e.g. hardware outputs really 
 
 ### Why not TSV?
 
-You can't have tabs in TSV fields.  If you have newlines, you no longer have the property that a record is a line (same problem as CSV).
+- You can't have tabs in TSV fields.
+- If you have newlines, you no longer have the property that a record is a line (i.e. the same problem that CSV has).
+- TSV has no printable representation for `NUL` bytes like `'\x00'`.
 
-TSV also has no printable representation for `NUL` bytes like `'\x00'`.
-
-### Why Single Quotes?
+### Why Single Quotes instead of Double Quotes?
 
 Because JSON uses double quotes, and JSON represents unicode strings.  TSV2 represents byte strings, which can be utf-8 encoded.
 
@@ -75,20 +77,17 @@ Strictly speaking, no.  Hence the "major version number bump".  However:
 
 ### Types
 
-JSON primitive types:
+Based on JSON primitive types, but less tied to JavaScript:
 
 - `string` (default)
-- number is split into `int` and `float`, because most languages have that distinction
+- `bytes` (can represent arbitrary bytes like invalid UTF-8)
+- "number" is split into `int` and `float`, because most languages have that distinction
 - `boolean`
 
-Plus:
-
-- bytes (can represent arbitrary bytes like invalid UTF-8)
 
 ### Columns Other than String / Bytes Follow JSON Format
 
 See the "regular expressions" at [json.org](http://json.org/).  We use `true`, `false`, and `null`.
-
 
 
 ### Canonicalization
@@ -113,3 +112,4 @@ See the "regular expressions" at [json.org](http://json.org/).  We use `true`, `
 - String and Bytes columns can't contain `null`
   - `int` and `boolean` columns can't either
 - What about `float` columns?  `null` could be useful for `NA`.  It can be represented by IEEE floats.
+
