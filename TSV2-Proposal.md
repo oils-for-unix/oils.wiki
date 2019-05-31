@@ -87,7 +87,7 @@ Based on JSON primitive types, but less tied to JavaScript:
 
 ### What's the difference between string and bytes columns?
 
-Nothing as far as the TSV2 format is concerned.  `string` is an indication to the language's library to try to decode utf-8 and escape sequenecs into a string data structure, if applicable.  (e.g. Python, Java, and JavaScript provide random code point access; Go and Rust use UTF-8 internally.)
+Nothing as far as the TSV2 format is concerned.  `string` is an indication to the language's library to try to decode utf-8 and escape sequences into a string data structure, if applicable.  (e.g. Python, Java, and JavaScript provide random code point access; Go and Rust use UTF-8 internally.)
 
 
 ### Columns Other than String / Bytes Follow JSON Format
