@@ -85,6 +85,10 @@ Based on JSON primitive types, but less tied to JavaScript:
 - "number" is split into `int` and `float`, because most languages have that distinction
 - `boolean`
 
+### What's the difference between string and bytes columns?
+
+Nothing as far as the TSV2 format is concerned.  `string` is an indication to the language's library to try to decode utf-8 and escape sequenecs into a string data structure, if applicable.  (e.g. Python, Java, and JavaScript provide random code point access; Go and Rust use UTF-8 internally.)
+
 
 ### Columns Other than String / Bytes Follow JSON Format
 
