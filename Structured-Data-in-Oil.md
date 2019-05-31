@@ -1,3 +1,4 @@
+Oil will parse text so you don't have to!
 
 ### Links / Use Cases
 
