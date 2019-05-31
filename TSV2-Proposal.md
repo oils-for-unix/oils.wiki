@@ -2,13 +2,13 @@ Up: [[Structured Data in Oil]]
 
 ### Short Description
 
-TSV2 is a textual representation of a table.  It's most easily described as a [TSV file](https://en.wikipedia.org/wiki/Tab-separated_values), with a couple changes:
+TSV2 is a textual interchange format for tables, like JSON is for nested data.  It's most easily described as a [TSV file](https://en.wikipedia.org/wiki/Tab-separated_values) with some nice properties:
 
 - The header row is required.  It may or may not have type annotations.
 - Every row is exactly one line (unlike CSV and TSV).
 - It can represent any byte or character in a field.  This is done with single quoted strings like `'foo\n'` and `'nul byte: \x00 !'`  and `'\u1234'`.  Most fields should not be quoted.
 
-In canonical form, a TSV2 file is a valid UTF-8 text file.  There may be reasons to use non-canonical forms (e.g. for backward compatibility with old TSV readers).
+In canonical form, a TSV2 file is a valid UTF-8 text file.  There may be reasons to use non-canonical forms (e.g. for  compatibility with old TSV readers).
 
 ### Example
 
