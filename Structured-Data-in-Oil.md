@@ -6,6 +6,9 @@
   * After that I wrote [[Structured Data Over Pipes]]
   * And [[Unix Tools]]
 * [[Oil and the R Language]]
+* Other Oil Use Cases:
+  * [release.sh](https://github.com/oilshell/oil/blob/master/devtools/release.sh#L649) generates [releases.html](http://www.oilshell.org/releases.html)
+  * [benchmarks/*.{sh,R}](https://github.com/oilshell/oil/tree/master/benchmarks) generates [osh-parser report](http://www.oilshell.org/release/0.6.pre18/benchmarks.wwz/osh-parser/), etc.
 
 ### Design Docs
 
