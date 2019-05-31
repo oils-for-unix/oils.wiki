@@ -40,6 +40,7 @@ This example is inconsistent to illustrate the principle that **single quotes** 
 
 - Scripts that scrape coreutils.  The output of `ps` and `ls` can be messaged into Tables.
 - Oil's augmentation of the `find` command (TBD)
+- Oil's history mechanism (TODO: [issue #320](https://github.com/oilshell/oil/issues/323))
 - ... any other tool that can write text to stdout :)
 
 ### Why not CSV?
