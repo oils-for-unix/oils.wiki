@@ -39,10 +39,30 @@ declare "$a"
 
 Although I'm not sure this works in bash, because `()` might be special-cased for arrays.  There is probably a hole for code execution, whereas I don't expect that for `%b`.
 
+### Example
+
+It doesn't work in dash, but works in bash and zsh, as expected.
+
+Caveat: NUL character are not representable in shell strings!  OSH will fix this.  And [[TSV2]] will also be able to represent NUL.
+
+```
+$ echo $'a\x01b' | bash -c 'read x; printf %q "$x"' 
+$'a\001b'$ 
+
+$ echo $'a\x01b' | zsh -c 'read x; printf %q "$x"' 
+a$'\001'b$ 
+
+$ echo $'a\x01b' | dash -c 'read x; printf %q "$x"' 
+dash: 1: printf: %q: invalid directive
+```
+
+
 
 ### Lesson for Oil
 
-Shell needs a serialization format!!!  The single-qutoed strings in [[TSV2]] provide this, and more.
+Shell needs a serialization format!!!  The single-quoted strings in [[TSV2]] will provide this, and more.
+
+I think those single-quoted strings are valid Oil syntax, i.e. it's a proper subset like JSON.  TODO: Check this.
 
 
 
