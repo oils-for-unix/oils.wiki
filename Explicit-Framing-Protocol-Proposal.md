@@ -28,7 +28,8 @@ Note: by itself, not a format for structured data: just makes it easier and safe
 
 Safely output random 64-bit values.
 
-```rand64() {
+```
+rand64() {
   while true; do
     # bytes may contain embedded nulls, newlines, etc.
     read -n 8 bytes < /dev/random
