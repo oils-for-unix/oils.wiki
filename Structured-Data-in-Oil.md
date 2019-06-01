@@ -18,7 +18,7 @@ Oil will parse text so you don't have to!
 
 ### Curiosities
 
-- [[Shell Has a JSON Analogue]]
+- [[Shell Almost Has a JSON Analogue]]
 
 
 
