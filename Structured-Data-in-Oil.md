@@ -15,6 +15,7 @@ Oil will parse text so you don't have to!
 
 - [[TSV2 Proposal]]
 - [[each Keyword in Oil]] -- augments xargs, uses TSV2
+- [[Explicit Framing Protocol Proposal]]
 
 ### Curiosities
 
