@@ -17,6 +17,12 @@ Serialize with
 printf '%q' "$mystring"
 ```
 
+or in bash 4.4
+
+```
+echo ${mystring@Q}
+```
+
 But this doesn't appear to be  POSIX?  printf is a required shell builtin, but `%q` isn't mentioned.
 
 https://pubs.opengroup.org/onlinepubs/9699919799/utilities/printf.html
@@ -24,6 +30,7 @@ https://pubs.opengroup.org/onlinepubs/9699919799/utilities/printf.html
 Parse with:
 
 ```
+read untrusted_data < $myfile
 printf -v myvar '%b' "$untrusted_data"  # This should just create a string an not evaluate arbitrary code.
 ```
 
@@ -63,6 +70,7 @@ dash: 1: printf: %q: invalid directive
 Shell needs a serialization format!!!  The single-quoted strings in [[TSV2]] will provide this, and more.
 
 I think those single-quoted strings are valid Oil syntax, i.e. it's a proper subset like JSON.  TODO: Check this.
+
 
 
 
