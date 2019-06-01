@@ -14,8 +14,10 @@ Let's introduce two requirements:
 Serialize with
 
 ```
-printf '%q' "$mystring"   # hm not POSIX?  printf is a required builtin, but %q isn't mentioned
+printf '%q' "$mystring"
 ```
+
+But this doesn't appear to be  POSIX?  printf is a required shell builtin, but `%q` isn't mentioned.
 
 https://pubs.opengroup.org/onlinepubs/9699919799/utilities/printf.html
 
@@ -36,4 +38,11 @@ declare "$a"
 ```
 
 Although I'm not sure this works in bash, because `()` might be special-cased for arrays.  There is probably a hole for code execution, whereas I don't expect that for `%b`.
+
+
+### Lesson for Oil
+
+Shell needs a serialization format!!!
+
+THe single-qutoed strings in [[TSV2]] provide this!
 
