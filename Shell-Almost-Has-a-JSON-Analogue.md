@@ -42,8 +42,8 @@ Although I'm not sure this works in bash, because `()` might be special-cased fo
 
 ### Lesson for Oil
 
-Shell needs a serialization format!!!
+Shell needs a serialization format!!!  The single-qutoed strings in [[TSV2]] provide this, and more.
 
-THe single-qutoed strings in [[TSV2]] provide this!
+
 
 
