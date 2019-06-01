@@ -6,9 +6,9 @@ Message (a.k.a. "Record", a.k.a.  "Packet") is a variable-length chunk of arbitr
 Can contain newlines, nulls, etc. Quoting is not required for data sent in framed packets.
 Escaping is done through filters.
 
-- `put` operation copies writes a message with bytes of argument as payload to stdout
+- `put` operation writes a message with bytes of argument as payload to stdout
  - syntax? i.e. `put "${foo}" > socket'
-- `get` operation reads one frame from stdin, copies bytes into argument.
+- `get` operation reads one message from stdin, copies bytes into argument.
 - `escape` filter reads one frame, outputs escaped version: `escape --json < socket`
 - `unescape` lifts from plaintext stream to framed channel: `unescape -d',' --json > socket`
 
