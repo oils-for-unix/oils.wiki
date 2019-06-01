@@ -1,17 +1,22 @@
 Welcome to the oil wiki!
 
-[[Contributing]] / [[Spec Tests]]
+### For Users 
 
-[[How To Test OSH]] / [[Testing the Interactive Shell]]
+- [[How To Test OSH]]
+- [[Shell Programs That Run Under OSH]]
 
-[[Project Goals]] / [[Carrots]]
+### For Developers
+
+- [[Contributing]] / [[Spec Tests]]
+- [[Testing the Interactive Shell]]
+- [[Project Goals]] / [[Carrots]]
+- [[Oil Deployments]]
+- [[Git Tips|GitTips]] -- Patterns for using Git on this project.
+
+
+### Reference
 
 [[External Resources|ExternalResources]] -- External Resources on Unix shells, programming language design, and implementation
-
-[[Oil Deployments]]
-
-[[Shell Programs That Run Under OSH]]
-
 
 ## Protocol Designs
 
@@ -23,29 +28,19 @@ Welcome to the oil wiki!
 
 * [[Structured Data in Oil]]
   * [[Structured Data Over Pipes]]
-
-
-## Shell
-
-[[Shell Security Problems]]
-
-[[Shell WTFs]]
-
 - [[Interactive Shell]] -- Ideas about the interactive shell and possibly graphical shell.
   - [[Shell Autocompletion]]
 
-[[Unix Tools]] -- notes on the things that a shell interacts with.  The shell "standard library".
+## Analysis of Unix Shell
 
-[[Little Languages]] 
-
+- [[Shell Security Problems]]
+- [[Shell WTFs]]
+- [[Unix Tools]] -- notes on the things that a shell interacts with.  The shell "standard library".
+- [[Little Languages]] 
 
 [[OSH Parser]] / [[OSH Optimization Log]]
 
-## Oil Dev
 
-[[Git Tips|GitTips]] -- Patterns for using Git on this project.
-
-[[Contributing]]
 
 ## Programming Language Implementation
 
