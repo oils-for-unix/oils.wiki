@@ -19,6 +19,11 @@ Welcome to the oil wiki!
 * [[Shellac Protocol Proposal]] -- for shell-independent command-line completion.
 * [[TSV2 Proposal]]
 
+## Other Designs
+
+* [[Structured Data in Oil]]
+  * [[Structured Data Over Pipes]]
+
 
 ## Shell
 
@@ -33,7 +38,6 @@ Welcome to the oil wiki!
 
 [[Little Languages]] 
 
-[[Structured Data Over Pipes]]
 
 [[OSH Parser]] / [[OSH Optimization Log]]
 
