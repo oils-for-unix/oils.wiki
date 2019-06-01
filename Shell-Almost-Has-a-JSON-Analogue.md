@@ -7,7 +7,7 @@ Since shell essentially only has strings, this is just a format that serializes 
 Let's introduce two requirements:
 
 - It shouldn't be line-based, because then you can't store a newline in a string.  We want stream multiple instances of this format over a pipe.
-- We are also introducing the additional limitation that you don't want to invoke child processes to do it.  Otherwise base64 would work.  (JSON itself doesn't quite work because it can't represent arbitrary byte strings.  See [[TSV Proposal]]`
+- We are also introducing the additional limitation that you don't want to invoke child processes to do it.  Otherwise base64 would work.  (JSON itself doesn't quite work because it can't represent arbitrary byte strings.  See [[TSV2 Proposal]]
 
 ### Summary
 
@@ -45,4 +45,5 @@ Although I'm not sure this works in bash, because `()` might be special-cased fo
 Shell needs a serialization format!!!
 
 THe single-qutoed strings in [[TSV2]] provide this!
+
 
