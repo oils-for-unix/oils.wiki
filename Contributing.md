@@ -99,5 +99,6 @@ Tips for Developing
 - [[Debugging Completion Scripts]] -- Use `--debug-file`!
 - Debugging OSH / OVM / CPython itself
   - `make _bin/oil.ovm-dbg` and `misc/bin.sh` which creates `_bin/osh-dbg` may be helpful in debugging... although it's not something I do very often!
+- `make clean` is meant for the end user source tarball and will just remove the binaries in `_bin`.  `make clean-repo` is more aggressive and removes the "pre-build" in `_devbuild`.
 
 
