@@ -13,6 +13,10 @@ Signals:
 - Test signal in NON-interactive shell:
   * osh -c 'sleep 5' and then Ctrl-C
 
+SIGWINCH:
+
+- Resize window and hit tab in a directory with many entries
+
 Other:
 
 - Ctrl-D to exit shell
