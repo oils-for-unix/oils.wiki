@@ -13,6 +13,7 @@ Signals:
 - Start a builtin `read` and run Ctrl-C, Ctrl-Z, Ctrl-\
 - Test signal in NON-interactive shell:
   * osh -c 'sleep 5' and then Ctrl-C
+- User handlers: `trap 'echo hi' INT`, and then hit Ctrl-C 
 
 SIGWINCH:
 
