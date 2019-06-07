@@ -10,6 +10,7 @@ Signals:
 - Ctrl-C, Ctrl-Z, Ctrl-\ in the shell
 - Start `cat` and run Ctrl-C, Ctrl-Z, Ctrl-\ 
 - Start `cat | head` and run Ctrl-C, Ctrl-Z, Ctrl-\ 
+- Start a builtin `read` and run Ctrl-C, Ctrl-Z, Ctrl-\
 - Test signal in NON-interactive shell:
   * osh -c 'sleep 5' and then Ctrl-C
 
@@ -20,4 +21,5 @@ SIGWINCH:
 Other:
 
 - Ctrl-D to exit shell
+
 
