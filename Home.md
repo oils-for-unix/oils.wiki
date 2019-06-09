@@ -14,6 +14,9 @@ Welcome to the oil wiki!
 - [[Git Tips|GitTips]] -- Patterns for using Git on this project.
 - [[Using Zephyr ASDL]]
 
+Implementation Details
+
+- [[Signal Handling in Oil]]
 
 ### Reference
 
