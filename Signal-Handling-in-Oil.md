@@ -7,4 +7,7 @@ Signals Oil cares about:
 - SIGWINCH -- to get notified about Window size changes
 - ... TODO
 
+### Relevant Files
+
+- `demo/eintr.sh` in the repository
 
