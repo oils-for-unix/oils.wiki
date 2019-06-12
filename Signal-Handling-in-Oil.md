@@ -18,12 +18,15 @@ Signals Oil cares about:
 - Signals and multithreading
   - This blog post and related comments are show much confusion there are https://news.ycombinator.com/item?id=9564975
   - The author
+- Job Control (??)
+  - interaction between signals and terminals
 - In interpreters
   - Any nontrivial logic must be run on the main thread, not in the signal handler.  So interpreters queue signal
     handlers for running on the main loop.  (I think bash only changed this recently, but Python has always done this.)
-    This means that signal handling can get arbitrarily delayed.  Maybe not a big problem in practice?
+    This means that signal handling can get arbitrarily delayed, because a single Python bytecode can take arbitrarily long.  Maybe not a big problem in practice?
 - API issues   
   - Signals can be coalesced.  e.g. When you get `SIGCHLD`, you have to call `os.wait()` multiple times to get multiple   notifications.  What about other signals?
+    - Signals are coalesced for interpreters as well
   - Simultaneously waiting for both a signal and an event on a file descriptor.  Solution: "the self-pipe trick".
   - When a Python program starts to handle signals, now it must handle EINTR (in Python 2.7).
   - This is also true of C programs, though I'm not sure.
