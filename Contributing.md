@@ -40,16 +40,16 @@ There are three kinds of tests: unit tests, spec tests, and "wild tests".
 
 Unit tests are in Python:
 
-    $ ./unit.sh all
-    $ ./unit.sh one osh/word_parse_test.py
+    $ test/unit.sh all
+    $ test/unit.sh one osh/word_parse_test.py
 
 (`unit.sh` is a simple wrapper that sets `PYTHONPATH`)
 
 [[Spec Tests]] are written with the `sh_spec.py` framework:
 
-    $ ./spec.sh install-shells
-    $ ./spec.sh all     # all in parallel
-    $ ./spec.sh smoke   # a single file -- look at the list of functions
+    $ test/spec.sh install-shells
+    $ test/spec.sh all     # all in parallel
+    $ test/spec.sh smoke   # a single file -- look at the list of functions
 
 Output is in `_tmp/spec`.
 
@@ -57,7 +57,7 @@ Output is in `_tmp/spec`.
 golden data to compare against, but whether the parse succeeds or fails is
 useful for shaking out bugs, sort of like a fuzz test.
 
-    $ ./wild.sh this-repo
+    $ test/wild.sh this-repo
 
 This will run the parser on shell scripts in this repo, and put the output in
 `_tmp/wild/oil-parsed`, which you can view with a web browser.
@@ -100,5 +100,6 @@ Tips for Developing
 - Debugging OSH / OVM / CPython itself
   - `make _bin/oil.ovm-dbg` and `misc/bin.sh` which creates `_bin/osh-dbg` may be helpful in debugging... although it's not something I do very often!
 - `make clean` is meant for the end user source tarball and will just remove the binaries in `_bin`.  `make clean-repo` is more aggressive and removes the "pre-build" in `_devbuild`.
+- Make sure to `build/dev.sh minimal` (or `all`) after you `git pull` !  The Python extension modules (`.so` files) that OSH uses may be out of date, and they have to match the Python code.
 
 
