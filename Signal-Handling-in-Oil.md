@@ -29,9 +29,9 @@ Signals Oil cares about:
   - Any nontrivial logic must be run on the main thread, not in the signal handler.  So interpreters queue signal
     handlers for running on the main loop.  (I think bash only changed this recently, but Python has always done this.)
   - A single Python bytecode can take arbitrarily long (i.e. running a long computation in C). This means that signal handling can get arbitrarily delayed.  Is it a problem in practice?
-- API issues   
+- API Usability Issues   
   - Signals can be coalesced.  e.g. When you get `SIGCHLD`, you have to call `os.wait()` multiple times to get multiple   notifications.  What about other signals?
     - Signals are coalesced for interpreters as well
-  - Simultaneously waiting for both a signal and an event on a file descriptor.  Solution: "the self-pipe trick".
+  - Simultaneously waiting for both a signal and an event on a file descriptor.  Solution: "the self-pipe trick".  (Although there are some possible drawbacks listed on the "signalfd is useless" thread.)
   - When a program starts to handle signals, now it must explicitly handle EINTR (in C, Python 2.7, although PEP 475 changed this).
 
