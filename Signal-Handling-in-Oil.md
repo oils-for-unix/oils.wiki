@@ -34,5 +34,8 @@ Signals Oil cares about:
     - Signals are coalesced for interpreters as well
   - Simultaneously waiting for both a signal and an event on a file descriptor.  Solution: "the self-pipe trick".  (Although there are some possible drawbacks listed on the "signalfd is useless" thread.)
   - When a program starts to handle signals, now it must explicitly handle EINTR (in C, Python 2.7, although PEP 475 changed this).
-  - Signals don't **compose** !  Can I run `xargs` as a builtin inside shell (i.e. in the same process)?  It has to deal with signals.  Maybe a bigger issue is that the wait() logic is complicated?  
+- Signals don't **compose** !
+  - Can I run `xargs` as a builtin inside shell (i.e. in the same process)?  It has to deal with signals.  Maybe a bigger issue is that the wait() logic is complicated?  
+  - Similar issue: Do I need a "dummy process" for the [[Coprocess-Protocol-Proposal]] ?  This is related to the self-pipe trick, because with a coprocess, a "process exit" turns into a file descriptor event.
+
 
