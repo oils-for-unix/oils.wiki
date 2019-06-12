@@ -16,8 +16,12 @@ Signals Oil cares about:
 (This section isn't strictly related to Oil)
 
 - Signals and multithreading
-  - This blog post and related comments are show much confusion there are https://news.ycombinator.com/item?id=9564975
-  - The author
+  - This blog post and related comments are show much confusion there are: [signalfd is useless](https://news.ycombinator.com/item?id=9564975)
+  - The author retracted his main point.
+  - After PEP 475, the Python interpreter special cases EINTR (ignores it) on dup2() and close()
+    - The basic reason is that those two system calls change the descriptor table, and in a multi-threaded
+      context that leads to a race condition if you have a while (1) retry loop.
+    - https://lwn.net/Articles/576478/
 - Job Control (??)
   - interaction between signals and terminals
 - In interpreters
