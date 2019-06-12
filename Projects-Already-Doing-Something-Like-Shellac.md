@@ -5,7 +5,7 @@ Back: [[Shell Autocompletion]] / [[Shellac Protocol Proposal]]
 - Closh (Clojure shell) gets completions from bash, zsh, and fish!  
   - https://github.com/dundalek/closh/tree/master/scripts/completion
 - A wrapper around bash completion to export completion to zsh: https://github.com/curusarn/bash-complete-api
-  - "openstack does not have a completion for zsh.  This is how I used bash-complete-api to create zsh completion for openstack:"
+  - *openstack does not have a completion for zsh.  This is how I used bash-complete-api to create zsh completion for openstack:*
   - (From Simon Let via e-mail)
 
 Other projects
