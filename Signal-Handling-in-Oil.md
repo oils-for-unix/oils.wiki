@@ -23,7 +23,8 @@ Signals Oil cares about:
       context that leads to a race condition if you have a while (1) retry loop.
     - https://lwn.net/Articles/576478/
 - Job Control (??)
-  - interaction between signals and terminals
+  - Interaction between signals and terminals.  There are a whole bunch of special syscalls for job control.
+  - [libc: Implementing a Job Control Shell](https://www.gnu.org/software/libc/manual/html_node/Implementing-a-Shell.html)
 - In interpreters
   - Any nontrivial logic must be run on the main thread, not in the signal handler.  So interpreters queue signal
     handlers for running on the main loop.  (I think bash only changed this recently, but Python has always done this.)
