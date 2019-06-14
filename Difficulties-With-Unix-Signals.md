@@ -1,7 +1,4 @@
-
-### Difficulties With Signals In General 
-
-(This section isn't strictly related to Oil)
+(This page isn't strictly related to Oil)
 
 - Signals and multithreading
   - This blog post and related comments are show much confusion there are: [signalfd is useless](https://news.ycombinator.com/item?id=9564975)
