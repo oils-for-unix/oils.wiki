@@ -1,8 +1,7 @@
 (This page isn't strictly related to Oil)
 
 - Signals and multithreading
-  - This blog post and related comments are show much confusion there are: [signalfd is useless](https://news.ycombinator.com/item?id=9564975)
-  - The author retracted his main point.
+  - This blog post and related comments are show much confusion there are: [signalfd is useless](https://news.ycombinator.com/item?id=9564975).  The author retracted his main point, saying that signalfd can still save you a thread.
   - After PEP 475, the Python interpreter special cases EINTR (ignores it) on dup2() and close()
     - The basic reason is that those two system calls change the descriptor table, and in a multi-threaded
       context that leads to a race condition if you have a while (1) retry loop.
