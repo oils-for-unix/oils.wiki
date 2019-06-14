@@ -21,6 +21,7 @@
 - Signals don't **compose** !
   - Can I run `xargs` as a builtin inside shell (i.e. in the same process)?  It has to deal with signals.  Maybe a bigger issue is that the wait() logic is complicated?  
   - Similar issue: Do I need a "dummy process" for the [[Coprocess-Protocol-Proposal]] ?  This is related to the self-pipe trick, because with a coprocess, a "process exit" turns into a file descriptor event.
+  - What about `timeout` as a builtin?
 
 
 ### Related
