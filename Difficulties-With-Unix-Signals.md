@@ -1,4 +1,4 @@
-(This page isn't strictly related to Oil)
+This is a list of problems with Unix signals.  Some of them are semantic problems (e.g. with threading), but some are just issues with a bad API and unclear ideas about what is portable.
 
 - Signals and multithreading
   - This blog post and related comments are show much confusion there are: [signalfd is useless](https://news.ycombinator.com/item?id=9564975).  The author retracted his main point, saying that signalfd can still save you a thread.
