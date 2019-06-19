@@ -10,7 +10,6 @@ Oil will parse text so you don't have to!
 * Other Oil Use Cases:
   * [release.sh](https://github.com/oilshell/oil/blob/master/devtools/release.sh#L649) generates [releases.html](http://www.oilshell.org/releases.html)
   * [benchmarks/*.{sh,R}](https://github.com/oilshell/oil/tree/master/benchmarks) generates [osh-parser report](http://www.oilshell.org/release/0.6.pre18/benchmarks.wwz/osh-parser/), etc.
-
 * [lobste.rs comment on Oil philosophy for structured data](https://lobste.rs/s/k10sfa/why_did_i_write_my_programming_projects#c_fjorni)
 
 
@@ -23,6 +22,4 @@ Oil will parse text so you don't have to!
 ### Curiosities
 
 - [[Shell Almost Has a JSON Analogue]]
-
-
 
