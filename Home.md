@@ -8,7 +8,8 @@ Welcome to the oil wiki!
 ### For Developers
 
 - [[Contributing]] / [[Spec Tests]]
-- [[Testing the Interactive Shell]]
+- [[Testing the Interactive Shell]] -- a bunch of manual test cases
+- [[Debugging Completion Scripts]] -- the cool --debug-file option flag!
 - [[Project Goals]] / [[Carrots]]
 - [[Oil Deployments]]
 - [[Git Tips|GitTips]] -- Patterns for using Git on this project.
