@@ -16,6 +16,13 @@ TODO:
 - man page (mdoc)   @msingle is working on this.
 - Docstrings and flag description can be displayed in *completion* as well!
 
+### Other
+
+- This wiki!  I like it for drafting material that may go into "official" docs.
+- doc/osh-manual.md and doc/known-differences.md
+  - These are not published anywhere yet.  Should have a script to dump them on the website for every release?
+
+
 ### Related
 
 - I use `build/doc.sh update-src-versions` on every release
