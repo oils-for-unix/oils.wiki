@@ -14,5 +14,16 @@ TODO:
 - `help` builtin (following bash)
 - HTML for the website
 - man page (mdoc)   @msingle is working on this.
-
 - Docstrings and flag description can be displayed in *completion* as well!
+
+### Related
+
+- I use `build/doc.sh update-src-versions` on every release
+- The top of `devtools/release.sh` shows the release process.  A version of [this tree of HTML](http://www.oilshell.org/release/0.6.pre22/) is built every time.
+
+
+### Philosophy
+
+- ... Have a single point of truth, but don't go overboard.  i.e. I think the Python project believes in "separately-written docs"?
+
+
