@@ -31,6 +31,7 @@ Implementation Details
 
 ## Other Designs
 
+* [[Documentation Strategy]]
 * [[Structured Data in Oil]]
   * [[Structured Data Over Pipes]]
 - [[Interactive Shell]] -- Ideas about the interactive shell and possibly graphical shell.
