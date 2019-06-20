@@ -2,19 +2,21 @@ TODO:
 
 - Document our strategy for writing good docs!
 - Maybe: look at how Python / PHP, etc. do it.  People seem to really like PHP docs, which help them with a confusing language.
+- Bash has lots of documentation (not all official); [Bash Reference Manual](http://www.gnu.org/savannah-checkouts/gnu/bash/manual/bash.html), [Bash guide for beginners](http://www.tldp.org/LDP/Bash-Beginners-Guide/html/index.html), [Advanced Bash-Scripting Guide](http://www.tldp.org/LDP/abs/html/index.html), [BashPitfalls](https://mywiki.wooledge.org/BashPitfalls), [Bash Cheatsheet](https://devhints.io/bash).  - what should be done to incorporate those ideas?
 
 ### Inputs
 
-- Human-written text
+- Human-written text - what formatting? - Markdown, rst, something else?
 - builtin signatures from `osh/builtin.py`, etc.
 - ? ... Test cases ... ?
 
 ### Outputs
 
 - `help` builtin (following bash)
-- HTML for the website
+- HTML for the website 
 - man page (mdoc)   @msingle is working on this.
 - Docstrings and flag description can be displayed in *completion* as well!
+- [Zeal](https://zealdocs.org/)/[Dash](https://kapeli.com/dash) (could be scraped from website)
 
 ### Other
 
