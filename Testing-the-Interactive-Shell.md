@@ -13,7 +13,8 @@ Signals:
 - Start `cat | head` and run Ctrl-C, Ctrl-Z, Ctrl-\ 
 - Start a builtin `read` and run Ctrl-C, Ctrl-Z, Ctrl-\
 - `sleep 5 &`, then `wait`
-  - then Ctrl-C the wait
+  - then Ctrl-C 
+- `time for i in $(seq 1000000); do true; done` and Ctrl-C -- busy loop should be cancellable.  (zsh has problems here.)
 - Test signal in NON-interactive shell:
   * osh -c 'sleep 5' and then Ctrl-C
   * `demo/ctrl-c.sh loop`, then Ctrl-C
