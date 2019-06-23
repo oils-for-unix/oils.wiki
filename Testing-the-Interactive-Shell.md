@@ -16,6 +16,7 @@ Signals:
   - then Ctrl-C the wait
 - Test signal in NON-interactive shell:
   * osh -c 'sleep 5' and then Ctrl-C
+  * `demo/ctrl-c.sh loop`, then Ctrl-C
 - User handlers: `trap 'echo hi' INT`, and then hit Ctrl-C 
   - `demo/trap.sh sigint-batch`, `sigterm-batch`
 
