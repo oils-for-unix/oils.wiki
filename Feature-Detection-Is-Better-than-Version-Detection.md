@@ -13,5 +13,19 @@ NOTE: OSH won't pretend it's bash!  It is largely compatible with bash, but not 
 
 In shell (or JavaScript), an easy and effective way is to use `eval`.  (This is perhaps the best reason to use `eval`!)
 
-For example, you can test if a shell has `declare` with something like `eval 'declare myvar'; echo $?`.
+For example, you can test if a shell has `declare` with something like
+
+```
+if eval 'declare myvar'; then
+  have_declare=yes
+else
+  have_declare=''
+fi
+
+# usage:
+
+if test -n "$have_declare"; then
+  ...
+fi
+```
 
