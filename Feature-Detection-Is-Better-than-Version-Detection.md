@@ -3,8 +3,9 @@ Summary: Version Detection like checking `$BASH_VERSION` or `User-Agent == "Mozi
 TODO: Fill out this page more.
 
 - [Comment on Hacker News Thread: Bash Completion in JSON Fields](https://news.ycombinator.com/item?id=19278608)
-  - All browsers pretend they're Mozilla
-- [LLVM Has to Pretend It's GCC](https://news.ycombinator.com/item?id=15195370)
+  - An unnecessary `$BASH_VERSION` check -- `eval 'complete ...'` would suffice.
+- All browsers pretend they're Mozilla because web servers detect it
+- [LLVM Has to Pretend It's GCC](https://news.ycombinator.com/item?id=15195370) to compile code in the wild
 
 NOTE: OSH won't pretend it's bash!  It is largely compatible with bash, but not identical.
 
