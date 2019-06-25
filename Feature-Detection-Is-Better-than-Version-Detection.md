@@ -12,5 +12,5 @@ NOTE: OSH won't pretend it's bash!  It is largely compatible with bash, but not 
 
 In shell (or JavaScript), an easy and effective way is to use `eval`.  (This is perhaps the best justification for `eval` !
 
-For example, you can test if a shell has `local` with something like `eval 'local myvar'; echo $?`.
+For example, you can test if a shell has `declare` with something like `eval 'declare myvar'; echo $?`.
 
