@@ -92,6 +92,8 @@ Blog planning:
 
 ## Programming Patterns
 
+[[Feature Detection Is Better than Version Detection]]
+
 [[Language Composition Bestiary]]
 
 [[Exhaustive Test Suite]]
