@@ -44,4 +44,10 @@ This already works.  (Right now semicolon or newline are accepted, we should als
 - Function literals (lower priority)
 
 
- 
+### Testing Strategy
+
+TODO: We should talk about this.
+
+Generally I test things very quickly with `osh -n -c`, or an interactive shell, but we should somehow record those tests.  The simplest thing to do is to write some Python unit tests that take strings and print out the AST.  Maybe they don't even need to make assertions?
+
+- Idea: Can we compare against Python somehow?  That might come into play more in execution, rather than parsing.
