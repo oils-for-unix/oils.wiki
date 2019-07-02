@@ -25,7 +25,10 @@ This already works.  (Right now semicolon or newline are accepted, we should als
 
 ### Things We Want to Add
 
-- All the operators.  Small change: `//` is `div`, `**` is `^`, `^` is `xor`
+- All the operators.  Small changes:
+  - `//` is `div`
+  - `**` is `^` (following R and other mathematical languages)
+  - `^` is `xor`
 - Literals
   - dict
   - list
@@ -41,4 +44,4 @@ This already works.  (Right now semicolon or newline are accepted, we should als
 - Function literals (lower priority)
 
 
-  
+ 
