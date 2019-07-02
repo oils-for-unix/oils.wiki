@@ -14,6 +14,7 @@ Welcome to the oil wiki!
 - [[Oil Deployments]]
 - [[Git Tips|GitTips]] -- Patterns for using Git on this project.
 - [[Using Zephyr ASDL]]
+- [[Implementing the Oil Expression Language]]
 
 Implementation Details
 
