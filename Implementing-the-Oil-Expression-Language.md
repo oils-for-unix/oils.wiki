@@ -57,3 +57,13 @@ Generally I test things very quickly with `osh -n -c`, or an interactive shell, 
 
 - Idea: Can we compare against Python somehow?  That might come into play more in execution, rather than parsing.
 
+### Building
+
+See [[Contributing]], but
+
+```
+build/dev.sh minimal
+```
+
+should be enough (on an Ubuntu/Debian machine).
+
