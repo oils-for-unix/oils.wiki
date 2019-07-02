@@ -29,6 +29,8 @@ This already works.  (Right now semicolon or newline are accepted, we should als
   - `//` is `div`
   - `**` is `^` (following R and other mathematical languages)
   - `^` is `xor`
+- function calls `f(x, y=3)`.  Includes method calls with `.` operator, e.g. `mydict.clear()`
+  - To start, all the functions we will be builtins.  User Function definitions come later!
 - Literals
   - dict -- except keys are "bare words", like JS
   - list
@@ -41,7 +43,6 @@ This already works.  (Right now semicolon or newline are accepted, we should als
     their values from surrounding scope
   - string: single quoted are like Python strings, but double quoted allows interpolation.  This involves lexer
     modes.  (Already implemented to a large extent)
-  - function calls `f(x, y=3)`.  Includes method calls with `.` operator, e.g. `mydict.clear()`
   - later: homogeneous arrays
     - `@[ mycommand --flag1 --flag2 ]`  -- uses the "command" lexer mode for "bare words"
     - `@[1 2 3]`
