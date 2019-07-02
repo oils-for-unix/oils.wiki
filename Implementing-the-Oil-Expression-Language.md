@@ -57,6 +57,12 @@ Generally I test things very quickly with `osh -n -c`, or an interactive shell, 
 
 - Idea: Can we compare against Python somehow?  That might come into play more in execution, rather than parsing.
 
+### Typing
+
+The whole front end is statically typed with `MyPy` now.  The `types/osh-parse.sh` script checks it in Travis.
+
+I usually the code working, and then add types.  However filling in types first is conceivable.  ASDL types map  to MyPy types in a straightforward way.
+
 ### Building
 
 See [[Contributing]], but
