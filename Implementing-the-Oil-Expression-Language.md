@@ -23,3 +23,22 @@ This already works.  (Right now semicolon or newline are accepted, we should als
 - drwilly is working on `find` in <https://github.com/oilshell/oil/pull/386>, which also has a "transformer"
 
 
+### Things We Want to Add
+
+- All the operators.  Small change: `//` is `div`, `**` is `^`, `^` is `xor`
+- Literals
+  - dict
+  - list
+  - tuples, although I want to disallow 1-tuples like `x,`
+  - integer
+  - float
+  - probably sets, although the syntax might be different to allow for dict punning, like `{key1, key2}` taking
+    their values from surrounding scope
+  - string: single quoted are like Python strings, but double quoted allows interpolation.  This involves lexer
+    modes.  (Already implemented to a large extent)
+- Comprehensions (lower priority)
+  - list, dict, set
+- Function literals (lower priority)
+
+
+  
