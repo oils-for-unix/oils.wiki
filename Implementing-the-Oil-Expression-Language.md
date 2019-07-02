@@ -33,12 +33,16 @@ This already works.  (Right now semicolon or newline are accepted, we should als
   - dict
   - list
   - tuples, although I want to disallow 1-tuples like `x,`
+  - bool -- `true` and `false` to start, maybe `True` and `False` if someone wants to paste in Python code
   - integer
-  - float
+  - float 
   - probably sets, although the syntax might be different to allow for dict punning, like `{key1, key2}` taking
     their values from surrounding scope
   - string: single quoted are like Python strings, but double quoted allows interpolation.  This involves lexer
     modes.  (Already implemented to a large extent)
+  - later: homogeneous arrays
+    - `@[ mycommand --flag1 --flag2 ]`  -- uses the "command" lexer mode for "bare words"
+    - `@[1 2 3]`
 - Comprehensions (lower priority)
   - list, dict, set
 - Function literals (lower priority)
@@ -51,3 +55,4 @@ TODO: We should talk about this.
 Generally I test things very quickly with `osh -n -c`, or an interactive shell, but we should somehow record those tests.  The simplest thing to do is to write some Python unit tests that take strings and print out the AST.  Maybe they don't even need to make assertions?
 
 - Idea: Can we compare against Python somehow?  That might come into play more in execution, rather than parsing.
+
