@@ -30,10 +30,11 @@ This already works.  (Right now semicolon or newline are accepted, we should als
   - `**` is `^` (following R and other mathematical languages)
   - `^` is `xor`
 - Literals
-  - dict
+  - dict -- except keys are "bare words", like JS
   - list
   - tuples, although I want to disallow 1-tuples like `x,`
-  - bool -- `true` and `false` to start, maybe `True` and `False` if someone wants to paste in Python code
+  - bool -- `true` and `false`, following C, Java, JS, etc.
+    - not `True` and `False` because types are generally capitalized `Str`, `Dict`, `List`
   - integer
   - float 
   - probably sets, although the syntax might be different to allow for dict punning, like `{key1, key2}` taking
