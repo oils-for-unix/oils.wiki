@@ -67,7 +67,10 @@ This already works.  (Right now semicolon or newline are accepted, we should als
 
 TODO: We should talk about this.
 
+
 Generally I test things very quickly with `osh -n -c`, or an interactive shell, but we should somehow record those tests.  The simplest thing to do is to write some Python unit tests that take strings and print out the AST.  Maybe they don't even need to make assertions?
+
+NOTE: The way I hacked everything together was with `pgen2/pgen2-test.sh all`.  (You can run less with a particular function in that file, like `parse-exprs` or `oil-productions`.)
 
 - Idea: Can we compare against Python somehow?  That might come into play more in execution, rather than parsing.
 
