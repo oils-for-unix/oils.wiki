@@ -4,17 +4,20 @@ Welcome to the oil wiki!
 
 - [[How To Test OSH]]
 - [[Shell Programs That Run Under OSH]]
+- [[Oil Deployments]]
 
 ### For Developers
 
 - [[Contributing]] / [[Spec Tests]]
-- [[Testing the Interactive Shell]] -- a bunch of manual test cases
-- [[Debugging Completion Scripts]] -- the cool --debug-file option flag!
-- [[Project Goals]] / [[Carrots]]
-- [[Oil Deployments]]
 - [[Git Tips|GitTips]] -- Patterns for using Git on this project.
+- [[Testing the Interactive Shell]] -- a bunch of manual test cases
+- [[Debugging Completion Scripts]] -- the useful `--debug-file` flag!
 - [[Using Zephyr ASDL]]
 - [[Implementing the Oil Expression Language]]
+
+Other:
+
+- [[Project Goals]] / [[Carrots]]
 
 Implementation Details
 
@@ -46,8 +49,6 @@ Implementation Details
 - [[Little Languages]] 
 
 [[OSH Parser]] / [[OSH Optimization Log]]
-
-
 
 ## Programming Language Implementation
 
@@ -85,20 +86,15 @@ Blog planning:
 * Why Awk?  Because once you add hash tables and regexes to shell, which bash/zsh have already done, then it's almost an Awk already.  The only difference is the implicit outer loop of awk (for each file, for each line, for each field).
 * Why Make?  Because 90% of the lines in a Makefile are either variable assignments or **literal** shell.
 
-[[Metaprogramming]]
-
-[[Metaprogramming Use Cases]]
-
-[[Partial Evaluation]]
+- [[Metaprogramming]]
+- [[Metaprogramming Use Cases]]
+- [[Partial Evaluation]]
 
 ## Programming Patterns
 
-[[Feature Detection Is Better than Version Detection]]
-
-[[Language Composition Bestiary]]
-
-[[Exhaustive Test Suite]]
-
+- [[Feature Detection Is Better than Version Detection]]
+- [[Language Composition Bestiary]]
+- [[Exhaustive Test Suite]]
 
 ## Blog Themes / Post Ideas 
 
@@ -110,7 +106,5 @@ Blog planning:
 - Breaking abstractions -- the `git log | python` pipeline is like the Go-style of unicode handling with utf-8.  You don't always have to parse, operate, serialize.  Sometimes you can just massage the input.
 
 - Remote evaluation.  `ssh user@host find -type f -a -executable` sends an expression over the wire, just like SQL does.  Or `sh`, `awk`, etc.
-
-
 
 
