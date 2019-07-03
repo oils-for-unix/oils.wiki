@@ -24,3 +24,10 @@ To remain compatible with other shells:
 shopt -s all:strict 2>/dev/null || true
 ```
 
+### Do You Have Tests?
+
+In some settings, you can just change your shebang lines from `#!/bin/bash` to `!/usr/bin/env osh`.
+
+In other settings, you might want to write some tests first.  Then run the tests with both bash and osh.
+
+I filed issue #297 [Runs the bats test framework](https://github.com/oilshell/oil/issues/297) because it appears to be pretty popular.  (Although I'd also like OSH to have some simpler test framework builtin.  That is, some simple batteries should be included.)
