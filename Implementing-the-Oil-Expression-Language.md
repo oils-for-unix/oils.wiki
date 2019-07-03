@@ -15,9 +15,18 @@ This already works.  (Right now semicolon or newline are accepted, we should als
   - `grammar.pgen2` is literally Python 3's grammar!!!
   - `expr_parse.py` contains the public interface that the rest of the code uses.  It turns a stream of tokens into
      an AST, which is two steps under the hood.  (tokens -> parse tree, then parse tree -> AST)
+     - Important: it also handles **lexer modes**!  There's an important difference between OSH and Oil.
+       In the Oil expression language, lexer modes are decoupled from the parser.  They can be determined just by 
+       looking at 1 token -- i.e. `"` starts a double quoted string, and `"` ends one.  In OSH, the lexer modes
+       are dependent on the control flow of the recursive descent parser.
   - `expr_to_ast.py` -- the "transformer" i.e. parse tree -> AST step
 - `frontend/syntax.asdl` is the unified OSH and Oil code representation
   - Scroll down to `OIL LANGUAGE`, and then everything we care about is under the `expr` type.
+- `frontend/lex.py` -- the huge unified OSH and Oil lexer.  Lexer modes for Oil are toward the bottom.
+   - `lex_mode_e.Expr` is the main one for Oil expressions.  But we also have different ones for:
+     - Double Quoted Strings `"string $interp"`
+     - regex literals `$/ d+ /`
+     - array literals `@[1 2 3]`
 
 ### Related Code
 
