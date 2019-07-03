@@ -122,4 +122,5 @@ The general rule is to **follow existing style**.  This is mostly [Google's Pyth
 
 There are notable exceptions in the `opy/` dir, because I didn't write that code.
 
-For shell code, also follow the existing style.  It has 2 space indents, `funcs-like-this`, and `vars_like_this`.
+For shell code, also follow the existing style.  It has 2 space indents, `funcs-like-this` (unless POSIX shell is required), and `vars_like_this`.
+
