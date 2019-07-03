@@ -10,6 +10,16 @@ find . -name '*.sh' | xargs -- osh -n
 
 This will attempt to parse all the files.
 
+### Run your scripts
+
+`osh` behaves like any other shell, so this is as simple as
+
+```
+osh myscript.sh
+```
+
+
+
 ### Enable Strict Mode
 
 If you want more errors out of OSH, put this at the top of your shell scripts:
