@@ -30,13 +30,17 @@ This already works.  (Right now semicolon or newline are accepted, we should als
 - LHS and RHS of assignments
   - Python distinguishes LHS and RHS after parsing and before AST construction, i.e. in this "transformer", and we'll follow the same strategy.  That is, certain `expr` nodes can appear on both LHS and RHS, and others can only appear on the RHS.
 - All the operators
+  - unary, binary
   - ternary operator: `a if cond else b`
   - including `in`, `not in`, `is`, `is not`
+  - subscribing, slicing
   - Small changes:
     - `//` is `div`
     - `**` is `^` (following R and other mathematical languages)
     - `^` is `xor`
-  - lower priority: chained copmarisons like `3 < x <= 5`
+  - lower priority, but we'll probably end up having:
+    - starred expressions on LHS and RHS for "splatting".  (Might use `@` operator instead?)
+    - chained comparisons like `3 < x <= 5`
 - function calls `f(x, y=3)`.  Includes method calls with `.` operator, e.g. `mydict.clear()`
   - To start, all the functions we will be builtins.  User Function definitions come later!
 - Literals
