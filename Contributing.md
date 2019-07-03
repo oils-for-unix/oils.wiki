@@ -115,12 +115,18 @@ If only push commits, I won't look at the PR again, because I'll assume it's in 
 Code Style
 ----------
 
-The general rule is to **follow existing style**.  This is mostly [Google's Python style guide](https://github.com/google/styleguide/blob/gh-pages/pyguide.md), which is essentially [PEP 8](https://www.python.org/dev/peps/pep-0008/), but with
+Python code follows [Google's Python style guide](https://github.com/google/styleguide/blob/gh-pages/pyguide.md), which is essentially [PEP 8](https://www.python.org/dev/peps/pep-0008/), but with
 
 - 2 space indents
 - `CapWords` for function names
 
 There are notable exceptions in the `opy/` dir, because I didn't write that code.
 
-For shell code, also follow the existing style.  It has 2 space indents, `funcs-like-this` (unless POSIX shell is required), and `vars_like_this`.
+The general rule is to **follow existing style**.  (TODO: Should we use an auto-formatter?)
+
+- For shell code, also follow the existing style.  It has 2 space indents, `funcs-like-this` (unless POSIX shell is required), and `vars_like_this`.
+- C code generally follows Python style (except 2 space indents?)
+- C++ mostly follows the Google style guide as well (though there currently isn't much of it).  TODO: use clang-format.
+
+
 
