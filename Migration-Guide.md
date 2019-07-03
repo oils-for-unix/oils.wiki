@@ -40,4 +40,4 @@ In some settings, you can just change your shebang lines from `#!/bin/bash` to `
 
 In other settings, you might want to write tests first.  Then run the tests with both bash and osh.
 
-I filed issue #297 [Runs the bats test framework](https://github.com/oilshell/oil/issues/297) because it appears to be pretty popular.  (Although I'd also like OSH to have some simpler test framework builtin.  That is, some simple batteries should be included.)
+I filed issue #297 [Runs the bats test framework](https://github.com/oilshell/oil/issues/297) because bats appears to be pretty popular.  (Although I'd also like OSH to have some simpler test framework builtin.  That is, some simple "batteries" should be included.)
