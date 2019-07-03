@@ -32,6 +32,7 @@ This already works.  (Right now semicolon or newline are accepted, we should als
     - `//` is `div`
     - `**` is `^` (following R and other mathematical languages)
     - `^` is `xor`
+  - lower priority: chained copmarisons like `3 < x <= 5`
 - function calls `f(x, y=3)`.  Includes method calls with `.` operator, e.g. `mydict.clear()`
   - To start, all the functions we will be builtins.  User Function definitions come later!
 - Literals
