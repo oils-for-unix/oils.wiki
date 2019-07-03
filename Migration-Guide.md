@@ -1,6 +1,6 @@
 (work in progress)
 
-### Test If Your Scripts Parse
+### Test Whether Your Scripts Parse
 
 If you have a big repo of shell scripts, a quick and easy test for "smoke test" for compatibility is:
 
@@ -8,7 +8,7 @@ If you have a big repo of shell scripts, a quick and easy test for "smoke test" 
 find . -name '*.sh' | xargs -- osh -n
 ```
 
-This will attempt to parse all the files.
+This will attempt to parse all the files.  (TODO: handle failure, etc.)
 
 ### Run your scripts
 
