@@ -16,6 +16,8 @@ This already works.  (Right now semicolon or newline are accepted, we should als
   - `expr_parse.py` contains the public interface that the rest of the code uses.  It turns a stream of tokens into
      an AST, which is two steps under the hood.  (tokens -> parse tree, then parse tree -> AST)
   - `expr_to_ast.py` -- the "transformer" i.e. parse tree -> AST step
+- `frontend/syntax.asdl` is the unified OSH and Oil code representation
+  - Scroll down to `OIL LANGUAGE`, and then everything we care about is under the `expr` type.
 
 ### Related Code
 
