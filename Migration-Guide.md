@@ -28,7 +28,7 @@ If you want more errors out of OSH, put this at the top of your shell scripts:
 shopt -s all:strict
 ```
 
-To remain compatible with other shells:
+To remain compatible with other shells, suppress stderr and ignore failure if this option doesn't exist:
 
 ```
 shopt -s all:strict 2>/dev/null || true
