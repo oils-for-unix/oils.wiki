@@ -76,10 +76,17 @@ This already works.  (Right now semicolon or newline are accepted, we should als
 
 ### Testing Strategy
 
-TODO: We should talk about this.
-
-
 Generally I test things very quickly with `osh -n -c`, or an interactive shell, but we should somehow record those tests.  The simplest thing to do is to write some Python unit tests that take strings and print out the AST.  Maybe they don't even need to make assertions?
+
+Update: I added a test driver, which you can run like this:
+
+```
+test/unit.sh unit oil_lang/expr_parse_test.py
+```
+
+It takes lines of code and prints out an AST.  
+
+If you want to print out the **parse tree**, turn on `print_parse_tree` in `frontend/parse_lib.py ParseOilAssign`.
 
 NOTE: The way I hacked everything together was with `pgen2/pgen2-test.sh all`.  (You can run less with a particular function in that file, like `parse-exprs` or `oil-productions`.)  This worked pretty nicely, but I won't be surprised if others don't like this style or get confused by it :-/
 
