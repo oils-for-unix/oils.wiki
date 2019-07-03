@@ -5,6 +5,7 @@ Welcome to the oil wiki!
 - [[How To Test OSH]]
 - [[Shell Programs That Run Under OSH]]
 - [[Oil Deployments]]
+- [[Migration Guide]]
 
 ### For Developers
 
