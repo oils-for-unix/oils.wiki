@@ -25,10 +25,13 @@ This already works.  (Right now semicolon or newline are accepted, we should als
 
 ### Things We Want to Add
 
-- All the operators.  Small changes:
-  - `//` is `div`
-  - `**` is `^` (following R and other mathematical languages)
-  - `^` is `xor`
+- All the operators
+  - ternary operator: `a if cond else b`
+  - including `in`, `not in`, `is`, `is not`
+  - Small changes:
+    - `//` is `div`
+    - `**` is `^` (following R and other mathematical languages)
+    - `^` is `xor`
 - function calls `f(x, y=3)`.  Includes method calls with `.` operator, e.g. `mydict.clear()`
   - To start, all the functions we will be builtins.  User Function definitions come later!
 - Literals
