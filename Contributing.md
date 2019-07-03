@@ -102,4 +102,24 @@ Tips for Developing
 - `make clean` is meant for the end user source tarball and will just remove the binaries in `_bin`.  `make clean-repo` is more aggressive and removes the "pre-build" in `_devbuild`.
 - Make sure to `build/dev.sh minimal` (or `all`) after you `git pull` !  The Python extension modules (`.so` files) that OSH uses may be out of date, and they have to match the Python code.
 
+Pull Requests
+-------------
 
+Most people have used Github pull requests to send patches.  I will use Github's system to make comments.  After addressing them, please:
+
+1. push the commits so I can see them
+2. reply with a message, like "all done", or "I disagree because ..."
+
+If only push commits, I won't look at the PR again, because I'll assume it's in progress.
+
+Code Style
+----------
+
+The general rule is to **follow existing style**.  This is mostly [Google's Python style guide](https://github.com/google/styleguide/blob/gh-pages/pyguide.md), which is essentially [PEP 8](https://www.python.org/dev/peps/pep-0008/), but with
+
+- 2 space indents
+- `CapWords` for function names
+
+There are notable exceptions in the `opy/` dir, because I didn't write that code.
+
+For shell code, also follow the existing style.  It has 2 space indents, `funcs-like-this`, and `vars_like_this`.
