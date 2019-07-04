@@ -45,7 +45,7 @@ This already works.  (Right now semicolon or newline are accepted, we should als
   - unary, binary
   - ternary operator: `a if cond else b`
   - including `in`, `not in`, `is`, `is not`
-  - subscribing, slicing
+  - subscripting, slicing
   - Small changes:
     - `//` is `div`
     - `**` is `^` (following R and other mathematical languages)
