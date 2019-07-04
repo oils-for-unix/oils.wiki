@@ -96,6 +96,7 @@ Tips for Developing
 -------------------
 
 - [[Spec Tests]] are very important!  Make sure you know how to run them quickly and maintain a fast, iterative development style.
+  - *Where Do I Put Spec Tests?*  If I'm going to change the behavior of the `source` builtin, I do `grep source spec/*.test.sh` and that leads to the spec test that should verify the new behavior.
 - [[Debugging Completion Scripts]] -- Use `--debug-file`!
 - Debugging OSH / OVM / CPython itself
   - `make _bin/oil.ovm-dbg` and `misc/bin.sh` which creates `_bin/osh-dbg` may be helpful in debugging... although it's not something I do very often!
