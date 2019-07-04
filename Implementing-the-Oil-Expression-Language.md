@@ -109,3 +109,4 @@ build/dev.sh minimal
 
 should be enough (on an Ubuntu/Debian machine).
 
+Important: make sure to re-run this when changing `frontend/syntax.asdl`.  The file `_devbuild/gen/syntax_asdl.py` needs to be regenerated.
