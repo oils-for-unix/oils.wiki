@@ -28,7 +28,8 @@ This already works.  (Right now semicolon or newline are accepted, we should als
    - `lex_mode_e.Expr` is the main one for Oil expressions.  But we also have different ones for:
      - Double Quoted Strings `"string $interp"`
      - regex literals `$/ d+ /`
-     - array literals `@[1 2 3]`
+     - array literals `@[myprog --foo --bar=1]`
+
 
 ### Related Code
 
