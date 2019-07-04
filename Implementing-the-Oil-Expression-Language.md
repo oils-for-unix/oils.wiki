@@ -55,7 +55,7 @@ This already works.  (Right now semicolon or newline are accepted, we should als
     - chained comparisons like `3 < x <= 5`
 - function calls `f(x, y=3)`.  Includes method calls with `.` operator, e.g. `mydict.clear()`
   - To start, all the functions we will be builtins.  User Function definitions come later!
-- Literals
+- Literals: the "JSON" subset
   - dict -- except keys are "bare words", like JS
   - list
   - tuples, although I want to disallow 1-tuples like `x,`
