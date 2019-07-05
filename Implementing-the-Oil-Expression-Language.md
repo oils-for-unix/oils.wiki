@@ -42,7 +42,7 @@ This already works.  (Right now semicolon or newline are accepted, we should als
 ### Things We Want to Add
 
 - LHS and RHS of assignments
-  - <strikethrough>Python distinguishes LHS and RHS after parsing and before AST construction, i.e. in this "transformer", and we'll follow the same strategy.  That is, certain `expr` nodes can appear on both LHS and RHS, and others can only appear on the RHS.</strikethrough>
+  - ~~Python distinguishes LHS and RHS after parsing and before AST construction, i.e. in this "transformer", and we'll follow the same strategy.  That is, certain `expr` nodes can appear on both LHS and RHS, and others can only appear on the RHS.~~
   - no we want to restrict LHS expressions (and optional type expressions) in the grammar
 - All the operators
   - unary, binary
