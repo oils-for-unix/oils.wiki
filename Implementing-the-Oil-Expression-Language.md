@@ -29,7 +29,9 @@ This already works.  (Right now semicolon or newline are accepted, we should als
      - Double Quoted Strings `"string $interp"`
      - regex literals `$/ d+ /`
      - array literals `@[myprog --foo --bar=1]`
-
+- `osh/word_parse.py` has the integration point between OSH and Oil
+  - `enode, last_token = self.parse_ctx.ParseOilAssign(self.lexer, grammar_nt.oil_var)` -- that indicates that
+    we're using the `oil_var` production in `grammar.pgen2`
 
 ### Related Code
 
