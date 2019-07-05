@@ -77,6 +77,11 @@ This already works.  (Right now semicolon or newline are accepted, we should als
   - list, dict, set
 - Function literals (lower priority)
 
+### Implementation Details (vs. Python)
+
+- To save space, the parse tree doesn't follow the derivation of the string from the grmamar.  If a node in the parse tree would have only 1 child (a singleton), then it's omitted.  Python doesn't omit it (which seems wasteful.)
+- Our syntax tree is more like a "lossless syntax tree".  The leaves are generally of type `token` -- I try not to preprocess these too much, to allow more options for downstream tools.  Tokens have location information which makes it easy to generate precise error messages.
+
 
 ### Testing Strategy
 
