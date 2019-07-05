@@ -87,10 +87,6 @@ NOTE: This step is likely to be Linux-centric for awhile.  The end-user build, s
 
 2b. **Oil app bundle build**.  This step is architecture-**dependent** and occurs on the machine of the system packager or end user.  To perform this step, follow the instructions in the `INSTALL.txt` file at the root of the tarball.
 
-OPy Compiler and Byterun
-------------------------
-
-See [opy/README.md](https://github.com/oilshell/oil/blob/master/opy/README.md).
 
 Tips for Developing
 -------------------
@@ -130,4 +126,9 @@ The general rule is to **follow existing style**.  (TODO: Should we use an auto-
 - C++ mostly follows the Google style guide as well (though there currently isn't much of it).  TODO: use clang-format.
 
 
+
+OPy Compiler and Byterun
+------------------------
+
+See [opy/README.md](https://github.com/oilshell/oil/blob/master/opy/README.md).
 
