@@ -1,13 +1,13 @@
 Welcome to the oil wiki!
 
-### For Users 
+## For Users 
 
 - [[How To Test OSH]]
 - [[Shell Programs That Run Under OSH]]
 - [[Oil Deployments]]
 - [[Migration Guide]]
 
-### For Developers
+## For Developers
 
 - [[Contributing]] / [[Spec Tests]]
 - [[Git Tips|GitTips]] -- Patterns for using Git on this project.
@@ -24,7 +24,7 @@ Implementation Details
 
 - [[Signal Handling in Oil]]
 
-### Reference
+## Reference
 
 [[External Resources|ExternalResources]] -- External Resources on Unix shells, programming language design, and implementation
 
