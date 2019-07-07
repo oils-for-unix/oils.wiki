@@ -79,7 +79,7 @@ build/prepare.sh build-python   # compile CPython
 build/codegen.sh download-re2c  
 build/codegen.sh install-re2c
 build/dev.sh all
-scripts/release.sh oil          # build _release/oil.tar with the Makefile and build/*.{sh,py}
+devtools/release.sh oil          # build _release/oil.tar with the Makefile and build/*.{sh,py}
 build/test.sh oil-tar           # test that you can build the tarball
 ```
 
