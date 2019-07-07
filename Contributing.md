@@ -65,7 +65,7 @@ This will run the parser on shell scripts in this repo, and put the output in
 Three Kinds of Builds
 ---------------------
 
-(1) What I've documented above, i.e. running `bin/osh`, can be called the **developer build**.  This builds `native/libc.c` and uses the **system** Python interpreter `/usr/bin/env python` to run Oil.  It may go away as we transition to [OPy](http://oilshell.org/cross-ref.html#opy), because Oil may no longer run on a raw Python interpreter.
+(1) What I've documented above, i.e. running `bin/osh`, can be called the **developer build**.  This builds `native/libc.c` and uses the **system** Python interpreter `/usr/bin/env python2` to run Oil.
 
 (2) The "production" build is split into two steps: (a) git repo -> release tarball, and (b) release tarball -> Oil app bundle.
 
@@ -83,7 +83,11 @@ scripts/release.sh oil          # build _release/oil.tar with the Makefile and b
 build/test.sh oil-tar           # test that you can build the tarball
 ```
 
-NOTE: This step is likely to be Linux-centric for awhile.  The end-user build, step 2b, should not be Linux-centric.  Ideally it would only require a POSIX environment.
+Notes:
+
+- This step is likely to be Linux-centric for awhile.  The end-user build, step 2b, should not be Linux-centric.  Ideally it would only require a POSIX environment.
+- After you've done the steps above, you can also try `devtools/release.sh quick-oil-tarball` to quickly make tarballs for testing on other machines.  (It doesn't run any tests, so make sure the code works on Linux first.)
+
 
 2b. **Oil app bundle build**.  This step is architecture-**dependent** and occurs on the machine of the system packager or end user.  To perform this step, follow the instructions in the `INSTALL.txt` file at the root of the tarball.
 
