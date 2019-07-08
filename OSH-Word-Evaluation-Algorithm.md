@@ -23,6 +23,7 @@ There are **three** stages (not four as in POSIX).  `EvalWordSequence2` in `osh/
 1. Evaluation of the typed tree.
    - There is a restricted variant of word evaluation for completion, e.g. so arbitrary processes aren't run with you
      hit TAB.
+   - `part_value = String(...) | Array(...)` in `osh/runtime.asdl` is an important intermediate data type.
 2. Splitting with IFS.  Ths is specified with a state machine in `osh/split.py`.  (I think OSH is unique in this regard too.)
    - Splitting involves the concept of "frames", to handle things like `x='a b'; y='c d'; echo $x"${@}"$y`.  The last part of `$x` has to be joined with `argv[0]`, and `argv[n-1]` has to be joined with `$y`.
 3. Globbing.
