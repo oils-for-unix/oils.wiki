@@ -33,3 +33,32 @@ Bug: Internally, splitting and globbing both use `\` to inhibit expansion.  That
 
 This causes problems when `IFS='\'`.  I think I could choose a different character for OSH, maybe even the `NUL` byte.
 
+### Motivation
+
+OSH wants to treat all sublanguages uniformly.  (Command, Word, Arith, and the non-POSIX bool `[[`) are the main sublanguages.)  For some "dynamic" sublanguages like flag syntax, it fell a bit short.
+
+This matters for interctive completion, which wants to understand the code statically.
+
+For example, note that you can have variable references in several sublanguages:
+
+Static:
+
+1. `x=1`  -- assignments are in the command language
+   3. `[[ $x
+2. `echo ${x:-${x:-default}}` -- word
+3. `echo $(( x + 1 ))` -- arithmetic
+
+Dynamic:
+
+1. `code='x=1'; readonly $code` -- the dynamic builtin language
+2. Other builtins that manage variables:
+   - `getopts`
+   - `read`   
+   - `unset`
+   - `printf -v` in bash
+3. Variable references in `${!x}` in bash/ksh
+
+
+
+
+
