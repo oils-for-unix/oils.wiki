@@ -23,6 +23,7 @@ Other:
 Implementation Details
 
 - [[Signal Handling in Oil]]
+- [[OSH Word Evaluation Algorithm]]
 
 ## Reference
 
