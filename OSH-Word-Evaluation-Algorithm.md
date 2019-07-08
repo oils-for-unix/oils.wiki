@@ -21,8 +21,13 @@ There are three stages:
 1. Evaluation of the typed tree.  (using `osh/word_eval.py`)
    - There is a restricted variant of word evaluation for completion, e.g. so arbitrary processes aren't run with you
      hit TAB.
-2. Splitting with IFS.  IFS is specified with a state machine.
+2. Splitting with IFS.  Ths is specified with a state machine in `osh/split.py`.  (I think OSH is unique in this regard too.)
+   - Splitting involves the concept of "frames", to handle things like `x='a b'; y='c d'; echo $x"${@}"$y`.  The last part of `$x` has to be joined with `argv[0]`, and `argv[n-1]` has to be joined with `$y`.
 3. Globbing.
 
 There is no such thing as "quote removal" in OSH (e.g. any more than a Python or JavaScript interpreter has "quote removal").  It's just evaluation.
+
+Bug: Internally, splitting and globbing both use `\` to inhibit expansion.  That is, `\*` is an escaped glob.  And `\ ` is an escaped space (IFS character).
+
+This causes problems when `IFS='\'`.  I think I could choose a different character for OSH, maybe even the `NUL` byte.
 
