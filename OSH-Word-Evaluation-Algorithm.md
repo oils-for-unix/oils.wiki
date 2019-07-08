@@ -35,18 +35,20 @@ This causes problems when `IFS='\'`.  I think I could choose a different charact
 
 ### Motivation
 
-OSH wants to treat all sublanguages uniformly.  (Command, Word, Arith, and the non-POSIX bool `[[`) are the main sublanguages.)  For some "dynamic" sublanguages like flag syntax, it fell a bit short.
+OSH wants to treat all sublanguages uniformly.  (Command, Word, Arith, and the non-POSIX bool `[[`) are the main sublanguages.)
 
-This matters for interctive completion, which wants to understand the code statically.
+For some "dynamic" sublanguages like builtin flag syntax, we fall a bit short, but that could change in the future.
 
-For example, note that you can have variable references in several sublanguages:
+This matters for **interactive completion**, which wants to understand every sublanguage statically.
+
+For example, note that you can have **variable references** in several sublanguages:
 
 Static:
 
 1. `x=1`  -- assignments are in the command language
    3. `[[ $x
-2. `echo ${x:-${x:-default}}` -- word
-3. `echo $(( x + 1 ))` -- arithmetic
+2. `echo ${x:-${x:-default}}` -- word language
+3. `echo $(( x + 1 ))` -- arithmetic language
 
 Dynamic:
 
