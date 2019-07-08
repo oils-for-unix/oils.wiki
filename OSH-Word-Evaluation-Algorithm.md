@@ -13,7 +13,7 @@ https://github.com/oilshell/oil/blob/master/frontend/syntax.asdl#L107
 ### Preliminaries
 
 1. As much parsing as possible is done [in a single pass, with lexer modes](https://www.oilshell.org/blog/2019/02/07.html).
-2. There subsequent tweaks for detecting assignments, tildes, etc.  They're not a full pass, but they do re-write the syntax tree a bit.
+2. There subsequent tweaks for detecting assignments, tildes, etc.  They're not a full pass, but they do re-write small parts of the syntax tree.
 3. There is a "metaprogramming" pass for brace expansion: `i=0; {$((i++)),x,y}`.  (Bash brace expansion syntax is more like metaprogramming, whereas zsh implements it more like word evaluation.)
 
 ### Word Evaluation Algorithm
@@ -60,4 +60,13 @@ Dynamic:
    - `unset`
    - `printf -v` in bash
 3. Variable references in `${!x}` in bash/ksh
+
+### Oil Language
+
+Claim: There should only be **one** step to  word evaluation!
+
+- Splitting is a mistake; a holdover from when shell had no arrays.  See [Thirteen Incorrect Ways and Two Awkward Ways to Use Arrays](https://www.oilshell.org/blog/2016/11/06.html)
+- Dynamically parsed globs are a mistake (just like dynamically parsed arithmetic is).  Shell already has `eval`, so you lose nothing by making globs static.
+
+The Oil language will statically parse globs, and I may add something like `shopt -s static-glob` to OSH in the short term.
 
