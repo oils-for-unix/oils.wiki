@@ -18,9 +18,9 @@ https://github.com/oilshell/oil/blob/master/frontend/syntax.asdl#L107
 
 ### Word Evaluation Algorithm
 
-There are **three** stages (not four as in POSIX):
+There are **three** stages (not four as in POSIX).  `EvalWordSequence2` in `osh/word_eval.py` is a tiny function that shows the stages explicitly.
 
-1. Evaluation of the typed tree.  (using `osh/word_eval.py`)
+1. Evaluation of the typed tree.
    - There is a restricted variant of word evaluation for completion, e.g. so arbitrary processes aren't run with you
      hit TAB.
 2. Splitting with IFS.  Ths is specified with a state machine in `osh/split.py`.  (I think OSH is unique in this regard too.)
@@ -32,6 +32,7 @@ There is no such thing as "quote removal" in OSH (e.g. any more than a Python or
 Bug: Internally, splitting and globbing both use `\` to inhibit expansion.  That is, `\*` is an escaped glob.  And `\ ` is an escaped space (IFS character).
 
 This causes problems when `IFS='\'`.  I think I could choose a different character for OSH, maybe even the `NUL` byte.
+
 
 ### Motivation
 
