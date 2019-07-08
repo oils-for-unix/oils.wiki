@@ -7,6 +7,8 @@ For example, `word_part = LiteralPart(...) | BracedVarSub(...) | CommandSub(...)
 
 https://github.com/oilshell/oil/blob/master/frontend/syntax.asdl#L107
 
+(Specifying ML-like data structures with ASDL was an implementation style borrowed from CPython itself: see [posts tagged #ASDL](http://www.oilshell.org/blog/tags.html?tag=ASDL#ASDL))
+
 
 ### Preliminaries
 
