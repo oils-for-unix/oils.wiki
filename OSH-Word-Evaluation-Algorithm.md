@@ -19,7 +19,7 @@ https://github.com/oilshell/oil/blob/master/frontend/syntax.asdl#L107
 There are three stages:
 
 1. Evaluation of the typed tree.  (using `osh/word_eval.py`)
-   - There is a stricted variant of word evaluation for completion, e.g. so arbitrary processes aren't run with you
+   - There is a restricted variant of word evaluation for completion, e.g. so arbitrary processes aren't run with you
      hit TAB.
 2. Splitting with IFS.  IFS is specified with a state machine.
 3. Globbing.
