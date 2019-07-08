@@ -1,4 +1,4 @@
-This documents implementation details.  OSH differs significantly from other shells in this respect.
+This page documents a portion of the OSH implementation.  It differs significantly from other shells in this respect.
 
 - They tend to use a homogeneous tree with various flags (e.g. `nosplit`, `assignment`, etc.).
 - OSH uses a typed, heterogeneous tree (now statically checked with MyPy).
