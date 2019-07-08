@@ -47,7 +47,7 @@ Static:
 
 1. `x=1`  -- assignments are in the command language
    3. `[[ $x
-2. `echo ${x:-${x:-default}}` -- word language
+2. `echo ${x:-${x:-$y}}` -- word language
 3. `echo $(( x + 1 ))` -- arithmetic language
 
 Dynamic:
@@ -59,8 +59,4 @@ Dynamic:
    - `unset`
    - `printf -v` in bash
 3. Variable references in `${!x}` in bash/ksh
-
-
-
-
 
