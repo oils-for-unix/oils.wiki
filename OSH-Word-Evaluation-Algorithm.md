@@ -16,7 +16,7 @@ https://github.com/oilshell/oil/blob/master/frontend/syntax.asdl#L107
 
 ### Word Evaluation Algorithm
 
-There are three stages:
+There are **three** stages (not four as in POSIX):
 
 1. Evaluation of the typed tree.  (using `osh/word_eval.py`)
    - There is a restricted variant of word evaluation for completion, e.g. so arbitrary processes aren't run with you
