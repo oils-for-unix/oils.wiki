@@ -42,7 +42,7 @@ OSH wants to treat all sublanguages uniformly.  (Command, Word, Arith, and the n
 
 For some "dynamic" sublanguages like builtin flag syntax, we fall a bit short, but that could change in the future.
 
-This matters for **interactive completion**, which wants to understand every sublanguage statically.
+This matters for **interactive completion**, where it would be useful to understand every sublanguage statically.
 
 For example, note that you can have **variable references** in several sublanguages:
 
