@@ -65,7 +65,7 @@ Dynamic:
 
 ### Oil Language
 
-Claim: There should only be **one** step to  word evaluation!
+Claim: There should only be **one** step to  word evaluation!  I prefer to get rid of multi-stage "expansion" as a notion in shell.
 
 - Splitting is a mistake; a holdover from when shell had no arrays.  See [Thirteen Incorrect Ways and Two Awkward Ways to Use Arrays](https://www.oilshell.org/blog/2016/11/06.html)
 - Dynamically parsed globs are a mistake (just like dynamically parsed arithmetic is).  Shell already has `eval`, so you lose nothing by making globs static.
