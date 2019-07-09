@@ -13,7 +13,7 @@ https://github.com/oilshell/oil/blob/master/frontend/syntax.asdl#L107
 ### Preliminaries
 
 1. As much parsing as possible is done [in a single pass, with lexer modes](https://www.oilshell.org/blog/2019/02/07.html).
-2. There subsequent tweaks for detecting assignments, tildes, etc.  They're not a full pass, but they do re-write small parts of the syntax tree.
+2. There are subsequent tweaks for detecting assignments, tildes, etc.  They re-write small parts of the syntax tree, but are not a full parsing pass.
 3. There is a "metaprogramming" pass for brace expansion: `i=0; {$((i++)),x,y}`.  (Bash brace expansion syntax is more like metaprogramming, whereas zsh implements it more like word evaluation.)
 
 ### Word Evaluation Algorithm
