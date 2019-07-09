@@ -21,7 +21,7 @@ https://github.com/oilshell/oil/blob/master/frontend/syntax.asdl#L107
 There are **three** stages (not four as in POSIX).  `EvalWordSequence2` in `osh/word_eval.py` is a tiny function that shows the stages explicitly.
 
 1. Evaluation of the typed tree.
-   - There is a restricted variant of word evaluation for completion, e.g. so arbitrary processes aren't run with you
+   - There is also a restricted variant of word evaluation for completion, e.g. so arbitrary processes aren't run with you
      hit TAB.
    - `part_value = String(...) | Array(...)` in `osh/runtime.asdl` is an important intermediate data type.
 2. Splitting with IFS.  Ths is specified with a state machine in `osh/split.py`.  (I think OSH is unique in this regard too.)
