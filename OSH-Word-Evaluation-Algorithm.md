@@ -49,9 +49,9 @@ For example, note that you can have **variable references** in several sublangua
 Static:
 
 1. `x=1`  -- assignments are in the command language
-   3. `[[ $x
 2. `echo ${x:-${x:-$y}}` -- word language
-3. `echo $(( x + 1 ))` -- arithmetic language
+3. `echo $(( x == y ))` -- arithmetic language
+4. `[[ $x -eq $y ]]` -- boolean language
 
 Dynamic:
 
