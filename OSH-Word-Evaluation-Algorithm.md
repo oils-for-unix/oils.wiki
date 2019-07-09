@@ -30,11 +30,10 @@ There are **three** stages (not four as in POSIX).  `EvalWordSequence2` in `osh/
 
 There is no such thing as "quote removal" in OSH (e.g. any more than a Python or JavaScript interpreter has "quote removal").  It's just evaluation.
 
-- Bug:
-  - Splitting and globbing are seprate, but have "dependencies" because of statements like `echo $prefix_that_could_be_split/"constant string"*.sh`
-  - Internally, splitting and globbing both use `\` to inhibit "evaluation".  That is, `\*` is an escaped glob.  And `\ ` is an escaped space (IFS character).
-  - This causes problems when `IFS='\'`.  I think I could choose a different character for OSH, maybe even the `NUL` byte.
-
+- Caveat: Bug with `IFS='\'`
+  1. Splitting and globbing are separate stages, but have "dependencies" because of statements like `echo $prefix_that_could_be_split/"constant string"*.sh`
+  2. Internally, splitting and globbing both use `\` to inhibit "evaluation".  That is, `\*` is an escaped glob.  And `\ ` is an escaped space (IFS character).
+  3. This causes problems when `IFS='\'`.  I think I could choose a different character for OSH, maybe even the `NUL` byte.
 
 ### Motivation
 
