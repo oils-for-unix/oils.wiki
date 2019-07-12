@@ -9,6 +9,7 @@ https://github.com/oilshell/oil/blob/master/frontend/syntax.asdl#L107
 
 (Specifying ML-like data structures with ASDL was an implementation style borrowed from CPython itself: see [posts tagged #ASDL](http://www.oilshell.org/blog/tags.html?tag=ASDL#ASDL))
 
+Note: Smoosh is written in OCaml and Lem and uses a typed, heterogeneous tree in some places.  Although it also has a notion of "control codes", probably inherited from libdash, and word expansion operates on these control codes (section 4.2 of the paper).
 
 ### Preliminaries
 
