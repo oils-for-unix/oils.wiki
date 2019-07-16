@@ -6,6 +6,8 @@ This page is for linking to places where Oil is used, e.g. its packages on Linux
 - Windows Subsystem for Linux (follow OSH install instructions) - https://msdn.microsoft.com/en-us/commandline/wsl/about
 
 
+### Meta
 
+* https://repology.org/project/oil-shell/versions
 
 
