@@ -86,6 +86,7 @@ build/test.sh oil-tar           # test that you can build the tarball
 Notes:
 
 - This step is likely to be Linux-centric for awhile.  The end-user build, step 2b, should not be Linux-centric.  Ideally it would only require a POSIX environment.
+- The full release process is documented at the top of `devtools/release.sh`.  Those comments are kept up-to-date.
 - After you've done the steps above, you can also try `devtools/release.sh quick-oil-tarball` to quickly make tarballs for testing on other machines.  (It doesn't run any tests, so make sure the code works on Linux first.)
 
 
