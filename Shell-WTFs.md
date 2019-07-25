@@ -79,8 +79,8 @@ Command Language
 
 * `break` or `continue` in a subshell in a loop is syntactically valid, but doesn't do what it looks like because of the process boundary.  (from Connor at RC, see `spec/loop.test.sh`)
 * Assignments can have redirects:
-  - `FOO=(ls /OOPS 2>&1)` vs.
-  - `FOO=(ls /OOPS) 2>&1`
+  - `FOO=$(ls /OOPS 2>/dev/null)` vs.
+  - `FOO=$(ls /OOPS) 2>/dev/null`
   - assignment builtins can also have redirects
 
 
