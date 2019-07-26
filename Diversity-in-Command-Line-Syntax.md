@@ -22,6 +22,10 @@ Usage:  bash [GNU long option] [option] ...
 
 When I type `set +oeu <TAB>` -- I should complete `pipefail` and not an arg.
 
+### declare -p is a flag, but declare -r +x is an option
+
+That is, some flags can be prefixed with `+` in addition to `-`.
+
 ### find command is a recursive language
 
 `find . -type f -<TAB>` -- what is valid in that case? How do you write a grammar for it?
