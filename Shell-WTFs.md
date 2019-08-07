@@ -97,14 +97,14 @@ Word Language
   The semantics are inconsistent and confusing.  In bash, `{1..7..2}` and `{1..7..-2}` are the same thing, but not
   in `zsh`.
 - The same **syntax** is reused for different **semantics**
-  - sometimes a word is in a context where you need a sequence of words (`EvalWordSequence()`):
+  - sometimes a word is in a context where you need a sequence of strings (`EvalWordSequence()`):
     - SimpleCommand
     - for loops
     - arrays
-  - sometimes a word is in a context where you need a single word (`EvalWordToString()`)
-    - `case $word in ...`
+  - sometimes a word is in a context where you need a single string (`EvalWordToString()`)
+    - `x=$word`
+    - `case $word in $pat) ...`
     - `echo hi > $word`
-    - etc.
   - "$@" decays in one case but not the other.  shopt -s strict-array eliminates this.
   - Oil fixes this by only allowing allowing `@words` in the "sequence of strings" context, but not in the "string" context
 
