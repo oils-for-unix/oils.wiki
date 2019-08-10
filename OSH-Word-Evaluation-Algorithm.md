@@ -3,7 +3,17 @@ This page documents a portion of the OSH implementation.  It differs significant
 - They tend to use a **homogeneous tree** with various flags on nodes (e.g. `nosplit`, `assignment`, etc.).
 - OSH uses a typed, **heterogeneous tree** (now statically checked with MyPy).
 
-For example, `word_part = LiteralPart(...) | BracedVarSub(...) | CommandSub(...) | ...`
+For example:
+
+```
+word_part = 
+  Literal(...)
+| BracedVarSub(...)
+| CommandSub(...)
+| SingleQuoted(...)
+| DoubleQuoted(...) 
+| ...
+```
 
 https://github.com/oilshell/oil/blob/master/frontend/syntax.asdl#L107
 
