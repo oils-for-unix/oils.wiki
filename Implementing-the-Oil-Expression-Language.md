@@ -4,7 +4,7 @@ Demo:
 
 
 ```
-bin/osh -n -c 'var x = 1 + 2 * 3;
+bin/osh -n -c 'var x = 1 + 2 * 3;'
 ```
 
 This already works.  (Right now semicolon or newline are accepted, we should also add EOF.)
