@@ -151,6 +151,11 @@ TODO: organize the criticisms in these categories:
   - local, declare, etc. and array syntax (`type-compat.test.sh`)
   - `shopt -s extglob` changes the parsing algorithm, and it doesn't work on the same line!!!
     * `bash -c 'shopt -s extglob; echo @(a|b)'`
+- macro processing / word expansion **confuses code and data**
+- the "else-whatever" pattern **confuses code and data**
+  - globs that don't match evaluate to themselves (fixed by `nullglob` and `simple-word-eval`)
+  - syntax errors in brace expansion evaluate to themselves
+  - tilde expansion evaluates to itself if it doesn't exist
 - lack of error checking / invalid input.
   - `echo -e \x` is `NUL` in mksh and zsh, but `\x` in bash.  It's a syntax error in C.  Shell generally has
      the "keep going" mindset of JavaScript/PHP/Perl, which makes it hard to use.
