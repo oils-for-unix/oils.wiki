@@ -42,6 +42,8 @@ Oh is a new implementation of the [[Choc Shell|https://scholar.google.com/schola
 
 [[Batsh|https://github.com/BYVoid/Batsh]] -- *A language that compiles to Bash and Windows Batch*.  Written in OCaml.  Not that active.  Looks a bit like JavaScript, i.e. not a shell-like syntax.
 
+[[nushell|https://github.com/nushell/nushell]] -- Focused on pipes and tabular data (compare with [[Structured Data in Oil]]).  ls and ps are a table.  Not POSIX compatible, and it's not clear if it's Turing-complete.  Initiated and first released in 2019.  Written in Rust with async/await.  Uses many Rust libraries for JSON, YAML, TOML, etc. 
+
 #### Dormant/Historical
 
 [[Bish|https://github.com/tdenniston/bish]] -- *Bish is a lightweight language created to bring shell scripting into the 21st century. It gives programmers the comfort of modern syntax but compiles to Bash*.  Written in C++.  Looks more like JavaScript than a shell though.
