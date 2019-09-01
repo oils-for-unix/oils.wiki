@@ -130,6 +130,8 @@ Every language seems to have an internal DSL for shell commands.  This approach 
 
 [[plumbum in Python|https://github.com/tomerfiliba/plumbum]]  -- *The motto of the library is "Never write shell scripts again", and thus it attempts to mimic the shell syntax ("shell combinators") where it makes sense, while keeping it all Pythonic and cross-platform.*
 
+[python-mario](https://github.com/python-mario/mario) -- *Have you ever wanted to use Python functions directly in your Unix shell? Mario can read and write csv, json, and yaml; traverse trees, and even do xpath queries. Plus, it supports async commands right out of the box.*.  This looks a bit like `perl -e` for Python.  That is, you're using Python from shell, not embedding shell-like code inside Python.
+
 [[sh in Python|https://amoffat.github.io/sh/]] -- *sh is a full-fledged subprocess replacement for [multiple Python versions] that allows you to call any program as if it were a function*.  I wouldn't call this a shell because it doesn't support pipelines and such, but it's an example of programmers preferring the syntax of their language to the syntax of Unix shell.
 
 [[pysh|http://pysh.sourceforge.net/]] -- Dormant project where the author encountered problems in the approach of embedding shell in another language.
