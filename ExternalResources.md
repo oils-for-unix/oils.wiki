@@ -44,6 +44,9 @@ Oh is a new implementation of the [[Choc Shell|https://scholar.google.com/schola
 
 [[nushell|https://github.com/nushell/nushell]] -- Focused on pipes and tabular data (compare with [[Structured Data in Oil]]).  ls and ps are a table.  Not POSIX compatible, and it's not clear if it's Turing-complete.  Initiated and first released in 2019.  Written in Rust with async/await.  Uses many Rust libraries for JSON, YAML, TOML, etc. 
 
+[Magritte](https://github.com/prg-titech/magritte) *[Magritte is] a general-purpose language that is viable as a shell scripting language.  Like shells, it manages concurrent processes which are composed [... with pipes]. Unlike traditional byte-stream-based pipes, Magritte pipes can process rich values.  [Magritte has] features such as data structures and lambda functions with lexical scope, as well as systems for automatic process cleanup and error handling. The syntax is also designed to optimize for command-line usability.  This work also presents an implementation, along with a proposed method of integration with a POSIX system.* ([72-page thesis](http://files.jneen.net/academic/thesis.pdf)
+
+
 #### Dormant/Historical
 
 [[Bish|https://github.com/tdenniston/bish]] -- *Bish is a lightweight language created to bring shell scripting into the 21st century. It gives programmers the comfort of modern syntax but compiles to Bash*.  Written in C++.  Looks more like JavaScript than a shell though.
