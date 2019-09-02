@@ -95,7 +95,7 @@ Oh is a new implementation of the Choc Shell in Go.  This [2010 master's thesis]
 
 ## Awk/Sed-Like Languages
 
-[[Tab Language|http://tkatchev.bitbucket.org/tab/]] -- An interesting statically-typed, non Turing complete language that apparently fills the niche of Awk.  Written in C++.
+[[Tab Language|https://tkatchev.bitbucket.io/tab/]] -- An interesting statically-typed, non Turing complete language that apparently fills the niche of Awk.  Written in C++.
 
 [[Miller|http://johnkerl.org/miller/doc/index.html]] ([[Language Reference|http://johnkerl.org/miller/doc/reference.html]]) -- *Miller is like awk, sed, cut, join, and sort for name-indexed data such as CSV, TSV, and tabular JSON.*  Written in C.
 
@@ -118,7 +118,7 @@ This section is for shells which are only interactive -- they do not define a ne
 
 [[xonsh|http://xon.sh/index.html]] -- *Xonsh is a Python-ish, BASHwards-looking shell language and command prompt. The language is a superset of Python 3.4+ with additional shell primitives that you are used to from Bash and IPython*.  This is focused on the interactive use case, and isn't its own programming language.  It's written in Python and exposes Python to the user.
 
-[[tako][https://takoshell.org/]] -- Fork of xonsh.
+[[tako|https://takoshell.org/]] -- Fork of xonsh.
 
 [[xiki|http://xiki.org/]] -- xsh tries to bring the wiki structure to the command line. *Type Ctrl+X in your favorite shell (bash or zsh etc), and youll expand the command in xsh (Xiki Shell). Then you can type to filter down the output. No need to pipe to grep. Xiki runs in your text editor, so everything is editable text. Type commands anywhere. Edit the output. (Vs. typing commands at the bottom, and read-only output.) Intermix menus, headings, bullet points, wherever you want. Xiki == executable wiki.* - Written in ruby.
 
