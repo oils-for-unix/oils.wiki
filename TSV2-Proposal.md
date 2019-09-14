@@ -38,7 +38,7 @@ This example is inconsistent to illustrate the principle that **single quotes** 
 
 ### What emits it?
 
-- Scripts that scrape coreutils.  The output of `ps` and `ls` can be messaged into Tables.
+- Scripts that scrape coreutils.  The output of `ps` and `ls` can be massaged into Tables.
 - Oil's augmentation of the `find` command (TBD)
 - Oil's history mechanism (TODO: [issue #320](https://github.com/oilshell/oil/issues/323))
 - ... any other tool that can write text to stdout :)
