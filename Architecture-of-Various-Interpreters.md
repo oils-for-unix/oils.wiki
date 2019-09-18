@@ -9,3 +9,4 @@
 
 * Ruby: I believe the same is true; it was a tree interpreter, but they added bytecode.
 
+* Next Generation Shell: PEG parser -> AST -> bytecode
