@@ -28,7 +28,7 @@ Quick Start
     test/unit.sh all          # run all unit tests, about a second or two
 
     test/spec.sh smoke        # run a single file -- see spec tests in parallel
-    test/spec.sh all-osh      # run all spec tests in parallel, ~28 seconds on 
+    test/spec.sh osh-all      # run all spec tests in parallel, ~28 seconds on 
                               # a fast i7 desktop.
 
 After you've run these tests, you're ready to work on Oil!  Details below.
