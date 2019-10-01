@@ -17,6 +17,9 @@ TODO:
 - Expression language.  Maybe this is a diff vs. Python.
 - Command langauge as a diff over OSH?
 
+Blog Posts
+
+- You Can Try the Oil Language
 - Oil language from 1M Feet
   - Shell, Python.  JS, Ruby, etc.
 - Oil Language from 10,000 feet
@@ -25,4 +28,5 @@ TODO:
 Done:
 
 - Eggex Doc
+
 
