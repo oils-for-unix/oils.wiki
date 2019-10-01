@@ -7,7 +7,7 @@ In Progress:
 
 TODO:
 
-- funcs and procs.
+- funcs and procs.  And blocks!  (first-class environments/namespaces)
   - Shell vs. Python composition.
   - 4 differences in signatures.
   - prefix spread ... at call site.  Or "rest" parameters.
@@ -16,6 +16,7 @@ TODO:
   - Optional types.
 - Expression language.  Maybe this is a diff vs. Python.
 - Command langauge as a diff over OSH?
+- Glossary?
 
 Blog Posts
 
@@ -28,5 +29,10 @@ Blog Posts
 Done:
 
 - Eggex Doc
+
+Not ready:
+
+- Data Frames
+- Data Model: Unifying `value` and `PyObject`
 
 
