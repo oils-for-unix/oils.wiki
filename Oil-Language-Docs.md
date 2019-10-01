@@ -3,7 +3,7 @@ Related: [[Documentation Strategy]]
 In Progress:
 
 - Oil manual
-  - this should be about oshrc and stuff ?
+  - this should be about oilrc and stuff ?  And options?  interactivity?
 
 TODO:
 
@@ -17,6 +17,9 @@ TODO:
 - Expression language.  Maybe this is a diff vs. Python.
 - Command langauge as a diff over OSH?
 - Glossary?
+- Oil Builtins
+  - Changed: echo
+  - New: push, etc.
 
 Blog Posts
 
