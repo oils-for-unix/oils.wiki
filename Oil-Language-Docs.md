@@ -22,8 +22,8 @@ Blog Posts
 - You Can Try the Oil Language
 - Oil language from 1M Feet
   - Shell, Python.  JS, Ruby, etc.
+  - Link to deferred features ?  Future direction is R.
 - Oil Language from 10,000 feet
-
 
 Done:
 
