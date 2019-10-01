@@ -15,6 +15,8 @@ TODO:
   - & block.  TODO.
   - Optional types.
 - Expression language.  Maybe this is a diff vs. Python.
+  - literals
+  - operators
 - Command langauge as a diff over OSH?
 - Glossary?
 - Oil Builtins
