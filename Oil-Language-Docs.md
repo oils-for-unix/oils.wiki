@@ -17,6 +17,11 @@ TODO:
 - Expression language.  Maybe this is a diff vs. Python.
   - literals
   - operators
+- Word Language Extensions
+  * `@array`  (reminder about array literals)
+  * `$strfunc(x, y)`
+  * `@arrayfunc(x,y)`
+  * `$[obj.attr]` etc.
 - Command langauge as a diff over OSH?
 - Glossary?
 - Oil Builtins
