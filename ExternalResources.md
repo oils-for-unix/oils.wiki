@@ -46,6 +46,10 @@ Oh is a new implementation of the Choc Shell in Go.  This [2010 master's thesis]
 
 [Magritte](https://github.com/prg-titech/magritte) *[Magritte is] a general-purpose language that is viable as a shell scripting language.  Like shells, it manages concurrent processes which are composed [... with pipes]. Unlike traditional pipes, Magritte pipes can process rich values.  [The language has] features such as data structures and lambda functions with lexical scope, as well as systems for automatic process cleanup and error handling. The syntax is  designed for command-line usability.  This work presents an implementation, along with a proposed method of integration with a POSIX system.* ([72-page thesis](http://files.jneen.net/academic/thesis.pdf))
 
+#### Active / New POSIX Shells
+
+[Gash](https://savannah.nongnu.org/projects/gash) -- Part of the Guix project.  *Gash is a POSIX-compatible shell written in Guile Scheme.  It provides both the shell interface, as well as a Guile library for parsing shell scripts. Gash is designed to bootstrap Bash as part of the Guix bootstrap process.  We are planning to develop Gash into a general-purpose shell and tool for building interfaces between Scheme and the shell.*
+
 #### Dormant/Historical
 
 [[Bish|https://github.com/tdenniston/bish]] -- *Bish is a lightweight language created to bring shell scripting into the 21st century. It gives programmers the comfort of modern syntax but compiles to Bash*.  Written in C++.  Looks more like JavaScript than a shell though.
