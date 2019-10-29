@@ -24,7 +24,7 @@ Quick Start
                               # Make sure you have Python 2 installed.
                               # Ctrl-D to quit.
 
-    test/unit.sh unit core/lexer_test.py     # Run an individual unit test
+    test/unit.sh unit frontend/lexer_test.py     # Run an individual unit test
     test/unit.sh all          # run all unit tests, about a second or two
 
     test/spec.sh smoke        # run a single file -- see spec tests in parallel
