@@ -17,6 +17,8 @@
 
 - Proposals
   - [[Shellac Protocol Proposal]] (renamed from [[SHCOMP Protocol Proposal]])
+  - [[Shellac Protocol Proposal V2]]
+    - [[Shellac Test Cases]]
   - [[CLAP Grammar Proposal]]
 - Design Notes
   - [[Autocompletion Use Cases]]
