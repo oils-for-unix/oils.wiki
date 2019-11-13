@@ -7,6 +7,7 @@ Notes from discussion:
   - https://github.com/fish-shell/fish-shell/blob/master/share/completions/grep.fish
   - bash-completion doesn't appear to know that either
   - however zsh knows that the first arg to `grep` isn't a file
+  - `ls | grep` and `ls | wc -l` make sense because the second commands read from stdin, but `ls | ls`  doesn't.  But none of bash/zsh/fish understand that.
 - I wanted Oil to obey some basic invariants like "there should be some suffix of the suggested completino that will NOT result in a syntax error" :)
   - although I guess that doesn't quite cover it, because `grep myfile.c` doesn't result in a syntax error, but it's not a good completion IMO
 - opt-in vs. opt-out -- browsers have you opt OUT by backspace, shells generally have you opt in with TAB
@@ -14,7 +15,6 @@ Notes from discussion:
 - http://tenex.opost.com/hbook.html -- talks about a completion system in the OS.  `esc` for completion and `?` to display options.
   - I think moving completion into the binary itself, using an API provided by the shell, can accomplish something
     similar
-- `ls | grep` and `ls | wc -l` make sense because the second commands read from stdin, but `ls | ls`  doesn't.  But none of bash/zsh/fish understand that.
 
 ## API
 
