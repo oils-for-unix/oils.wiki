@@ -2,6 +2,7 @@ Back to [[Shell Autocompletion]]
 
 Notes from discussion:
 
+- my view (Andy) is that if you want to be general you should support a language that's closer to what the original program is written in, not a declarative language
 - fish tries to complete filenames for the pattern arg to `grep`
   - For example you can see here it doesn't know anything about the command structure, only flags:
   - https://github.com/fish-shell/fish-shell/blob/master/share/completions/grep.fish
