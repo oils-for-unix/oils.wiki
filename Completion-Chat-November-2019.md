@@ -2,6 +2,8 @@ Back to [[Shell Autocompletion]]
 
 Notes from discussion:
 
+- I wanted Oil to obey some basic invariants like "there should be some suffix of the suggested completino that will NOT result in a syntax error" :)
+  - although I guess that doesn't quite cover it, because `grep myfile.c` doesn't result in a syntax error, but it's not a good completion IMO
 - opt-in vs. opt-out -- browsers have you opt OUT by backspace, shells generally have you opt in with TAB
   - I think suggestions should be automatic, but modifying the user's buffer should be opt in (unlike chrome)
 - http://tenex.opost.com/hbook.html -- talks about a completion system in the OS.  `esc` for completion and `?` to display options.
