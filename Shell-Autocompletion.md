@@ -28,6 +28,7 @@
   - [[Startup Time Measurements]]
   - [[Flag Parsers in Various Languages]]
   - [[Projects Already Doing Something Like Shellac]]
+  - [[Completion Chat November 2019]]
 - Andy Questions / Research
   - Can we reuse fish's man page parser?  It's a Python script.
   - How is zsh's 7000-line `git` completion generated?  Can we reuse some of that logic?
