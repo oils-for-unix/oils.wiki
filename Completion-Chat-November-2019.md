@@ -59,3 +59,16 @@ def Parse(argv):
   return opts, CompletionHint('FILE')  # success, but could be more args
 ```
 
+## IR Approach
+
+
+And I mentioned there also another approach that's more like information retrieval -- parse all the successful commands from history, and complete based on that.  That eliminates some of the "boiling the ocean" problem, and can also be used for ranking.
+
+i.e. bash on Ubuntu will complete something 500 commands by default from an empty state (and it's slow).  but obviously it would be better if it ranks it by the commands you actually use.
+
+I think that's pretty powerful but I haven't explored it yet
+
+I think if you were to really evaluate it from an HCI perspective, it would basically force you to do ranking, because it would be such a big win
+
+bash does no ranking / priority but I think fish does some.  zsh doesn't appear to either
+
