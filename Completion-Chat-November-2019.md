@@ -19,12 +19,11 @@ Notes from discussion:
 
 ## Observations About Existing Systems
 
-- fish tries to complete filenames for the pattern arg to `grep`
-  - For example you can see here it doesn't know anything about the command structure, only flags:
-  - https://github.com/fish-shell/fish-shell/blob/master/share/completions/grep.fish
+- fish tries to complete *filenames* for the pattern arg to `grep`, which is incorrect
+  - For example you can see here it doesn't know anything about the command structure, only flags: https://github.com/fish-shell/fish-shell/blob/master/share/completions/grep.fish
   - bash-completion doesn't appear to know that either
-  - however zsh knows that the first arg to `grep` isn't a file
-  - `ls | grep` and `ls | wc -l` make sense because the second commands read from stdin, but `ls | ls`  doesn't.  But none of bash/zsh/fish understand that.
+  - however zsh *does* know that the first arg to `grep` isn't a file
+- `ls | grep` and `ls | wc -l` make sense because the second commands read from stdin, but `ls | ls`  doesn't.  But none of bash/zsh/fish understand that.
 
 ## API
 
