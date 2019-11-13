@@ -4,6 +4,9 @@ Notes from discussion:
 
 ## Philosophy / Problem
 
+- I think there are two different problems: one for "legacy" code, and another if you're going to make the user rewrite the flag parser in a different language
+  - symbolic execution probably makes sense to try to extract completion from legacy C code.
+  - But if I was to design some subset of sh or Oil to allow "dual purpose" flag parsers and completion functions, then maybe some easier algorithm is possible.   Or it would be more like an API than an algorithm
 - my view (Andy) is that if you want to be general you should support a language that's closer to what the original program is written in, not a declarative language
 - I wanted Oil to obey some basic invariants like "there should be some suffix of the suggested completion that will NOT result in a syntax error" :)
   - although I guess that doesn't quite cover it, because `grep myfile.c` doesn't result in a syntax error, but it's not a good completion IMO
