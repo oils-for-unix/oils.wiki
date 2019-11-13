@@ -2,20 +2,26 @@ Back to [[Shell Autocompletion]]
 
 Notes from discussion:
 
+## Philosophy / Problem
+
 - my view (Andy) is that if you want to be general you should support a language that's closer to what the original program is written in, not a declarative language
-- fish tries to complete filenames for the pattern arg to `grep`
-  - For example you can see here it doesn't know anything about the command structure, only flags:
-  - https://github.com/fish-shell/fish-shell/blob/master/share/completions/grep.fish
-  - bash-completion doesn't appear to know that either
-  - however zsh knows that the first arg to `grep` isn't a file
-  - `ls | grep` and `ls | wc -l` make sense because the second commands read from stdin, but `ls | ls`  doesn't.  But none of bash/zsh/fish understand that.
-- I wanted Oil to obey some basic invariants like "there should be some suffix of the suggested completino that will NOT result in a syntax error" :)
+- I wanted Oil to obey some basic invariants like "there should be some suffix of the suggested completion that will NOT result in a syntax error" :)
   - although I guess that doesn't quite cover it, because `grep myfile.c` doesn't result in a syntax error, but it's not a good completion IMO
 - opt-in vs. opt-out -- browsers have you opt OUT by backspace, shells generally have you opt in with TAB
   - I think suggestions should be automatic, but modifying the user's buffer should be opt in (unlike chrome)
 - http://tenex.opost.com/hbook.html -- talks about a completion system in the OS.  `esc` for completion and `?` to display options.
   - I think moving completion into the binary itself, using an API provided by the shell, can accomplish something
     similar
+
+
+## Observations About Existing Systems
+
+- fish tries to complete filenames for the pattern arg to `grep`
+  - For example you can see here it doesn't know anything about the command structure, only flags:
+  - https://github.com/fish-shell/fish-shell/blob/master/share/completions/grep.fish
+  - bash-completion doesn't appear to know that either
+  - however zsh knows that the first arg to `grep` isn't a file
+  - `ls | grep` and `ls | wc -l` make sense because the second commands read from stdin, but `ls | ls`  doesn't.  But none of bash/zsh/fish understand that.
 
 ## API
 
