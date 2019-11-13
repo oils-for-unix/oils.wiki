@@ -3,6 +3,7 @@
 - [Survey: What shell completion scripts do you use?](https://lobste.rs/s/z96uyr/survey_what_shell_completion_scripts_do) (September 2018) -- started by Andy, 36 comments on lobste.rs
 
 - [Subthread on Hacker News](https://news.ycombinator.com/item?id=18060916) -- people brought up argcomplete for Python, clap-rs for Rust, Language Server Protocol
+  - [Subthread about completion invariant](https://news.ycombinator.com/item?id=19277948) -- e.g. you should be able to "spam" TAB and come up with something reasonable
 
 - [Running Bash Completion Scripts with OSH](http://www.oilshell.org/blog/2018/10/10.html)
   - [lobste.rs comments](https://lobste.rs/s/mu9nc5/running_bash_completion_scripts_with_osh) -- Xiao (author of Elvish) and I discussed the possibility of shared completions.  Discussed the `git` use case.  Continued into e-mail thread (will summarize on Zulip)
