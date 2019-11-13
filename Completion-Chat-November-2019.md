@@ -4,6 +4,9 @@ Notes from discussion:
 
 - opt-in vs. opt-out -- browsers have you opt OUT by backspace, shells generally have you opt in with TAB
   - I think suggestions should be automatic, but modifying the user's buffer should be opt in (unlike chrome)
+- http://tenex.opost.com/hbook.html -- talks about a completion system in the OS.  `esc` for completion and `?` to display options.
+  - I think moving completion into the binary itself, using an API provided by the shell, can accomplish something
+    similar
 - `ls | grep` and `ls | wc -l` make sense because the second commands read from stdin, but `ls | ls`  doesn't.  But none of bash/zsh/fish understand that.
 
 ## API
