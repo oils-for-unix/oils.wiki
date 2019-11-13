@@ -2,6 +2,8 @@ Back to [[Shell Autocompletion]]
 
 Notes from discussion:
 
+- opt-in vs. opt-out -- browsers have you opt OUT by backspace, shells generally have you opt in with TAB
+  - I think suggestions should be automatic, but modifying the user's buffer should be opt in (unlike chrome)
 - `ls | grep` and `ls | wc -l` make sense because the second commands read from stdin, but `ls | ls`  doesn't.  But none of bash/zsh/fish understand that.
 
 ## API
