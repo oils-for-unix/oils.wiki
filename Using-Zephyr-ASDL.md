@@ -20,3 +20,5 @@ The implementation is here, with some more notes in the README.
 
 https://github.com/oilshell/oil/tree/master/asdl
 
+
+For conceptual background, see [blog posts tagged #ASDL](http://www.oilshell.org/blog/tags.html?tag=ASDL#ASDL).
