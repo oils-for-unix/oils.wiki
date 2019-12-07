@@ -6,6 +6,7 @@ Welcome to the oil wiki!
 - [[Shell Programs That Run Under OSH]]
 - [[Oil Deployments]]
 - [[Migration Guide]]
+- [[Where To Send Feedback]]
 
 ## For Developers
 
