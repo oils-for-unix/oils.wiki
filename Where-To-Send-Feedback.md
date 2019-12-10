@@ -1,8 +1,8 @@
 I'm looking for feedback on Oil!  This includes:
 
+- The interactive shell
 - The compatible OSH language
 - The new Oil language
-- The interactive shell
 
 and more.  You can:
 
