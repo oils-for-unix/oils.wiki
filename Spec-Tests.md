@@ -4,14 +4,15 @@ Spec Tests are written with the [[sh_spec.py|https://github.com/oilshell/oil/blo
 
 ### Quick Start
 
-    $ ./spec.sh install-shells
-    $ ./spec.sh smoke   # a single file -- look at the list of functions
-    $ ./spec.sh all     # all in parallel
+    $ test/spec.sh install-shells
+    $ test/spec.sh smoke   # a single file -- look at the list of functions
+    $ test/spec.sh osh-all     # all OSH spec tests in parallel
+    $ test/spec.sh osh-all     # all Oil spec tests in parallel
 
 Useful shortcuts:
 
-    $ ./spec.sh smoke --range 11-12  # just run two tests
-    $ ./spec.sh smoke --range 11-12 --verbose  # show detailed error messages
+    $ test/spec.sh smoke --range 11-12  # just run two tests
+    $ test/spec.sh smoke --range 11-12 --verbose  # show detailed error messages
 
 
 ### Test-Driven Development
