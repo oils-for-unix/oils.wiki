@@ -4,7 +4,7 @@ If anything on this page is unclear, or you can't get it to work, feel free to s
 
 Also, feel free to edit the page with tips.
 
-It would be great to add more scripts to [[Shell Programs OSH Can Run]].  
+It would be great to add more scripts to [[Shell Programs That Run Under OSH]].
 
 ### Installing
 
