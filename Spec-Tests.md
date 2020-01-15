@@ -6,6 +6,7 @@ Spec Tests are written with the [[sh_spec.py|https://github.com/oilshell/oil/blo
 
     $ test/spec.sh install-shells
     $ test/spec.sh smoke       # run a single file, arg is prefix of spec/smoke.test.sh
+    $ test/spec.sh array       # run spec/array.test.sh
     $ test/spec.sh osh-all     # all OSH spec tests in parallel
     $ test/spec.sh osh-all     # all Oil spec tests in parallel
 
