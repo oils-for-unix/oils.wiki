@@ -1,3 +1,9 @@
+See also:
+
+- [[How To Test OSH]]
+- [[What Is Expected to Run Under OSH]]
+
+
 ### Already Tested
 
 - [Success with Aboriginal, Alpine, and Debian Linux](http://www.oilshell.org/blog/2018/01/15.html)
