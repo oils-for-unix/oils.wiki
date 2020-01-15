@@ -14,7 +14,7 @@ Useful shortcuts:
     $ test/spec.sh smoke --range 11-12  # just run two tests
     $ test/spec.sh smoke --range 11-12 --verbose  # show detailed error messages
 
-In general, run `test/spec.sh foo` to run the cases in `spec/foo.test.sh`.  Example:
+In general, run `test/spec.sh FOO` to run the cases in `spec/FOO.test.sh`.  Example:
 
     $ test/spec.sh array       # run spec/array.test.sh
 
