@@ -16,6 +16,8 @@ Quick Start
 
     cd oil                    # or enter the base directory
 
+    git submodule update --init --recursive # get dependencies
+
     build/dev.sh ubuntu-deps  # Python 2 dev headers, etc.
                               # Uses sudo apt-get, so it's for Ubuntu/Debian.
     build/dev.sh minimal      # build help, native/libc.c Python extension
