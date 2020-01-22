@@ -72,6 +72,8 @@ FATAL: 1 tests failed (1 osh failures)
 
 ## Update OSH [ASDL](https://github.com/oilshell/oil/tree/master/asdl)
 
+The OSH ASDL uses a list of builtins to produce compiler artifacts. We'll need to add a `hw` enumerated type to this list
+
 ```diff
 $> git diff osh/runtime.asdl
 diff --git a/osh/runtime.asdl b/osh/runtime.asdl
