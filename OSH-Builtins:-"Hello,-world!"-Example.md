@@ -140,19 +140,14 @@ index f22c09c0..d68c14ca 100755
 
 ## Confirm Pass
 
-```
-$> test/spec.sh builtin-hw
-builtin-hw.test.sh
-case    line    osh
-  0       3     pass    `hw` prints "Hello, world!"
-```
+Rebuild `osh`
 
 ```
 $> build/dev.sh all
 [...]
 
-$> bin/osh
-osh$ hw
-Hello, world!
-osh$
+$> test/spec.sh builtin-hw
+builtin-hw.test.sh
+case    line    osh
+  0       3     pass    `hw` prints "Hello, world!"
 ```
