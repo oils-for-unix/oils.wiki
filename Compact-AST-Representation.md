@@ -41,6 +41,7 @@ This is related: more general, but more complex.
   - Vertical Object Layout basically means transposing objects and fields.  Analogous to arrays of structs ->
     struct of arrays.  Except the "array" is every instance of a given type on the heap.
 - [CppCon 2019: Steven Pigeon “Small is beautiful: Techniques to minimise memory footprint”](https://www.youtube.com/watch?v=Dxy66x6v4HE&t=1537s) -- a lot of C++ metaprogramming tricks with `constexpr`, etc.  Goes to the extreme on size but says little about speed.  No benchmarks and no concrete applications, just small pieces of C++.
+- [Why Sorbet Is Fast](https://blog.nelhage.com/post/why-sorbet-is-fast/) -- 32-bit IDs for interned strings for  fast comparison.  `GlobalState` and `Ref`
 
 ### Reducing Garbage Collection Pressure
 
