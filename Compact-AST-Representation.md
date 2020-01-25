@@ -28,6 +28,8 @@ This is related: more general, but more complex.
     struct of arrays.  Except the "array" is every instance of a given type on the heap.
 - [CppCon 2019: Steven Pigeon “Small is beautiful: Techniques to minimise memory footprint”](https://www.youtube.com/watch?v=Dxy66x6v4HE&t=1537s) -- a lot of C++ metaprogramming tricks with `constexpr`, etc.  Goes to the extreme on size but says little about speed.  No benchmarks and no concrete applications, just small pieces of C++.
 - [Why Sorbet Is Fast](https://blog.nelhage.com/post/why-sorbet-is-fast/) -- Fast static type checker for Ruby written in nice C++.  32-bit IDs for interned strings for  fast comparison.  `GlobalState` and `Ref`.
+- [Flat Buffers](https://google.github.io/flatbuffers/) don't need to be deserialized before using them.  Also
+  there is possible precursor here with [flat_file_memory_management](http://strlen.com/language-design-overview/) (no code)
 
 ### Reducing Garbage Collection Pressure
 
