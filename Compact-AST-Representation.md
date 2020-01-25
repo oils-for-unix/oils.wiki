@@ -3,7 +3,6 @@
 
 - Reddit Thread: [[Representing ASTs as byte strings with with small integers rather than pointers|https://www.reddit.com/r/ProgrammingLanguages/comments/79fkpu/representing_asts_as_byte_strings_with_with_small/]]
 - [sajson](https://chadaustin.me/tag/sajson/): *Last week, I described a JSON parse tree data structure that, worst case, requires N words for N characters of JSON text.*  Single allocation JSON?
-- paper on on totally recompiling the code to make it a linear pass.
 - [[Compiling tree transforms to operate on packed representations|https://2017.ecoop.org/event/ecoop-2017-papers-compiling-tree-transforms-to-operate-on-packed-representations]] at ECOOPLDI 2017
   - [[Conference Presentation on YouTube|https://www.youtube.com/watch?v=YDa60NpXp6Q]] 
   - This is much more ambitious, but also more limited.  Not only are there no pointers, but the tree traversal is equivalent to a linear scan through memory.  It compiles a custom programming language and rearranges the operations so this is true.
