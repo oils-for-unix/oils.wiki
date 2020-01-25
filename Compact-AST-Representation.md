@@ -1,23 +1,9 @@
 
-### Compact AST Representation
+## Compact AST Representation
 
-- Oil Blog Post: [[What is oheap?|http://www.oilshell.org/blog/2017/01/09.html]]
-  - Oheap V1 was a read-only format for transporting an ASDL tree across the Python/C++ boundary.  Though it turned out there
-    wasn't a single clean boundary in the shell's architecture.    
-- [OHeap2](http://www.oilshell.org/cross-ref.html?tag=OHeap2#OHeap2) was a read-write format, for OVM2. 
-  - At first I used it to represent .pyc files (Python's `CodeObject`)
-  - Meant to replace marshal, pickle, and zipimport.
-  - 4-16-N model: 4 byte refs, 16 byte cells, and N byte slabs.
-  - See `ovm2/oheap2.py` 
-  - OHeap2 might still be a good idea, but I judged OVM2 not to be a good idea
 - Reddit Thread: [[Representing ASTs as byte strings with with small integers rather than pointers|https://www.reddit.com/r/ProgrammingLanguages/comments/79fkpu/representing_asts_as_byte_strings_with_with_small/]]
-- Ken Thompson's postfix encoding for regexes (no pointers) is mentioned here: https://swtch.com/~rsc/regexp/regexp1.html
 - [sajson](https://chadaustin.me/tag/sajson/): *Last week, I described a JSON parse tree data structure that, worst case, requires N words for N characters of JSON text.*  Single allocation JSON?
 - paper on on totally recompiling the code to make it a linear pass.
-
-
-Also:
-
 - [[Compiling tree transforms to operate on packed representations|https://2017.ecoop.org/event/ecoop-2017-papers-compiling-tree-transforms-to-operate-on-packed-representations]] at ECOOPLDI 2017
   - [[Conference Presentation on YouTube|https://www.youtube.com/watch?v=YDa60NpXp6Q]] 
   - This is much more ambitious, but also more limited.  Not only are there no pointers, but the tree traversal is equivalent to a linear scan through memory.  It compiles a custom programming language and rearranges the operations so this is true.
@@ -26,9 +12,9 @@ Also:
   - The Lattner/Adve paper below
   - Cache-Conscious Data Structure Layout
   - Compact Normal Form in Glasgow Haskell Compiler -- reduces both space and garbage collection pressure.
+- Ken Thompson's postfix encoding for regexes (no pointers) is mentioned here: https://swtch.com/~rsc/regexp/regexp1.html
 
-
-### Compressed Pointers
+## Compressed Pointers
 
 This is related: more general, but more complex.
 
@@ -46,3 +32,16 @@ This is related: more general, but more complex.
 ### Reducing Garbage Collection Pressure
 
 - [[Span, Slices, string_view, StringPiece, etc.|https://www.reddit.com/r/ProgrammingLanguages/comments/7e32j8/span_slices_string_view_stringpiece_etc/]]
+
+## Old Oil Stuff
+
+- Oil Blog Post: [[What is oheap?|http://www.oilshell.org/blog/2017/01/09.html]]
+  - Oheap V1 was a read-only format for transporting an ASDL tree across the Python/C++ boundary.  Though it turned out there
+    wasn't a single clean boundary in the shell's architecture.    
+- [OHeap2](http://www.oilshell.org/cross-ref.html?tag=OHeap2#OHeap2) was a read-write format, for OVM2. 
+  - At first I used it to represent .pyc files (Python's `CodeObject`)
+  - Meant to replace marshal, pickle, and zipimport.
+  - 4-16-N model: 4 byte refs, 16 byte cells, and N byte slabs.
+  - See `ovm2/oheap2.py` 
+  - OHeap2 might still be a good idea, but I judged OVM2 not to be a good idea
+
