@@ -23,3 +23,13 @@ Oil will parse text so you don't have to!
 
 - [[Shell Almost Has a JSON Analogue]]
 
+### Projects
+
+All of these are obviously supported because Oil is a shell!  But there are advantages to a built-in expression language (although it's deferred for 2020)
+
+- <https://www.gnu.org/software/recutils/>
+- <https://github.com/BurntSushi/xsv>
+- <https://github.com/sustrik/uxy>
+- <https://github.com/aanastasiou/pyjunix>
+
+
