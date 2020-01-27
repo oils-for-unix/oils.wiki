@@ -25,11 +25,13 @@ Oil will parse text so you don't have to!
 
 ### Projects
 
-All of these are obviously supported because Oil is a shell!  But there are advantages to a built-in expression language (although it's deferred for 2020)
+All of these are obviously supported because Oil is a shell!   But there are advantages to a built-in expression language.  (It's deferred for 2020.)
 
-- <https://www.gnu.org/software/recutils/>
+- <https://csvkit.readthedocs.io/en/1.0.3/>
 - <https://github.com/BurntSushi/xsv>
+- <https://www.gnu.org/software/recutils/>
 - <https://github.com/sustrik/uxy>
 - <https://github.com/aanastasiou/pyjunix>
+- <http://jsonlines.org/> and <http://ndjson.org/> -- what's the difference?
 
 
