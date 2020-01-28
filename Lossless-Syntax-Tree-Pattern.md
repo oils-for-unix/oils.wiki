@@ -38,6 +38,7 @@
 > - Provide good structured editing APIs at all granularities.
 > - Accommodate "bad syntax" - humans are imperfect and source code is constantly in a state of flux in an editor. 
 
+- [Roslyn Tree Optimizations](https://github.com/KirillOsenkov/Bliki/wiki/Roslyn-Immutable-Trees), deduplication is a surprisingly big one
 
 
 - For configuration files:
