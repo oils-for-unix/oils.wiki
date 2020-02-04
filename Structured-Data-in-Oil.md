@@ -27,12 +27,16 @@ Oil will parse text so you don't have to!
 
 All of these are obviously supported because Oil is a shell!   But there are advantages to a built-in expression language.  (It's deferred for 2020.)
 
-- <https://csvkit.readthedocs.io/en/1.0.3/>
-- <https://github.com/BurntSushi/xsv>
-- <https://www.gnu.org/software/recutils/>
-- <https://github.com/sustrik/uxy>
-- <https://github.com/aanastasiou/pyjunix>
-- <http://jsonlines.org/> and <http://ndjson.org/> -- what's the difference?
-- <https://relational-pipes.globalcode.info/v_0/index.xhtml> -- binary format
-
+- CSV / TSV / etc.
+  - <https://csvkit.readthedocs.io/en/1.0.3/>
+  - <https://github.com/BurntSushi/xsv>
+  - <https://github.com/sustrik/uxy>
+- JSON
+  - <https://github.com/benbernard/RecordStream> -- commandline tools for slicing and dicing JSON records
+  - <https://github.com/aanastasiou/pyjunix>
+  - <http://jsonlines.org/> and <http://ndjson.org/> -- what's the difference?
+- Other Text
+  - <https://www.gnu.org/software/recutils/>
+- Binary
+  - <https://relational-pipes.globalcode.info/v_0/index.xhtml> -- binary format
 
