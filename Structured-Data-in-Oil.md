@@ -33,5 +33,6 @@ All of these are obviously supported because Oil is a shell!   But there are adv
 - <https://github.com/sustrik/uxy>
 - <https://github.com/aanastasiou/pyjunix>
 - <http://jsonlines.org/> and <http://ndjson.org/> -- what's the difference?
+- <https://relational-pipes.globalcode.info/v_0/index.xhtml> -- binary format
 
 
