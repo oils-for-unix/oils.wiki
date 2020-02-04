@@ -29,10 +29,10 @@ All of these are obviously supported because Oil is a shell!   But there are adv
 
 - CSV / TSV / etc.
   - <https://csvkit.readthedocs.io/en/1.0.3/>
-  - <https://github.com/BurntSushi/xsv>
+  - <https://github.com/BurntSushi/xsv> -- *A fast CSV command line toolkit written in Rust*
   - <https://github.com/sustrik/uxy>
 - JSON
-  - <https://github.com/benbernard/RecordStream> -- commandline tools for slicing and dicing JSON records
+  - <https://github.com/benbernard/RecordStream> -- *commandline tools for slicing and dicing JSON records*
   - <https://github.com/aanastasiou/pyjunix>
   - <http://jsonlines.org/> and <http://ndjson.org/> -- what's the difference?
 - Other Text
