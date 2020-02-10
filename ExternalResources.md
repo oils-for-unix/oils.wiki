@@ -159,6 +159,8 @@ Every language seems to have an internal DSL for shell commands.  This approach 
 
 [[Caml-Shcaml: an OCaml Library for Unix Shell Programming|https://scholar.google.com/scholar?cluster=16784460611035264561&hl]]
 
+[[janestreet/shexp|https://github.com/janestreet/shexp]] -- *Shexp is composed of two parts: a library providing a process monad for shell scripting in OCaml as well as a simple s-expression based shell interpreter. Both provide good debugging support.*
+
 [[closh|https://github.com/dundalek/closh]] -- *Bash-like shell based on Clojure*.  This may have some of its own syntax, but it also uses Clojure syntax.
 
 [[rash|http://rash-lang.org]] -- Racket #lang for shell scripting and interaction.  Allows pipelines to mix processes and Racket functions, has user-definable pipeline operators, lets you embed normal Racket and shell-style Rash code within each other, and inherits all of Racket's features.
