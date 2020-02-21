@@ -35,8 +35,10 @@ All of these are obviously supported because Oil is a shell!   But there are adv
   - <https://github.com/benbernard/RecordStream> -- *commandline tools for slicing and dicing JSON records*
   - <https://github.com/aanastasiou/pyjunix>
   - <http://jsonlines.org/> and <http://ndjson.org/> -- what's the difference?
+  - <https://github.com/kellyjonbrazil/jc> from <https://news.ycombinator.com/item?id=22366638>
 - Other Text
   - <https://www.gnu.org/software/recutils/>
 - Binary
   - <https://relational-pipes.globalcode.info/v_0/index.xhtml> -- binary format
+
 
