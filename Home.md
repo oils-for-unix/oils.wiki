@@ -11,6 +11,7 @@ Welcome to the oil wiki!
 ## For Developers
 
 - [[Contributing]] / [[Spec Tests]]
+  - [[Developing Oil With Nix]]
 - [[Git Tips|GitTips]] -- Patterns for using Git on this project.
 - [[Testing the Interactive Shell]] -- a bunch of manual test cases
 - [[Debugging Completion Scripts]] -- the useful `--debug-file` flag!
