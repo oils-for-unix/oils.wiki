@@ -7,7 +7,7 @@ Run `nix-shell` ?
 Ideally:
 
 ```
-build/dev.sh minimal
+build/dev.sh all
 bin/osh -c 'echo hi'
 ```
 
