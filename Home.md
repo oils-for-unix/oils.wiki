@@ -39,6 +39,7 @@ Implementation Details
 
 ## Other Designs
 
+* [[Language Design Principles]]
 * [[Documentation Strategy]]
 * [[Structured Data in Oil]]
   * [[Structured Data Over Pipes]]
