@@ -9,8 +9,8 @@
 - Shell has "topped out" in terms of its syntax.  We won't add more stuff like `${x@P)`, `${x^^}`, `cat <<< 'hi'`, or `exec 2>&1-`
   - Instead, Oil favors simple Python- or JavaScript- like expressions.
 - Minimize the use of global options (`shopt`)
-  - Oil started out with more of them, but I reduced them over time.  There are still a lot and they should
-    be used sparingly.  (They should mostly be hidden under groups like `oil:all` too.)
-  - Reasoning: Global state makes code harder to read.  It's a "hidden mode".
-
+  - Oil started out with many such options, but I eliminated them over time because it got unwieldy to explain and document.
+  - There are still many of them and they should be used sparingly. 
+  - Rationale: Global state makes code harder to read.  It's a "hidden mode".
+  - They should mostly be hidden under groups like `oil:all`
 
