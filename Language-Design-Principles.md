@@ -6,6 +6,10 @@
   - Shell has at least 3 to 4  recursive expression languages: arith, bool, word, and bash has regex.
     - While Oil has just one expression language.  Eggexes are "first class"
   - Exception: Globs
+- Avoid inventing new syntax.  Most of Oil should look familiar to programmers and shell users.
+  - `@` has precedent in Perl, PowerShell, etc.
+  - the expression syntax comes from Python, JavaScript, etc.
+  - However, a corollary of the principle above is:  If Oil has completely new semantics, then inventing a new syntax is justified.
 - Shell has "topped out" in terms of its syntax.  We won't add more stuff like `${x@P)`, `${x^^}`, `cat <<< 'hi'`, or `exec 2>&1-`
   - Instead, Oil favors simple Python- or JavaScript- like expressions.
 - Minimize the use of global options (`shopt`)
