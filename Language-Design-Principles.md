@@ -2,7 +2,7 @@
   - The same semantics should use the same syntax
   - Different semantics should use different syntax
   - e.g. discussion in [The Five Meanings of #](http://www.oilshell.org/blog/2016/10/28.html)
-- Shell has "topped out" in terms of its syntax.  We won't add more stuff like `${x@P)`, `${x^^}`, `cat <<< 'hi'`, or `exec 2>&1-`
+- Shell has "topped out" in terms of its syntax.  It's too elaborate and unfamiliar.  We won't add more stuff like `${x@P)`, `${x^^}`, `cat <<< 'hi'`, or `exec 2>&1-`
 - There Should Only Be One Kind of Expression
   - Shell has [3 to 4 recursive expression languages](https://www.oilshell.org/blog/2019/02/07.html#list-of-sublanguages): arith, bool, word.  And bash has regexes.
   - In contrast, Oil has just **one** expression language.  Note that eggexes are "first class".
