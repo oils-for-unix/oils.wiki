@@ -3,7 +3,7 @@
   - Different semantics should use different syntax
   - e.g. discussion in [The Five Meanings of #](http://www.oilshell.org/blog/2016/10/28.html)
 - There Should Only Be One Kind of Expression
-  - Shell has at least 3 to 4  recursive expression languages: arith, bool, word, and bash has regex.
+  - Shell has [3 to 4 recursive expression languages](https://www.oilshell.org/blog/2019/02/07.html#list-of-sublanguages): arith, bool, word, and bash has regexes.
     - While Oil has just one expression language.  Eggexes are "first class"
   - Exception: Globs
 - Avoid inventing new syntax.  Most of Oil should look familiar to programmers and shell users.
