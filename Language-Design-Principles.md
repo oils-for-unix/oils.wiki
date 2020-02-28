@@ -4,9 +4,9 @@
   - e.g. discussion in [The Five Meanings of #](http://www.oilshell.org/blog/2016/10/28.html)
 - Shell has "topped out" in terms of its syntax.  We won't add more stuff like `${x@P)`, `${x^^}`, `cat <<< 'hi'`, or `exec 2>&1-`
 - There Should Only Be One Kind of Expression
-  - Shell has [3 to 4 recursive expression languages](https://www.oilshell.org/blog/2019/02/07.html#list-of-sublanguages): arith, bool, word, and bash has regexes.
+  - Shell has [3 to 4 recursive expression languages](https://www.oilshell.org/blog/2019/02/07.html#list-of-sublanguages): arith, bool, word.  And bash has regexes.
   - In contrast, Oil has just **one** expression language.  Note that eggexes are "first class".
-  - Exception: Globs
+  - Exception: Globs are a separate expression language (but they're unchanged and compatible in Oil.)
 - Avoid inventing new syntax.  Most of Oil should look familiar to programmers and shell users.
   - `@` has precedent in Perl, PowerShell, etc.
   - the expression syntax comes from Python, JavaScript, etc.
