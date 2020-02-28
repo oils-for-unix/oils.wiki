@@ -6,7 +6,7 @@
 - There Should Only Be One Kind of Expression
   - Shell has [3 to 4 recursive expression languages](https://www.oilshell.org/blog/2019/02/07.html#list-of-sublanguages): arith, bool, word.  And bash has regexes.
   - In contrast, Oil has just **one** expression language.  Note that eggexes are "first class".
-  - Exception: Globs are a separate expression language (but they're unchanged and compatible in Oil.)
+  - Exception: Globs are still a separate expression language. (But in Oil, they're unchanged and compatible.  And they don't have recursive structure, unlike extended globs.)
 - Avoid inventing new syntax.  Most of Oil should look familiar to programmers and shell users.
   - `@` has precedent in Perl, PowerShell, etc.
   - the expression syntax comes from Python, JavaScript, etc.
