@@ -26,6 +26,8 @@ It could be easier to describe CSTR as a "diff" from the JSON string format.
   - Common special cases: `\t \r \n`.  Not sure about `\0`.
 - If it does know the encoding, it can print code points like `\u1234`.
 
+## Relation to TSV2
 
+CSTR is a subset of TSV2.  TSV2 might not be implemented in Oil v1, but CSTR is necessary for basic shell functionality like displaying filenames and `argv` arrays.
 
 
