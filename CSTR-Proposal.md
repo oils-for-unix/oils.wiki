@@ -48,7 +48,7 @@ name   age
 
 
 
-## Relation to Python:
+## Relation to Python's `repr()`
 
 - I think the main difference that in Python, `"'"` is valid.  In CSTR it has to be `'\''`.
 
