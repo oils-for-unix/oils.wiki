@@ -8,5 +8,7 @@ See also:
 
 Common issues:
 
-- missing `shopt` options like `checkwinsize`.  (TODO: should we stub these out?)
+* `BASH_VERSINFO` checks have to be removed.  We don't emulate a specific version of bash.  Note that
+* ~~missing `shopt` options like `checkwinsize`~~  (2/2020: we stubbed these out)
+
 
