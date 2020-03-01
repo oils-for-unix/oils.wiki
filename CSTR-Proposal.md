@@ -32,7 +32,10 @@ It could be easier to describe CSTR as a "diff" from the JSON string format.
 
 ## Parser
 
-It can be implemented in any number of ways, but
+It can be implemented in any number of ways, but it's a regular language so Oil's common style with `re2c` should work very well.
+
+<http://www.oilshell.org/blog/2019/12/22.html#appendix-a-oils-lexer-uses-two-stages-of-code-generation>
+
 
 ## Printer
 
