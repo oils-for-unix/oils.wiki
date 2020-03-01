@@ -8,7 +8,17 @@ Rationale: `ls --escaped` and `stat` print filenames with `0xFF` bytes different
 
 ## Naming
 
-CSTR doesn't stand for anything; it's basically short for "C String".  It's spelled a bit like JSON>
+CSTR doesn't stand for anything; it's basically short for "C String".  It's spelled a bit like JSON.
+
+## Rough Sketch
+
+These are valid CSTR:
+
+- `''` - empty string
+- `'foo'`
+- `'\t\n'`
+- `'foo \xFF'`
+- `'nul bytes \0 ok \0'`
 
 ## Diff from JSON
 
@@ -53,4 +63,8 @@ name   age
 - I think the main difference that in Python, `"'"` is valid.  In CSTR it has to be `'\''`.
 
 https://docs.python.org/2/library/codecs.html#python-specific-encodings
+
+## Related
+
+[[Unix Tools]] lists tools like `find` which understand backslash escapes.
 
