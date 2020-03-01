@@ -12,7 +12,9 @@ CSTR doesn't stand for anything; it's basically short for "C String".  It's spel
 
 ## Rough Sketch
 
-These are valid CSTR:
+It's basically a single quoted string with `\` escapes that can express any byte string.  We use single rather than double quotes to reduce confusion with JSON.
+
+These are valid strings in the CSTR format:
 
 - `''` - empty string
 - `'foo'`
