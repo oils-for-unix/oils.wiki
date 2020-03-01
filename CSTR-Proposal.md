@@ -34,6 +34,20 @@ It can be implemented in any number of ways, but
 
 CSTR is a subset of TSV2.  TSV2 might not be implemented in Oil v1, but CSTR is necessary for basic shell functionality like displaying filenames and `argv` arrays.
 
+Unquoted variant.  "bob" is valid because it doesn't TABs.
+
+```
+name   age
+bob    10
+```
+
+```
+name   age
+'bob'  10
+```
+
+
+
 ## Relation to Python:
 
 - I think the main difference that in Python, `"'"` is valid.  In CSTR it has to be `'\''`.
