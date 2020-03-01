@@ -36,6 +36,7 @@ Implementation Details
 * [[Coprocess Protocol Proposal]]
 * [[Shellac Protocol Proposal]] -- for shell-independent command-line completion.
 * [[TSV2 Proposal]]
+* [[CSTR Proposal]]
 
 ## Other Designs
 
