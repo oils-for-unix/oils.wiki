@@ -20,14 +20,21 @@ It could be easier to describe CSTR as a "diff" from the JSON string format.
 
 ## Parser
 
+It can be implemented in any number of ways, but
+
 ## Printer
 
 - If it doesn't know the encoding, it will always print `\x00` for non-printable characters.
-  - Common special cases: `\t \r \n`.  Not sure about `\0`.
+  - Common special cases: `\t \r \n \'`.  Not sure about `\0`.
 - If it does know the encoding, it can print code points like `\u1234`.
 
 ## Relation to TSV2
 
 CSTR is a subset of TSV2.  TSV2 might not be implemented in Oil v1, but CSTR is necessary for basic shell functionality like displaying filenames and `argv` arrays.
 
+## Relation to Python:
+
+- I think the main difference that in Python, `"'"` is valid.  In CSTR it has to be `'\''`.
+
+https://docs.python.org/2/library/codecs.html#python-specific-encodings
 
