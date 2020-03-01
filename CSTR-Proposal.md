@@ -16,6 +16,8 @@ It could be easier to describe CSTR as a "diff" from the JSON string format.
 
 - Take a JSON string `"foo bar\n"`
 - Change double quotes to single quotes: `'foo bar\n'`
+  - This also means that JSON's `"\""` becomes `'"'`
+  - Conversely, CSTR's `'\''` is `"'"` in JSON.
 - And add the ability to express bytes: `'foo bar \xFF \n'`.  We should probably keep the ability to express code points like `\u00FF`.
 
 ## Parser
