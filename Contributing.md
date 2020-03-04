@@ -131,12 +131,11 @@ The general rule is to **follow existing style**.  (TODO: Should we use an auto-
 
 - For shell code, also follow the existing style.  It has 2 space indents, `funcs-like-this` (unless POSIX shell is required), and `vars_like_this`.
 - C code generally follows Python style (except 2 space indents?)
-- C++ mostly follows the Google style guide as well (though there currently isn't much of it).  TODO: use clang-format.
+- C++ is formated with `clang-format` -- see `test/lint.sh`
 
+OPy Compiler
+------------
 
+See [opy/README.md](https://github.com/oilshell/oil/blob/master/opy/README.md).  (Note: this will be obsolete when `oil-native` is done.)
 
-OPy Compiler and Byterun
-------------------------
-
-See [opy/README.md](https://github.com/oilshell/oil/blob/master/opy/README.md).
 
