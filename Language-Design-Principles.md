@@ -16,4 +16,6 @@
   - There are still many of them and they should be used sparingly. 
   - Rationale: Global state makes code harder to read.  It's a "hidden mode".
   - They should mostly be hidden under groups like `oil:all`
+- Arrays are first class
+  - In particular, no silent splitting and joining, as happens with unquoted substitutions, `$@`, `echo` and `eval`, etc.
 
