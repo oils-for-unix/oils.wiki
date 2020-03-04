@@ -65,6 +65,27 @@ useful for shaking out bugs, sort of like a fuzz test.
 This will run the parser on shell scripts in this repo, and put the output in
 `_tmp/wild/oil-parsed`, which you can view with a web browser.
 
+Running `build/dev.sh all`
+--------------------------
+
+I left a few things out of `build/dev.sh minimal` to make it easier to get started:
+
+1. It doesn't generate a lexer with `re2c`.
+2. It doesn't generate help text, which depends on CommonMark.
+
+To install re2c, follow the instructions at the top of `build/codegen.sh`:
+
+```
+$ build/codegen.sh download-re2c
+$ build/codegen.sh install-re2c
+
+# smoke test:
+$ build/codegen.sh re2c --help
+```
+
+To install CommonMark (`cmark`), follow the instructions at the top of `doctools/cmark.sh`.  You download, extract, build, test/install, and do a smoke test of CommonMark, which generates HTML from Markdown.
+
+
 Three Kinds of Builds
 ---------------------
 
