@@ -19,3 +19,7 @@
 - Arrays are first class
   - In particular, no silent splitting and joining, as happens with unquoted substitutions, `$@`, `echo` and `eval`, etc.
 
+
+
+Related: Avoid [[Shell WTFs]]
+
