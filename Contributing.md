@@ -8,7 +8,7 @@ Requirements
 When I'm on a Mac, I use Ubuntu on Virtualbox to develop.
 
 - Note that OSH does work on OS X for end users, but development is a different story.
-- 3/2020 update: there's a `shell.nix` in the root of the repo that may work on OS X.
+- 3/2020 update: there's a `shell.nix` in the root of the repo that may work on OS X.  Ping us on Zulip if you need help with it.
 
 Quick Start
 -----------
