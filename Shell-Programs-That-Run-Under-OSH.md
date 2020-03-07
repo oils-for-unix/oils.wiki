@@ -18,6 +18,7 @@ Also see [Issue #161: Test OSH on Real Shell Scripts](https://github.com/oilshel
 
 ### Ideas for Programs That Could Be Tested
 
+- Anything under <https://github.com/oilshell/oil/labels/should-run-this>
 - Any of these bats test suites!  https://github.com/sstephenson/bats/wiki/Projects-Using-Bats
 - Tests suites using any other unit test frameworks
 - Shell scripts from any distro
