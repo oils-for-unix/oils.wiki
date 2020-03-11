@@ -111,4 +111,14 @@ Oil is mostly bash-like now.  I added a zsh-like completion interface that doesn
   * [Oil Uses Its Parser For History And Completion](http://www.oilshell.org/blog/2020/01/history-and-completion.html)
   * [Oil's Parser Doesn't Worry About Aliases and Prompts](http://www.oilshell.org/blog/2020/01/alias-and-prompt.html)
 
+## Source Code
+
+* `zsh-$VERSION/Src/Zle/zle_*` -- 20K lines of C code
+* GNU readline: ~38K lines of C code
+* `ble.sh`: 30K+ lines of bash code
+* yash: has its own line editor that does what we want!  It doesn't scroll the prompt!
+  * but it doesn't support Ctrl-R, etc.
+
+
+
 
