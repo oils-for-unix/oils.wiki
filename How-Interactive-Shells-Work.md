@@ -5,6 +5,9 @@ Let's figure out how interactive shells work!  bash, zsh, fish, and Oil are sign
 * What interactive features Oil should have.  (Right now, it's mostly bash-like)
 * What hooks/APIs it should have so that others can implement nice interactive experiences (like zsh plugins and ble.sh on top of bash)
 
+Please add links or hand-written descriptions in the sections below, or talk to us on `#oil-discuss` at <https://oilshell.zulipchat.com/> (log in with Github)
+
+
 ## Parts of the Interactive Shell
 
 * The prompt.
