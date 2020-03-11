@@ -1,5 +1,7 @@
 [[Project Goals]]
 
+Research for Oil: [[How Interactive Shells Work]]
+
 ### Rich Command Shells
 
 - [[Rich Command Shells|http://waywardmonkeys.org/2014/10/10/rich-command-shells]] ([[Hacker News Comments|https://news.ycombinator.com/item?id=8436309]]) -- Nice article with screenshots!
