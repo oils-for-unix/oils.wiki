@@ -1,3 +1,5 @@
+[[Interactive Shell]]
+
 It would be nice to automate this, but for now we should do basic manual testing upon release:
 
 - Hit Tab for completions
