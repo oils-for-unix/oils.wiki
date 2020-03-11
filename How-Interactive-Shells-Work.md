@@ -31,7 +31,7 @@ note: feel free to split this into more wiki pages
 * It provides `$LINES`, `$COLUMNS`, and `trap SIGWINCH` hooks
 * `$PS1` and `$PS2` for prompt
 * many options and vars for history, like `$HISTFILE`, etc.
-
+* it has a `command_not_found` hook
 
 ### How Zsh Works
 
