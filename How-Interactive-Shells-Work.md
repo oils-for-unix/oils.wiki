@@ -38,8 +38,13 @@ Features
 
 ### How ble.sh Works
 
-* TODO: is there a "main loop" ?
+* TODO
 
+* is there a "main loop" ?
+* what does it expect from bash?
+  * `$LINES`, `$COLUMNS`
+  * it needs to trap `SIGWINCH` (todo: test this signal in Oil)
+* how does it execute commands?
 
 ### How Oil Works
 
