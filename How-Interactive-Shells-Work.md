@@ -38,7 +38,7 @@ Features
 
 ### How ble.sh Works
 
-* TODO
+TODO
 
 * is there a "main loop" ?
 * what does it expect from bash?
