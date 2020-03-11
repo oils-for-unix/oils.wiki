@@ -28,6 +28,10 @@ note: feel free to split this into more wiki pages
 ### How Bash Works
 
 * It uses GNU Readline.  bash and readline are maintained together.
+* It provides `$LINES`, `$COLUMNS`, and `trap SIGWINCH` hooks
+* `$PS1` and `$PS2` for prompt
+* many options and vars for history, like `$HISTFILE`, etc.
+
 
 ### How Zsh Works
 
