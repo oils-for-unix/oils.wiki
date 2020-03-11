@@ -1,6 +1,7 @@
 [[Project Goals]]
 
-Research for Oil: [[How Interactive Shells Work]]
+* Research for Oil: [[How Interactive Shells Work]]
+* [[Testing the Interactive Shell]] -- upon release
 
 ### Rich Command Shells
 
