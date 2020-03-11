@@ -1,7 +1,9 @@
 * Back to [[Interactive Shell]] (a page of ideas)
 
+Let's figure out how interactive shells work!  bash, zsh, fish, and Oil are significantly different.  The goal is to figure out:
 
-Let's figure out how interactive shells work!  bash, zsh, fish, and Oil are significantly difference.
+* What interactive features Oil should have.  (Right now, it's mostly bash-like)
+* What hooks/APIs it should have so that others can implement nice interactive experiences (like zsh plugins and ble.sh on top of bash)
 
 ## Parts of the Interactive Shell
 
@@ -18,6 +20,8 @@ Let's figure out how interactive shells work!  bash, zsh, fish, and Oil are sign
 
 ## Research
 
+note: feel free to split this into more wiki pages
+
 ### How Bash Works
 
 * It uses GNU Readline.  bash and readline are maintained together.
@@ -26,7 +30,7 @@ Let's figure out how interactive shells work!  bash, zsh, fish, and Oil are sign
 
 * TODO: What are the common plugins and what do they expect from the shell?
 
-## How Fish Works
+### How Fish Works
 
 Features
 
