@@ -1,3 +1,5 @@
+Related: [[How Interactive Shells Work]]
+
 ### Threads that started this
 
 - [Survey: What shell completion scripts do you use?](https://lobste.rs/s/z96uyr/survey_what_shell_completion_scripts_do) (September 2018) -- started by Andy, 36 comments on lobste.rs
