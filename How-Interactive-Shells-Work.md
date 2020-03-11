@@ -60,8 +60,8 @@ TODO
 Oil is mostly bash-like now.  I added a zsh-like completion interface that doesn't scroll every time you hit TAB, but it has some bugs, like [#257](https://github.com/oilshell/oil/issues/257).
 
 * Search for `\x1b` to see all the escape codes Oil uses: <https://github.com/oilshell/oil/blob/master/core/comp_ui.py>
-
-* [Oil Uses Its Parser For History And Completion](http://www.oilshell.org/blog/2020/01/history-and-completion.html)
-* [Oil's Parser Doesn't Worry About Aliases and Prompts](http://www.oilshell.org/blog/2020/01/alias-and-prompt.html)
+* blog
+  * [Oil Uses Its Parser For History And Completion](http://www.oilshell.org/blog/2020/01/history-and-completion.html)
+  * [Oil's Parser Doesn't Worry About Aliases and Prompts](http://www.oilshell.org/blog/2020/01/alias-and-prompt.html)
 
 
