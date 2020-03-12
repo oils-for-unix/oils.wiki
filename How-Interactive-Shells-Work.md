@@ -121,5 +121,14 @@ Oil is mostly bash-like now.  I added a zsh-like completion interface that doesn
   * but it doesn't support Ctrl-R, etc.
 
 
+## Drawing Models
+
+* vim/emacs: draw on the "alternate screen" ?
+* bash: this is just a normal app
+* fish/zsh/ble.sh?  Some kind of hybrid
+  * ble.sh predicts the location though.  I'm not sure if fish/zsh do though.  I guess fish must.
+
+
+
 
 
