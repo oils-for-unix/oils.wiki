@@ -54,7 +54,6 @@ Implementation Details
 - [[Unix Tools]] -- notes on the things that a shell interacts with.  The shell "standard library".
 - [[Little Languages]] 
 
-[[OSH Parser]] / [[OSH Optimization Log]]
 
 ## Programming Language Implementation
 
@@ -88,7 +87,11 @@ Implementation Details
 
 ## Blog Themes / Post Ideas 
 
-[[Oil Blog Planning]]
+- [[Oil Blog Planning]]
+- [[Parsing is Difficult]]
 
-[[Parsing is Difficult]]
+## Old
+
+- [[OSH Parser]] (mostly obsolete) 
+- [[OSH Optimization Log]] (already blogged about stuff after this
 
