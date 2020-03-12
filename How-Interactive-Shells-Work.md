@@ -1,4 +1,5 @@
 * Back to [[Interactive Shell]] (a page of ideas)
+* Related: [[How Terminals Work]]
 
 Let's figure out how interactive shells work!  bash, zsh, fish, and Oil are significantly different.  The goal is to figure out:
 
