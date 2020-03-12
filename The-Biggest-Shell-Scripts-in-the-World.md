@@ -7,3 +7,4 @@ TODO: fill this out
   * git-completion.bash -- this is kind of repetitive.
   * docker cmopletion
 
+* doesn't count: autoconf-generated coreutils script.
