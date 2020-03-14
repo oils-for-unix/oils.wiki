@@ -6,6 +6,17 @@ We use <https://travis-ci.org/oilshell/oil> to run automated builds and tests.
 
 TODO: Flesh this out more.
 
+Names:
+
+1. `dev-minimal`
+2. `dev-all`
+3. `ovm-tarball`
+4. `ovm-bin`
+5. `native-tarball`
+6. `native-bin`
+7. `pyoil`
+
+Descriptions:
 
 1. minimal dev build (`build/dev.sh minimal`) -- for people to quickly try Oil at `HEAD`.   Requires few dependencies; no re2c or CommonMark; Nix could make this obsolete.
 2. regular dev build (`build/dev.sh all`) -- what developers should run and modify to change Oil's behavior.  Fast iteration
