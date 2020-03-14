@@ -1,6 +1,6 @@
 Back to [[Contributing]]
 
-We use <https://travis-ci.org/oilshell/oil> to run automated builds and tests.
+We use <https://travis-ci.org/oilshell/oil> to run automated builds and tests.  The results are published to our **own domain** <http://travis-ci.oilshell.org>.
 
 ## Build Configurations
 
