@@ -18,8 +18,11 @@
   - They should mostly be hidden under groups like `oil:all`
 - Arrays are first class
   - In particular, no silent splitting and joining, as happens with unquoted substitutions, `$@`, `echo` and `eval`, etc.
+- The **Common Subset Principle** -- OSH might not run every last bash script.  However usually you can make some trivial modifications, often improving clarity, to make your script run under both OSH and bash.
 
 
 
-Related: Avoid [[Shell WTFs]]
+Related:
 
+- Avoid [[Shell WTFs]]
+- [[Feature Detection is Better Than Version Detection]]
