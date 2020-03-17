@@ -19,6 +19,7 @@
 - Arrays are first class
   - In particular, no silent splitting and joining, as happens with unquoted substitutions, `$@`, `echo` and `eval`, etc.
 - The **Common Subset Principle** -- OSH is very compatible, but it might not run every last bash script.  However, in those cases, you should be able  make trivial modifications, often improving clarity, to make your script run under both OSH and bash.  In general, OSH shouldn't introduce incompatible semantics for the same syntax.
+  - Example: The meaning of `()` in `declare -A assoc=()`  is changed to obey the common subset principle.  It means empty assoc array rather than empty indexed array because the context is clear, and because in bash `declare -A dict` means something different.
 
 Related:
 
