@@ -27,7 +27,7 @@
 - UTF-8 is an optional (but common) layer on top.  (Ditto for other encodings.)
 - You should be able to use existing Unix tools with new protocols.  (e.g. `grep` still works in CSTR, which is where the `\0` delimited format of `find -print0` is deficient.)
 
-(referring to: [[CSTR Proposal]],  [[TSV2 Proposal]], [[Shellac Protocol Protocol Proposal]], and [[Coprocess Protocol]]
+(referring to: [[CSTR Proposal]],  [[TSV2 Proposal]], [[Shellac Protocol Proposal]], and [[Coprocess Protocol Proposal]]
 
 Related:
 
