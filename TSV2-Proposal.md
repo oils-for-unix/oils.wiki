@@ -1,5 +1,7 @@
 Up: [[Structured Data in Oil]]
 
+Related: [[CSTR Proposal]]
+
 ### Short Description
 
 TSV2 is a textual interchange format for tables, like JSON is for nested data.  It's most easily described as a [TSV file](https://en.wikipedia.org/wiki/Tab-separated_values) with some nice properties:
