@@ -21,8 +21,18 @@
 - The **Common Subset Principle** -- OSH is very compatible, but it might not run every last bash script.  However, in those cases, you should be able make small modifications to make your script run under both OSH and bash (sometimes these changes may improve clarity).  In general, OSH shouldn't introduce incompatible semantics for the same syntax.
   - Example: The meaning of `()` in `declare -A assoc=()`  is changed to obey the common subset principle.  It means empty assoc array rather than empty indexed array because the context is clear, and because in bash `declare -A dict` means something different.
 
+## Interchange Format / Protocol Design Principles
+
+- You should be able to express arbitrary byte strings.  Everything should be "8-bit clean" by default.
+- UTF-8 is an optional (but common) layer on top.  (Ditto for other encodings.)
+- You should be able to use existing Unix tools with new protocols.  (e.g. `grep` still works in CSTR, which is where the `\0` delimited format of `find -print0` is deficient.)
+
+(referring to: [[CSTR Proposal]],  [[TSV2 Proposal]], [[Shellac Protocol Protocol Proposal]], and [[Coprocess Protocol]]
+
 Related:
 
 - Avoid [[Shell WTFs]]
 - [[Feature Detection is Better Than Version Detection]]
+
+
 
