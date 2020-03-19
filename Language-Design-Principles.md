@@ -29,9 +29,8 @@
 
 (referring to: [[CSTR Proposal]] and [[TSV2 Proposal]].  And the deferred [[Shellac Protocol Proposal]], and [[Coprocess Protocol Proposal]])
 
-Related:
+## Related
 
 - Avoid [[Shell WTFs]]
 - [[Feature Detection is Better Than Version Detection]]
-
 
