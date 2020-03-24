@@ -12,8 +12,10 @@ What should be on this page?
   * [[How Interactive Shells Work]] has a nice overview of how ble.sh works.  It's very sophisticated, using `bind -x` to read raw bytes from the terminal, decoding those itself in mulitiple explicit state machines, maintaining a drawing buffer, updating the buffer, etc.
   * https://github.com/oilshell/oil/issues/663#issuecomment-602147298 has details on the shell parser!  I think this is one of the most sophisticated uses of data structures in shell I've seen.
 
+* [dylanaraps/neofetch](https://github.com/dylanaraps/neofetch) -- 10K lines of bash 3.2.  Displays system information.  May also do something interesting with images (?)
+
 * Smaller ones
-  * alpine, aboriginal, debian scripts -- see blog post
+  * Alpine, Aboriginal, Debian scripts -- see [blog post](http://www.oilshell.org/blog/2018/01/15.html)
   * git-completion.bash -- this is kind of repetitive.
-  * docker cmopletion
+  * Docker completion
 
