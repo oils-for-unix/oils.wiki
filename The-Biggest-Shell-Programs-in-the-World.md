@@ -19,6 +19,7 @@ What programs should be listed?  I'm using "biggest" in the sense of **substanti
 ### Languages / DSLs
 
 - [modernish](https://github.com/modernish/modernish) is a portable shell dialect written in shell
+- [bats](https://github.com/bats-core/bats-core) is a DSL for writing tests.  Generates bash code.
 
 
 ### Smaller Programs
