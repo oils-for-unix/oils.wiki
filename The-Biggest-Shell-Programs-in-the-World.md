@@ -33,4 +33,4 @@ What programs should be listed?  I'm using "biggest" in the sense of **substanti
 ### Links
 
 * [Oil's "Wild" Tests](http://www.oilshell.org/release/latest/test/wild.wwz/) parse over a million lines of shell.  However most of these are small programs and distro package definitions like Alpine PKGBUILD and Gentoo ebuilds, which are repetitive.
-
+* [[Shell Programs That Run Under OSH]]
