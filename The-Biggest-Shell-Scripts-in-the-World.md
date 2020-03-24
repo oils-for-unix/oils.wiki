@@ -1,10 +1,19 @@
 TODO: fill this out
 
-* [akinomyoga/ble.sh](https://github.com/akinomyoga/ble.sh) -- Bash Line Editor.  fish-like interactive line editor in pure bash!  `out/ble.sh` is 21K lines of code but it looks like there is 30K+ lines of code in the repo.  There are many comments (in Japanese).
+What should be on this page?
 
-* smaller ones
+* **hand-written** shell scripts.  There are many big autoconf-generated scripts, like the [70K-line coreutils script](http://www.oilshell.org/blog/2020/01/parser-benchmarks.html#a-concrete-data-point), but 
+* Shell programs that are not just big or long, but
+  * [bash-completion](http://www.oilshell.org/cross-ref.html#bash-completion) is pretty sophisticated, but it's also repetitive because it has a relatively simple function for every command on a Unix machine.
+
+### Most Sophisticated Programs
+
+* [akinomyoga/ble.sh](https://github.com/akinomyoga/ble.sh) -- Bash Line Editor.  fish-like interactive line editor in pure bash!  `out/ble.sh` is 21K lines of code but it looks like there is 30K+ lines of code in the repo.  There are many comments (in Japanese).
+  * [[How Interactive Shells Work]] has a nice overview of how ble.sh works.  It's very sophisticated, using `bind -x` to read raw bytes from the terminal, decoding those itself in mulitiple explicit state machines, maintaining a drawing buffer, updating the buffer, etc.
+  * https://github.com/oilshell/oil/issues/663#issuecomment-602147298 has details on the shell parser!  I think this is one of the most sophisticated uses of data structures in shell I've seen.
+
+* Smaller ones
   * alpine, aboriginal, debian scripts -- see blog post
   * git-completion.bash -- this is kind of repetitive.
   * docker cmopletion
 
-* doesn't count: autoconf-generated coreutils script.
