@@ -16,6 +16,11 @@ What programs should be listed?  I'm using "biggest" in the sense of **substanti
   * [We are trying to run ble.sh](https://github.com/oilshell/oil/issues/653#issuecomment-599227422) under Oil.  It mostly parses.
 * [dylanaraps/neofetch](https://github.com/dylanaraps/neofetch) -- 10K lines of bash 3.2.  Displays system information.  May also do something interesting with images (?)
 
+### Languages / DSLs
+
+- [modernish](https://github.com/modernish/modernish) is a portable shell dialect written in shell
+
+
 ### Smaller Programs
 
 * Alpine, Aboriginal, Debian scripts -- see [blog post](http://www.oilshell.org/blog/2018/01/15.html)
