@@ -1,4 +1,6 @@
-Help me fill out this page!  What should be here?  I'm using "biggest" in the sense of **substantial**, not necessarily the raw number of lines.
+Help me fill out this page!  It's freely editable.
+
+What programs should be listed?  I'm using "biggest" in the sense of **substantial**, not necessarily the raw number of lines.
 
 * **Hand-written** shell scripts.  There are many big autoconf-generated scripts, like the [70K-line coreutils script](http://www.oilshell.org/blog/2020/01/parser-benchmarks.html#a-concrete-data-point), but 
 * Shell programs that are not just big or long, but use **data structures and algorithms**.
