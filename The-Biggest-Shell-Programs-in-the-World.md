@@ -7,11 +7,11 @@ What programs should be listed?  I'm using "biggest" in the sense of **substanti
   * [bash-completion](http://www.oilshell.org/cross-ref.html#bash-completion) is pretty sophisticated, but it's also repetitive because it has a relatively simple function for every command on a Unix machine.
 * Shell programs that are over **5K lines** (though there may be exceptions).  The biggest shell programs tend to be in the 10K+ lines.  I have not seen anything over 100K lines.
 
-### Most Sophisticated Programs
+### The List
 
 * [akinomyoga/ble.sh](https://github.com/akinomyoga/ble.sh) -- Bash Line Editor.  fish-like interactive line editor in pure bash!  `out/ble.sh` is 21K lines of code but it looks like there is 30K+ lines of code in the repo.  There are many comments (in Japanese).
-  * [[How Interactive Shells Work]] has a nice overview of how ble.sh works.  It's very sophisticated, using `bind -x` to read raw bytes from the terminal, decoding those itself in mulitiple explicit state machines, maintaining a drawing buffer, updating the buffer, etc.
-  * https://github.com/oilshell/oil/issues/663#issuecomment-602147298 has details on the shell parser!  I think this is one of the most sophisticated uses of data structures in shell I've seen.
+  * [[How Interactive Shells Work]] has a nice overview of how ble.sh works.  It's very sophisticated, using `bind -x` to read raw bytes from the terminal, decoding those itself in mulitiple explicit state machines, maintaining a drawing buffer, updating the buffer, etc.  It has timing and "fibers", etc.
+  * [This comment on issue 674](https://github.com/oilshell/oil/issues/663#issuecomment-602147298) has details on the shell parser!  I think this is one of the most sophisticated uses of data structures in shell I've seen.
 
 * [dylanaraps/neofetch](https://github.com/dylanaraps/neofetch) -- 10K lines of bash 3.2.  Displays system information.  May also do something interesting with images (?)
 
