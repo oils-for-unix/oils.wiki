@@ -2,7 +2,7 @@ See also:
 
 - [[How To Test OSH]]
 - [[What Is Expected to Run Under OSH]]
-
+- [[The Biggest Shell Programs in the World]]
 
 ### Already Tested
 
@@ -15,6 +15,10 @@ See also:
 If you manage to run any scripts with OSH, edit this page!
 
 Also see [Issue #161: Test OSH on Real Shell Scripts](https://github.com/oilshell/oil/issues/161)
+
+### Tested by Maintainer
+
+- [lhoursquentin/clash](https://github.com/lhoursquentin/clash).  Object-oriented Programming in Shell.
 
 ### Ideas for Programs That Could Be Tested
 
