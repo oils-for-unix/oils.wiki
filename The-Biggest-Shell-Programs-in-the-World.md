@@ -21,6 +21,8 @@ What programs should be listed?  I'm using "biggest" in the sense of **substanti
 - [modernish](https://github.com/modernish/modernish) is a portable shell dialect written in shell
 - [bats](https://github.com/bats-core/bats-core) is a DSL for writing tests.  Generates bash code.
 - [bashible](https://github.com/mig1984/bashible) is an Ansible-like DSL in bash.  [comments](https://news.ycombinator.com/item?id=22669565)
+- [clash](https://github.com/lhoursquentin/clash) is an object oriented framework compatible with any modern POSIX shell.
+- [bash Infinity](https://github.com/niieani/bash-oo-framework) is a standard library and a boilerplate framework for bash.
 
 ### Smaller Programs
 
