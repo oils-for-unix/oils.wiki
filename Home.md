@@ -31,7 +31,7 @@ Implementation Details
 ## Reference
 
 - [[External Resources|ExternalResources]] -- External Resources on Unix shells, programming language design, and implementation
-- [[The Biggest Shell Scripts in the World]]
+- [[The Biggest Shell Programs in the World]]
 
 ## Protocol Designs
 
