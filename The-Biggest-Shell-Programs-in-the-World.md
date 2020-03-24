@@ -18,9 +18,10 @@ What programs should be listed?  I'm using "biggest" in the sense of **substanti
 ### Smaller Programs
 
 * Alpine, Aboriginal, Debian scripts -- see [blog post](http://www.oilshell.org/blog/2018/01/15.html)
-* git-completion.bash -- this is kind of repetitive.
-* Docker completion
-
+* Completion scripts are big, but often repetitive.
+  * git-completion.bash
+  * Docker completion
+* [dyne/Tomb](https://github.com/dyne/Tomb/blob/master/tomb) is a ~3500 line zsh script.
 
 ### Links
 
