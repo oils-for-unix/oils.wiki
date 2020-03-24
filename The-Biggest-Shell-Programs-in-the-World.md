@@ -4,8 +4,9 @@ What programs should be listed?  I'm using "biggest" in the sense of **substanti
 
 * **Hand-written** shell scripts.  There are many big autoconf-generated scripts, like the [70K-line coreutils script](http://www.oilshell.org/blog/2020/01/parser-benchmarks.html#a-concrete-data-point), but I don't consider them substantial in this sense.
 * Shell programs that use **data structures and algorithms**.
-  * [bash-completion](http://www.oilshell.org/cross-ref.html#bash-completion) is pretty sophisticated, but it's also repetitive because it has a relatively simple function for every command on a Unix machine.
-* Shell programs that are over **5K lines** (though there may be exceptions).  The biggest shell programs tend to be in the 10K+ lines.  I have not seen anything over 100K lines.
+  * As a counterexample, [bash-completion](http://www.oilshell.org/cross-ref.html#bash-completion) is pretty sophisticated, but it's also repetitive because it has a relatively simple function for every command on a Unix machine.
+* Shell programs that are over **5K lines** (though there may be exceptions).  The biggest shell programs that aren't repetitive tend to be in the 10K+ line range.  I haven't seen any programs over 100K lines.
+
 
 ### The List
 
