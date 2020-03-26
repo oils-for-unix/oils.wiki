@@ -16,4 +16,5 @@ Related: [Known Differences Between OSH and Other Shells](https://www.oilshell.o
 
 ### Sometimes Small Rewrites Are Necessary
 
-OSH might not run every script unmodified.  In general OSH is designed so you can make a small rewrite and the code will still run under bash and OSH.  For example, some dynamic  features of bash can usually be replaced with `eval`, and it will run under both shells.
+OSH might not run every script unmodified.  In general OSH is designed so you can make a small rewrite and the code will still run under bash and OSH.  For example, some dynamic  features of bash can usually be replaced with `eval`, and it will run under both shells.  (This is the "common subset principle", mentioned on [[Language Design Principles]].)
+
