@@ -4,6 +4,8 @@ Also, feel free to edit the page with tips.
 
 It would be great to add more scripts to [[Shell Programs That Run Under OSH]].
 
+Related: [[What Is Expected to Run Under OSH]]
+
 ### Installing
 
 Run `./configure`, `make`, `sudo ./install` -- as described in the [INSTALL.txt](https://www.oilshell.org/release/0.6.pre15/doc/INSTALL.html).
