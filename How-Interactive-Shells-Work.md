@@ -48,7 +48,7 @@ Features
 
 ### How ble.sh Works
 
-(Related: [[Running ble.sh With Oil]]
+(Related: [[Running ble.sh With Oil]])
 
 #### 1. Processing user inputs
 
