@@ -48,6 +48,8 @@ Features
 
 ### How ble.sh Works
 
+(Related: [[Running ble.sh With Oil]]
+
 #### 1. Processing user inputs
 
 > is there a "main loop" ?
