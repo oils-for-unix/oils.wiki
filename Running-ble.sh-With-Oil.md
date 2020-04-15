@@ -2,10 +2,72 @@ Related: [[How Interactive Shells Work]]
 
 This is [issue #653](https://github.com/oilshell/oil/issues/653), in particular [the list of tasks in this comment](https://github.com/oilshell/oil/issues/653#issuecomment-599227422).
 
+### Bugs Found by Running Ble.sh
+
+- [ ] [#653](https://github.com/oilshell/oil/issues/653#issuecomment-611830373) 29. BUG: Cannot parse `${arr[@]::}`
+- [ ] [#653](https://github.com/oilshell/oil/issues/653#issuecomment-611830373) 30. BUG: `${arr[@]::0}` prints all the elements
+- [ ] [#653](https://github.com/oilshell/oil/issues/653#issuecomment-611830373) 33. BUG: Redirection of 2 is persistent after `: 2>/dev/null >&30`
+- [ ] [#653](https://github.com/oilshell/oil/issues/653#issuecomment-611830373) 37. BUG: `{fd}>&-` does not close the fd
+
+
 ### Features Needed to Run Ble.sh
 
 - [ ] `bind -x` to get user input.  Can we do something simpler/better at first?
+- [ ] `read -t 0` (Or `select`/`poll`-like feature)
   - what C function do we want to wrap?  `select()` on the terminal?
-- [ ] ...
+- [ ] [#146](https://github.com/oilshell/oil/issues/146) NYI: `mapfile` / `readarray` ★ (tests [#666](https://github.com/oilshell/oil/issues/666))
+- [ ] [#647](https://github.com/oilshell/oil/issues/647) NYI: `declare -p`, etc.
+  - [x] `declare`, `declare -p`  ([#671](https://github.com/oilshell/oil/issues/671))
+  - [ ] `declare -f`, `type function` ★
+  - [ ] `trap`, `trap -p`
+- [ ] [#652](https://github.com/oilshell/oil/issues/652) CONSISTENCY: Check `declare -A d=([k]=v)`
+- [ ] [#654](https://github.com/oilshell/oil/issues/654) DOC: redefinable builtins?
+- [ ] [#653](https://github.com/oilshell/oil/issues/653#issuecomment-599222774) 16. NYI: `read -t timeout` / `builtin sleep` [#684](https://github.com/oilshell/oil/issues/684)
+- [ ] [#680](https://github.com/oilshell/oil/issues/680) `trap -l`
+- [ ] [#653](https://github.com/oilshell/oil/issues/653#issuecomment-609458027) 19. NYI: let ([#622](https://github.com/oilshell/oil/issues/622))
+- [ ] [#653](https://github.com/oilshell/oil/issues/653#issuecomment-609516596) 22. COMPAT: `builtin declare` doesn't work ([#654](https://github.com/oilshell/oil/issues/654))
+- [ ] [#653](https://github.com/oilshell/oil/issues/653#issuecomment-609516596) 24. COMPAT/ERRMSG: Oil tries to execute the first path in PATH for an empty command ([#690](https://github.com/oilshell/oil/issues/690))
+- [ ] [#653](https://github.com/oilshell/oil/issues/653#issuecomment-611830373) 26. NYI: Dynamic `unset` ★
+- [ ] [#653](https://github.com/oilshell/oil/issues/653#issuecomment-611830373) 28. NYI: `declare -iluc` and flags `iluc` in `${var@a}`
+- [ ] [#653](https://github.com/oilshell/oil/issues/653#issuecomment-611830373) 31. COMPAT: shopt for `$ARRAY`? ★
+- [ ] [#653](https://github.com/oilshell/oil/issues/653#issuecomment-611830373) 32. NYI: `LC_CTYPE` (or Binary manipulations) ([#527](https://github.com/oilshell/oil/issues/527) and [#529](https://github.com/oilshell/oil/issues/529))
+- [ ] [#653](https://github.com/oilshell/oil/issues/653#issuecomment-611830373) 34. NYI: `$BASHPID` (Or Current subshell PID)
+- [ ] [#653](https://github.com/oilshell/oil/issues/653#issuecomment-611830373) 35. COMPAT: Oil session closed by `exec non-existent-command`
 
 
+<details>
+<summary>Done</summary>
+
+- [x] [#620](https://github.com/oilshell/oil/issues/620) NYI: `return 2>/dev/null`
+- [x] [#637](https://github.com/oilshell/oil/issues/637) CONSISTENCY: `type return`
+- [x] [#537](https://github.com/oilshell/oil/issues/537) NYI: `test -k` ([#649](https://github.com/oilshell/oil/issues/649))
+- [x] [#640](https://github.com/oilshell/oil/issues/640) NYI: `((${prefix}a=${prefix}b))` (cf [#644](https://github.com/oilshell/oil/issues/644) [#670](https://github.com/oilshell/oil/issues/670)) ★★
+- [x] [#651](https://github.com/oilshell/oil/issues/651) NYI: `unset -v 'a[0]'` ★★
+- [x] [#653](https://github.com/oilshell/oil/issues/653#issuecomment-599087679) 1. CONSISTENCY: default `[[ -o emacs ]]` in interactive sessions ★
+  - [ ] <del>[#659](https://github.com/oilshell/oil/issues/659) `set +o emacs`</del>
+- [x] [#653](https://github.com/oilshell/oil/issues/653#issuecomment-599087679) 2. NYI: `$FUNCNAME` / `$BASH_LINENO` ([#656](https://github.com/oilshell/oil/issues/656))
+- [x] [#653](https://github.com/oilshell/oil/issues/653#issuecomment-599087679) 3. BUG: `${*:offset}` ([#658](https://github.com/oilshell/oil/issues/658))
+- [x] [#653](https://github.com/oilshell/oil/issues/653#issuecomment-599087679) 4. BUG: `${!prefix@}` self-rewrites ([#657](https://github.com/oilshell/oil/issues/657))
+- [x] [#653](https://github.com/oilshell/oil/issues/653#issuecomment-599177874) 5. CONSISTENCY: `declare -A dict=()` ([#661](https://github.com/oilshell/oil/issues/661)) ★★
+- [x] [#653](https://github.com/oilshell/oil/issues/653#issuecomment-599177874) 6. NYI: `exec 5<> a.pipe` (cf [#223](https://github.com/oilshell/oil/issues/223) [#667](https://github.com/oilshell/oil/issues/667) [#672](https://github.com/oilshell/oil/issues/672))
+- [x] [#653](https://github.com/oilshell/oil/issues/653#issuecomment-599177874) 7. NYI: `exec {fd}> a.txt` (cf [#223](https://github.com/oilshell/oil/issues/223) [#672](https://github.com/oilshell/oil/issues/672))
+- [x] [#653](https://github.com/oilshell/oil/issues/653#issuecomment-599177874) 8. NYI: `exec 5>&-` (cf [#223](https://github.com/oilshell/oil/issues/223) [#667](https://github.com/oilshell/oil/issues/667) [#672](https://github.com/oilshell/oil/issues/672))
+- [x] [#653](https://github.com/oilshell/oil/issues/653#issuecomment-599177874) 9. NYI: `read -d ''` ([#356](https://github.com/oilshell/oil/issues/356) [#665](https://github.com/oilshell/oil/issues/665)) ★
+- [x] [#653](https://github.com/oilshell/oil/issues/653#issuecomment-599177874) 10. ERRMSG: `builtin read`
+- [x] [#653](https://github.com/oilshell/oil/issues/653#issuecomment-599177874) 11. NYI: `trap -- ...` / `eval -- ...` ([#662](https://github.com/oilshell/oil/issues/662)) ★★
+- [x] [#653](https://github.com/oilshell/oil/issues/653#issuecomment-599177874) 12. NYI: `printf '%()T'` (cf [#650](https://github.com/oilshell/oil/issues/650) [#668](https://github.com/oilshell/oil/issues/668))
+- [x] [#653](https://github.com/oilshell/oil/issues/653#issuecomment-599177874) 13. BUG: `${var=x}`
+- [x] [#653](https://github.com/oilshell/oil/issues/653#issuecomment-599177874) 14. DOC: Bash/Oil diff
+  - [x] [#648](https://github.com/oilshell/oil/issues/648) recursive arithmetic evaluation ☆ (tests [#686](https://github.com/oilshell/oil/issues/686))
+  - [x] [#664](https://github.com/oilshell/oil/issues/664) ERRMSG: error inside `$((a))`
+- [x] [#653](https://github.com/oilshell/oil/issues/653#issuecomment-599222774) 15. NEWFEAT: `OIL_VERSION` / `OIL_VERSINFO`? [#683](https://github.com/oilshell/oil/issues/683)
+- [x] [#653](https://github.com/oilshell/oil/issues/653#issuecomment-599222774) 17. BUG: `${arr[0]=x}` ([#660](https://github.com/oilshell/oil/issues/660)) ★
+- [x] [#653](https://github.com/oilshell/oil/issues/653#issuecomment-609458027) 18. BUG? An empty variable in recursive arithmetic evaluation produces fatal error (e379b61)
+- [x] [#653](https://github.com/oilshell/oil/issues/653#issuecomment-609458027) 20. BUG `${!prefix@}` fails when prefix matches with an array name (daab1d6)
+- [x] [#653](https://github.com/oilshell/oil/issues/653#issuecomment-609458027) 21. BUG `${x/^}` crashes (dbf9e00)
+- [x] [#653](https://github.com/oilshell/oil/issues/653#issuecomment-609516596) 23. BUG: `declare -F` funcname doesn't accept non-alphanumeric characters in funcname ★★ (ec62c8a)
+- [x] [#653](https://github.com/oilshell/oil/issues/653#issuecomment-609516596) 25. NYI: Attributes `${var@a}` ([#689](https://github.com/oilshell/oil/issues/689))
+- [x] [#653](https://github.com/oilshell/oil/issues/653#issuecomment-611830373) 27. NYI: flags `rx` in `${var@a}` (14548dc)
+- [x] [#653](https://github.com/oilshell/oil/issues/653#issuecomment-611830373) 36. BUG: `read` fails on empty lines ([#705](https://github.com/oilshell/oil/issues/705)) ★★
+
+</details>
