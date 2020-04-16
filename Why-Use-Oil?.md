@@ -1,5 +1,6 @@
 (This is a draft.  It will eventually go on the front page.)
 
+
 ### For Users Who Want a Compatible Shell
 
 * Oil runs your existing POSIX shell scripts and bash scripts.  It doesn't fragment your codebase and contributors into distinct languages.
@@ -10,7 +11,7 @@
   * Oil prevents programming errors (opt in with `shopt`)
     * Strict mode: strict_argv, etc.
 
-### For Users Who Want Enhance Existing Shell Scripts
+### For Users Who Want To Enhance Existing Shell Scripts
 
 * Oil fixes problems with shell I/O
   * getline and slurp
@@ -30,4 +31,13 @@
 * Shell helps you understand Unix.  Don't abstract away the operating system behind portability layers you don't need.  Unix is already a portability layer over hardware -- in many applications, you don't need yet another one.
 * Shell lets you use all your cores
 * #shell-the-good-parts
+
+
+### For Users Who Only Want an Interactive Shell
+
+* Oil is a better foundation for an interactive shell
+  * See posts tagged #interactive-shell
+  * You have a better language to build features
+
+(But learning shell with save you time in the end; it's the best tool for many kinds of automation)
 
