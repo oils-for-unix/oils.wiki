@@ -12,9 +12,14 @@ See also:
   - git-prompt.sh, virtualenv
 - The whole OSH release process
 
+
 If you manage to run any scripts with OSH, edit this page!
 
 Also see [Issue #161: Test OSH on Real Shell Scripts](https://github.com/oilshell/oil/issues/161)
+
+### Patched Upstream
+
+- [neofetch](https://github.com/oilshell/oil/issues/679), which is one of the [biggest shell programs in the world](https://github.com/oilshell/oil/wiki/The-Biggest-Shell-Programs-in-the-World).  Thanks `Crestwave` for working on this and debugging it!  It led to many good fixes in Oil.
 
 ### Tested by Maintainer
 
