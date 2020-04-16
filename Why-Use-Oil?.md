@@ -5,6 +5,7 @@
 * Oil runs your existing POSIX shell scripts and bash scripts.  It doesn't fragment your codebase and contributors into distinct languages.
 * Oil starts fewer processes than other shells (it's faster, while remaining compatible)
 * If you're not ready to switch to Oil wholesale, you can use it as a **dev tool** that improves your existing shell scripts (run under bash or another shell)
+  * More error messages due to static parsing (e.g. ble.sh benefitted from this)
   * More precise error messages -- column info.
   * Oil prevents programming errors (opt in with `shopt`)
     * Strict mode: strict_argv, etc.
