@@ -1,0 +1,26 @@
+(This is a draft.  It will eventually go on the front page.)
+
+### For Users Who Want a Compatible Shell
+
+* Oil runs your existing POSIX shell scripts and bash scripts.  It doesn't fragment your codebase and contributors into distinct languages.
+* Oil starts fewer processes than other shells (it's faster, while remaining compatible)
+* If you're not ready to switch to Oil wholesale, you can use it as a **dev tool** that improves your existing shell scripts (run under bash or another shell)
+  * More precise error messages -- column info.
+  * Oil prevents programming errors (opt in with `shopt`)
+    * Strict mode: strict_argv, etc.
+
+### For Users Who Want Enhance Existing Shell Scripts
+
+* Oil fixes problems with shell I/O
+  * getline and slurp
+    * buffered I/O in addition to unbuffered (getline as opposed to read)
+    * read -r should be the default
+    * exit code, trailing new line corner cases
+* Oil fixes problems with errexit
+* Oil doesn't confuse flags and files (dashglob)
+
+### For Users Who want a New, Legacy-Free Shell Language
+
+* Expression mode, etc.
+* Real Data Structures like arrays and associative arrays (that are not broken as in bash)
+
