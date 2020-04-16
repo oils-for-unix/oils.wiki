@@ -7,6 +7,7 @@ Welcome to the oil wiki!
 - [[Oil Deployments]]
 - [[Migration Guide]]
 - [[Where To Send Feedback]]
+- [[Why Use Oil?]]
 
 ## For Developers
 
