@@ -24,3 +24,9 @@
 * Expression mode, etc.
 * Real Data Structures like arrays and associative arrays (that are not broken as in bash)
 
+### For programmers (e.g. in Python/JS) who have never used shell
+
+* Shell helps you understand Unix.  Don't abstract away the operating system behind portability layers you don't need.  Unix is already a portability layer over hardware -- in many applications, you don't need yet another one.
+* Shell lets you use all your cores
+* #shell-the-good-parts
+
