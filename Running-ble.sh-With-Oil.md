@@ -5,7 +5,7 @@ This is [issue #653](https://github.com/oilshell/oil/issues/653), in particular 
 ### Bugs Found by Running Ble.sh
 
 - [ ] [#653](https://github.com/oilshell/oil/issues/653#issuecomment-611830373) 29. BUG: Cannot parse `${arr[@]::}`
-- [ ] [#653](https://github.com/oilshell/oil/issues/653#issuecomment-611830373) 30. BUG: `${arr[@]::0}` prints all the elements
+- [x] [#653](https://github.com/oilshell/oil/issues/653#issuecomment-611830373) 30. BUG: `${arr[@]::0}` prints all the elements
 - [ ] [#653](https://github.com/oilshell/oil/issues/653#issuecomment-611830373) 33. BUG: Redirection of 2 is persistent after `: 2>/dev/null >&30`
 - [ ] [#653](https://github.com/oilshell/oil/issues/653#issuecomment-611830373) 37. BUG: `{fd}>&-` does not close the fd
 
