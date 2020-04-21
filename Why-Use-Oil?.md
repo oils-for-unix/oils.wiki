@@ -41,3 +41,11 @@
 
 (But learning shell with save you time in the end; it's the best tool for many kinds of automation)
 
+### For Everyone
+
+* It's easy to modify
+  * Written in a set of high-level DSLs, not low level C.  One of them is bog-standard Python.  The code is short, and you have convenient data structures.  You don't have to worry about memory management.
+  * It's the **only** shell that's statically typed.  Other shells are written in C, but dynamically typed with small integers and bit flags (e.g. see bash's word structure).  Oil uses MyPy and ASDL types, and we generate analogous code that adheres the C++ type system.
+
+
+
