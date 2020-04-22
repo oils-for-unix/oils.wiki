@@ -16,9 +16,10 @@
   - However, a corollary of the principle above is:  If Oil has completely new semantics, then inventing a new syntax is justified.
 - Minimize the use of global options (`shopt`)
   - Oil started out with many such options, but I eliminated them over time because it got unwieldy to explain and document.
-  - There are still many of them and they should be used sparingly. 
+  - There are still many of them and they should be used sparingly.   But note that the `strict_` ones don't really have any cost, because they abort your program on disallowed behavior.  They don't silently change the semantics.
   - Rationale: Global state makes code harder to read.  It's a "hidden mode".
   - They should mostly be hidden under groups like `oil:all`
+  - Counterexample: `simple_word_eval` is probably the most important one that silently changes behavior, and I think it's justified in that case.
 - Arrays are first class
   - In particular, no silent splitting and joining, as happens with unquoted substitutions, `$@`, `echo` and `eval`, etc.
 - The **Common Subset Principle** -- OSH is very compatible, but it might not run every last bash script.  However, in those cases, you should be able make small modifications to make your script run under both OSH and bash (sometimes these changes may improve clarity).  In general, OSH shouldn't introduce incompatible semantics for the same syntax.
