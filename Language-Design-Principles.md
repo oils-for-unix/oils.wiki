@@ -14,7 +14,7 @@
   - `@` has precedent in Perl, PowerShell, etc.
   - the expression syntax comes from Python, JavaScript, etc.
   - However, a corollary of the principle above is:  If Oil has completely new semantics, then inventing a new syntax is justified.
-- Minimize the use of global options (`shopt`)
+- **Minimize the use of global options** (`shopt`)
   - Oil started out with many such options, but I eliminated them over time because it got unwieldy to explain and document.
   - There are still many of them and they should be used sparingly.   But note that the `strict_` ones don't really have any cost, because they abort your program on disallowed behavior.  They don't silently change the semantics.
   - Rationale: Global state makes code harder to read.  It's a "hidden mode".
