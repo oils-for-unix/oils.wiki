@@ -4,10 +4,12 @@ This is [issue #653](https://github.com/oilshell/oil/issues/653), in particular 
 
 ### Bugs Found by Running Ble.sh
 
-- [ ] [#653](https://github.com/oilshell/oil/issues/653#issuecomment-611830373) 29. BUG: Cannot parse `${arr[@]::}`
+- [ ] [#653](https://github.com/oilshell/oil/issues/653#issuecomment-611830373) 29. BUG: Cannot parse `${arr[@]::}` (Fix [#725](https://github.com/oilshell/oil/pull/725))
 - [x] [#653](https://github.com/oilshell/oil/issues/653#issuecomment-611830373) 30. BUG: `${arr[@]::0}` prints all the elements
-- [ ] [#653](https://github.com/oilshell/oil/issues/653#issuecomment-611830373) 33. BUG: Redirection of 2 is persistent after `: 2>/dev/null >&30`
-- [ ] [#653](https://github.com/oilshell/oil/issues/653#issuecomment-611830373) 37. BUG: `{fd}>&-` does not close the fd
+- [x] [#653](https://github.com/oilshell/oil/issues/653#issuecomment-611830373) 33. BUG: Redirection of 2 is persistent after `: 2>/dev/null >&30` (Fix [#723](https://github.com/oilshell/oil/pull/723))
+- [x] [#653](https://github.com/oilshell/oil/issues/653#issuecomment-611830373) 37. BUG: `{fd}>&-` does not close the fd (Fix [#723](https://github.com/oilshell/oil/pull/723))
+- [x] [#724](https://github.com/oilshell/oil/pull/724) Fix reversed digits in `$((base#num)).`
+- [ ] [#726](https://github.com/oilshell/oil/pull/726) Fix `${#BASH_SOURCE}`, `${BASH_SOURCE:offset:length}`, etc.
 
 
 ### Features Needed to Run Ble.sh
@@ -23,11 +25,11 @@ This is [issue #653](https://github.com/oilshell/oil/issues/653), in particular 
 - [ ] [#653](https://github.com/oilshell/oil/issues/653#issuecomment-599222774) 16. NYI: `read -t timeout` / `builtin sleep` [#684](https://github.com/oilshell/oil/issues/684)
 - [ ] [#680](https://github.com/oilshell/oil/issues/680) `trap -l`
 - [ ] [#653](https://github.com/oilshell/oil/issues/653#issuecomment-609458027) 19. NYI: let ([#622](https://github.com/oilshell/oil/issues/622))
-- [x] [#653](https://github.com/oilshell/oil/issues/653#issuecomment-611830373) 26. NYI: Dynamic `unset` ★
+- [x] [#653](https://github.com/oilshell/oil/issues/653#issuecomment-611830373) 26. NYI: Dynamic `unset` ([#706](https://github.com/oilshell/oil/issues/706) Tests [#718](https://github.com/oilshell/oil/pull/723)) ★
 - [ ] [#653](https://github.com/oilshell/oil/issues/653#issuecomment-611830373) 28. NYI: `declare -iluc` and flags `iluc` in `${var@a}`
 - [ ] [#653](https://github.com/oilshell/oil/issues/653#issuecomment-611830373) 31. COMPAT: shopt for `$ARRAY`? ★
 - [ ] [#653](https://github.com/oilshell/oil/issues/653#issuecomment-611830373) 32. NYI: `LC_CTYPE` (or Binary manipulations) ([#527](https://github.com/oilshell/oil/issues/527) and [#529](https://github.com/oilshell/oil/issues/529))
-- [X] [#653](https://github.com/oilshell/oil/issues/653#issuecomment-611830373) 34. NYI: `$BASHPID` (Or Current subshell PID)
+- [X] [#653](https://github.com/oilshell/oil/issues/653#issuecomment-611830373) 34. NYI: `$BASHPID` (or Current subshell PID)
 
 ### Others
 
