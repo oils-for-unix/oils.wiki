@@ -10,8 +10,8 @@ This is [issue #653](https://github.com/oilshell/oil/issues/653), in particular 
 - [x] [#653](https://github.com/oilshell/oil/issues/653#issuecomment-611830373) 37. BUG: `{fd}>&-` does not close the fd (Fix [#723](https://github.com/oilshell/oil/pull/723))
 - [x] [#724](https://github.com/oilshell/oil/pull/724) BUG: Digits in `$((base#num))` are reversed
 - [x] [#726](https://github.com/oilshell/oil/pull/726) BUG: `${#BASH_SOURCE}` and `${BASH_SOURCE:offset:length}` count array elements.
-- [ ] [#729](https://github.com/oilshell/oil/pull/729) BUG: Result of `IFS= read -n 1 char` disappears
-- [ ] [#731](https://github.com/oilshell/oil/pull/731) BUG: `declare -a arr` removes existing arrays
+- [x] [#729](https://github.com/oilshell/oil/pull/729) BUG: Result of `IFS= read -n 1 char` disappears
+- [x] [#731](https://github.com/oilshell/oil/pull/731) BUG: `declare -a arr` removes existing arrays
 
 ### Features Needed to Run Ble.sh
 
@@ -28,11 +28,12 @@ This is [issue #653](https://github.com/oilshell/oil/issues/653), in particular 
 - [ ] [#653](https://github.com/oilshell/oil/issues/653#issuecomment-609458027) 19. NYI: let ([#622](https://github.com/oilshell/oil/issues/622))
 - [x] [#653](https://github.com/oilshell/oil/issues/653#issuecomment-611830373) 26. NYI: Dynamic `unset` ([#706](https://github.com/oilshell/oil/issues/706) Tests [#718](https://github.com/oilshell/oil/pull/723)) ★
 - [ ] [#653](https://github.com/oilshell/oil/issues/653#issuecomment-611830373) 28. NYI: `declare -iluc` and flags `iluc` in `${var@a}`
-- [ ] [#653](https://github.com/oilshell/oil/issues/653#issuecomment-611830373) 31. COMPAT: shopt for `$ARRAY`? ★ (Fix [#728](https://github.com/oilshell/oil/pull/728))
+- [x] [#653](https://github.com/oilshell/oil/issues/653#issuecomment-611830373) 31. COMPAT: shopt for `$ARRAY`? ★ (Fix [#728](https://github.com/oilshell/oil/pull/728))
 - [ ] [#653](https://github.com/oilshell/oil/issues/653#issuecomment-611830373) 32. NYI: `LC_CTYPE` (or Binary manipulations) ([#527](https://github.com/oilshell/oil/issues/527) and [#529](https://github.com/oilshell/oil/issues/529))
 - [X] [#653](https://github.com/oilshell/oil/issues/653#issuecomment-611830373) 34. NYI: `$BASHPID` (or Current subshell PID)
 - [x] [#727](https://github.com/oilshell/oil/issues/727) NYI `1?a=1:1` (Ref [#712](https://github.com/oilshell/oil/issues/712))
-- [ ] [#730](https://github.com/oilshell/oil/pull/730) NYI: `printf %d \'` for `NUL`
+- [x] [#728](https://github.com/oilshell/oil/pull/728) NYI: shopt for `$ARRAY`? ★ (Additional fix [#733](https://github.com/oilshell/oil/pull/733))
+- [x] [#730](https://github.com/oilshell/oil/pull/730) NYI: `printf %d \'` for `NUL`
 
 ### Others
 
