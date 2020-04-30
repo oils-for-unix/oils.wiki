@@ -1,7 +1,8 @@
 - **Code Clarity**: Lexing and parsing are fundamentally different.  There's no hard line between lexing and parsing (for a given language, or across languages), but here is a clear way to organize it:
   * A lexer recognizes the **non-recursive** structure of a language. Its output is a **token stream**.
   * A parser recognizes the **recursive** structure of a language. Its output is a **tree**.
-- **Code stability** / architecture.  Lexing is straightforward and "solved", but parsing isn't.  The best parsing model isn't clear up front.  It depends on the details of the language.  (If you're parsing an existing language, I would recommend using the same parsing model that the original parser used.)
+- **Code stability**.  Lexing is straightforward and "solved", but parsing isn't.  The best parsing model isn't clear up front, since it depends on the details of the language.  You may want to change parsing models, and keep the lexer the same, as CPython is doing in Python 3.9 (!) (from pgen LL(1) to PEG)
+  - (If you're parsing an existing language, I would recommend using the same parsing model that the original parser used.)
 - **Performance**, i.e. do the easy thing (lexing) with the **fast** algorithm, and the hard thing (parsing) with the **slow** algorithm.
   - Lexing with regexes is nice because it can be done in `O(n)` time and `O(1)` space (using automata-based techniques).
     - There is essentially **one algorithm** for lexing -- march forward through the input exactly once.
@@ -21,4 +22,3 @@ Threads/comments:
 Not a strawman:
 
 https://fosdem.org/2019/schedule/event/perl6newtool/ - *The great part is that you no longer need to split your language implementation in traditional phases: lexer, parser, etc.* -- IMO this is a mistake, at least for medium/large languages.
-
