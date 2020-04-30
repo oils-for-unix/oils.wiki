@@ -7,11 +7,11 @@
   - Parsing CFGs is `O(n^3)` in general, and parsing PEGs either takes `O(n)` space (packrat parsing) or exponential time (backtracking)
     - There are **many algorithms** for parsing, each with a complex set of tradeoffs.  Also see [[Parsing Models Cheatsheet]].
   - **Important point**: separating lexing and parsing **reduces the n** in your `O(n^3)`.  In any real program, there are many more characters than tokens.
+- Lexing is **straightforward** / "solved", while parsing is not.  Roughly speaking, there's one algorithm to lex any language, but there are many possible choices for parsing technology.  The best parsing model isn't clear up front.  It depends on the details of the language.
 - **Ease of Development / Debugging** -- In my experience, it is hard to debug PEGs for large grammars, because lexing and parsing are intermingled.  The gibes with comments here and below:
   - https://www.reddit.com/r/ProgrammingLanguages/comments/9plvqa/question_about_language_creation_tools/e82wqb4/
 
 > I used to use a PEG for my language, but I had to move away because the error messages were so bad I couldn't iterate on the parser because I couldn't understand what was going wrong.
-
 
 Threads/comments:
 
