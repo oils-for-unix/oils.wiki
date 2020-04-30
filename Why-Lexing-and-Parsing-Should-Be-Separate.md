@@ -2,7 +2,7 @@
   * A lexer recognizes the **non-recursive** structure of a language. Its output is a **token stream**.
   * A parser recognizes the **recursive** structure of a language. Its output is a **tree**.
 - **Code stability**.  Lexing is straightforward and "solved", but parsing isn't.  The best parsing model isn't clear up front, since it depends on the details of the language.  At some point, you may want to change the parsing model, while keeping the lexer the same.   (CPython is doing this in Python 3.9!  From pgen LL(1) to PEG.)
-  - (If you're parsing an existing language, I would recommend using the same parsing model that the original parser used.)
+  - Note: If you're parsing an existing language, the safest option is to the same parsing model that the original parser used, and the same definition of tokens to divide the lexer and parser.
 - **Performance**, i.e. do the easy thing (lexing) with the **fast** algorithm, and the hard thing (parsing) with the **slow** algorithm.
   - Lexing with regexes is nice because it can be done in `O(n)` time and `O(1)` space (using automata-based techniques).
     - There is essentially **one algorithm** for lexing -- march forward through the input exactly once.
