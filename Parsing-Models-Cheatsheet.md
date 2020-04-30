@@ -10,8 +10,9 @@ NOTE: Speed isn't the most important thing when considering a model; I think the
 - Basic regexes (e.g. BRE grep/sed or ERE with awk, egrep): linear time matching, constant space
 - Perl style regexes (now in Python, Ruby, JS, etc.): exponential in the worst case.  (Russ Cox's articles are all about this.)
 - Arbitrary CFG: `O(n^3)`.   There are like 10 different algorithms to recognize CFGs, with complex sets of advantages and disadvantages.
-  - `LR(1)` grammar (yacc): `O(n)`, accepting all the limitations with shift-reduce conflicts and such
-  - `LL` grammar
+  - `LR` family
+    - `LALR(1)` grammar (yacc): `O(n)`, accepting all the limitations with shift-reduce conflicts and such
+  - `LL` family
     - Python's pgen: `LL(1)` which can be matched in `O(n)` time.
     - ANTLR: started out as `LL(k)` which I believe is also `O(n)`, but ANTLR v4 introduced a more powerful model `ALL(*)` (“all-star”).
 - PEG: exponential backtracking or linear time memoized packrat parsing.
