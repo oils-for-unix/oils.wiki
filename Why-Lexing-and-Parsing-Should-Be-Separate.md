@@ -1,4 +1,4 @@
-- General **principle**: Lexing and parsing are fundamentally different.  There's no hard line between lexing and parsing for a given language, or across languages, but I follow these guidelines:
+- **Code Clarity**: Lexing and parsing are fundamentally different.  There's no hard line between lexing and parsing (for a given language, or across languages), but here is a clear way to organize it, which will help people modifying the code:
   * A lexer recognizes the **non-recursive** structure of a language. Its output is a **token stream**.
   * A parser recognizes the **recursive** structure of a language. Its output is a **tree**.
 - **Performance**, i.e. do the easy thing (lexing) with the **fast** algorithm, and the hard thing (parsing) with the **slow** algorithm.
