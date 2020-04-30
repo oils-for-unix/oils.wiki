@@ -22,7 +22,7 @@ NOTE: Speed isn't the most important thing when considering a model; I think the
 ### Case Studies
 
 - `sed`: uses arbitrary code.
-- `awk`: LR(1) parser with yacc [1].
+- `awk`: LALR(1) parser with yacc [1].
 - Python: an LL(1) parser written with a bespoke grammar DSL `pgen` [2].
 
 One of the major motivations for OSH it to test this theory that Chet Ramey wrote about [3], after 20+ years maintaining bash:
