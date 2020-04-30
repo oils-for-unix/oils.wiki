@@ -1,4 +1,4 @@
-- **Code Clarity**: Lexing and parsing are fundamentally different.  There's no hard line between lexing and parsing (for a given language, or across languages), but here is a clear way to organize it:
+- **Code Clarity**: Lexing and parsing are fundamentally different.  While in practice there isn't a precise line between lexing and parsing (for a given language, or across languages), here's a clear way to organize it:
   * A lexer recognizes the **non-recursive** structure of a language. Its output is a **token stream**.
   * A parser recognizes the **recursive** structure of a language. Its output is a **tree**.
 - **Code stability**.  Lexing is straightforward and "solved", but parsing isn't.  The best parsing model isn't clear up front, since it depends on the details of the language.  At some point, you may want to change the parsing model, while keeping the lexer the same.   (CPython is doing this in Python 3.9!  From pgen LL(1) to PEG.)
