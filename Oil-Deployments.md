@@ -13,3 +13,11 @@ This page is for linking to places where Oil is used, e.g. its packages on Linux
 * https://repology.org/project/oil-shell/versions
 
 
+### Naming Recommendations
+
+* The package should be called "oil"
+  * (In the unlikely even that this isn't available, use "oilshell"
+* The "oil" package will install binaries `osh` and `oil` in the `$PATH`.  Those are both symlinks to the same executable, in the style of busybox.
+  * `osh` is very compatible with POSIX sh and bash, while `oil` flips some switches to make it a coherent new language.
+
+
