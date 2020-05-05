@@ -35,4 +35,6 @@ Not a strawman:
 https://fosdem.org/2019/schedule/event/perl6newtool/ - *The great part is that you no longer need to split your language implementation in traditional phases: lexer, parser, etc.* -- IMO this is a mistake, at least for medium/large languages.
 
 * Consistent handling of **Location Info** -- You will likely want to attach filename/line/column information to  tokens in the **lexer**.  Then the parser can be ignorant of this concern.
+  * Slightly related: [one method of handling location info](https://old.reddit.com/r/ProgrammingLanguages/comments/gavu8z/what_i_wish_compiler_books_would_cover/fp4upru/)
+
 
