@@ -8,7 +8,7 @@ Note: the arguments here are more important for big languages/parsers.  For smal
 - **Code stability**.  Lexing is straightforward and "solved", but parsing isn't.  The best parsing model isn't clear up front, since it depends on the details of the language.  At some point, you may want to change the parsing model, while keeping the lexer the same.   (CPython is doing this in Python 3.9!  From pgen LL(1) to PEG.)
   - Note: If you're parsing an existing language, the safest option is to the same parsing model that the original parser used, and the same definition of tokens to divide the lexer and parser.
 - **Performance**, i.e. do the easy thing (lexing) with the **fast** algorithm, and the hard thing (parsing) with the **slow** algorithm.
-  - Lexing with regexes is nice because it can be done in `O(n)` time and `O(1)` space (using automata-based techniques).  Many lexers are also straightforward to write by hand.
+  - Lexing with regular languages (expressions) is nice because it can be done in `O(n)` time and `O(1)` space (using automata-based techniques).  Many lexers are also straightforward to write by hand.
     - There is essentially **one algorithm** for lexing -- march forward through the input exactly once.
   - Parsing CFGs is `O(n^3)` in general, and parsing PEGs either takes `O(n)` space (packrat parsing) or exponential time (backtracking)
     - There are **many algorithms** for parsing, each with a complex set of tradeoffs.  Also see [[Parsing Models Cheatsheet]].
