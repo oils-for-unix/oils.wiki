@@ -1,4 +1,4 @@
-Summary: Do the easy thing with the fast algorithm, and the hard thing with one of several slow algorithms.  They are different things.*
+*Summary: Do the easy thing with the fast algorithm, and the hard thing with one of several slow algorithms.  They are different things.*
 
 Note: the arguments here are more important for big languages/parsers.  For small languages, these issues don't matter as much.
 
