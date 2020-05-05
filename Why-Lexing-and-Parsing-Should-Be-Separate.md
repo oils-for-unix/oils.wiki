@@ -1,3 +1,5 @@
+Note: the arguments here are more important for big languages/parsers.  For small languages, these issues don't matter as much.
+
 - **Code Clarity**: Lexing and parsing are fundamentally different.  While in practice there isn't a precise line between lexing and parsing (for a given language, or across languages), here's a clear way to organize it:
   * A lexer recognizes the **non-recursive** structure of a language. Its output is a **token stream**.
   * A parser recognizes the **recursive** structure of a language. Its output is a **tree**.
