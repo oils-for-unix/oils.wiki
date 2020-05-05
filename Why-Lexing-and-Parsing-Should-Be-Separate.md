@@ -1,3 +1,5 @@
+tl;dr: Do the easy thing with the fast algorithm, and the hard thing with one of several slow algorithms.  They are different things.
+
 Note: the arguments here are more important for big languages/parsers.  For small languages, these issues don't matter as much.
 
 - **Code Clarity**: Lexing and parsing are fundamentally different.  While in practice there isn't a precise line between lexing and parsing (for a given language, or across languages), here's a clear way to organize it:
