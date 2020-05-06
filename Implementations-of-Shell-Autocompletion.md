@@ -54,6 +54,7 @@ Notes:
 * Code is in `core/completion.py`.  `RootCompleter::Matches()` is the core logic, which is somewhat hairy, but much simpler and more compact than the equivalent other shells.  See `trail.tokens`.
 * Other things to search for in the code:
   * `Id.Expr_Dummy`.  This is a dummy token that helps parse incomplete code (I honestly don't remember the details, but I recall that a lot of things fell out nicely with this little mechanism.)
+* We don't have to solve the "incremental parsing" problem, because we just reparse/re-lex the entire line every time you hit tab.  The parser runs at ~800 lines/ms, so it should take a few microseconds to re-parse.   So the parsing time will be dwarfed by running shell completion plugins (which are arbitrary shell), and especially shell plugins that do I/O.
 
 Bugs
 
