@@ -39,3 +39,24 @@ TODO
 
 * has a `complete` builtin
 * completions maintained in-tree
+
+## Oil
+
+Oil reuses its parser for autocompletion.
+
+I haven't documented this fully, but here's one blog post:
+
+* http://www.oilshell.org/blog/2020/01/history-and-completion.html#how-it-works
+
+Notes:
+
+* The parser drives the lexer, and most decisions are made from the tokens saved in the "trail".  You can examine these tokens even if the parser **fails**.
+* Code is in `core/completion.py`.  `RootCompleter::Matches()` is the core logic, which is somewhat hairy, but much simpler and more compact than the equivalent other shells.  See `trail.tokens`.
+* Other things to search for in the code:
+  * `Id.Expr_Dummy`.  This is a dummy token that helps parse incomplete code (I honestly don't remember the details, but I recall that a lot of things fell out nicely with this little mechanism.)
+
+Bugs
+
+* https://github.com/oilshell/oil/issues/227 -- I think this is relatively easily handled by our scheme, but I haven't thought about it in awhile.
+
+
