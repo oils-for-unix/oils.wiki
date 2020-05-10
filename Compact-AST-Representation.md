@@ -29,6 +29,9 @@ This is related: more general, but more complex.
 - [Why Sorbet Is Fast](https://blog.nelhage.com/post/why-sorbet-is-fast/) -- Fast static type checker for Ruby written in nice C++.  32-bit IDs for interned strings for  fast comparison.  `GlobalState` and `Ref`.
 - [Flat Buffers](https://google.github.io/flatbuffers/) don't need to be deserialized before using them.  Also
   there is possible precursor here with [flat_file_memory_management](http://strlen.com/language-design-overview/) (no code)
+- [Pointer Compression in V8](https://v8.dev/blog/pointer-compression) (March 2020).  Chrome switched to being a 64-bit process in 2014, so they got this problem.  Each v8 instance is limited to around 4 GB, although they still want to have multiple instances in a single address space (I guess for web workers, where all the workers have the same privileges).
+  - *In order to simplify integration of Pointer Compression into existing code, we decided to decompress values on every load and compress them on every store. Thus changing only the storage format of tagged values while keeping the execution format unchanged.*
+  - *we observed that Pointer Compression reduces V8 heap size up to 43%! In turn, it reduces Chrome’s renderer process memory up to 20% on Desktop.*
 
 ### Reducing Garbage Collection Pressure
 
