@@ -39,3 +39,6 @@ https://fosdem.org/2019/schedule/event/perl6newtool/ - *The great part is that y
 * Consistent handling of **Location Info** -- You will likely want to attach filename/line/column information to  tokens in the **lexer**.  If you follow the style that tokens are leaves to AST nodes, then the parser can be ignorant of this concern.
   * Slightly related: [one method of handling location info in a modular fashion](https://old.reddit.com/r/ProgrammingLanguages/comments/gavu8z/what_i_wish_compiler_books_would_cover/fp4upru/)
 
+* IDE support likely favors separate lexers.  According to this [video about an IDE for Raku](https://www.youtube.com/watch?v=zDP9uUMYrvs), the IntelliJ platform inherently separates the notion of lexing and parsing.  The leaves of the AST are tokens, and the lexer is responsible for generating tokens.
+
+
