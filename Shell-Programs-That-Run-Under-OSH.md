@@ -25,6 +25,7 @@ Also see [Issue #161: Test OSH on Real Shell Scripts](https://github.com/oilshel
 ### Tested by Maintainer
 
 - [lhoursquentin/clash](https://github.com/lhoursquentin/clash).  Object-oriented Programming in Shell.
+- [mkconfig](https://sourceforge.net/projects/mkconfig/). Portable Bourne Shell build configuration suite.
 
 ### Ideas for Programs That Could Be Tested
 
