@@ -72,6 +72,8 @@ Implementation Details
 
 [[Architecture of Various Interpreters]]
 
+[[Implementing Debuggers]]
+
 ## Programming Language Design
 
 - [[Language Data Models]]
