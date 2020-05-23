@@ -19,3 +19,8 @@ or coming from a data structure representing some code; (2) verification that so
 object code; and (3) better, faster support for breakpoints, “step over” and “step into.”*
 
 
+### Projects
+
+* https://www.bashsupport.com/news/bashsupport-future/ -- IntelliJ plugin for bash debugging?
+* bashdb
+* vscode extension, etc.
