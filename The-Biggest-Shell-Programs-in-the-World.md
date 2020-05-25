@@ -15,6 +15,7 @@ What programs should be listed?  I'm using "biggest" in the sense of **substanti
   * [This comment on issue 663](https://github.com/oilshell/oil/issues/663#issuecomment-602147298) has details on the shell parser!  I think this is one of the most sophisticated uses of data structures in shell I've seen.
   * [We are trying to run ble.sh](https://github.com/oilshell/oil/issues/653#issuecomment-599227422) under Oil.  It mostly parses.
   * First commit in 2015
+* [bashdb](http://bashdb.sourceforge.net/), the bash debugger.  ~14K lines of bash.  Interesting history: [[Implementing Debuggers]]
 * [drwetter/testssl.sh](https://github.com/drwetter/testssl.sh) -- 21K lines of bash in a single file!  Appears to be hand-written.  History: *Back in 2006 it started with a few openssl commands...*.  (Hit issue #606 parsing it.)
 * [romkatv/powerlevel10k](https://github.com/romkatv/powerlevel10k) -- 12K lines of zsh scripts in the directory `internal/`.  There are other 8K lines of configs and helper scripts.  First commit in 2014.
 * [dylanaraps/neofetch](https://github.com/dylanaraps/neofetch) -- 10K lines of bash 3.2.  Displays system information.  May also do something interesting with images (?)
