@@ -5,13 +5,6 @@ This is [issue #653](https://github.com/oilshell/oil/issues/653), in particular 
 ### Bugs Found by Running Ble.sh
 
 - [ ] [#653](https://github.com/oilshell/oil/issues/653#issuecomment-611830373) 29. BUG: Cannot parse `${arr[@]::}` (Fix [#725](https://github.com/oilshell/oil/pull/725))
-- [x] [#653](https://github.com/oilshell/oil/issues/653#issuecomment-611830373) 30. BUG: `${arr[@]::0}` prints all the elements
-- [x] [#653](https://github.com/oilshell/oil/issues/653#issuecomment-611830373) 33. BUG: Redirection of 2 is persistent after `: 2>/dev/null >&30` (Fix [#723](https://github.com/oilshell/oil/pull/723))
-- [x] [#653](https://github.com/oilshell/oil/issues/653#issuecomment-611830373) 37. BUG: `{fd}>&-` does not close the fd (Fix [#723](https://github.com/oilshell/oil/pull/723))
-- [x] [#724](https://github.com/oilshell/oil/pull/724) BUG: Digits in `$((base#num))` are reversed
-- [x] [#726](https://github.com/oilshell/oil/pull/726) BUG: `${#BASH_SOURCE}` and `${BASH_SOURCE:offset:length}` count array elements.
-- [x] [#729](https://github.com/oilshell/oil/pull/729) BUG: Result of `IFS= read -n 1 char` disappears
-- [x] [#731](https://github.com/oilshell/oil/pull/731) BUG: `declare -a arr` removes existing arrays
 
 ### Features Needed to Run Ble.sh
 
@@ -26,14 +19,8 @@ This is [issue #653](https://github.com/oilshell/oil/issues/653), in particular 
 - [ ] [#653](https://github.com/oilshell/oil/issues/653#issuecomment-599222774) 16. NYI: `read -t timeout` / `builtin sleep` [#684](https://github.com/oilshell/oil/issues/684)
 - [ ] [#680](https://github.com/oilshell/oil/issues/680) `trap -l`
 - [ ] [#653](https://github.com/oilshell/oil/issues/653#issuecomment-609458027) 19. NYI: let ([#622](https://github.com/oilshell/oil/issues/622))
-- [x] [#653](https://github.com/oilshell/oil/issues/653#issuecomment-611830373) 26. NYI: Dynamic `unset` ([#706](https://github.com/oilshell/oil/issues/706) Tests [#718](https://github.com/oilshell/oil/pull/723)) ★
 - [ ] [#653](https://github.com/oilshell/oil/issues/653#issuecomment-611830373) 28. NYI: `declare -iluc` and flags `iluc` in `${var@a}`
-- [x] [#653](https://github.com/oilshell/oil/issues/653#issuecomment-611830373) 31. COMPAT: shopt for `$ARRAY`? ★ (Fix [#728](https://github.com/oilshell/oil/pull/728))
 - [ ] [#653](https://github.com/oilshell/oil/issues/653#issuecomment-611830373) 32. NYI: `LC_CTYPE` (or Binary manipulations) ([#527](https://github.com/oilshell/oil/issues/527) and [#529](https://github.com/oilshell/oil/issues/529))
-- [X] [#653](https://github.com/oilshell/oil/issues/653#issuecomment-611830373) 34. NYI: `$BASHPID` (or Current subshell PID)
-- [x] [#727](https://github.com/oilshell/oil/issues/727) NYI `1?a=1:1` (Ref [#712](https://github.com/oilshell/oil/issues/712))
-- [x] [#728](https://github.com/oilshell/oil/pull/728) NYI: shopt for `$ARRAY`? ★ (Additional fix [#733](https://github.com/oilshell/oil/pull/733))
-- [x] [#730](https://github.com/oilshell/oil/pull/730) NYI: `printf %d \'` for `NUL`
 
 ### Others
 
@@ -43,8 +30,32 @@ This is [issue #653](https://github.com/oilshell/oil/issues/653), in particular 
 - [ ] [#653](https://github.com/oilshell/oil/issues/653#issuecomment-609516596) 24. COMPAT/ERRMSG: Oil tries to execute the first path in PATH for an empty command ([#690](https://github.com/oilshell/oil/issues/690))
 - [ ] [#653](https://github.com/oilshell/oil/issues/653#issuecomment-611830373) 35. COMPAT: Oil session closed by `exec non-existent-command`
 
+### Done
+
 <details>
-<summary>Done</summary>
+<summary>0.8.pre5</summary>
+
+### Bugs Found by Running Ble.sh
+- [x] [#653](https://github.com/oilshell/oil/issues/653#issuecomment-611830373) 30. BUG: `${arr[@]::0}` prints all the elements
+- [x] [#653](https://github.com/oilshell/oil/issues/653#issuecomment-611830373) 33. BUG: Redirection of 2 is persistent after `: 2>/dev/null >&30` (Fix [#723](https://github.com/oilshell/oil/pull/723))
+- [x] [#653](https://github.com/oilshell/oil/issues/653#issuecomment-611830373) 37. BUG: `{fd}>&-` does not close the fd (Fix [#723](https://github.com/oilshell/oil/pull/723))
+- [x] [#724](https://github.com/oilshell/oil/pull/724) BUG: Digits in `$((base#num))` are reversed
+- [x] [#726](https://github.com/oilshell/oil/pull/726) BUG: `${#BASH_SOURCE}` and `${BASH_SOURCE:offset:length}` count array elements.
+- [x] [#729](https://github.com/oilshell/oil/pull/729) BUG: Result of `IFS= read -n 1 char` disappears
+- [x] [#731](https://github.com/oilshell/oil/pull/731) BUG: `declare -a arr` removes existing arrays
+
+### Features Needed to Run Ble.sh
+
+- [x] [#653](https://github.com/oilshell/oil/issues/653#issuecomment-611830373) 26. NYI: Dynamic `unset` ([#706](https://github.com/oilshell/oil/issues/706) Tests [#718](https://github.com/oilshell/oil/pull/723)) ★
+- [x] [#653](https://github.com/oilshell/oil/issues/653#issuecomment-611830373) 31. COMPAT: shopt for `$ARRAY`? ★ (Fix [#728](https://github.com/oilshell/oil/pull/728))
+- [x] [#653](https://github.com/oilshell/oil/issues/653#issuecomment-611830373) 34. NYI: `$BASHPID` (or Current subshell PID)
+- [x] [#727](https://github.com/oilshell/oil/issues/727) NYI `1?a=1:1` (Ref [#712](https://github.com/oilshell/oil/issues/712))
+- [x] [#728](https://github.com/oilshell/oil/pull/728) NYI: shopt for `$ARRAY`? ★ (Additional fix [#733](https://github.com/oilshell/oil/pull/733))
+- [x] [#730](https://github.com/oilshell/oil/pull/730) NYI: `printf %d \'` for `NUL`
+</details>
+
+<details>
+<summary>Before 0.8.pre5</summary>
 
 - [x] [#620](https://github.com/oilshell/oil/issues/620) NYI: `return 2>/dev/null`
 - [x] [#637](https://github.com/oilshell/oil/issues/637) CONSISTENCY: `type return`
