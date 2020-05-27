@@ -23,6 +23,8 @@ This is related: more general, but more complex.
   3. Offset pointers -- relative to an explicitly defined base, such as the beginning of a file
      * *Offset pointers can also be replicated in C++ through the use of templates. Similar to the previous user-defined based pointers above, the size of the underlying integer can be any size.*
   4. Self-Relative/Auto-Relative pointers—relative to its own memory address
+     * TODO: explore this for Oil.  Might be easier to put multiple interpreters in the same address space.
+       Will complicated debugging a lot!
 - Reddit: [[Transparent Pointer Compression for Linked Data Structures by Lattner, Adve|https://www.reddit.com/r/ProgrammingLanguages/comments/79q5jq/transparent_pointer_compression_for_linked_data/]] -- divide address in to 4 GiB pools so that internal pointers are 32-bit.
 - [[Jai Demo: Relative Pointers|https://www.reddit.com/r/programming/comments/6d9usf/jai_demo_relative_pointers/]]
 - [[Object-Relative Addressing: Compressed Pointers in 64-bit Java Virtual Machines|http://users.elis.ugent.be/~leeckhou/papers/ecoop07.pdf]]
