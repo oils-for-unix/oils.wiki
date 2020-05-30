@@ -20,7 +20,8 @@ This page is for linking to places where Oil is used, e.g. its packages on Linux
 * The "oil" package will install binaries `osh` and `oil` in the `$PATH`.  Those are both symlinks to the same executable, in the style of busybox.
   * `osh` is very compatible with POSIX sh and bash, while `oil` flips some switches to make it a coherent new language.
 * Description: *Oil is a Unix shell and programming language.  It's our upgrade path from Bash.*
-
+* Longer Description:
+  * `bin/osh` runs POSIX shell scripts and many bash scripts.  `bin/oil` is an improved shell language.
 
 
 
