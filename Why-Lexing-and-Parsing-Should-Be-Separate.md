@@ -41,4 +41,4 @@ https://fosdem.org/2019/schedule/event/perl6newtool/ - *The great part is that y
 
 * IDE support likely favors separate lexers.  According to this [video about an IDE for Raku](https://www.youtube.com/watch?v=zDP9uUMYrvs), the IntelliJ platform inherently separates the notion of lexing and parsing.  The leaves of the AST are tokens, and the lexer is responsible for generating tokens.
 
-
+* [from matklad](https://old.reddit.com/r/ProgrammingLanguages/comments/gdt3xd/why_lexing_and_parsing_should_be_separate/fw94qs8/) -- Lexers are easy to make incremental, but parsers aren't.  This matters for IDE support.
