@@ -1,6 +1,5 @@
 (This is a draft.  It will eventually go on the front page.)
 
-
 ### For Users Who Want a Compatible Shell
 
 * Oil runs your existing POSIX shell scripts and bash scripts.  It doesn't fragment your codebase and contributors into distinct languages.
@@ -9,7 +8,7 @@
   * More error messages due to static parsing (e.g. ble.sh benefitted from this)
   * More precise error messages -- column info.
   * Oil prevents programming errors (opt in with `shopt`)
-    * Strict mode: strict_argv, etc.
+    * Strict modes: `strict_argv`, `strict_tilde`, etc.
 
 ### For Users Who Want To Enhance Existing Shell Scripts
 
@@ -41,11 +40,10 @@
 
 (But learning shell with save you time in the end; it's the best tool for many kinds of automation)
 
-### For Everyone
+### Because You Can Contribute To It
 
 * It's easy to modify
   * Written in a set of high-level DSLs, not low level C.  One of them is bog-standard Python.  The code is short, and you have convenient data structures.  You don't have to worry about memory management.
   * It's the **only** shell that's statically typed.  Other shells are written in C, but dynamically typed with small integers and bit flags (e.g. see bash's word structure).  Oil uses MyPy and ASDL types, and we generate analogous code that adheres the C++ type system.
-
-
+  * Good continuous build infrastructure
 
