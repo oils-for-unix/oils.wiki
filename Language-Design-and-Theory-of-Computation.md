@@ -86,10 +86,11 @@ PEGs combine them, only for reasons of presentation.
 
 Had this discussion twice: at work about GLR, and maybe about Gazelle.  And on HN: https://news.ycombinator.com/item?id=13042835
 
+Wrote up a wiki page that was popular: [[Why Lexing and Parsing Should Be Separate]]
+
 ### Related Issues
 
 - Turing completeness vs. side effects/capabilities.  Both of these are design issues and shouldn't be conflated.
 - Whether there is abstraction power like functions.  I think Awk was Turing complete at first, but it didn't have functions.  [[Related lobsters thread|https://lobste.rs/s/bqjhuv/fac_build_system/comments/yozbxt#c_yozbxt]].
-
 
 
