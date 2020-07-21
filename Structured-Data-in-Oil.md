@@ -37,8 +37,11 @@ All of these are obviously supported because Oil is a shell!   But there are adv
   - <http://jsonlines.org/> and <http://ndjson.org/> -- what's the difference?
   - <https://github.com/kellyjonbrazil/jc> from <https://news.ycombinator.com/item?id=22366638>
   - <https://github.com/tomnomnom/gron> -- convert JSON to `grep`able and `sed`able form, and back.
+- HTML
+  - <https://lobste.rs/s/m4nhpb/danburzo_hred_reduce_html_json_from>
 - Other Text
   - <https://www.gnu.org/software/recutils/>
 - Binary
   - <https://relational-pipes.globalcode.info/v_0/index.xhtml> -- binary format
+
 
