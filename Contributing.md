@@ -28,7 +28,7 @@ Quick Start
                               # Ctrl-D to quit.
 
     test/unit.sh unit frontend/lexer_test.py     # Run an individual unit test
-    test/unit.sh all          # run all unit tests, about a second or two
+    test/unit.sh minimal      # run most unit tests, takes about a second or two
 
     test/spec.sh smoke        # run a single file -- see spec tests in parallel
     test/spec.sh osh-all      # run all spec tests in parallel, ~28 seconds on 
@@ -43,7 +43,7 @@ There are three kinds of tests: unit tests, spec tests, and "wild tests".
 
 Unit tests are in Python:
 
-    $ test/unit.sh all
+    $ test/unit.sh minimal   # or 'all' after build/dev.sh all
     $ test/unit.sh one osh/word_parse_test.py
 
 (`unit.sh` is a simple wrapper that sets `PYTHONPATH`)
