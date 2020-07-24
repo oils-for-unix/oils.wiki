@@ -4,3 +4,4 @@ TODO: Accept donations?
 
 We need a "fiscal sponsor" for Github sponsors.  And that makes sense anyway.
 
+Related: [[Documentation Strategy]]
