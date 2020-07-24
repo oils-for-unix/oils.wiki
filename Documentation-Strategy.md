@@ -2,7 +2,9 @@ Related: [[Oil Language Docs]]
 
 ## 2020 Progress
 
-* Everything is plain Markdown files git!  woohoo!  Github renders them nicely, e.g. <https://github.com/oilshell/oil/blob/master/doc/eggex.md>
+* Everything is plain Markdown files git!  woohoo!
+  * Github renders them nicely, e.g. <https://github.com/oilshell/oil/blob/master/doc/eggex.md>
+  * But we also have our own renderings on the site: <http://www.oilshell.org/release/latest/doc/eggex.html>
 * I open sourced all of the doc toolchain in `doctools/`
 * Lots of tasks left!
   * help builtin
