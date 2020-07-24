@@ -20,7 +20,7 @@ Welcome to the oil wiki!
 - [[Using Zephyr ASDL]]
 - [[Implementing the Oil Expression Language]]
 
-### Docs and Writing
+Docs and Writing:
 
 - #oil-documentation on Zulip
 - [[Documentation Strategy]]
@@ -34,7 +34,7 @@ Other:
 Implementation Details
 
 - [[Signal Handling in Oil]]
-- [[OSH Word Evaluation Algorithm]]
+- [[OSH Word Evaluation Algorithm]] -- `shopt -s simple_word_eval`
 
 ## Reference
 
