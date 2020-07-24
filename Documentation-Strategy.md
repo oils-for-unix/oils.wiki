@@ -6,9 +6,9 @@ Related: [[Oil Language Docs]]
 * I open sourced all of the doc toolchain in `doctools/`
 * Lots of tasks left!
   * help builtin
-  * "advocacy" and promotional docs.  See #blog-topics
-  * improving the man page (which should mostly be a stub)
-
+  * writing Python code to keep the source code and docs in sync
+  * "advocacy" and promotional docs.  See #[blog-topics](http://www.oilshell.org/blog/tags.html?tag=blog-topics#blog-topics)
+  * improving the man page (which should mostly be a stub pointing to help)
 
 ## 2019 Notes Below
 
