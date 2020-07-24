@@ -20,6 +20,12 @@ Welcome to the oil wiki!
 - [[Using Zephyr ASDL]]
 - [[Implementing the Oil Expression Language]]
 
+### Docs and Writing
+
+- #oil-documentatio on Zulip
+- [[Documentation Strategy]]
+- [[Technical Writing]]
+
 Other:
 
 - [[Project Goals]] / [[Carrots]]
@@ -44,7 +50,6 @@ Implementation Details
 ## Other Designs
 
 * [[Language Design Principles]]
-* [[Documentation Strategy]]
 * [[Structured Data in Oil]]
   * [[Structured Data Over Pipes]]
 - [[Interactive Shell]] -- Ideas about the interactive shell and possibly graphical shell.
