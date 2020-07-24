@@ -10,6 +10,7 @@ This is of course premature because we have no money :)
 
 - Essential:
   - Strong writing skills.  Simplification is hard and requires deep understanding.
+  - Able to write, debug, and explain code samples (mostly in shell, but other languages are a plus)
   - Comfortable with Markdown files in Git.
   - Knowledge of programming languages and operating systems, and willing to learn way too much about Unix shell.
 - Nice to have:
@@ -20,3 +21,4 @@ This is of course premature because we have no money :)
 Would like to see: prior writing, blog posts, etc.
 
 Related: [[Documentation Strategy]]
+
