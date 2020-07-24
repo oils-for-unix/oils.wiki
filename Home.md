@@ -22,7 +22,7 @@ Welcome to the oil wiki!
 
 ### Docs and Writing
 
-- #oil-documentatio on Zulip
+- #oil-documentation on Zulip
 - [[Documentation Strategy]]
 - [[Technical Writing]]
 
