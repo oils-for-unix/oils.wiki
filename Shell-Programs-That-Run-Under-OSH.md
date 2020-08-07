@@ -6,12 +6,16 @@ See also:
 
 ### Already Tested
 
-- [Success with Aboriginal, Alpine, and Debian Linux](http://www.oilshell.org/blog/2018/01/15.html)
+- [Success with Aboriginal, Alpine, and Debian Linux](http://www.oilshell.org/blog/2018/01/15.html) -- huge shell scripts in Linux distros.
 - [Success With the Interactive Shell](http://www.oilshell.org/blog/2019/02/05.html) 
   - my fork of bash-completion (see [[How To Test OSH]])
-  - git-prompt.sh, virtualenv
-- The whole OSH release process
-
+  - git-prompt.sh
+  - virtualenv
+- Pure shell programs
+  - Lisp and Brainfuck intepreters
+  - JSON parsers
+- rustup.sh
+- The whole OSH release process, which is thousands of lines of our own shell scripts (dogfoods the strict modes)
 
 If you manage to run any scripts with OSH, edit this page!
 
