@@ -22,6 +22,8 @@ Oh is a new implementation of the Choc Shell in Go.  This [2010 master's thesis]
 
 [[Neugram|https://github.com/neugram/ng/blob/master/docs/shell.md]] -- there is a command language with `$$`, but the control flow looks like Go rather than shell.  Pipes?
 
+[liljencrantz/crush](https://github.com/liljencrantz/crush) -- *an attempt to make a traditional command line shell that is also a modern programming language. It has the features one would expect from a modern programming language like a type system, closures and lexical scoping, but with a syntax geared toward both batch and interactive shell usage.*  Written in Rust.  (from the original author of fish)
+
 [[ABS Language|https://github.com/abs-lang/abs]] ([abs-lang.org](https://www.abs-lang.org/))-- *ABS is a scripting language that works best when you're scripting on your terminal. It tries to combine the elegance of languages such as Python, or Ruby, to the convenience of Bash.*  Written in Go.
 
 [[Shell++|https://github.com/alexst07/shell-plus-plus]]  *I wanted a language that runs shell commands like Bash, and manipulate data structure with the ease of Python, I searched, but I did not find any that met my requirements, so I decided to use my free time to create one.*  Written in C++.  (clean code!)
