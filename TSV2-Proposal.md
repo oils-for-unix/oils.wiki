@@ -2,6 +2,8 @@ Up: [[Structured Data in Oil]]
 
 Related: [[CSTR Proposal]]
 
+8/2020 Update: TSV2 is not yet implemented, but it will likely be called QTSV.  It uses QSN (Quoted String Notation) as a building block.
+
 ### Short Description
 
 TSV2 is a textual interchange format for tables, like JSON is for nested data.  It's most easily described as a [TSV file](https://en.wikipedia.org/wiki/Tab-separated_values) with some nice properties:
