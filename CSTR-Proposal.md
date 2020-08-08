@@ -1,5 +1,9 @@
 Related: [[TSV2 Proposal]]
 
+Update: This is **done**, and it's now called QSN: Quoted String Notation.  See the [qsn/ directory](https://github.com/oilshell/oil/tree/master/qsn_).
+
+-----
+
 [Issue 582](https://github.com/oilshell/oil/issues/582) is to implement CSTR
 
 # Intro
