@@ -45,6 +45,9 @@ All of these are obviously supported because Oil is a shell!   But there are adv
 - Binary
   - <https://relational-pipes.globalcode.info/v_0/index.xhtml> -- binary format
 
+- Common Output Format for unix-like tools: <https://github.com/aniou/cof/wiki/Draft> (draft rather than code)
+  - netstat example, etc.
+
 ### Examples
 
 Miller:
