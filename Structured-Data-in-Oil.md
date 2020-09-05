@@ -30,6 +30,8 @@ All of these are obviously supported because Oil is a shell!   But there are adv
 
 - CSV / TSV / etc.
   - <https://github.com/johnkerl/miller> -- *Miller is like awk, sed, cut, join, and sort for name-indexed data such as CSV, TSV, and tabular JSON*
+    - GNU flex lexer for its language: <https://github.com/johnkerl/miller/blob/master/c/parsing/mlr_dsl_lexer.l>
+    - Lemon parser (borrowed from sqlite!): <https://github.com/johnkerl/miller/blob/master/c/parsing/mlr_dsl_parse.y>
   - <https://csvkit.readthedocs.io/en/1.0.3/>
   - <https://github.com/BurntSushi/xsv> -- *A fast CSV command line toolkit written in Rust*
   - <https://github.com/sustrik/uxy>
