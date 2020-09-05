@@ -28,6 +28,7 @@ Oil will parse text so you don't have to!
 All of these are obviously supported because Oil is a shell!   But there are advantages to a built-in expression language.  (It's deferred for 2020.)
 
 - CSV / TSV / etc.
+  - <https://github.com/johnkerl/miller> -- *Miller is like awk, sed, cut, join, and sort for name-indexed data such as CSV, TSV, and tabular JSON*
   - <https://csvkit.readthedocs.io/en/1.0.3/>
   - <https://github.com/BurntSushi/xsv> -- *A fast CSV command line toolkit written in Rust*
   - <https://github.com/sustrik/uxy>
@@ -44,4 +45,15 @@ All of these are obviously supported because Oil is a shell!   But there are adv
 - Binary
   - <https://relational-pipes.globalcode.info/v_0/index.xhtml> -- binary format
 
+### Examples
+
+Miller:
+
+```
+$ mlr --icsv --opprint --barred \
+  put '$tiv_delta = $tiv_2012 - $tiv_2011; unset $tiv_2011, $tiv_2012' \
+  then sort -nr tiv_delta flins.csv 
+```
+
+It has a nice expression language.  You compute new columns as a function of older ones, then drop them.
 
