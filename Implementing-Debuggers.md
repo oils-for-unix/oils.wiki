@@ -27,3 +27,7 @@ object code; and (3) better, faster support for breakpoints, “step over” and
 * https://www.bashsupport.com/news/bashsupport-future/ -- IntelliJ plugin for bash debugging?
 * bashdb
 * vscode extension, etc.
+
+### CPython
+
+* [Debugging in Python 3.6: Better, Faster, Stronger](https://www.youtube.com/watch?v=sAvOZlbh9mQ) -- EuroPython video.  Using the frame evaluation API.
