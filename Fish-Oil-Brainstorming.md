@@ -24,7 +24,7 @@ Notes from https://gitter.im/fish-shell/fish-oil   so I don't forget
 - The fish "front end" uses threads for multiple things.  Its backend could use `fork()` instead of threads (the original strategy)
 - The Oil backend doesn't use any threads.
 
-### C++ API
+## C++ API
 
 We need to interface Oil's garbage collected code with non-GC code.  Working on it with `Local<T>` etc.
 
@@ -36,5 +36,4 @@ We could also do some kind of binary in-process API to avoid exposing that detai
 https://github.com/oilshell/oil/issues/704
 
 In addition to the config file and `ble.sh` use cases, Oil could "virtually fork" its heap with `memcpy()` and `pipe()` between threads.
-
 
