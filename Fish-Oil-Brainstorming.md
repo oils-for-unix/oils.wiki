@@ -17,7 +17,10 @@ Notes from https://gitter.im/fish-shell/fish-oil   so I don't forget
 
 ### Threads
 
-- fish "front end" uses threads for multiple things.  Oil backend will not.
 
 > fish shell uses threads to support interactive features, like syntax highlighting, and also when writing output. For example in a command like echo $var | cat fish will spawn a thread to write the output of echo to cat.
+
+
+- The fish "front end" uses threads for multiple things.  Its backend could use `fork()` instead of threads (the original strategy)
+- The Oil backend doesn't use any threads.
 
