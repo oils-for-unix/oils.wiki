@@ -19,6 +19,7 @@ Welcome to the oil wiki!
 - [[Debugging Completion Scripts]] -- the useful `--debug-file` flag!
 - [[Using Zephyr ASDL]]
 - [[Implementing the Oil Expression Language]]
+- [[Fish Oil Brainstorming]]
 
 Docs and Writing:
 
