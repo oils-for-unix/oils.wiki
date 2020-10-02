@@ -30,6 +30,11 @@ We need to interface Oil's garbage collected code with non-GC code.  Working on 
 
 We could also do some kind of binary in-process API to avoid exposing that detail.  (And for C programs that want to embed Oil)
 
+## Completion API
+
+These posts explain how Oil's completion (prototyped in Python) works, and how it's integrated with the parser:
+
+<http://www.oilshell.org/blog/tags.html?tag=interactive-shell#interactive-shell>
 
 ## Notes on Subinterpreters
 
