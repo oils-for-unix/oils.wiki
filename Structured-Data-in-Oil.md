@@ -30,6 +30,8 @@ Oil will parse text so you don't have to!
 
 All of these are obviously supported because Oil is a shell!   But there are advantages to a built-in expression language.  (It's deferred for 2020.)
 
+[dbohdan/structured-text-tools](https://github.com/dbohdan/structured-text-tools) - *A list of command line tools for manipulating structured text data*
+
 - CSV / TSV / etc.
   - <https://github.com/johnkerl/miller> -- *Miller is like awk, sed, cut, join, and sort for name-indexed data such as CSV, TSV, and tabular JSON*
     - GNU flex lexer for its language: <https://github.com/johnkerl/miller/blob/master/c/parsing/mlr_dsl_lexer.l>
