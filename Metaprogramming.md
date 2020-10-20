@@ -1,3 +1,11 @@
+Papers:
+
+- [A Survey of Metaprogramming Languages](https://scholar.google.com/scholar?cluster=536362594647526984&hl=en&as_sdt=0,5&sciodt=0,5) (2019)
+- [Taxonomy of the fundamental concepts of metaprogramming](https://scholar.google.com/scholar?cluster=1468233933634205183&hl=en&as_sdt=0,5&sciodt=0,5) (2008)
+
+-----
+
+
 Idea: Use "Lisp-like AST metaprogramming, but with Syntax".
 
 - Scheme: `,foo` is `(unquote foo)`, `,@foo` is unquote-splicing, `` `(a b)`` is quasiquote
