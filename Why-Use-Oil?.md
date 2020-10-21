@@ -13,7 +13,7 @@
 ### For Users Who Want To Enhance Existing Shell Scripts
 
 * Oil fixes problems with shell I/O
-  * getline and slurp
+  * `read --line` and `read --all`
     * buffered I/O in addition to unbuffered (getline as opposed to read)
     * read -r should be the default
     * exit code, trailing new line corner cases
