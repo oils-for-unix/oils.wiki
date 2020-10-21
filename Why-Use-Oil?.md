@@ -1,4 +1,4 @@
-(This is a draft.  It will eventually go on the front page.)
+(This is a draft of [Why Use Oil?](http://www.oilshell.org/why.html))
 
 ### For Users Who Want a Compatible Shell
 
