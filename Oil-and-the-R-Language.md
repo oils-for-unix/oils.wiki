@@ -6,7 +6,7 @@ Why add tables to Oil?  The slogan I'm using is that **the output of "ls" and "p
 
 Why will they be influenced by R?  Because R is a language built around tables (**data frames** in R terminology).  That is, it uses the data model of **heterogeneous typed columns** (contrast with Matlab, which is based on homogeneous vectors/matrices, and Mathematica, which is based on Lisp-like symbols).
 
-Although data frames have a scientific metaphor (rows are observations and columns are variables), they're still applicable to the shell.  Oil won't have advanced statistical functions, but it will very good at manipulating data.
+Although data frames have a scientific metaphor (rows are observations and columns are variables), they're still applicable to the shell.  Oil won't have advanced statistical functions, but it will be very good at manipulating data.
 
 Another way to think about it is that the Unix [[cut, join, paste, etc.|https://code.snipcademy.com/tutorials/linux-command-line/text-processing/cut-paste-join]] tools are **annoying hacks** that we'll subsume with a proper table data structure.
 
