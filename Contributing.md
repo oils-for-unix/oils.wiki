@@ -13,6 +13,9 @@ When I'm on a Mac, I use Ubuntu on Virtualbox to develop.
 Quick Start
 -----------
 
+Note that this is the **dev build**, which is very different than the **release build** due to Oil's use of code gen and metaprogramming!
+
+
     git clone https://github.com/oilshell/oil.git    # or use your own fork
 
     cd oil                    # or enter the base directory
