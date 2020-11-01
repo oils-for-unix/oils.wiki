@@ -55,6 +55,8 @@ All of these are obviously supported because Oil is a shell!   But there are adv
 
 - Common Output Format for unix-like tools: <https://github.com/aniou/cof/wiki/Draft> (draft rather than code)
   - netstat example, etc.
+- More links/project: <https://lobste.rs/s/zvallq/pretty_csv_viewing_on_command_line#c_plsyir>
+  - VisiData looks like an interesting UI.
 
 ### Examples
 
