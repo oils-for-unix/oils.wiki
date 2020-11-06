@@ -46,6 +46,7 @@ All of these are obviously supported because Oil is a shell!   But there are adv
   - <https://github.com/kellyjonbrazil/jc> from <https://news.ycombinator.com/item?id=22366638>
   - <https://github.com/tomnomnom/gron> -- convert JSON to `grep`able and `sed`able form, and back.
   - [query-json thread](https://news.ycombinator.com/item?id=24470715) with many links -- *For everyone pining for a Jq with a different syntax: I have a bunch of links to alternatives collected, you might want to try some of them (some may be for different things than JSON)*
+  - <https://github.com/tomnomnom/gron> -- Make JSON Greppable
 - HTML
   - <https://lobste.rs/s/m4nhpb/danburzo_hred_reduce_html_json_from>
 - Other Text
