@@ -48,12 +48,12 @@ This is related: more general, but more complex.
 ### Tree Pass Fusion
 
 * <https://news.ycombinator.com/item?id=24740889>
-* *Miniphases: compilation using modular and efficient tree transformations, Odersky et al.*
+* *Miniphases: compilation using modular and efficient tree transformations, Odersky et al.* (2017)
   * <https://scholar.google.com/scholar?cluster=7946863864036706551&hl=en&as_sdt=2005&sciodt=0,5>
-* *TreeFuser: a framework for analyzing and fusing general recursive tree traversals.*
+* *TreeFuser: a framework for analyzing and fusing general recursive tree traversals.* (2017)
   * <https://dl.acm.org/doi/abs/10.1145/3133900>
   * This one said they prototyped it in Clang.
-* *Deforestation: Transforming programs to eliminate trees, Wadler*
+* *Deforestation: Transforming programs to eliminate trees, Wadler* (1988)
   * <https://scholar.google.com/scholar?cluster=13826873296507613488&hl=en&as_sdt=0,5&sciodt=0,5>
 
 *I think the key point is that some of the frameworks introduce restrictions that make it hard to write a big program like a compiler. There is a hard tradeoff between the amount of fusing that can be done and how expressive the metalanguage is.*
