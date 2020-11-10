@@ -45,6 +45,25 @@ This is related: more general, but more complex.
 
 * [You Can Have It All: Abstraction and Good Cache Performanc](https://scholar.google.com/scholar?cluster=4460621633590417011&hl=en&as_sdt=0,5&sciodt=0,5).  (2017) Divide objects into pools and can do SoA/AoS on individual sets of fields.  It seems like this is done manually, which might be too onerous for big apps?  The work hasn't been integrated into a compiler yet.  Good related work section, citing a lot of the work above.
 
+### Tree Pass Fusion
+
+* <https://news.ycombinator.com/item?id=24740889>
+Miniphases: compilation using modular and efficient tree transformations, Odersky et al.
+
+https://scholar.google.com/scholar?cluster=79468638640367065...
+
+(I'd be interested if anyone has any knowledge of how this actually worked out in the Scala compiler; I don't have experience with it)
+
+* *Miniphases: compilation using modular and efficient tree transformations, Odersky et al.*
+  * <https://scholar.google.com/scholar?cluster=7946863864036706551&hl=en&as_sdt=2005&sciodt=0,5>
+* *TreeFuser: a framework for analyzing and fusing general recursive tree traversals.*
+  * <https://dl.acm.org/doi/abs/10.1145/3133900>
+  * This one said they prototyped it in Clang.
+* *Deforestation: Transforming programs to eliminate trees, Wadler*
+  * <https://scholar.google.com/scholar?cluster=13826873296507613488&hl=en&as_sdt=0,5&sciodt=0,5>
+
+*I think the key point is that some of the frameworks introduce restrictions that make it hard to write a big program like a compiler. There is a hard tradeoff between the amount of fusing that can be done and how expressive the metalanguage is.*
+
 ### Reducing Garbage Collection Pressure
 
 - [[Span, Slices, string_view, StringPiece, etc.|https://www.reddit.com/r/ProgrammingLanguages/comments/7e32j8/span_slices_string_view_stringpiece_etc/]]
