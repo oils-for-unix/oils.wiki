@@ -48,12 +48,6 @@ This is related: more general, but more complex.
 ### Tree Pass Fusion
 
 * <https://news.ycombinator.com/item?id=24740889>
-Miniphases: compilation using modular and efficient tree transformations, Odersky et al.
-
-https://scholar.google.com/scholar?cluster=79468638640367065...
-
-(I'd be interested if anyone has any knowledge of how this actually worked out in the Scala compiler; I don't have experience with it)
-
 * *Miniphases: compilation using modular and efficient tree transformations, Odersky et al.*
   * <https://scholar.google.com/scholar?cluster=7946863864036706551&hl=en&as_sdt=2005&sciodt=0,5>
 * *TreeFuser: a framework for analyzing and fusing general recursive tree traversals.*
