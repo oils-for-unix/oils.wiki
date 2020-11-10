@@ -41,6 +41,10 @@ This is related: more general, but more complex.
   - *In order to simplify integration of Pointer Compression into existing code, we decided to decompress values on every load and compress them on every store. Thus changing only the storage format of tagged values while keeping the execution format unchanged.*
   - *we observed that Pointer Compression reduces V8 heap size up to 43%! In turn, it reduces Chrome’s renderer process memory up to 20% on Desktop.*
 
+### Layout Should be Orthogonal to Logic
+
+* [You Can Have It All: Abstraction and Good Cache Performanc](https://scholar.google.com/scholar?cluster=4460621633590417011&hl=en&as_sdt=0,5&sciodt=0,5).  (2017) Divide objects into pools and can do SoA/AoS on individual sets of fields.  It seems like this is done manually, which might be too onerous for big apps?  The work hasn't been integrated into a compiler yet.  Good related work section, citing a lot of the work above.
+
 ### Reducing Garbage Collection Pressure
 
 - [[Span, Slices, string_view, StringPiece, etc.|https://www.reddit.com/r/ProgrammingLanguages/comments/7e32j8/span_slices_string_view_stringpiece_etc/]]
