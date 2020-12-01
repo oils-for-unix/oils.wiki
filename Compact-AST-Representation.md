@@ -40,10 +40,11 @@ This is related: more general, but more complex.
 - [Pointer Compression in V8](https://v8.dev/blog/pointer-compression) (March 2020).  Chrome switched to being a 64-bit process in 2014, so they got this problem.  Each v8 instance is limited to around 4 GB, although they still want to have multiple instances in a single address space (I guess for web workers, where all the workers have the same privileges).
   - *In order to simplify integration of Pointer Compression into existing code, we decided to decompress values on every load and compress them on every store. Thus changing only the storage format of tagged values while keeping the execution format unchanged.*
   - *we observed that Pointer Compression reduces V8 heap size up to 43%! In turn, it reduces Chrome’s renderer process memory up to 20% on Desktop.*
+- [Co-dfns APL Compiler Thesis](https://old.reddit.com/r/ProgrammingLanguages/comments/k258ez/a_gpucpu_hosted_compiler_written_in_17_lines_of/) -- Uses an array-based representation of an AST.  Section 3.2 is *The AST and Its Representation*.  What's novel is that this is a **parallel** compiler hosted on the CPU.  So it's not just compact, but laid out in a way amenable to parallel computation.
 
 ### Layout Should be Orthogonal to Logic
 
-* [You Can Have It All: Abstraction and Good Cache Performanc](https://scholar.google.com/scholar?cluster=4460621633590417011&hl=en&as_sdt=0,5&sciodt=0,5).  (2017) Divide objects into pools and can do SoA/AoS on individual sets of fields.  It seems like this is done manually, which might be too onerous for big apps?  The work hasn't been integrated into a compiler yet.  Good related work section, citing a lot of the work above.
+* [You Can Have It All: Abstraction and Good Cache Performance](https://scholar.google.com/scholar?cluster=4460621633590417011&hl=en&as_sdt=0,5&sciodt=0,5).  (2017) Divide objects into pools and can do SoA/AoS on individual sets of fields.  It seems like this is done manually, which might be too onerous for big apps?  The work hasn't been integrated into a compiler yet.  Good related work section, citing a lot of the work above.
 
 ### Tree Pass Fusion
 
