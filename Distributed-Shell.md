@@ -1,14 +1,13 @@
 Old: [[Project Goals]]
 
-Pash and Posh are related: <https://github.com/oilshell/oil/issues/867>
+* "Toil" for multi-cloud distributed builds: <http://www.oilshell.org/blog/2020/11/fixes-and-updates.html#buildssrht-and-toil>
+  - Problems: needs dependencies, and needs parallelism!
+  - Does too much work.  And doesn't do it fast enough.
+  - In some cases, the framework has more overhead than the work done by the application.  We want lightweight distributed processes.
+  - YAML is a really bad syntax for a shell script.
+* Pash and Posh are related: <https://github.com/oilshell/oil/issues/867>
 
 ## Notes on gg (Ad Hoc Multi-Cloud Distribution with Lambdas)
 
 * Initial reaction: <https://lobste.rs/s/virbxa/papers_i_love_gg#c_nbmnod>
-
-
-
-
-
-
 
