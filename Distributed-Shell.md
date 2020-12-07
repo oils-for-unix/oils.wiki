@@ -10,8 +10,12 @@ Old: [[Project Goals]]
 ## Notes on gg (Ad Hoc Multi-Cloud Distribution with Lambdas)
 
 * Initial reaction: <https://lobste.rs/s/virbxa/papers_i_love_gg#c_nbmnod>
+* HN comments from July 2019: <https://news.ycombinator.com/item?id=20433315>
 * More reactions
   * I really like the framing: low latency (which is why I use shell in the first place), warm vs. cold clusters
+  * IR is extremely similar to Blaze/Forge (and very tiny!)
+  * Lambda still has some limitations for huge packages.  Good experience report here: <https://news.ycombinator.com/item?id=20433315> (sounds like he needs proper dependencies)
+  * What about state?
 * Concepts
   * Model Substitution 
   * Tail Calls
@@ -21,11 +25,17 @@ Old: [[Project Goals]]
   * UCop
   * Ciel
 
+
+## Notes on Blog Post
+
+- distcc pump is another solution to the preprocessor problem
+  - although neither model substitution or distcc pump are fully general
+
+
 ## Project Ideas
 
 - Well first, try gg to see  how well it works...
 - Really basic:
   - Oil can create CLI descriptions for "model substitution"
 - Second: Oil front end rather (on top of model sub, "scripting", Python, C++).  Does that make sense?
-
-
+- Run Toil on gg !  For better continuous builds
