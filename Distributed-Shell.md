@@ -8,8 +8,8 @@ Old: [[Project Goals]]
   - In some cases, the framework has more overhead than the work done by the application.  We want lightweight distributed processes.
   - YAML is a really bad syntax for a shell script.
 * Pash and Posh are related: <https://github.com/oilshell/oil/issues/867>
-  * Actually Posh is from many of the same authors as gg, but doesn't appear to be open source?
-  * <https://www.usenix.org/conference/atc20/presentation/raghavan>
+  * Actually Posh is from many of the same authors as gg, but doesn't appear to be open source, and is technically unrelated?
+  * <https://www.usenix.org/conference/atc20/presentation/raghavan>.  Section 6.2 talks about the execution engine which is not similar to gg.  I suppose it is a slightly different problem.
 
 ## Notes on gg (Ad Hoc Multi-Cloud Distribution with Lambdas)
 
