@@ -10,5 +10,13 @@ Old: [[Project Goals]]
 ## Notes on gg (Ad Hoc Multi-Cloud Distribution with Lambdas)
 
 * Initial reaction: <https://lobste.rs/s/virbxa/papers_i_love_gg#c_nbmnod>
-
+* More reactions
+  * I really like the framing: low latency (which is why I use shell in the first place), warm vs. cold clusters
+* Concepts
+  * Model Substitution 
+  * Tail Calls
+  * Dynamic dependendencies, not static (how does it relate to Shake?)
+* Citations
+  * UCop
+  * Ciel
 
