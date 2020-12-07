@@ -24,12 +24,10 @@ Old: [[Project Goals]]
 * My initial reaction: <https://lobste.rs/s/virbxa/papers_i_love_gg#c_nbmnod>
 * Concepts
   * Model Substitution 
-  * Tail Calls
+  * Tail Recursion
   * Dynamic dependendencies, not static (how does it relate to Shake?)
   * Lambdas can talk to each other (via NAT traversal?)  Solves a well known performance issue.
-* Citations
-  * UCop
-  * Ciel
+* Citations: UCop, Ciel
 * My sense on limitations
   * It's not a fully general shell parallelizer, because it's mainly about small data and big compute.  Some problems are big data and small compute, like analytics (joins, etc.)  Although POSH fills that gap to some extent!
   * For C++ compilation, these models are pretty complex: https://github.com/StanfordSNR/gg/tree/master/src/models
