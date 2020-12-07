@@ -21,3 +21,11 @@ Old: [[Project Goals]]
   * UCop
   * Ciel
 
+## Project Ideas
+
+- Well first, try gg to see  how well it works...
+- Really basic:
+  - Oil can create CLI descriptions for "model substitution"
+- Second: Oil front end rather (on top of model sub, "scripting", Python, C++).  Does that make sense?
+
+
