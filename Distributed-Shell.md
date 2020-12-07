@@ -49,4 +49,6 @@ Old: [[Project Goals]]
 - Does it make sense to augment gg with streams?  For shell pipelines?
   - dgsh uses Unix domain sockets to implement pipelines
 - Big project: write an executor that addresses the object distribution problem with differential compression / affinity (e.g. OSTree/casync)
+- Is there some sort of command line wrapper style that specifies inputs / outputs unambiguously that can be used to wrap every command?  Then you don't need model substitution?
+
 
