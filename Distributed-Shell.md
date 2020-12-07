@@ -31,7 +31,10 @@ Old: [[Project Goals]]
   * UCop
   * Ciel
 * My sense on limitations
-  * It's not a fully general shell parallelizer, because it's mainly about small data and big compute.  Some problems are big data and small compute, like analytics (joins, etc.)  
+  * It's not a fully general shell parallelizer, because it's mainly about small data and big compute.  Some problems are big data and small compute, like analytics (joins, etc.)  Although POSH fills that gap to some extent!
+  * For C++ compilation, these models are pretty complex: https://github.com/StanfordSNR/gg/tree/master/src/models
+    * but maybe it's done so it's not a problem?
+  * The single machine with 48 cores is very competitive for C++ compilation, which shows how hard that problem is.
 * Their Notes on Limitations / Future Work
   * Worker communication (didn't understand the NAT traversal bit)
   * They want to schedule thunks onto GPUs
@@ -54,7 +57,5 @@ Old: [[Project Goals]]
 - Is there some sort of command line wrapper style that specifies inputs / outputs unambiguously that can be used to wrap every command?  Then you don't need model substitution?
 - Could Oil be a local executor the gg runtime?  what does the file system look like?
   - you need a component to set up the file system, I guess a user space chroot / bind tool?
-
-
 
 
