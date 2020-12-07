@@ -50,5 +50,9 @@ Old: [[Project Goals]]
   - dgsh uses Unix domain sockets to implement pipelines
 - Big project: write an executor that addresses the object distribution problem with differential compression / affinity (e.g. OSTree/casync)
 - Is there some sort of command line wrapper style that specifies inputs / outputs unambiguously that can be used to wrap every command?  Then you don't need model substitution?
+- Could Oil be a local executor the gg runtime?  what does the file system look like?
+  - you need a component to set up the file system, I guess a user space chroot / bind tool?
+
+
 
 
