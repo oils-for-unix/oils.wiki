@@ -11,6 +11,9 @@ Old: [[Project Goals]]
 
 ## Notes on gg (Ad Hoc Multi-Cloud Distribution with Lambdas)
 
+* Great intro blog post, concentrating mostly on the C++ build use case, which indeed has some unique elements: <https://buttondown.email/nelhage/archive/papers-i-love-gg/>
+## Notes on Blog Post
+  - reaction: distcc pump is another solution to the preprocessor problem, although neither model substitution or distcc pump are fully general
 * Great Usenix ATC '19 Video: <https://www.youtube.com/watch?v=Cc_MVldSijA&ab_channel=USENIX>
 * HN comments from July 2019: <https://news.ycombinator.com/item?id=20433315>
 * My initial reaction: <https://lobste.rs/s/virbxa/papers_i_love_gg#c_nbmnod>
@@ -28,13 +31,6 @@ Old: [[Project Goals]]
   * UCop
   * Ciel
 
-
-## Notes on Blog Post
-
-- distcc pump is another solution to the preprocessor problem
-  - although neither model substitution or distcc pump are fully general
-
-
 ## Project Ideas
 
 - Well first, try gg to see  how well it works...
@@ -42,3 +38,5 @@ Old: [[Project Goals]]
   - Oil can create CLI descriptions for "model substitution"
 - Second: Oil front end rather (on top of model sub, "scripting", Python, C++).  Does that make sense?
 - Run Toil on gg !  For better continuous builds
+
+
