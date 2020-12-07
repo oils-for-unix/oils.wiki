@@ -40,6 +40,9 @@ Old: [[Project Goals]]
 - Well first, try gg to see  how well it works...
 - Really basic:
   - Oil can create CLI descriptions for "model substitution"
-- Second: Oil front end rather (on top of model sub, "scripting", Python, C++).  Does that make sense?
+- Second: Oil front end rather (on top of model sub, "scripting", Python, C++).  Does that make sense?  (That's in their future work -- a DSL)
 - Run Toil on gg !  For better continuous builds
+- Does it make sense to augment gg with streams?  For shell pipelines?
+  - dgsh uses Unix domain sockets to implement pipelines
+
 
