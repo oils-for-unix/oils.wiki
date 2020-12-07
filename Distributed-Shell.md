@@ -11,8 +11,9 @@ Old: [[Project Goals]]
 
 ## Notes on gg (Ad Hoc Multi-Cloud Distribution with Lambdas)
 
-* Initial reaction: <https://lobste.rs/s/virbxa/papers_i_love_gg#c_nbmnod>
+* Great Usenix ATC '19 Video: <https://www.youtube.com/watch?v=Cc_MVldSijA&ab_channel=USENIX>
 * HN comments from July 2019: <https://news.ycombinator.com/item?id=20433315>
+* My initial reaction: <https://lobste.rs/s/virbxa/papers_i_love_gg#c_nbmnod>
 * More reactions
   * I really like the framing: low latency (which is why I use shell in the first place), warm vs. cold clusters
   * IR is extremely similar to Blaze/Forge (and very tiny!)
