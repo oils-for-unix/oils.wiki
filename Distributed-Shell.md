@@ -44,5 +44,4 @@ Old: [[Project Goals]]
 - Run Toil on gg !  For better continuous builds
 - Does it make sense to augment gg with streams?  For shell pipelines?
   - dgsh uses Unix domain sockets to implement pipelines
-
-
+- Big project: write an executor that addresses the object distribution problem with differential compression / affinity (e.g. OSTree/casync)
