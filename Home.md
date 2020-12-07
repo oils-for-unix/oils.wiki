@@ -56,6 +56,7 @@ Implementation Details
   * [[Structured Data Over Pipes]]
 - [[Interactive Shell]] -- Ideas about the interactive shell and possibly graphical shell.
   - [[Shell Autocompletion]]
+- [[Distributed Shell]]
 
 ## Analysis of Unix Shell
 
