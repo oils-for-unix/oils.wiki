@@ -21,6 +21,8 @@ Old: [[Project Goals]]
 * HN comments from July 2019: <https://news.ycombinator.com/item?id=20433315>
   * Lambda still has some limitations for huge packages.  Good experience report here (althuogh it sounds like the commenter could benefit from "proper" declared dependencies)
   * What about state in lambdas?
+* Source Code: <https://github.com/StanfordSNR/gg>
+  * Example of how to use it to build LLVM: <https://github.com/StanfordSNR/gg/tree/master/examples/llvm>
 * My initial reaction: <https://lobste.rs/s/virbxa/papers_i_love_gg#c_nbmnod>
 * Concepts
   * Model Substitution 
