@@ -28,6 +28,12 @@ Old: [[Project Goals]]
 * Citations
   * UCop
   * Ciel
+* My sense on limitations
+  * It's not a fully general shell parallelizer, because it's mainly about small data and big compute.  Some problems are big data and small compute, like analytics (joins, etc.)  
+* Their Notes on Limitations / Future Work
+  * Worker communication (didn't understand the NAT traversal bit)
+  * They want to schedule thunks onto GPUs
+  * A gg DSL!  They have a C++ and Python SDK.  They say they want "parallel map", "fold", etc. What does this look like?
 
 ## Project Ideas
 
