@@ -16,6 +16,7 @@ Old: [[Project Goals]]
   * Model Substitution 
   * Tail Calls
   * Dynamic dependendencies, not static (how does it relate to Shake?)
+  * Lambdas can talk to each other (via NAT traversal?)  Solves a well known performance issue.
 * Citations
   * UCop
   * Ciel
