@@ -34,6 +34,10 @@ Old: [[Project Goals]]
   * Worker communication (didn't understand the NAT traversal bit)
   * They want to schedule thunks onto GPUs
   * A gg DSL!  They have a C++ and Python SDK.  They say they want "parallel map", "fold", etc. What does this look like?
+* Questions
+  * Where does the scheduler run? (on a lambda? Or does the client need to be connected the whole time)
+  * How does the worker-to-worker communication work?
+  * What would the DSL look like?
 
 ## Project Ideas
 
@@ -45,3 +49,4 @@ Old: [[Project Goals]]
 - Does it make sense to augment gg with streams?  For shell pipelines?
   - dgsh uses Unix domain sockets to implement pipelines
 - Big project: write an executor that addresses the object distribution problem with differential compression / affinity (e.g. OSTree/casync)
+
