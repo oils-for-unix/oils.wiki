@@ -12,7 +12,6 @@ Old: [[Project Goals]]
 ## Notes on gg (Ad Hoc Multi-Cloud Distribution with Lambdas)
 
 * Great intro blog post, concentrating mostly on the C++ build use case, which indeed has some unique elements: <https://buttondown.email/nelhage/archive/papers-i-love-gg/>
-## Notes on Blog Post
   - reaction: distcc pump is another solution to the preprocessor problem, although neither model substitution or distcc pump are fully general
 * Great Usenix ATC '19 Video: <https://www.youtube.com/watch?v=Cc_MVldSijA&ab_channel=USENIX>
 * HN comments from July 2019: <https://news.ycombinator.com/item?id=20433315>
