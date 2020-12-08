@@ -34,6 +34,9 @@ Old: [[Project Goals]]
   * It's not a fully general shell parallelizer, because it's mainly about small data and big compute.  Some problems are big data and small compute, like analytics (joins, etc.)  Although POSH fills that gap to some extent!
   * For C++ compilation, these models are pretty complex: https://github.com/StanfordSNR/gg/tree/master/src/models
     * but maybe it's done so it's not a problem?
+    * No I think this is the core difficulty with gg.   Suppose you pass `-fsanitize=address` to the C++ compiler.  Then the "model" has to know that this also involves linking the ASAN runtime.  That is a lot of duplication.
+    * Also is tracing Python command line tools like MyPy a problem?  Then you have to write a Python "model"
+    * This is very related to Guo's CDE -- using tracing to package up a minimal reproducible binary
   * The single machine with 48 cores is very competitive with distributed C++ compilation, and beats it in many cases, which shows how hard that problem is.
   * It can't handle say a shell script that downloads unknown files in the middle, e.g. doing an `apt install`.  I think the full set of files has to be known up front, and then gg can select the subset that needs to be transmitted to a particular node.
 * Their Notes on Limitations / Future Work
@@ -59,6 +62,9 @@ Old: [[Project Goals]]
 - Could Oil be a local executor the gg runtime?  what does the file system look like?
   - you need a component to set up the file system, I guess a user space chroot / bind tool?
 - Could we use gg to build container images?  A "meta build" system?
+- How can Oil express explicit dependencies but also get have fine grained tasks that are fast to start up?
+  - I think we prefer explicit dependencies over model substitution for most problems.  Although I feel like
+    the system should be "factored" to support both.
 
 
 
