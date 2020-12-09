@@ -38,6 +38,8 @@
 
 ## Alternatives / Comparisons
 
-- HCL, Cue, Jsonnet,
-- Interanl DSLs: Ruby in Chef/Vagrant, Python in Ansible/Puppet, etc.
+- Data: YAML, Toml, JSON, etc.
+- Macro languages: Go templates, m4, etc.
+- Structured Languages: HCL, Cue, Jsonnet, Dhall, etc.
+- Internal DSLs: Ruby in Chef/Vagrant, Python in Ansible/Puppet, etc.
 
