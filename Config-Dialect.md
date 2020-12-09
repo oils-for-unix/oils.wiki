@@ -16,6 +16,7 @@
 - Awk dialect: for columns and the schema
 - Package managers: for declarative package metadata (Alpine is missing this in shell; Gentoo ebuilds are too; etc.)
   - And express roughly the same thing as Nix expressions.  And Guix expressions, although they seem to use some nontrivial Guile language mechanisms.
+- init daemons -- they need declarative metadata and shell scripts
 - Annotations like the pash and posh  optimizers use: <https://github.com/oilshell/oil/issues/867>
 
 ## Comments That Add Color
