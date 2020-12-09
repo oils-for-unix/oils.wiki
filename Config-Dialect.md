@@ -44,3 +44,10 @@
 - Structured Languages: HCL, Cue, Jsonnet, Dhall, etc.
 - Internal DSLs: Ruby in Chef/Vagrant, Python in Ansible/Puppet, etc.
 
+
+## Concrete Examples of Configuraiton + Shell
+
+- <https://github.com/DanySpin97/tt/blob/master/examples/mount-fstab>
+- <https://github.com/shazow/shazow.net/blob/master/.github/workflows/publish.yml>
+  - from <https://lobste.rs/s/oeelem/using_github_issues_as_hugo_frontend_with>
+
