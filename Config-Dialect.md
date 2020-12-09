@@ -7,7 +7,7 @@
 
 - `.fig` ?  Continuing with the food theme. 
 
-## Use Cases
+## Use Cases 
 
 - Configuring continuous builds: `.travis.yml`,  sourcehut, Github actions.  All these embed shell.
 - Configuring containers: Docker files embed shell
@@ -18,6 +18,14 @@
   - And express roughly the same thing as Nix expressions.  And Guix expressions, although they seem to use some nontrivial Guile language mechanisms.
 - Annotations like the pash and posh  optimizers use: <https://github.com/oilshell/oil/issues/867>
 
+## Comments That Add Color
+
+- Syntax for Oil Blocks: <https://news.ycombinator.com/item?id=24945449>
+- Syntax for Oil Blocks: <https://lobste.rs/s/6oxpe3/s_lot_yaml#c_mje209>
+- On the "turing complete" issue: <https://lobste.rs/s/gcfdnn/why_dhall_advertises_absence_turing>
+- Thread on Tcl: <https://oilshell.zulipchat.com/#narrow/stream/202008-oil-documentation/topic/Data.20Definition.20and.20Code.20Generation.20in.20Tcl> (requires login)
+
+
 ## Runtime Model
 
 - `.fig` files could be pure declarative configuration.  Use the NullExecutor to evaluate ?
@@ -26,7 +34,5 @@
 - or maybe it's a command line tool, like 
   - `fig eval config.oil`
   - `fig eval --allow-io process.oil`
-
-
 
 
