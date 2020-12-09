@@ -57,6 +57,7 @@ Implementation Details
 - [[Interactive Shell]] -- Ideas about the interactive shell and possibly graphical shell.
   - [[Shell Autocompletion]]
 - [[Distributed Shell]]
+- [[Config Dialect]]
 
 ## Analysis of Unix Shell
 
