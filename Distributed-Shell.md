@@ -51,9 +51,9 @@ Old: [[Project Goals]]
 ## Project Ideas
 
 - Can Pash, Posh, gg, be unified under a single IR?  What does language support look like?
-- First, try gg to see  how well it works...
-- Really basic:
-  - Can Oil create CLI descriptions for "model substitution" ?  Try running their "GNU hello" and see how it works.
+- First, try gg to see  how well it works
+  - run their examples
+  - create a new example (e.g. out of our own repo)
 - Second: Oil front end rather than model sub, "scripting", Python, C++).  Does that make sense?  That's in their future work -- a gg DSL.
   - Is there some sort of command line wrapper style that specifies inputs / outputs unambiguously that can be used to wrap every command?  Then you don't need model substitution?
   - Can we use gg without syscall tracing?  It's not really mainstream; it may cause engineering problems or limit generality.
