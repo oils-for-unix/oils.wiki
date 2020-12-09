@@ -51,6 +51,7 @@ Old: [[Project Goals]]
 ## Project Ideas
 
 - Can Pash, Posh, gg, be unified under a single IR?  What does language support look like?
+  - And dgsh and Walker's distributed shell <https://github.com/oilshell/oil/issues/867> ?
 - First, try gg to see  how well it works
   - run their examples
   - create a new example (e.g. out of our own repo)
