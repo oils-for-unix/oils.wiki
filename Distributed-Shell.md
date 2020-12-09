@@ -50,21 +50,21 @@ Old: [[Project Goals]]
 
 ## Project Ideas
 
-- Well first, try gg to see  how well it works...
+- Can Pash, Posh, gg, be unified under a single IR?  What does language support look like?
+- First, try gg to see  how well it works...
 - Really basic:
   - Can Oil create CLI descriptions for "model substitution" ?  Try running their "GNU hello" and see how it works.
-- Second: Oil front end rather (on top of model sub, "scripting", Python, C++).  Does that make sense?  (That's in their future work -- a gg DSL)
-- Run Toil on gg !  For better continuous builds
+- Second: Oil front end rather than model sub, "scripting", Python, C++).  Does that make sense?  That's in their future work -- a gg DSL.
+  - Is there some sort of command line wrapper style that specifies inputs / outputs unambiguously that can be used to wrap every command?  Then you don't need model substitution?
+  - Can we use gg without syscall tracing?  It's not really mainstream; it may cause engineering problems or limit generality.
+- Run "Toil" on gg.  For portable continuous builds
+  - And try building container images ?  A "meta build" system.
 - Does it make sense to augment gg with streams?  For shell pipelines?
   - dgsh uses Unix domain sockets to implement pipelines
-- Big project: write an executor that addresses the object distribution problem with differential compression / affinity (e.g. OSTree/casync)
-- Is there some sort of command line wrapper style that specifies inputs / outputs unambiguously that can be used to wrap every command?  Then you don't need model substitution?
-- Could Oil be a local executor the gg runtime?  what does the file system look like?
+- Big project: write a faster executor that addresses the object distribution problem with differential compression / affinity (e.g. OSTree/casync).  Lambda has some limitations on what containers you can run (500 MiB).
+- Could Oil be a local executor the gg runtime?  What does the file system look like?
   - you need a component to set up the file system, I guess a user space chroot / bind tool?
-- Could we use gg to build container images?  A "meta build" system?
 - How can Oil express explicit dependencies but also get have fine grained tasks that are fast to start up?
   - I think we prefer explicit dependencies over model substitution for most problems.  Although I feel like
     the system should be "factored" to support both.
-
-
 
