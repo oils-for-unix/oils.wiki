@@ -35,6 +35,7 @@
 - or maybe it's a command line tool, like 
   - `fig eval config.oil`
   - `fig eval --allow-io process.oil`
+- Idea: Can pure fig run in the original seccomp(0) ?  Just stdin/stdout and stderr?
 
 
 ## Alternatives / Comparisons
