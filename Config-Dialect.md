@@ -36,3 +36,8 @@
   - `fig eval --allow-io process.oil`
 
 
+## Alternatives / Comparisons
+
+- HCL, Cue, Jsonnet,
+- Interanl DSLs: Ruby in Chef/Vagrant, Python in Ansible/Puppet, etc.
+
