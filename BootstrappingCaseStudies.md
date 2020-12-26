@@ -18,6 +18,7 @@
 
 - Elm: Written in Haskell
 - Haxe: Written in OCaml
+- Swift: I think it's mostly written in C++ (?)
 
 ## Self Hosted Subsets
 
