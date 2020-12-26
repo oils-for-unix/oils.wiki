@@ -1,4 +1,4 @@
-## Bootstrapped Compilers (written in itself)
+## Bootstrapped Compilers (written in the same language it compiles)
 
 - Rust: first compiler written in OCaml; then bootstrapped in Rust
   - [graydon/rust-prehistory](https://github.com/graydon/rust-prehistory)
