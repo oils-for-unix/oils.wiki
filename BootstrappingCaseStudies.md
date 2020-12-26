@@ -7,7 +7,6 @@
   - Used [c2go](https://github.com/rsc/c2go) and [grind](https://github.com/rsc/grind) tool to convert C to Go
 - D: C++; then bootstrapped in D (only recently)
 - CoffeeScript: Ruby; then bootstrapped CoffeeScript
-- Perl 6: Uses the Perl 6 subset NQP (Not Quite Perl)
 
 ## Bootstrapped But Not Sure About the Original
 
@@ -25,9 +24,14 @@
 - [C4: C in Four Functions](https://github.com/rswier/c4) compiles itself
 - tinypy's bytecode compiler: The compiler is written in the subset of Python that tinypy accepts, so it was bootstrapped with CPython, but now it runs itself.
 
+## Other
+
+- Raku (formerly Perl 6): Uses the subset NQP (Not Quite Perl)
+
 ## Contributions Welcome
 
 - Feel free to add any other case studies, e.g. Nim, Crystal, etc.
   - What about C?  Was the first compiler in B, BCPL, etc.?
 - Or add links to justify the existing entries (mostly done off the top of my head, after looking at repos for a few years)
+
 
