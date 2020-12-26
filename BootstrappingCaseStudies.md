@@ -1,4 +1,4 @@
-## Bootstrapped with Multiple Compilers
+## Bootstrapped Compilers (written in itself)
 
 - Rust: first compiler written in OCaml; then bootstrapped in Rust
   - [graydon/rust-prehistory](https://github.com/graydon/rust-prehistory)
@@ -30,6 +30,4 @@
 - Feel free to add any other case studies, e.g. Nim, Crystal, etc.
   - What about C?  Was the first compiler in B, BCPL, etc.?
 - Or add links to justify the existing entries (mostly done off the top of my head, after looking at repos for a few years)
-
-
 
