@@ -21,7 +21,7 @@
 
 ## Self Hosted Subsets
 
-- [C4: C in Four Functinos](https://github.com/rswier/c4) compiles itself
+- [C4: C in Four Functions](https://github.com/rswier/c4) compiles itself
 - tinypy's bytecode compiler: The compiler is written in the subset of Python that tinypy accepts, so it was bootstrapped with CPython, but now it runs itself.
 
 ## Contributions Welcome
@@ -29,5 +29,6 @@
 - Feel free to add any other case studies, e.g. Nim, Crystal, etc.
   - What about C?  Was the first compiler in B, BCPL, etc.?
 - Or add links to justify the existing entries (mostly done off the top of my head, after looking at repos for a few years)
+
 
 
