@@ -7,7 +7,6 @@
 - D: C++; then bootstrapped in D (only recently)
 - CoffeeScript: Ruby; then bootstrapped CoffeeScript
 - Perl 6: Uses the Perl 6 subset NQP (Not Quite Perl)
-- tinypy: The parser and bytecode compiler are written in the subset of Python that tinypy accepts, so it was bootstrapped with CPython, but now it runs itself.
 
 ## Bootstrapped But Not Sure About the Original
 
@@ -20,9 +19,15 @@
 - Elm: Written in Haskell
 - Haxe: Written in OCaml
 
+## Self Hosted Subsets
+
+- [C4: C in Four Functinos](https://github.com/rswier/c4) compiles itself
+- tinypy's bytecode compiler: The compiler is written in the subset of Python that tinypy accepts, so it was bootstrapped with CPython, but now it runs itself.
+
 ## Contributions Welcome
 
 - Feel free to add any other case studies, e.g. Nim, Crystal, etc.
   - What about C?  Was the first compiler in B, BCPL, etc.?
 - Or add links to justify the existing entries (mostly done off the top of my head, after looking at repos for a few years)
+
 
