@@ -2,7 +2,7 @@
 - Go: first compiler written in C; then bootstrapped in Go
   - the Go C compilers in C weren't written written from scratch; they were derived from Ken Thompson's C compilers for Plan 9
   - Used [c2go](https://github.com/rsc/c2go) and [grind](https://github.com/rsc/grind) tool to convert C to Go
-- D: C++ to D (only recently)
+- D: C++; then bootstrapped in D (only recently)
 - Perl 6: Uses the Perl 6 subset NQP (Not Quite Perl)
 - CoffeeScript: Ruby; then bootstrapped CoffeeScript
 - TypeScript: currently written in TypeScript; not sure what it started with
@@ -11,4 +11,9 @@
 ## Not Bootstrapped
 
 - Elm: Written in Haskell
+- Haxe: Written in OCaml
+
+## Contributions Welcome
+
+- Feel free to add any other case studies, e.g. Nim, Crystal, etc.
 
