@@ -1,12 +1,19 @@
+## Bootstrapped with Multiple Compilers
+
 - Rust: first compiler written in OCaml; then bootstrapped in Rust
 - Go: first compiler written in C; then bootstrapped in Go
   - the Go C compilers in C weren't written written from scratch; they were derived from Ken Thompson's C compilers for Plan 9
   - Used [c2go](https://github.com/rsc/c2go) and [grind](https://github.com/rsc/grind) tool to convert C to Go
 - D: C++; then bootstrapped in D (only recently)
-- Perl 6: Uses the Perl 6 subset NQP (Not Quite Perl)
 - CoffeeScript: Ruby; then bootstrapped CoffeeScript
+- Perl 6: Uses the Perl 6 subset NQP (Not Quite Perl)
+- tinypy: The parser and bytecode compiler are written in the subset of Python that tinypy accepts, so it was bootstrapped with CPython, but now it runs itself.
+
+## Bootstrapped But Not Sure About the Original
+
 - TypeScript: currently written in TypeScript; not sure what it started with
-- tinypy: parser is written in Python.  Bootstrapped with CPython.
+- Haskell: currently written in Haskell
+- OCaml: currently written in OCaml
 
 ## Not Bootstrapped
 
