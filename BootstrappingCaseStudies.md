@@ -7,6 +7,7 @@
   - Used [c2go](https://github.com/rsc/c2go) and [grind](https://github.com/rsc/grind) tool to convert C to Go
 - D: C++; then bootstrapped in D (only recently)
 - CoffeeScript: Ruby; then bootstrapped CoffeeScript
+- Nim: Free Pascal; then bootstrapped Nim
 
 ## Bootstrapped But Not Sure About the Original
 
