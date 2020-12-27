@@ -32,7 +32,7 @@
 
 ## Contributions Welcome
 
-- Feel free to add any other case studies, e.g. Nim, Crystal, etc.
+- Feel free to add any other case studies, e.g. Crystal, etc.
   - What about C?  Was the first compiler in B, BCPL, etc.?
 - Or add links to justify the existing entries (mostly done off the top of my head, after looking at repos for a few years)
 
