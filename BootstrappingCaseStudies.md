@@ -14,6 +14,7 @@
 - TypeScript: currently written in TypeScript; not sure what it started with
 - Haskell: currently written in Haskell
 - OCaml: currently written in OCaml
+  - Maybe Scheme, according to [Reddit Comments](https://old.reddit.com/r/ProgrammingLanguages/comments/kkrmm9/bootstrapping_case_studies/)
 
 ## Not Bootstrapped
 
@@ -35,5 +36,6 @@
 - Feel free to add any other case studies, e.g. Crystal, etc.
   - What about C?  Was the first compiler in B, BCPL, etc.?
 - Or add links to justify the existing entries (mostly done off the top of my head, after looking at repos for a few years)
+
 
 
