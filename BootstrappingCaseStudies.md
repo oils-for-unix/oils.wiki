@@ -14,7 +14,7 @@
 - TypeScript: currently written in TypeScript; not sure what it started with
 - Haskell: currently written in Haskell
 - OCaml: currently written in OCaml
-  - Maybe Scheme, according to [Reddit Comments](https://old.reddit.com/r/ProgrammingLanguages/comments/kkrmm9/bootstrapping_case_studies/)
+  - Maybe LeLisp, according to [Reddit Comments](https://old.reddit.com/r/ProgrammingLanguages/comments/kkrmm9/bootstrapping_case_studies/)
 
 ## Not Bootstrapped
 
