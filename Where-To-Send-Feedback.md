@@ -1,8 +1,14 @@
 I'm looking for feedback on Oil!  This includes:
 
-- The interactive shell
-- The compatible OSH language
-- The new Oil language
+- The compatible OSH language.
+  - Does it run your shell and bash scripts?
+  - How can we make debugging eaiser?
+  - Are the error messages helpful?
+- The new Oil language.
+  - Do you like the syntax?
+  - Does it work the way you expect?
+  - Which documentation do you need that is missing?
+- The interactive shell (lower priority, but still welcome)
 
 and more.  You can:
 
