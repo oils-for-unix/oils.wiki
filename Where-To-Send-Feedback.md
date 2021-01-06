@@ -7,7 +7,7 @@ I'm looking for feedback on Oil!  This includes:
 - The new Oil language.
   - Do you like the syntax?
   - Does it work the way you expect?
-  - Which documentation do you need that is missing?
+  - What documentation do you need that is missing?
 - The interactive shell (lower priority, but still welcome)
 
 and more.  You can:
