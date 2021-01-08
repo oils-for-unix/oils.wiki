@@ -52,6 +52,8 @@ Oh is a new implementation of the Choc Shell in Go.  This [2010 master's thesis]
 
 [Marcel](https://github.com/geophile/marcel) (<https://www.marceltheshell.org/>) -- *The main idea is to rely on piping as the primary means of composition, as with any Unix or Linux shell. However, instead of passing strings from one command to the next, marcel passes Python values: builtin types such as lists, tuples, strings, and numbers; but also objects representing files and processes.*  Written in Python.
 
+[Atom](https://github.com/adam-mcdaniel/atom) -- *Bash scripting needs to be outlawed*.  Written in Rust.
+
 #### Active / New POSIX Shells
 
 [Gash](https://savannah.nongnu.org/projects/gash) -- Part of the Guix project.  *Gash is a POSIX-compatible shell written in Guile Scheme.  It provides both the shell interface, as well as a Guile library for parsing shell scripts. Gash is designed to bootstrap Bash as part of the Guix bootstrap process.  We are planning to develop Gash into a general-purpose shell and tool for building interfaces between Scheme and the shell.*
