@@ -28,6 +28,10 @@
   shell script.
   - https://github.com/andrewchambers/godothecorrectthing
 
+### Writing User Interfaces in Shell
+
+- [The Ultimate Guide to Terminal User Interfaces in PowerShell](https://blog.ironmansoftware.com/tui-powershell/)
+- `ble.sh` from [[How Interactive Shells Work]]
 
 ### IDEs
 
