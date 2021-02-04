@@ -34,6 +34,7 @@ What programs should be listed?  I'm using "biggest" in the sense of **substanti
 
 * Alpine, Aboriginal, Debian scripts -- see [blog post](http://www.oilshell.org/blog/2018/01/15.html)
 * Completion scripts are big, but often repetitive.
+  * [_git](https://github.com/zsh-users/zsh/blob/master/Completion/Unix/Command/_git) Zsh completion -- 8.3k lines of code
   * git-completion.bash
   * Docker completion
 * [dyne/Tomb](https://github.com/dyne/Tomb/blob/master/tomb) is a ~3500 line zsh script.
