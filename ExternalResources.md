@@ -1,4 +1,4 @@
-# Resources on Unix Shells, Programming Language Design, and Implementation
+# Links to Unix Shells, Languages, Libraries, Implementations, Research, and More
 
 You probably came here for one of these pages:
 
@@ -68,7 +68,7 @@ These projects are dormant:
 
 ## Publications and Academic Papers
 
-TODO:
+TODO: Add links here.
 
 * Thompson shell 
 * Bourne Shell
