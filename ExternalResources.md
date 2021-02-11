@@ -6,7 +6,7 @@ You probably came here for one of these pages:
 - Another big list of [[Internal DSLs for Shell]]: libraries in languages like Python, Perl, Ruby, JavaScript, Scheme, Racket, Common Lisp, Scala, OCaml, Haskell, etc.
 - [[Unifying Make and Shell]]: Several projects that combine shell and Make.
 
-## POSIX Shells
+### POSIX Shells
 
 See the list starting at <https://www.oilshell.org/cross-ref.html#bash>
 
@@ -17,7 +17,7 @@ See the list starting at <https://www.oilshell.org/cross-ref.html#bash>
 - [yash](https://yash.osdn.jp/index.html.en) -- *Yash, yet another shell, is a POSIX-compliant command line shell written in C99 (ISO/IEC 9899:1999). Yash is intended to be the most POSIX-compliant shell in the world while supporting features for daily interactive and scripting use.* -- Has Debian and Fedora packages.
 - zsh (not POSIX compatible by default) 
 
-## Shell Parsers
+### Shell Parsers
 
 - [[ShellCheck|https://github.com/koalaman/shellcheck]] -- Written in Haskell, using the parser combinator style.  (No seperate lexer).
 - [[shfmt|https://github.com/mvdan/sh]] -- Shell auto-formatter like `gofmt`, written in Go.
