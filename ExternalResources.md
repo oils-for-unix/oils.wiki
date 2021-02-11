@@ -1,6 +1,7 @@
 ## Links to Unix Shells, Languages, Libraries, Implementations, Research, and More
 
 &nbsp;
+
 &nbsp;
 
 You probably came here for one of these pages:
@@ -10,6 +11,7 @@ You probably came here for one of these pages:
 - [[Unifying Make and Shell]]: Several projects that combine shell and Make.
 
 &nbsp;
+
 &nbsp;
 &nbsp;
 &nbsp;
