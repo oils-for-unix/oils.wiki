@@ -1,6 +1,7 @@
 ## Links to Unix Shells, Languages, Libraries, Implementations, Research, and More
 
-<div style="color: green; font-size: large">
+&nbsp;
+&nbsp;
 
 You probably came here for one of these pages:
 
@@ -8,7 +9,8 @@ You probably came here for one of these pages:
 - Another big list of [[Internal DSLs for Shell]]: libraries in languages like Python, Perl, Ruby, JavaScript, Scheme, Racket, Common Lisp, Scala, OCaml, Haskell, etc.
 - [[Unifying Make and Shell]]: Several projects that combine shell and Make.
 
-</div>
+&nbsp;
+&nbsp;
 
 ### POSIX Shells
 
