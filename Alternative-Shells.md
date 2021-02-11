@@ -54,7 +54,7 @@ Oh is a new implementation of the Choc Shell in Go.  This [2010 master's thesis]
 
 [Atom](https://github.com/adam-mcdaniel/atom) -- *Bash scripting needs to be outlawed*.  Written in Rust.
 
-[[modernish|https://github.com/modernish/modernish]] -- An overhaul of bash, written in bash!
+[[modernish|https://github.com/modernish/modernish]] -- *Modernish is a library for shell script programming which provides features like safer variable and command expansion, new language constructs for loop iteration, and much more.*  I would describe it as an overhaul of shell, written in shell!  That is, it's more of a language than a library.  
 
 ## Active / New POSIX Shells
 
