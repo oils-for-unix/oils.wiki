@@ -43,7 +43,7 @@ See the list starting at <https://www.oilshell.org/cross-ref.html#bash>
 
 [[jq|https://stedolan.github.io/jq/]] -- *jq is like sed for JSON data - you can use it to slice and filter and map and transform structured data with the same ease that sed, awk, grep and friends let you play with text.*  Written in C.
 
-### Dormant Languages
+These projects are dormant:
 
 [[r17|http://www.rseventeen.com/]] ([[Github|https://github.com/matthewnourse/r17]], written in C++) -- *A flexible, scalable, relational data mining language*.  No releases since 2013.
    - *r17's syntax is a cross between UNIX shell and SQL.*
