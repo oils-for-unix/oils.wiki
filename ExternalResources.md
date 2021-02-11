@@ -76,6 +76,13 @@ TODO:
 * [[A Pipe Has Two Ends. Using APL in a multiprocess/multiprocessor environment.|https://kar.kent.ac.uk/13447/]] -- 1989.  *A proposal for a flexible but easy to use syntax.*  ... *I offer for general consideration a device that allows data to be piped out of APL, through (a series of) shell commands, and back into APL.*
 * dgsh
 
+## Shell Complements
+
+- [[ShellJs|https://github.com/shelljs/shelljs]] -- This is the opposite of a shell in JavaScript -- it's all the Unix utilities in JavaScript, and you use JS as your shell language.
+- [[OCamp|https://github.com/let-def/ocamp]] -- *OCamp extends unix shells with constructions to express memoization, sharing of computations and reactive programming.*  Written in OCaml.
+- TODO: There was one about calling C functions from shared libraries.
+- asdf -- not really a library, but a language-independent version manager
+
 ## Pages with Collections of Links
 
 * [[Unix Shell on Wikipedia|https://en.wikipedia.org/wiki/Unix_shell]] -- Some useful links, most of which are on this page.
@@ -91,6 +98,4 @@ TODO:
 ## Related Pages
 
 - [[Unifying Make and Shell]]
-- [[Shell Libraries]]
-  - [[ShellJs|https://github.com/shelljs/shelljs]] -- This is the opposite of a shell in JavaScript -- it's all the Unix utilities in JavaScript, and you use JS as your shell language.
 
