@@ -1,4 +1,4 @@
-# Links to Unix Shells, Languages, Libraries, Implementations, Research, and More
+## Links to Unix Shells, Languages, Libraries, Implementations, Research, and More
 
 You probably came here for one of these pages:
 
@@ -17,8 +17,7 @@ See the list starting at <https://www.oilshell.org/cross-ref.html#bash>
 - [yash](https://yash.osdn.jp/index.html.en) -- *Yash, yet another shell, is a POSIX-compliant command line shell written in C99 (ISO/IEC 9899:1999). Yash is intended to be the most POSIX-compliant shell in the world while supporting features for daily interactive and scripting use.* -- Has Debian and Fedora packages.
 - zsh (not POSIX compatible by default) 
 
-
-## Shell parsers
+## Shell Parsers
 
 - [[ShellCheck|https://github.com/koalaman/shellcheck]] -- Written in Haskell, using the parser combinator style.  (No seperate lexer).
 - [[shfmt|https://github.com/mvdan/sh]] -- Shell auto-formatter like `gofmt`, written in Go.
@@ -33,8 +32,17 @@ See the list starting at <https://www.oilshell.org/cross-ref.html#bash>
 - The Colis/Morbig project above
 - [Smoosh: The Symbolic, Mechanized, Observable, Operational Shell](http://shell.cs.pomona.edu/) - Formalizing POSIX shell.  Implementation in OCaml.
 
+TODO: Add links here.
 
-## Awk/Sed-Like Languages
+* Thompson shell papers
+* Bourne Shell
+* ksh paper (Usenix)
+* bash papers
+* [[A Pipe Has Two Ends. Using APL in a multiprocess/multiprocessor environment.|https://kar.kent.ac.uk/13447/]] -- 1989.  *A proposal for a flexible but easy to use syntax.*  ... *I offer for general consideration a device that allows data to be piped out of APL, through (a series of) shell commands, and back into APL.*
+* dgsh
+
+
+## Awk- and Sed-like Languages
 
 [[Tab Language|https://tkatchev.bitbucket.io/tab/]] -- An interesting statically-typed, non Turing complete language that apparently fills the niche of Awk.  Written in C++.
 
@@ -53,7 +61,6 @@ These projects are dormant:
 
 [[streem|https://github.com/matz/streem]] (by Matz, creator of Ruby, written in C with yacc grammar) -- *Streem is a stream based concurrent scripting language. It is based on a programming model similar to the shell, with influences from Ruby, Erlang, and other functional programming languages.*
 
-
 ## Scientific Workflow Languages
 
 [Scientific Workflow System](https://en.wikipedia.org/wiki/Scientific_workflow_system) on Wikipedia has a huge list.
@@ -65,17 +72,6 @@ These projects are dormant:
 - [SciPipe](https://github.com/scipipe/scipipe) -- *SciPipe is a library for writing scientific workflows (sometimes also called "pipelines") of shell commands that depend on each other, in the Go programming language*
 - [HN thread on dgsh](https://news.ycombinator.com/item?id=13352659) mentions many similar systems.
 
-
-## Publications and Academic Papers
-
-TODO: Add links here.
-
-* Thompson shell 
-* Bourne Shell
-* ksh paper (Usenix)
-* bash papers
-* [[A Pipe Has Two Ends. Using APL in a multiprocess/multiprocessor environment.|https://kar.kent.ac.uk/13447/]] -- 1989.  *A proposal for a flexible but easy to use syntax.*  ... *I offer for general consideration a device that allows data to be piped out of APL, through (a series of) shell commands, and back into APL.*
-* dgsh
 
 ## Shell Complements
 
