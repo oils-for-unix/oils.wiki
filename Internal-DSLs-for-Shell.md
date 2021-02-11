@@ -40,11 +40,11 @@ Every language seems to have an internal DSL for shell commands.  This approach 
 [xshell](https://docs.rs/xshell/0.1.8/xshell/) -- *xshell makes it easy to write cross-platform "bash" scripts in Rust*
 
 
-### Internal Awk DSLs
+## Internal Awk DSLs
 
 [[FuncShell – A Haskell-based alternative to awk|https://news.ycombinator.com/item?id=14236830]] -- Also has links to [[sqawk|https://github.com/dbohdan/sqawk]] in SQL, [[luawk|https://github.com/HeinrichHartmann/luawk]] in Lua.
 
-### Internal Build Tool DSLs
+## Internal Build Tool DSLs
 
 As with shells, each language community has explored idea of using their language to express build rules.
 
