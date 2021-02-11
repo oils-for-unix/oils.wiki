@@ -22,7 +22,6 @@ You probably came here for one of these pages:
 - [Smoosh: The Symbolic, Mechanized, Observable, Operational Shell](http://shell.cs.pomona.edu/) - Formalizing POSIX shell.  Implementation in OCaml.
 
 
-
 ## Awk/Sed-Like Languages
 
 [[Tab Language|https://tkatchev.bitbucket.io/tab/]] -- An interesting statically-typed, non Turing complete language that apparently fills the niche of Awk.  Written in C++.
@@ -33,7 +32,7 @@ You probably came here for one of these pages:
 
 [[jq|https://stedolan.github.io/jq/]] -- *jq is like sed for JSON data - you can use it to slice and filter and map and transform structured data with the same ease that sed, awk, grep and friends let you play with text.*  Written in C.
 
-#### Dormant
+### Dormant Languages
 
 [[r17|http://www.rseventeen.com/]] ([[Github|https://github.com/matthewnourse/r17]], written in C++) -- *A flexible, scalable, relational data mining language*.  No releases since 2013.
    - *r17's syntax is a cross between UNIX shell and SQL.*
@@ -42,11 +41,6 @@ You probably came here for one of these pages:
 
 [[streem|https://github.com/matz/streem]] (by Matz, creator of Ruby, written in C with yacc grammar) -- *Streem is a stream based concurrent scripting language. It is based on a programming model similar to the shell, with influences from Ruby, Erlang, and other functional programming languages.*
 
-
-
-### Shell Complements
-
-[[ShellJs|https://github.com/shelljs/shelljs]] -- This is the opposite of a shell in JavaScript -- it's all the Unix utilities in JavaScript, and you use JS as your shell language.
 
 ## Scientific Workflow Languages
 
@@ -98,4 +92,5 @@ TODO:
 
 - [[Unifying Make and Shell]]
 - [[Shell Libraries]]
+  - [[ShellJs|https://github.com/shelljs/shelljs]] -- This is the opposite of a shell in JavaScript -- it's all the Unix utilities in JavaScript, and you use JS as your shell language.
 
