@@ -2,8 +2,8 @@
 
 You probably came here for one of these pages:
 
-- **THE BIG LIST** of [[Alternative Shells]] -- fish, Elvish, NGS, nushell, etc.
-- Another big list of [[Internal DSLs for Shell]] -- libraries in languages like Python, Perl, Ruby, JavaScript, Scheme, Racket, Common Lisp, Scala, OCaml, Haskell, etc.
+- **THE BIG LIST** of [[Alternative Shells]]: fish, Elvish, NGS, nushell, etc.
+- Another big list of [[Internal DSLs for Shell]]: libraries in languages like Python, Perl, Ruby, JavaScript, Scheme, Racket, Common Lisp, Scala, OCaml, Haskell, etc.
 - [[Unifying Make and Shell]]: Several projects that combine shell and Make.
 
 ## POSIX Shells
