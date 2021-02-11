@@ -2,7 +2,7 @@
 
 You probably came here for one of these pages:
 
-- The **BIG LIST** of [[Alternative Shells]] -- fish, Elvish, NGS, etc.
+- The **BIG LIST** of [[Alternative Shells]] -- fish, Elvish, NGS, nushell, etc.
 - [[Internal DSLs for Shell]] -- libraries in languages like Python, Perl, Ruby, JavaScript, Scheme, Racket, Common Lisp, Scala, OCaml, Haskell, etc.
 
 ## Other Related Pages
