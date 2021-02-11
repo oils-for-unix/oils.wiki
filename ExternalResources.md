@@ -173,6 +173,8 @@ Every language seems to have an internal DSL for shell commands.  This approach 
 
 [[rash|http://rash-lang.org]] -- Racket #lang for shell scripting and interaction.  Allows pipelines to mix processes and Racket functions, has user-definable pipeline operators, lets you embed normal Racket and shell-style Rash code within each other, and inherits all of Racket's features.
 
+[xshell](https://docs.rs/xshell/0.1.8/xshell/) -- *xshell makes it easy to write cross-platform "bash" scripts in Rust*
+
 
 ### Internal Awk DSLs
 
