@@ -54,6 +54,8 @@ Oh is a new implementation of the Choc Shell in Go.  This [2010 master's thesis]
 
 [Atom](https://github.com/adam-mcdaniel/atom) -- *Bash scripting needs to be outlawed*.  Written in Rust.
 
+[[modernish|https://github.com/modernish/modernish]] -- An overhaul of bash, written in bash!
+
 ## Active / New POSIX Shells
 
 [Gash](https://savannah.nongnu.org/projects/gash) -- Part of the Guix project.  *Gash is a POSIX-compatible shell written in Guile Scheme.  It provides both the shell interface, as well as a Guile library for parsing shell scripts. Gash is designed to bootstrap Bash as part of the Guix bootstrap process.  We are planning to develop Gash into a general-purpose shell and tool for building interfaces between Scheme and the shell.*
