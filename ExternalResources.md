@@ -12,17 +12,12 @@ You probably came here for one of these pages:
 
 ## Shell parsers
 
-[[ShellCheck|https://github.com/koalaman/shellcheck]] -- Written in Haskell, using the parser combinator style.  (No seperate lexer).
-
-[[shfmt|https://github.com/mvdan/sh]] -- Shell auto-formatter like `gofmt`, written in Go.
-
-[[sh-parser|https://github.com/jirutka/sh-parser]] -- parsing POSIX shell with Lua's LPEG
-
-[[morbig|https://github.com/colis-anr/morbig]] -- from Colis project, parsing POSIX shell, [[FOSDEM Talk|https://fosdem.org/2018/schedule/event/code_parsing_posix_s_hell/]].  `alias` makes parsing undecidable too!
-
-[[https://github.com/idank/bashlex]] -- *bashlex is a Python port of the parser used internally by GNU bash.  For the most part it's transliterated from C ... I wrote this library for another project of mine, explainshell which needed a new parsing backend to support complex constructs such as process/command substitutions.*
-
-[tree-sitter-bash](https://github.com/tree-sitter/tree-sitter-bash) -- grammar.js is 512 lines?  There's also C++ code?
+- [[ShellCheck|https://github.com/koalaman/shellcheck]] -- Written in Haskell, using the parser combinator style.  (No seperate lexer).
+- [[shfmt|https://github.com/mvdan/sh]] -- Shell auto-formatter like `gofmt`, written in Go.
+- [[sh-parser|https://github.com/jirutka/sh-parser]] -- parsing POSIX shell with Lua's LPEG
+- [[morbig|https://github.com/colis-anr/morbig]] -- from Colis project, parsing POSIX shell, [[FOSDEM Talk|https://fosdem.org/2018/schedule/event/code_parsing_posix_s_hell/]].  `alias` makes parsing undecidable too!
+- [[https://github.com/idank/bashlex]] -- *bashlex is a Python port of the parser used internally by GNU bash.  For the most part it's transliterated from C ... I wrote this library for another project of mine, explainshell which needed a new parsing backend to support complex constructs such as process/command substitutions.*
+- [tree-sitter-bash](https://github.com/tree-sitter/tree-sitter-bash) -- grammar.js is 512 lines?  There's also C++ code?
   - for [bash-language-server](https://github.com/mads-hartmann/bash-language-server])
 
 ## Academic Projects
@@ -73,20 +68,12 @@ You probably came here for one of these pages:
 
 See list starting at http://www.oilshell.org/cross-ref.html#bash
 
-TODO: add links
-
-GNU bash -- most popular shell in the world, on Linux, Mac, Windows
-
-ksh / pdksh / mksh -- ksh was a proprietary extension of the original Bourne shell; pdksh was an open source clone of ksh; mksh is a fork of pdksh and used on Android.
-
-dash / busybox ash (same lineage)
-
-busybox hush -- shell in one file.
-
-[yash](https://yash.osdn.jp/index.html.en) -- *Yash, yet another shell, is a POSIX-compliant command line shell written in C99 (ISO/IEC 9899:1999). Yash is intended to be the most POSIX-compliant shell in the world while supporting features for daily interactive and scripting use.* -- Has Debian and Fedora packages.
-
-zsh (not POSIX compatible by default) 
-
+- GNU bash -- most popular shell in the world, on Linux, Mac, Windows
+- ksh / pdksh / mksh -- ksh was a proprietary extension of the original Bourne shell; pdksh was an open source clone of ksh; mksh is a fork of pdksh and used on Android.
+- dash / busybox ash (same lineage)
+- busybox hush -- shell in one file.
+- [yash](https://yash.osdn.jp/index.html.en) -- *Yash, yet another shell, is a POSIX-compliant command line shell written in C99 (ISO/IEC 9899:1999). Yash is intended to be the most POSIX-compliant shell in the world while supporting features for daily interactive and scripting use.* -- Has Debian and Fedora packages.
+- zsh (not POSIX compatible by default) 
 
 ## Publications and Academic Papers
 
@@ -96,42 +83,18 @@ TODO:
 * Bourne Shell
 * ksh paper (Usenix)
 * bash papers
-
-
-[[A Pipe Has Two Ends. Using APL in a multiprocess/multiprocessor environment.|https://kar.kent.ac.uk/13447/]] -- 1989.  *A proposal for a flexible but easy to use syntax.*  ... *I offer for general consideration a device that allows data to be piped out of APL, through (a series of) shell commands, and back into APL.*
-
-TODO
-
-## Videos
-
-Programming Design and Implementation
-
-TODO
-
-## Books
-
-Programming Design and Implementation
-
-See http://www.oilshell.org/cross-ref.html
-
-TODO
-
-## Tools  / Software
-
-See http://www.oilshell.org/cross-ref.html
+* [[A Pipe Has Two Ends. Using APL in a multiprocess/multiprocessor environment.|https://kar.kent.ac.uk/13447/]] -- 1989.  *A proposal for a flexible but easy to use syntax.*  ... *I offer for general consideration a device that allows data to be piped out of APL, through (a series of) shell commands, and back into APL.*
+* dgsh
 
 ## Pages with Collections of Links
 
-[[Unix Shell on Wikipedia|https://en.wikipedia.org/wiki/Unix_shell]] -- Some useful links, most of which are on this page.
-
-[[List of build automation software on Wikipedia|https://en.wikipedia.org/wiki/List_of_build_automation_software]]
-
-[[UNIX Shell Implementations on rosettacode.org|https://rosettacode.org/wiki/Category:UNIX_Shell_Implementations]] 
-
-[[comp.unix.shell thread|http://unix.derkeiler.com/Newsgroups/comp.unix.shell/2009-10/msg00324.html]] -- A huge list of links to shell implementations.
+* [[Unix Shell on Wikipedia|https://en.wikipedia.org/wiki/Unix_shell]] -- Some useful links, most of which are on this page.
+* [[List of build automation software on Wikipedia|https://en.wikipedia.org/wiki/List_of_build_automation_software]]
+* [[UNIX Shell Implementations on rosettacode.org|https://rosettacode.org/wiki/Category:UNIX_Shell_Implementations]] 
+* [[comp.unix.shell thread|http://unix.derkeiler.com/Newsgroups/comp.unix.shell/2009-10/msg00324.html]] -- A huge list of links to shell implementations.
 
 ## Other Interesting Links
 
-[[libc manual: Implementing a Job Control Shell|https://www.gnu.org/software/libc/manual/html_node/Implementing-a-Shell.html]]
+* [[libc manual: Implementing a Job Control Shell|https://www.gnu.org/software/libc/manual/html_node/Implementing-a-Shell.html]]
+* [[Notes on coprocesses|http://www.ict.griffith.edu.au/anthony/info/co-processing/general_hints.txt]]
 
-[[Notes on coprocesses|http://www.ict.griffith.edu.au/anthony/info/co-processing/general_hints.txt]]
