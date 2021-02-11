@@ -56,8 +56,7 @@ Oh is a new implementation of the Choc Shell in Go.  This [2010 master's thesis]
 
 [mrsh](https://mrsh.sh/) --  *A minimal POSIX shell*, which is structured as a library and a /bin/sh that consumes it*.  Written in C99.
 
-
-### Dormant/Historical
+## Dormant/Historical
 
 [[Bish|https://github.com/tdenniston/bish]] -- *Bish is a lightweight language created to bring shell scripting into the 21st century. It gives programmers the comfort of modern syntax but compiles to Bash*.  Written in C++.  Looks more like JavaScript than a shell though.
 
