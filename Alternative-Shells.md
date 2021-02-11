@@ -1,3 +1,7 @@
+This is a big list of alternative shells!  (As opposed to the common POSIX-ish shells like bash and zsh)
+
+Some of them are more like languages, and some are more interactive.  Some are active and some are dormant.  They are written in many different languages.
+
 Related: [[Internal DSLs for Shell]] / [[ExternalResources]]
 
 ## Active Alternative Shell Languages
