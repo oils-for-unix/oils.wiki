@@ -4,8 +4,6 @@
 
 &nbsp;
 
-&nbsp;
-
 You probably came here for one of these pages:
 
 - **THE BIG LIST** of [[Alternative Shells]]: fish, Elvish, NGS, nushell, etc.
@@ -15,13 +13,6 @@ You probably came here for one of these pages:
 &nbsp;
 
 &nbsp;
-
-&nbsp;
-
-&nbsp;
-&nbsp;
-&nbsp;
-
 
 ### POSIX Shells
 
