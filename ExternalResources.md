@@ -30,9 +30,7 @@ You probably came here for one of these pages:
 - The Colis/Morbig project above
 - [Smoosh: The Symbolic, Mechanized, Observable, Operational Shell](http://shell.cs.pomona.edu/) - Formalizing POSIX shell.  Implementation in OCaml.
 
-## Interesting Shell Libraries
 
-[[modernish|https://github.com/modernish/modernish]] -- Looks very ambitious, still need to understand it!
 
 ## Awk/Sed-Like Languages
 
