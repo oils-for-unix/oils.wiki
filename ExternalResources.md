@@ -1,15 +1,14 @@
 # Resources on Unix Shells, Programming Language Design, and Implementation
 
-You Probably Came here for
+You probably came here for one of these pages:
 
-- [[Alternative Shells]] -- fish, Elvish, NGS, etc.
-- [[Internal DSLs for Shell]] -- libraries in various languages
+- The **BIG LIST** of [[Alternative Shells]] -- fish, Elvish, NGS, etc.
+- [[Internal DSLs for Shell]] -- libraries in languages like Python, Perl, Ruby, JavaScript, Scheme, Racket, Common Lisp, Scala, OCaml, Haskell, etc.
 
-Related:
+## Other Related Pages
 
 - [[Unifying Make and Shell]]
 - [[Shell Libraries]]
-
 
 ## Shell parsers
 
