@@ -5,10 +5,6 @@ You probably came here for one of these pages:
 - The **BIG LIST** of [[Alternative Shells]] -- fish, Elvish, NGS, nushell, etc.
 - [[Internal DSLs for Shell]] -- libraries in languages like Python, Perl, Ruby, JavaScript, Scheme, Racket, Common Lisp, Scala, OCaml, Haskell, etc.
 
-## Other Related Pages
-
-- [[Unifying Make and Shell]]
-- [[Shell Libraries]]
 
 ## Shell parsers
 
@@ -97,4 +93,9 @@ TODO:
 
 * [[libc manual: Implementing a Job Control Shell|https://www.gnu.org/software/libc/manual/html_node/Implementing-a-Shell.html]]
 * [[Notes on coprocesses|http://www.ict.griffith.edu.au/anthony/info/co-processing/general_hints.txt]]
+
+## Related Pages
+
+- [[Unifying Make and Shell]]
+- [[Shell Libraries]]
 
