@@ -27,7 +27,7 @@ See the list starting at <https://www.oilshell.org/cross-ref.html#bash>
 - [tree-sitter-bash](https://github.com/tree-sitter/tree-sitter-bash) -- grammar.js is 512 lines?  There's also C++ code?
   - for [bash-language-server](https://github.com/mads-hartmann/bash-language-server])
 
-## Academic Projects
+### Academic Projects
 
 - The Colis/Morbig project above
 - [Smoosh: The Symbolic, Mechanized, Observable, Operational Shell](http://shell.cs.pomona.edu/) - Formalizing POSIX shell.  Implementation in OCaml.
@@ -42,7 +42,7 @@ TODO: Add links here.
 * dgsh
 
 
-## Awk- and Sed-like Languages
+### Awk- and Sed-like Languages
 
 [[Tab Language|https://tkatchev.bitbucket.io/tab/]] -- An interesting statically-typed, non Turing complete language that apparently fills the niche of Awk.  Written in C++.
 
@@ -61,7 +61,7 @@ These projects are dormant:
 
 [[streem|https://github.com/matz/streem]] (by Matz, creator of Ruby, written in C with yacc grammar) -- *Streem is a stream based concurrent scripting language. It is based on a programming model similar to the shell, with influences from Ruby, Erlang, and other functional programming languages.*
 
-## Scientific Workflow Languages
+### Scientific Workflow Languages
 
 [Scientific Workflow System](https://en.wikipedia.org/wiki/Scientific_workflow_system) on Wikipedia has a huge list.
 
@@ -72,25 +72,23 @@ These projects are dormant:
 - [SciPipe](https://github.com/scipipe/scipipe) -- *SciPipe is a library for writing scientific workflows (sometimes also called "pipelines") of shell commands that depend on each other, in the Go programming language*
 - [HN thread on dgsh](https://news.ycombinator.com/item?id=13352659) mentions many similar systems.
 
-
-## Shell Complements
+### Shell Complements
 
 - [[ShellJs|https://github.com/shelljs/shelljs]] -- This is the opposite of a shell in JavaScript -- it's all the Unix utilities in JavaScript, and you use JS as your shell language.
 - [[OCamp|https://github.com/let-def/ocamp]] -- *OCamp extends unix shells with constructions to express memoization, sharing of computations and reactive programming.*  Written in OCaml.
 - TODO: There was one about calling C functions from shared libraries.
 - asdf -- not really a library, but a language-independent version manager
 
-## Pages with Collections of Links
+### Pages with Collections of Links
 
 * [[Unix Shell on Wikipedia|https://en.wikipedia.org/wiki/Unix_shell]] -- Some useful links, most of which are on this page.
 * [[List of build automation software on Wikipedia|https://en.wikipedia.org/wiki/List_of_build_automation_software]]
 * [[UNIX Shell Implementations on rosettacode.org|https://rosettacode.org/wiki/Category:UNIX_Shell_Implementations]] 
 * [[comp.unix.shell thread|http://unix.derkeiler.com/Newsgroups/comp.unix.shell/2009-10/msg00324.html]] -- A huge list of links to shell implementations.
 
-## Other Interesting Links
+### Notes on Shell Implementation
 
 * [[libc manual: Implementing a Job Control Shell|https://www.gnu.org/software/libc/manual/html_node/Implementing-a-Shell.html]]
 * [[Notes on coprocesses|http://www.ict.griffith.edu.au/anthony/info/co-processing/general_hints.txt]]
-
 
 
