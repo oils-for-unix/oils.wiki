@@ -1,0 +1,61 @@
+* Back: to [[ExternalResources]]
+* Related: [[Alternative Shells]]
+
+## Internal Shell DSLs in Various Languages
+
+Every language seems to have an internal DSL for shell commands.  This approach is probably OK for small things, but I haven't seen it in the wild in major pieces of software.
+
+[[EShell in Emacs Lisp|https://www.gnu.org/software/emacs/manual/eshell.html]] -- A bash-like shell embedded in Emacs.  [[Example Syntax|https://www.emacswiki.org/emacs/EshellForLoop]], [[Mastering EShell|https://www.masteringemacs.org/article/complete-guide-mastering-eshell]].
+
+[[plumbum in Python|https://github.com/tomerfiliba/plumbum]]  -- *The motto of the library is "Never write shell scripts again", and thus it attempts to mimic the shell syntax ("shell combinators") where it makes sense, while keeping it all Pythonic and cross-platform.*
+
+[python-mario](https://github.com/python-mario/mario) -- *Have you ever wanted to use Python functions directly in your Unix shell? Mario can read and write csv, json, and yaml; traverse trees, and even do xpath queries. Plus, it supports async commands right out of the box.*.  This looks a bit like `perl -e` for Python.  That is, you're using Python from shell, not embedding shell-like code inside Python.
+
+[[sh in Python|https://amoffat.github.io/sh/]] -- *sh is a full-fledged subprocess replacement for [multiple Python versions] that allows you to call any program as if it were a function*.  I wouldn't call this a shell because it doesn't support pipelines and such, but it's an example of programmers preferring the syntax of their language to the syntax of Unix shell.
+
+[[pysh|http://pysh.sourceforge.net/]] -- Dormant project where the author encountered problems in the approach of embedding shell in another language.
+
+[[Shell in Ruby|http://ruby-doc.org/stdlib-2.3.3/libdoc/shell/rdoc/Shell.html]] -- *It provides users the ability to execute commands with filters and pipes, like sh/csh by using native facilities of Ruby.*  This is in the standard library?
+
+[[psh in Perl|https://gnp.github.io/psh/]] -- *Perl Shell (psh) combines aspects of bash and other shells with the power of Perl scripting*.  This one is notable because Perl has a heavy influence from shell, sed, and awk.  It appears it's still not close enough.
+
+[[scsh in Scheme|https://scsh.net/]] -- *Scsh has two main components: a process notation for running programs and setting up pipelines and redirections, and a complete syscall library for low-level access to the operating system*.  Oil also aims to have a complete syscall library.
+
+[[inferior-shell in Common Lisp|http://quickdocs.org/inferior-shell/]] -- *This CL library allows you to spawn local or remote processes and shell pipes. It lets me use CL in many cases where I would previously write shell scripts.*
+
+[[forsh in Forth|https://bitbucket.org/cowile/forsh]] -- *forsh is a shell built on top of gforth. It allows one to easily operate a unix-like operating system without leaving the gforth environment*
+
+[[Ammonite-Ops in Scala|http://www.lihaoyi.com/Ammonite/#Ammonite-Ops]] -- *a library to make common filesystem operations in Scala as concise and easy-to-use as from the Bash shell*
+
+[[HSH in Haskell|https://github.com/jgoerzen/hsh/wiki]] -- *HSH is designed to let you mix and match shell expressions with Haskell programs.*
+
+[[Caml-Shcaml: an OCaml Library for Unix Shell Programming|https://scholar.google.com/scholar?cluster=16784460611035264561&hl]]
+
+[[janestreet/shexp|https://github.com/janestreet/shexp]] -- *Shexp is composed of two parts: a library providing a process monad for shell scripting in OCaml as well as a simple s-expression based shell interpreter. Both provide good debugging support.*
+
+[[closh|https://github.com/dundalek/closh]] -- *Bash-like shell based on Clojure*.  This may have some of its own syntax, but it also uses Clojure syntax.
+
+[[rash|http://rash-lang.org]] -- Racket #lang for shell scripting and interaction.  Allows pipelines to mix processes and Racket functions, has user-definable pipeline operators, lets you embed normal Racket and shell-style Rash code within each other, and inherits all of Racket's features.
+
+[xshell](https://docs.rs/xshell/0.1.8/xshell/) -- *xshell makes it easy to write cross-platform "bash" scripts in Rust*
+
+
+### Internal Awk DSLs
+
+[[FuncShell – A Haskell-based alternative to awk|https://news.ycombinator.com/item?id=14236830]] -- Also has links to [[sqawk|https://github.com/dbohdan/sqawk]] in SQL, [[luawk|https://github.com/HeinrichHartmann/luawk]] in Lua.
+
+### Internal Build Tool DSLs
+
+As with shells, each language community has explored idea of using their language to express build rules.
+
+[[SCons in Python|http://scons.org/]] -- *Configuration files are Python scripts--use the power of a real programming language to solve build problems*
+
+[[Rake in Ruby|https://github.com/ruby/rake]] -- *Rakefiles (rake's version of Makefiles) are completely defined in standard Ruby syntax*.  The book Beautiful Code has an essay by Matz which discusses why this is possible and nice in Ruby.
+
+[[Jake in JavaScript|http://jakejs.com/docs#overview_jakefile_syntax]] -- *A Jakefile is just executable JavaScript. You can include whatever JavaScript you want in it.*
+
+[[Grunt in JavaScript|http://gruntjs.com/sample-gruntfile]] -- This is called a "task runner" rather than a build tool.  A **shell** is also a task runner!  The Gruntfile can execute arbitrary code and do I/O, i.e. read package.json files.
+
+[[Shake in Haskell|http://shakebuild.com/why]] -- *Shake is implemented as a Haskell library, and Shake build systems are structured as Haskell programs which make heavy use of the Shake library functions*
+
+[[sbt in Scala|http://www.scala-sbt.org/0.13/docs/index.html]] -- *Scala-based build definition that can use the full flexibility of Scala code*
