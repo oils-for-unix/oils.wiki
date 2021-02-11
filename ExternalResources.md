@@ -5,6 +5,17 @@ You probably came here for one of these pages:
 - The **BIG LIST** of [[Alternative Shells]] -- fish, Elvish, NGS, nushell, etc.
 - [[Internal DSLs for Shell]] -- libraries in languages like Python, Perl, Ruby, JavaScript, Scheme, Racket, Common Lisp, Scala, OCaml, Haskell, etc.
 
+## POSIX Shells
+
+See the list starting at <https://www.oilshell.org/cross-ref.html#bash>
+
+- GNU bash -- most popular shell in the world, on Linux, Mac, Windows
+- ksh / pdksh / mksh -- ksh was a proprietary extension of the original Bourne shell; pdksh was an open source clone of ksh; mksh is a fork of pdksh and used on Android.
+- dash / busybox ash (same lineage)
+- busybox hush -- shell in one file.
+- [yash](https://yash.osdn.jp/index.html.en) -- *Yash, yet another shell, is a POSIX-compliant command line shell written in C99 (ISO/IEC 9899:1999). Yash is intended to be the most POSIX-compliant shell in the world while supporting features for daily interactive and scripting use.* -- Has Debian and Fedora packages.
+- zsh (not POSIX compatible by default) 
+
 
 ## Shell parsers
 
@@ -53,17 +64,6 @@ You probably came here for one of these pages:
 - [SciPipe](https://github.com/scipipe/scipipe) -- *SciPipe is a library for writing scientific workflows (sometimes also called "pipelines") of shell commands that depend on each other, in the Go programming language*
 - [HN thread on dgsh](https://news.ycombinator.com/item?id=13352659) mentions many similar systems.
 
-
-## POSIX Shells
-
-See list starting at http://www.oilshell.org/cross-ref.html#bash
-
-- GNU bash -- most popular shell in the world, on Linux, Mac, Windows
-- ksh / pdksh / mksh -- ksh was a proprietary extension of the original Bourne shell; pdksh was an open source clone of ksh; mksh is a fork of pdksh and used on Android.
-- dash / busybox ash (same lineage)
-- busybox hush -- shell in one file.
-- [yash](https://yash.osdn.jp/index.html.en) -- *Yash, yet another shell, is a POSIX-compliant command line shell written in C99 (ISO/IEC 9899:1999). Yash is intended to be the most POSIX-compliant shell in the world while supporting features for daily interactive and scripting use.* -- Has Debian and Fedora packages.
-- zsh (not POSIX compatible by default) 
 
 ## Publications and Academic Papers
 
