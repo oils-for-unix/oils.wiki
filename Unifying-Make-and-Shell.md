@@ -1,4 +1,4 @@
-- Back: to [[ExternalResources]])
+- Back: to [[ExternalResources]]
 
 ----
 
