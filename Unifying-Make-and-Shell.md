@@ -1,4 +1,7 @@
-Back to [[ExternalResources]]
+- Back: to [[ExternalResources]])
+
+----
+
 
 General problem: do they support build variants in multiple output dirs?  For example, I believe this is hard/mipossible with the `redo` model, and I don't like tons of tiny shell scripts.
 
