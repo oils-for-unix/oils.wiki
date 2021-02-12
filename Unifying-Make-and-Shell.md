@@ -1,3 +1,5 @@
+Back to [[ExternalResources]]
+
 General problem: do they support build variants in multiple output dirs?  For example, I believe this is hard/mipossible with the `redo` model, and I don't like tons of tiny shell scripts.
 
 - [[redo|http://jdebp.eu./FGA/introduction-to-redo.html]] -- *redo is a package originally designed by Daniel J. Bernstein in 2003. Its purpose is to provide a build system for software packages that does incremental builds*.  No parallel builds.
