@@ -60,7 +60,7 @@ Oh is a new implementation of the Choc Shell in Go.  This [2010 master's thesis]
 
 [Gash](https://savannah.nongnu.org/projects/gash) -- Part of the Guix project.  *Gash is a POSIX-compatible shell written in Guile Scheme.  It provides both the shell interface, as well as a Guile library for parsing shell scripts. Gash is designed to bootstrap Bash as part of the Guix bootstrap process.  We are planning to develop Gash into a general-purpose shell and tool for building interfaces between Scheme and the shell.*
 
-[mrsh](https://mrsh.sh/) --  *A minimal POSIX shell*, which is structured as a library and a /bin/sh that consumes it*.  Written in C99.
+[mrsh](https://mrsh.sh/) --  *A minimal POSIX shell, which is structured as a library and a /bin/sh that consumes it*.  Written in C99.
 
 ## Dormant/Historical
 
