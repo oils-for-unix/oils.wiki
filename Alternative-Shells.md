@@ -2,26 +2,25 @@ This is a big list of alternative shells!  (As opposed to the common POSIX-ish s
 
 Some of them are more like languages, and some are more interactive.  Some are active and some are dormant.  They are written in many different languages.
 
-This wiki page is EDITABLE.  If you know of another significant or interesting shell, please add a link.
+This wiki page is EDITABLE.  If you know of another significant or interesting shell, please add a link.  If it's a DSL embedded in another language (like Python), add it to [[Internal DSLs for Shell]].
 
-Related: [[Internal DSLs for Shell]] / [[ExternalResources]]
+Related: [[ExternalResources]]
 
 ## Active Alternative Shell Languages
     
-[C shell (tcsh)](http://www.tcsh.org) — Command language interpreter usable both as an interactive login shell and a shell script command processor. It includes a command-line editor, programmable word completion, spelling correction, a history mechanism, job control and a C-like syntax.
-
 [Oil](https://www.oilshell.org/) -- *Our upgrade path from bash to a better language and runtime.*  Written in [high-level, Python-based DSLs](https://www.oilshell.org/blog/2021/01/why-a-new-shell.html#why-is-it-written-in-python).  FAQ: [Why Create a New Unix Shell?](https://www.oilshell.org/blog/2021/01/why-a-new-shell.html)
 
 [[Fish Shell|https://fishshell.com/]] -- Probably the most popular non-POSIX shell.  Focused on the interactive use case, but also has a new programming language.  Written in C++.
 
+[[PowerShell|https://github.com/PowerShell/PowerShell]] -- Microsoft's shell that deals with structured data, and has "workflows".  Even works on Unix.  Depends on a big VM.  850K lines of C# code.
+
+[C shell (tcsh)](http://www.tcsh.org) — Command language interpreter usable both as an interactive login shell and a shell script command processor. It includes a command-line editor, programmable word completion, spelling correction, a history mechanism, job control and a C-like syntax.
+
 [[Ion Shell|https://github.com/redox-os/ion]] -- Part of Redox OS, written in Rust.  So far it looks like a fairly conservative design -- a cleaned-up version of shell, similar to Oil.  But it doesn't have the goal of bash compatibility.
 
-[[Oh Shell|https://github.com/michaelmacinnis/oh]] -- Goal: combine good programming features and an interactive shell. Influenced by Lisp, has prototypical inheritance, CSP with channels and threads.
-
-Oh is a new implementation of the Choc Shell in Go.  This [2010 master's thesis](https://curve.carleton.ca/system/files/etd/fcdff6c2-8e1e-49a3-8773-e524c4960d96/etd_pdf/728a5a85a446693b96be60aeb50ee505/macinnis-chocacommandandprogramminglanguage.pdf) (PDF, 182 pages) has a great historical overview of shells and a motivation for putting programming language features in a shell.
+[[Oh Shell|https://github.com/michaelmacinnis/oh]] -- Goal: combine good programming features and an interactive shell. Influenced by Lisp, has prototypical inheritance, CSP with channels and threads.  Oh is a new implementation of the Choc Shell in Go.  This [2010 master's thesis](https://curve.carleton.ca/system/files/etd/fcdff6c2-8e1e-49a3-8773-e524c4960d96/etd_pdf/728a5a85a446693b96be60aeb50ee505/macinnis-chocacommandandprogramminglanguage.pdf) (PDF, 182 pages) has a great historical overview of shells and a motivation for putting programming language features in a shell.
 
 [Nash](https://github.com/NeowayLabs/nash) -- Nash is a system shell, inspired by plan9 rc, that makes it easy to create reliable and safe scripts taking advantages of operating systems namespaces (on linux and plan9) in an idiomatic way.
-
 
 [[NGS|https://ngs-lang.org/]] ([[Blog by Ilya Sher|https://ilya-sher.org/category/ngs/]]) -- Next Generation Unix Shell.  Modern programming language built ground up for Ops tasks.  Written in C.
 
@@ -43,7 +42,6 @@ Oh is a new implementation of the Choc Shell in Go.  This [2010 master's thesis]
 
 [[dgsh - Directed Graph Shell|https://www.spinellis.gr/sw/dgsh/]] -- A fork of bash which supports "multipipes" and blocks!
 
-[[PowerShell|https://github.com/PowerShell/PowerShell]] -- Microsoft's shell that deals with structured data, and has "workflows".  Even works on Unix.  Depends on a big VM.  850K lines of C# code.
 
 [[Shill|http://shill.seas.harvard.edu/]] -- *Scripting with Least Privilege*.  Built on Racket, but it appears to be making its way from research into production?  The language looks more like JavaScript than a shell.
 
