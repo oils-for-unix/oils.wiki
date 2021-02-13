@@ -58,6 +58,8 @@ Oh is a new implementation of the Choc Shell in Go.  This [2010 master's thesis]
 
 [[modernish|https://github.com/modernish/modernish]] -- *Modernish is a library for shell script programming which provides features like safer variable and command expansion, new language constructs for loop iteration, and much more.*  I would describe it as an overhaul of shell, written in shell!  That is, it's more of a language than a library.  
 
+[Tcl](https://wiki.tcl-lang.org/) — *Everything is a string.*  A scripting language and interactive shell that has been described as a bastard child of Bash and Lisp.  `$foo` variable substitution works like `"$foo"` in the POSIX shell, eliminating a class of bugs.  Written in C as a library and embedded in a bunch of software.
+
 ## Active / New POSIX Shells
 
 [Gash](https://savannah.nongnu.org/projects/gash) -- Part of the Guix project.  *Gash is a POSIX-compatible shell written in Guile Scheme.  It provides both the shell interface, as well as a Guile library for parsing shell scripts. Gash is designed to bootstrap Bash as part of the Guix bootstrap process.  We are planning to develop Gash into a general-purpose shell and tool for building interfaces between Scheme and the shell.*
