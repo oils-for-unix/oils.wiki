@@ -63,6 +63,8 @@ Related: [[ExternalResources]]
 
 [Tcl](https://wiki.tcl-lang.org/) — *Everything is a string.*  A scripting language and interactive shell that has been described as a bastard child of Bash and Lisp.  `$foo` variable substitution works like `"$foo"` in the POSIX shell, eliminating a class of bugs.  Written in C as a library and embedded in a bunch of software.
 
+[Janet Shell](https://janet-shell.org/) - Interactive shell for system commands mixed with [Janet](https://janet-lang.org/), a Lisp-like language. Supports plugins. Last commit in January 2020
+
 ## Active / New POSIX Shells
 
 [Gash](https://savannah.nongnu.org/projects/gash) -- Part of the Guix project.  *Gash is a POSIX-compatible shell written in Guile Scheme.  It provides both the shell interface, as well as a Guile library for parsing shell scripts. Gash is designed to bootstrap Bash as part of the Guix bootstrap process.  We are planning to develop Gash into a general-purpose shell and tool for building interfaces between Scheme and the shell.*
