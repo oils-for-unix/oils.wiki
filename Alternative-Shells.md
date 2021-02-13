@@ -8,6 +8,8 @@ Related: [[Internal DSLs for Shell]] / [[ExternalResources]]
 
 ## Active Alternative Shell Languages
 
+[Oil](https://www.oilshell.org/) -- *Our upgrade path from bash to a better language and runtime.*  Written in [high-level, Python-based DSLs](https://www.oilshell.org/blog/2021/01/why-a-new-shell.html#why-is-it-written-in-python).
+
 [[Fish Shell|https://fishshell.com/]] -- Probably the most popular non-POSIX shell.  Focused on the interactive use case, but also has a new programming language.  Written in C++.
 
 [[Ion Shell|https://github.com/redox-os/ion]] -- Part of Redox OS, written in Rust.  So far it looks like a fairly conservative design -- a cleaned-up version of shell, similar to Oil.  But it doesn't have the goal of bash compatibility.
