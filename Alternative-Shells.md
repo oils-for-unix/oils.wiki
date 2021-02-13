@@ -65,6 +65,8 @@ Related: [[ExternalResources]]
 
 [Janet Shell](https://janet-shell.org/) - Interactive shell for system commands mixed with [Janet](https://janet-lang.org/), a Lisp-like language. Supports plugins. Last commit in January 2020
 
+[Yori](http://www.malsmith.net/yori/) - Interactive shell patterned on CMD that's specific to Windows.  Enhancements are primarily to interactive scenarios.  Written in C, runs on ancient versions of Windows without requiring dependencies or installation.
+
 ## Active / New POSIX Shells
 
 [Gash](https://savannah.nongnu.org/projects/gash) -- Part of the Guix project.  *Gash is a POSIX-compatible shell written in Guile Scheme.  It provides both the shell interface, as well as a Guile library for parsing shell scripts. Gash is designed to bootstrap Bash as part of the Guix bootstrap process.  We are planning to develop Gash into a general-purpose shell and tool for building interfaces between Scheme and the shell.*
