@@ -8,7 +8,7 @@ Related: [[Internal DSLs for Shell]] / [[ExternalResources]]
 
 ## Active Alternative Shell Languages
 
-[Oil](https://www.oilshell.org/) -- *Our upgrade path from bash to a better language and runtime.*  Written in [high-level, Python-based DSLs](https://www.oilshell.org/blog/2021/01/why-a-new-shell.html#why-is-it-written-in-python).
+[Oil](https://www.oilshell.org/) -- *Our upgrade path from bash to a better language and runtime.*  Written in [high-level, Python-based DSLs](https://www.oilshell.org/blog/2021/01/why-a-new-shell.html#why-is-it-written-in-python).  FAQ: [Why Create a New Unix Shell?](https://www.oilshell.org/blog/2021/01/why-a-new-shell.html)
 
 [[Fish Shell|https://fishshell.com/]] -- Probably the most popular non-POSIX shell.  Focused on the interactive use case, but also has a new programming language.  Written in C++.
 
