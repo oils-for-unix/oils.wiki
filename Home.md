@@ -40,6 +40,8 @@ Implementation Details
 ## Reference
 
 - [[External Resources|ExternalResources]] -- External Resources on Unix shells, programming language design, and implementation
+  - [[Alternative Shells]]
+  - [[Internal DSLs for Shell]]
 - [[The Biggest Shell Programs in the World]]
 
 ## Protocol Designs
