@@ -29,6 +29,8 @@ Every language seems to have an internal DSL for shell commands.  This approach 
 
 [[HSH in Haskell|https://github.com/jgoerzen/hsh/wiki]] -- *HSH is designed to let you mix and match shell expressions with Haskell programs.*
 
+[janet-sh](https://github.com/andrewchambers/janet-sh): DSL/library for concisely running shell commands in [Janet](https://janet-lang.org/). Supports pattern matching on the exit codes of each command in a pipeline.
+
 [[Caml-Shcaml: an OCaml Library for Unix Shell Programming|https://scholar.google.com/scholar?cluster=16784460611035264561&hl]]
 
 [[janestreet/shexp|https://github.com/janestreet/shexp]] -- *Shexp is composed of two parts: a library providing a process monad for shell scripting in OCaml as well as a simple s-expression based shell interpreter. Both provide good debugging support.*
