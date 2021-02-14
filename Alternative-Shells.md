@@ -81,7 +81,7 @@ Related: [[ExternalResources]]
 
 [[es shell|https://wryun.github.io/es-shell/]] -- "A shell with higher order functions".  Based on Lisp and has garbage collection.  Influenced by the rc shell.
 
-[[rc shell|https://scholar.google.com/scholar?cluster=8039020473461085552]] -- The Plan 9 Shell.  No word splitting.  Feature set is very similar to Bourne shell or bash, but the syntax is entirely different.  "Nobody really knows what the Bourne shell's grammar is".
+[[rc shell|https://scholar.google.com/scholar?cluster=8039020473461085552]] -- The Plan 9 Shell.  No word splitting.  Feature set is very similar to Bourne shell or bash, but the syntax is entirely different.  "Nobody really knows what the Bourne shell's grammar is". There is also a [unix reimplementation](https://github.com/rakitzis/rc) which is on most linux package managers.
 
 [[v6 shell|https://github.com/JNeitzel/v6shell]] -- *Osh(1) is an enhanced, backward-compatible port of the Sixth Edition Thompson shell.*
 
