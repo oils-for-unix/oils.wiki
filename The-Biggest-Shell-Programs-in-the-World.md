@@ -21,6 +21,8 @@ What programs should be listed?  I'm using "biggest" in the sense of **substanti
 * [romkatv/powerlevel10k](https://github.com/romkatv/powerlevel10k) -- 12K lines of zsh scripts in the directory `internal/`.  There are other 8K lines of configs and helper scripts.  First commit in 2014.
 * [dylanaraps/neofetch](https://github.com/dylanaraps/neofetch) -- 10K lines of bash 3.2.  Displays system information.  May also do something interesting with images (?)
   * first commit 2015
+* [xwmx/nb](https://github.com/xwmx/nb) -- 13K lines of bash in [nb](https://github.com/xwmx/nb/blob/master/nb) itself. Over 48K if we count bats tests as bash. 
+  * First commit in 2014, but active commit history starts in early 2016.
 
 ### Languages / DSLs
 
