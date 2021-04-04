@@ -26,6 +26,8 @@ Related: [[ExternalResources]]
 
 [[Oh Shell|https://github.com/michaelmacinnis/oh]] -- Goal: combine good programming features and an interactive shell. Influenced by Lisp, has prototypical inheritance, CSP with channels and threads.  Oh is a new implementation of the Choc Shell in Go.  This [2010 master's thesis](https://curve.carleton.ca/system/files/etd/fcdff6c2-8e1e-49a3-8773-e524c4960d96/etd_pdf/728a5a85a446693b96be60aeb50ee505/macinnis-chocacommandandprogramminglanguage.pdf) (PDF, 182 pages) has a great historical overview of shells and a motivation for putting programming language features in a shell.
 
+[[nushell|https://github.com/nushell/nushell]] -- Focused on pipes and tabular data (compare with [[Structured Data in Oil]]).  ls and ps are a table.  Not POSIX compatible, and it's not clear if it's Turing-complete.  Initiated and first released in 2019.  Written in Rust with async/await.  Uses many Rust libraries for JSON, YAML, TOML, etc. 
+
 [liljencrantz/crush](https://github.com/liljencrantz/crush) -- *an attempt to make a traditional command line shell that is also a modern programming language. It has the features one would expect from a modern programming language like a type system, closures and lexical scoping, but with a syntax geared toward both batch and interactive shell usage.*  Written in Rust.  (from the original author of fish)
 
 ### Shell/Python Hybrids (similar to Oil!)
@@ -56,8 +58,6 @@ Related: [[ExternalResources]]
 [[Ergonomica|https://github.com/ergonomica/ergonomica]] -- A shell written in Python using some libraries like python-prompt-toolkit.  I'm including it in this section rather than grouping it with `xonsh` below because it appears to have its own language.  It has map and filter, not sure about other constructs.
 
 [[Batsh|https://github.com/BYVoid/Batsh]] -- *A language that compiles to Bash and Windows Batch*.  Written in OCaml.  Not that active.  Looks a bit like JavaScript, i.e. not a shell-like syntax.
-
-[[nushell|https://github.com/nushell/nushell]] -- Focused on pipes and tabular data (compare with [[Structured Data in Oil]]).  ls and ps are a table.  Not POSIX compatible, and it's not clear if it's Turing-complete.  Initiated and first released in 2019.  Written in Rust with async/await.  Uses many Rust libraries for JSON, YAML, TOML, etc. 
 
 [Magritte](https://github.com/prg-titech/magritte) -- *[Magritte is] a general-purpose language that is viable as a shell scripting language.  Like shells, it manages concurrent processes which are composed [... with pipes]. Unlike traditional pipes, Magritte pipes can process rich values.  [The language has] features such as data structures and lambda functions with lexical scope, as well as systems for automatic process cleanup and error handling. The syntax is  designed for command-line usability.  This work presents an implementation, along with a proposed method of integration with a POSIX system.* ([72-page thesis](http://files.jneen.net/academic/thesis.pdf))
 
