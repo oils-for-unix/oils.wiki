@@ -16,25 +16,31 @@ Related: [[ExternalResources]]
 
 [C shell (tcsh)](http://www.tcsh.org) — Command language interpreter usable both as an interactive login shell and a shell script command processor. It includes a command-line editor, programmable word completion, spelling correction, a history mechanism, job control and a C-like syntax.  ([C Shell on Wikipedia](https://en.wikipedia.org/wiki/C_shell).  This is the oldest non-POSIX shell!  Originally written by Bill Joy, who also wrote vi, etc.)
 
-[[Ion Shell|https://github.com/redox-os/ion]] -- Part of Redox OS, written in Rust.  So far it looks like a fairly conservative design -- a cleaned-up version of shell, similar to Oil.  But it doesn't have the goal of bash compatibility.
-
-[[Oh Shell|https://github.com/michaelmacinnis/oh]] -- Goal: combine good programming features and an interactive shell. Influenced by Lisp, has prototypical inheritance, CSP with channels and threads.  Oh is a new implementation of the Choc Shell in Go.  This [2010 master's thesis](https://curve.carleton.ca/system/files/etd/fcdff6c2-8e1e-49a3-8773-e524c4960d96/etd_pdf/728a5a85a446693b96be60aeb50ee505/macinnis-chocacommandandprogramminglanguage.pdf) (PDF, 182 pages) has a great historical overview of shells and a motivation for putting programming language features in a shell.
-
-[Nash](https://github.com/NeowayLabs/nash) -- Nash is a system shell, inspired by plan9 rc, that makes it easy to create reliable and safe scripts taking advantages of operating systems namespaces (on linux and plan9) in an idiomatic way.
-
 [[NGS|https://ngs-lang.org/]] ([[Blog by Ilya Sher|https://ilya-sher.org/category/ngs/]]) -- Next Generation Unix Shell.  Modern programming language built ground up for Ops tasks.  Written in C.
 
 [[Elvish|https://github.com/elves/elvish]] -- Goal: shell as a real programming language; structured data like lists and maps.  Relies on lambdas for e.g. control structures.  Extends output capture and pipelines to support structured data.  Non-POSIX syntax, but generally looks familiar to POSIX shell users (barewords as strings, prefix syntax, etc.).  Interactive shell enhancements.  Written in Go.
 
 [[Murex|https://github.com/lmorg/murex]] -- *Murex is a cross-platform shell like Bash but with greater emphasis on writing safe shell scripts and powerful one-liners while maintaining readability.*  Written in Go.  [[Syntax Guide|https://github.com/lmorg/murex/blob/master/docs/GUIDE.syntax.md]].
 
-[[Neugram|https://github.com/neugram/ng/blob/master/docs/shell.md]] -- there is a command language with `$$`, but the control flow looks like Go rather than shell.  Pipes?
+[[Ion Shell|https://github.com/redox-os/ion]] -- Part of Redox OS, written in Rust.  So far it looks like a fairly conservative design -- a cleaned-up version of shell, similar to Oil.  But it doesn't have the goal of bash compatibility.
 
-[liljencrantz/crush](https://github.com/liljencrantz/crush) -- *an attempt to make a traditional command line shell that is also a modern programming language. It has the features one would expect from a modern programming language like a type system, closures and lexical scoping, but with a syntax geared toward both batch and interactive shell usage.*  Written in Rust.  (from the original author of fish)
+[[Oh Shell|https://github.com/michaelmacinnis/oh]] -- Goal: combine good programming features and an interactive shell. Influenced by Lisp, has prototypical inheritance, CSP with channels and threads.  Oh is a new implementation of the Choc Shell in Go.  This [2010 master's thesis](https://curve.carleton.ca/system/files/etd/fcdff6c2-8e1e-49a3-8773-e524c4960d96/etd_pdf/728a5a85a446693b96be60aeb50ee505/macinnis-chocacommandandprogramminglanguage.pdf) (PDF, 182 pages) has a great historical overview of shells and a motivation for putting programming language features in a shell.
+
+[Nash](https://github.com/NeowayLabs/nash) -- Nash is a system shell, inspired by plan9 rc, that makes it easy to create reliable and safe scripts taking advantages of operating systems namespaces (on linux and plan9) in an idiomatic way.
+
+### Shell/Python Hybrids (similar to Oil!)
+
+[Koi](https://koi-lang.dev/#fn) -- *A minimalistic language, mainly aimed at shell scripting.  Köi is inspired by Rust, Python, JavaScript, Lua and Bash.*  Written in Rust. 
 
 [[ABS Language|https://github.com/abs-lang/abs]] ([abs-lang.org](https://www.abs-lang.org/))-- *ABS is a scripting language that works best when you're scripting on your terminal. It tries to combine the elegance of languages such as Python, or Ruby, to the convenience of Bash.*  Written in Go.
 
 [[Shell++|https://github.com/alexst07/shell-plus-plus]]  *I wanted a language that runs shell commands like Bash, and manipulate data structure with the ease of Python, I searched, but I did not find any that met my requirements, so I decided to use my free time to create one.*  Written in C++.  (clean code!)
+
+### More
+
+[[Neugram|https://github.com/neugram/ng/blob/master/docs/shell.md]] -- there is a command language with `$$`, but the control flow looks like Go rather than shell.  Pipes?
+
+[liljencrantz/crush](https://github.com/liljencrantz/crush) -- *an attempt to make a traditional command line shell that is also a modern programming language. It has the features one would expect from a modern programming language like a type system, closures and lexical scoping, but with a syntax geared toward both batch and interactive shell usage.*  Written in Rust.  (from the original author of fish)
 
 [[Mash Shell|http://mash-shell.org/]] ([[Github|https://github.com/mdr/mash]]) -- An object shell.  Dealing with structured data.  Written in Scala.  See [[Command vs Expression Mode]]
 
