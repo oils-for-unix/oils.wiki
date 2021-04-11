@@ -6,7 +6,10 @@
 
 ## TODO
 
-- write `core/headless.py`
+- write a loop `core/headless.py` that implements `--headless /tmp/oil-socket`
 - figure out wire protocol.  Figure out return values.
+  - command_server.sh uses JSON
+
+
 
 
