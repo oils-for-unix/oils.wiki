@@ -1,6 +1,5 @@
 - *Shell as an Engine for a GUI or TUI*: https://github.com/oilshell/oil/issues/738
 - web_shell prototype: https://github.com/subhav/web_shell/blob/master/command_server.sh
-  - uses `read -r -d $'\0'`
   - descriptor passing would be nice.  Uses LD_PRELOAD to trick bash into thinking it's running
     from a terminal.
 
@@ -8,7 +7,9 @@
 
 - write a loop `core/headless.py` that implements `--headless /tmp/oil-socket`
 - figure out wire protocol.  Figure out return values.
-  - command_server.sh uses JSON
+  - command_server.sh uses  `read -r -d $'\0'` for input, a line of JSON for output
+
+
 
 
 
