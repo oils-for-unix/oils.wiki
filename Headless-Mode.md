@@ -2,6 +2,7 @@
 - web_shell prototype: https://github.com/subhav/web_shell/blob/master/command_server.sh
   - descriptor passing would be nice.  Uses LD_PRELOAD to trick bash into thinking it's running
     from a terminal.
+- `#shell-gui` on Zulip has many discussions: https://oilshell.zulipchat.com/#narrow/stream/266977-shell-gui
 
 ## TODO
 
