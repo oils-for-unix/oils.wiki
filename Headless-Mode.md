@@ -4,3 +4,9 @@
   - descriptor passing would be nice.  Uses LD_PRELOAD to trick bash into thinking it's running
     from a terminal.
 
+## TODO
+
+- write `core/headless.py`
+- figure out wire protocol.  Figure out return values.
+
+
