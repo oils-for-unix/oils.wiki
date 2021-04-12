@@ -101,6 +101,7 @@ Three Kinds of Builds
 ```
 # First we need to build a raw Python interpreter, in order to dynamically discover Python dependencies.
 build/dev.sh ubuntu-deps        # or equivalent for other distros
+build/dev.sh yajl-release       # build the git submodule (TODO: perhaps remove this)
 build/prepare.sh configure      # configure CPython
 build/prepare.sh build-python   # compile CPython
 build/codegen.sh download-re2c  
