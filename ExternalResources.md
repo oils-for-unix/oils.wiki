@@ -50,6 +50,11 @@ TODO: Add links here.
 * dgsh
 
 
+### Find-like Languages
+
+- https://github.com/leahneukirchen/lr -- *lr is a new tool for generating file listings, which includes the best features of ls(1), find(1), stat(1) and du(1).*
+
+
 ### Awk- and Sed-like Languages
 
 [[Tab Language|https://tkatchev.bitbucket.io/tab/]] -- An interesting statically-typed, non Turing complete language that apparently fills the niche of Awk.  Written in C++.
