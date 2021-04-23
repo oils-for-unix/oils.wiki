@@ -11,12 +11,4 @@ Back to [[Interactive Shell]]
 
 ## TODO
 
-- write a loop `core/headless.py` that implements `--headless /tmp/oil-socket`
-- figure out wire protocol.  Figure out return values.
-  - command_server.sh uses  `read -r -d $'\0'` for input, a line of JSON for output
-
-
-
-
-
-
+- More docs on how to implement a headless client.  Join `#shell-gui` on Zulip for discussion!
