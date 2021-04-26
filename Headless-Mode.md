@@ -2,10 +2,7 @@ Back to [[Interactive Shell]]
 
 ## Tips
 
-- Use `run --push-globals -- myfunc` to avoid clobbering `$?` and other VM globals.
-  - Note that `run` also runs the function with `errexit` on, which is probably what you want.
-  - TODO: should be provide a way to load a function ahead of time?  Like `--rcfile` but doesn't replace the
-    user's `oshrc` ?
+- Use `push-registers { foo }` to avoid clobbering `$?`, `BASH_REMATCH`, and other registers (VM globals).
 
 ## Resources
 
@@ -22,5 +19,4 @@ Back to [[Interactive Shell]]
 - command line option `--source` (global) (or should it be `--use` (namespaced) ?)
 - Document "registers" ?
 - More docs on how to implement a headless client.  Join `#shell-gui` on Zulip for discussion!
-
 
