@@ -1,4 +1,4 @@
-4/2021: This is OLD (2018).   See [[Capers]]
+April 2021: This is OLD (2018).   See [[Capers]]
 
 # Coprocess Protocol Proposal (FCLI)
 
