@@ -1,3 +1,5 @@
+April 2021: This is OLD (2018). See [[Capers]]
+
 (Back to [[Shell Autocompletion]])
 
 Related: [[Coprocess Language Support]]
