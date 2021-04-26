@@ -1,0 +1,7 @@
+Placeholder for **Capers: Stateless Coprocesses**
+
+They use the same FANOS protocol as [[Headless Mode]]
+
+* OLD documents from 2018, before we implemented descriptor passing:
+  * [[Coprocess Protocol Proposal]]  / [[Coprocess Proposal V2]]
+
