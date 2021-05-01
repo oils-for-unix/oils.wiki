@@ -32,6 +32,8 @@ Related: [[ExternalResources]]
 
 ### Shell/Python Hybrids (similar to Oil!)
 
+[[xonsh|http://xon.sh/index.html]] -- Xonsh is a Python-powered, cross-platform, Unix-gazing shell language and command prompt. The language is a superset of Python 3.5+ with additional shell primitives that you are used to from Bash and IPython. It works on all major systems including Linux, OSX, and Windows. Xonsh is meant for the daily use of experts and novices.
+
 [Koi](https://koi-lang.dev/#fn) -- *A minimalistic language, mainly aimed at shell scripting.  Köi is inspired by Rust, Python, JavaScript, Lua and Bash.*  Written in Rust. 
 
 [[ABS Language|https://github.com/abs-lang/abs]] ([abs-lang.org](https://www.abs-lang.org/))-- *ABS is a scripting language that works best when you're scripting on your terminal. It tries to combine the elegance of languages such as Python, or Ruby, to the convenience of Bash.*  Written in Go.
@@ -104,8 +106,6 @@ Related: [[ExternalResources]]
 ## Interactive Shells
 
 This section is for shells which are only interactive -- they do not define a new syntax for programming, i.e. they borrow the syntax from another language or combination of languages.
-
-[[xonsh|http://xon.sh/index.html]] -- *Xonsh is a Python-ish, BASHwards-looking shell language and command prompt. The language is a superset of Python 3.4+ with additional shell primitives that you are used to from Bash and IPython*.  This is focused on the interactive use case, and isn't its own programming language.  It's written in Python and exposes Python to the user.
 
 [[tako|https://takoshell.org/]] -- Fork of xonsh.
 
