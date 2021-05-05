@@ -15,6 +15,10 @@ Related: [[How Interactive Shells Work]]
 
 - [Release of OSH 0.6.pre5](http://www.oilshell.org/blog/2018/10/11.html) -- A long list of the things I had to do to emulate bash!  Not done yet.
 
+### More Threads
+
+- [CLUI: Building a Graphical Command Line](https://news.ycombinator.com/item?id=27052505) (May 2021)
+
 ### Design
 
 - Proposals
