@@ -18,6 +18,8 @@ Related: [[How Interactive Shells Work]]
 ### More Threads
 
 - [CLUI: Building a Graphical Command Line](https://news.ycombinator.com/item?id=27052505) (May 2021)
+  - https://github.com/withfig/autocomplete -- Fig autocomplete specs.
+  - Murex autocomplete: https://murex.rocks/docs/commands/autocomplete.html
 
 ### Design
 
