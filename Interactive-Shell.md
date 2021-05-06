@@ -6,6 +6,10 @@
 * [[Alternative Shells]] -- a big list
 * [[Headless Mode]]
 
+### Other Collections of Links
+
+* http://evmar.github.io/smash/related.html
+
 ### Rich Command Shells
 
 - [[Rich Command Shells|http://waywardmonkeys.org/2014/10/10/rich-command-shells]] ([[Hacker News Comments|https://news.ycombinator.com/item?id=8436309]]) -- Nice article with screenshots!
