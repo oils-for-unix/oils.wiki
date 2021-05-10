@@ -15,9 +15,9 @@ Every language seems to have an internal DSL for shell commands.  This approach 
 
 [[pysh|http://pysh.sourceforge.net/]] -- Dormant project where the author encountered problems in the approach of embedding shell in another language.
 
-[[zx|https://github.com/google/zx]] in node.js, using async/await.  *zx package provides useful wrappers around child_process, escapes arguments and gives sensible defaults.*
+[[zx|https://github.com/google/zx]] in node.js, using async/await.  *zx package provides useful wrappers around child_process, escapes arguments and gives sensible defaults.* JavaScript backticks make it possible to properly escape arguments.
 
-[[Shell in Ruby|http://ruby-doc.org/stdlib-2.3.3/libdoc/shell/rdoc/Shell.html]] -- *It provides users the ability to execute commands with filters and pipes, like sh/csh by using native facilities of Ruby.*  This is in the standard library?
+[[Shell in Ruby|http://ruby-doc.org/stdlib-2.3.3/libdoc/shell/rdoc/Shell.html]] -- *It provides users the ability to execute commands with filters and pipes, like sh/csh by using native facilities of Ruby.*  This is in the standard library? Ruby also has build-in backticks syntax for executing shell commands (susceptible to injection vulnerabilities). 
 
 [[psh in Perl|https://gnp.github.io/psh/]] -- *Perl Shell (psh) combines aspects of bash and other shells with the power of Perl scripting*.  This one is notable because Perl has a heavy influence from shell, sed, and awk.  It appears it's still not close enough.
 
@@ -45,6 +45,7 @@ Every language seems to have an internal DSL for shell commands.  This approach 
 
 [grub2](https://www.gnu.org/software/grub/manual/grub/grub.html#Shell_002dlike-scripting) -- *Shell + bootloader. What could possibly go wrong?*
 
+[julia](https://docs.julialang.org/en/v1/manual/running-external-programs/) —- like Ruby, it has backticks syntax. Unlike Ruby, backticks return a command object, so no escaping of arguments is necessary.
 
 ## Internal Awk DSLs
 
