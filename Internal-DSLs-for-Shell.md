@@ -15,6 +15,8 @@ Every language seems to have an internal DSL for shell commands.  This approach 
 
 [[pysh|http://pysh.sourceforge.net/]] -- Dormant project where the author encountered problems in the approach of embedding shell in another language.
 
+[[zx|https://github.com/google/zx]] in node.js, using async/await.  *zx package provides useful wrappers around child_process, escapes arguments and gives sensible defaults.*
+
 [[Shell in Ruby|http://ruby-doc.org/stdlib-2.3.3/libdoc/shell/rdoc/Shell.html]] -- *It provides users the ability to execute commands with filters and pipes, like sh/csh by using native facilities of Ruby.*  This is in the standard library?
 
 [[psh in Perl|https://gnp.github.io/psh/]] -- *Perl Shell (psh) combines aspects of bash and other shells with the power of Perl scripting*.  This one is notable because Perl has a heavy influence from shell, sed, and awk.  It appears it's still not close enough.
