@@ -13,7 +13,7 @@ Every language seems to have an internal DSL for shell commands.  This approach 
 
 [[sh in Python|https://amoffat.github.io/sh/]] -- *sh is a full-fledged subprocess replacement for [multiple Python versions] that allows you to call any program as if it were a function*.  I wouldn't call this a shell because it doesn't support pipelines and such, but it's an example of programmers preferring the syntax of their language to the syntax of Unix shell.
 
-[[pysh|http://pysh.sourceforge.net/]] -- Dormant project where the author encountered problems in the approach of embedding shell in another language.
+[[pysh|http://pysh.sourceforge.net/]] -- Dormant project where the author encountered problems in the approach: *I no longer believe this approach to shell scripting to be a good solution. pysh's approach is to modify the syntax of python resulting in an uglier, and confusing, language. Maybe someday I'll stumble upon the ``right way'' to implement a shell language, but for now bash is just fine.* (Many years later, I don't agree bash is fine!)
 
 [[zxpy|https://github.com/tusharsadhwani/zxpy]] zx-inspired shell scripting tool in Python.
 
