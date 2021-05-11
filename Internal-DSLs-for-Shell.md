@@ -19,9 +19,23 @@ Every language seems to have an internal DSL for shell commands.  This approach 
 
 ([Feedback on lobste.rs on the differences between these libraries](https://lobste.rs/s/p1hict/zxpy_tool_for_shell_scripting_python#c_8l5pa3))
 
-### More Languages
+### Lisp-y Languages
 
 [[EShell in Emacs Lisp|https://www.gnu.org/software/emacs/manual/eshell.html]] -- A bash-like shell embedded in Emacs.  [[Example Syntax|https://www.emacswiki.org/emacs/EshellForLoop]], [[Mastering EShell|https://www.masteringemacs.org/article/complete-guide-mastering-eshell]].
+
+[[scsh in Scheme|https://scsh.net/]] -- *Scsh has two main components: a process notation for running programs and setting up pipelines and redirections, and a complete syscall library for low-level access to the operating system*.  Oil also aims to have a complete syscall library.
+
+[[inferior-shell in Common Lisp|http://quickdocs.org/inferior-shell/]] -- *This CL library allows you to spawn local or remote processes and shell pipes. It lets me use CL in many cases where I would previously write shell scripts.*
+
+[janet-sh](https://github.com/andrewchambers/janet-sh): DSL/library for concisely running shell commands in [Janet](https://janet-lang.org/). Supports pattern matching on the exit codes of each command in a pipeline.
+
+[[closh|https://github.com/dundalek/closh]] -- *Bash-like shell based on Clojure*.  This may have some of its own syntax, but it also uses Clojure syntax.
+
+[[rash|http://rash-lang.org]] -- Racket #lang for shell scripting and interaction.  Allows pipelines to mix processes and Racket functions, has user-definable pipeline operators, lets you embed normal Racket and shell-style Rash code within each other, and inherits all of Racket's features.
+
+### Other Dynamic Languages
+
+[Julia](https://docs.julialang.org/en/v1/manual/running-external-programs/) —- like Ruby, it has backticks syntax. Unlike Ruby, backticks return a command object, so no escaping of arguments is necessary.
 
 [[zx|https://github.com/google/zx]] in node.js, using async/await.  *zx package provides useful wrappers around child_process, escapes arguments and gives sensible defaults.* JavaScript backticks make it possible to properly escape arguments.
 
@@ -29,31 +43,23 @@ Every language seems to have an internal DSL for shell commands.  This approach 
 
 [[psh in Perl|https://gnp.github.io/psh/]] -- *Perl Shell (psh) combines aspects of bash and other shells with the power of Perl scripting*.  This one is notable because Perl has a heavy influence from shell, sed, and awk.  It appears it's still not close enough.
 
-[[scsh in Scheme|https://scsh.net/]] -- *Scsh has two main components: a process notation for running programs and setting up pipelines and redirections, and a complete syscall library for low-level access to the operating system*.  Oil also aims to have a complete syscall library.
-
-[[inferior-shell in Common Lisp|http://quickdocs.org/inferior-shell/]] -- *This CL library allows you to spawn local or remote processes and shell pipes. It lets me use CL in many cases where I would previously write shell scripts.*
-
 [[forsh in Forth|https://bitbucket.org/cowile/forsh]] -- *forsh is a shell built on top of gforth. It allows one to easily operate a unix-like operating system without leaving the gforth environment*
+
+[grub2](https://www.gnu.org/software/grub/manual/grub/grub.html#Shell_002dlike-scripting) -- *Shell + bootloader. What could possibly go wrong?*
+
+
+### Statically Typed Languages
 
 [[Ammonite-Ops in Scala|http://www.lihaoyi.com/Ammonite/#Ammonite-Ops]] -- *a library to make common filesystem operations in Scala as concise and easy-to-use as from the Bash shell*
 
 [[HSH in Haskell|https://github.com/jgoerzen/hsh/wiki]] -- *HSH is designed to let you mix and match shell expressions with Haskell programs.*
 
-[janet-sh](https://github.com/andrewchambers/janet-sh): DSL/library for concisely running shell commands in [Janet](https://janet-lang.org/). Supports pattern matching on the exit codes of each command in a pipeline.
-
 [[Caml-Shcaml: an OCaml Library for Unix Shell Programming|https://scholar.google.com/scholar?cluster=16784460611035264561&hl]]
 
 [[janestreet/shexp|https://github.com/janestreet/shexp]] -- *Shexp is composed of two parts: a library providing a process monad for shell scripting in OCaml as well as a simple s-expression based shell interpreter. Both provide good debugging support.*
 
-[[closh|https://github.com/dundalek/closh]] -- *Bash-like shell based on Clojure*.  This may have some of its own syntax, but it also uses Clojure syntax.
-
-[[rash|http://rash-lang.org]] -- Racket #lang for shell scripting and interaction.  Allows pipelines to mix processes and Racket functions, has user-definable pipeline operators, lets you embed normal Racket and shell-style Rash code within each other, and inherits all of Racket's features.
 
 [xshell](https://docs.rs/xshell/0.1.8/xshell/) -- *xshell makes it easy to write cross-platform "bash" scripts in Rust*
-
-[grub2](https://www.gnu.org/software/grub/manual/grub/grub.html#Shell_002dlike-scripting) -- *Shell + bootloader. What could possibly go wrong?*
-
-[julia](https://docs.julialang.org/en/v1/manual/running-external-programs/) —- like Ruby, it has backticks syntax. Unlike Ruby, backticks return a command object, so no escaping of arguments is necessary.
 
 ## Internal Awk DSLs
 
