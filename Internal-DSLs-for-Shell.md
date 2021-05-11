@@ -5,7 +5,7 @@
 
 Every language seems to have an internal DSL for shell commands.  This approach is probably OK for small things, but I haven't seen it in the wild in major pieces of software.
 
-[[EShell in Emacs Lisp|https://www.gnu.org/software/emacs/manual/eshell.html]] -- A bash-like shell embedded in Emacs.  [[Example Syntax|https://www.emacswiki.org/emacs/EshellForLoop]], [[Mastering EShell|https://www.masteringemacs.org/article/complete-guide-mastering-eshell]].
+### Python
 
 [[plumbum in Python|https://github.com/tomerfiliba/plumbum]]  -- *The motto of the library is "Never write shell scripts again", and thus it attempts to mimic the shell syntax ("shell combinators") where it makes sense, while keeping it all Pythonic and cross-platform.*
 
@@ -15,9 +15,15 @@ Every language seems to have an internal DSL for shell commands.  This approach 
 
 [[pysh|http://pysh.sourceforge.net/]] -- Dormant project where the author encountered problems in the approach of embedding shell in another language.
 
-[[zx|https://github.com/google/zx]] in node.js, using async/await.  *zx package provides useful wrappers around child_process, escapes arguments and gives sensible defaults.* JavaScript backticks make it possible to properly escape arguments.
-
 [[zxpy|https://github.com/tusharsadhwani/zxpy]] zx-inspired shell scripting tool in Python.
+
+([Feedback on lobste.rs on the differences between these libraries](https://lobste.rs/s/p1hict/zxpy_tool_for_shell_scripting_python#c_8l5pa3))
+
+### More Languages
+
+[[EShell in Emacs Lisp|https://www.gnu.org/software/emacs/manual/eshell.html]] -- A bash-like shell embedded in Emacs.  [[Example Syntax|https://www.emacswiki.org/emacs/EshellForLoop]], [[Mastering EShell|https://www.masteringemacs.org/article/complete-guide-mastering-eshell]].
+
+[[zx|https://github.com/google/zx]] in node.js, using async/await.  *zx package provides useful wrappers around child_process, escapes arguments and gives sensible defaults.* JavaScript backticks make it possible to properly escape arguments.
 
 [[Shell in Ruby|http://ruby-doc.org/stdlib-2.3.3/libdoc/shell/rdoc/Shell.html]] -- *It provides users the ability to execute commands with filters and pipes, like sh/csh by using native facilities of Ruby.*  This is in the standard library? Ruby also has build-in backticks syntax for executing shell commands (susceptible to injection vulnerabilities). 
 
