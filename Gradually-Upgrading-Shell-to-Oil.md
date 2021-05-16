@@ -72,7 +72,7 @@ This breaks more things, and is still subject to change.  That said, I encourage
 
 ## Related
 
-- More motivation for upgrading at [[Why Use Oil?]](https://www.oilshell.org/why.html)
+- More motivation for upgrading: [Why Use Oil?](https://www.oilshell.org/why.html)
 - [[What Is Expected To Run Under OSH]]
 
 
