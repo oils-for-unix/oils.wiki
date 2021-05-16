@@ -42,10 +42,10 @@ The most common one is probably subshell:
 
 shopt --set oil:basic  # enable new Oil behavior (parsing and runtime)
 
-# the new way to write subshells
+# The new way to write subshells
 forkwait { cd /tmp; ls -l }  
 
-# Better.  Saving and restoring state is done with blocks, not processes!
+# Better for the cd case.  Saving and restoring state is done with blocks, not processes!
 cd /tmp { ls -l }            
 
 ```
@@ -77,4 +77,5 @@ This breaks more things, and is still subject to change.  That said, I encourage
 
 - More motivation for upgrading: [Why Use Oil?](https://www.oilshell.org/why.html)
 - [[What Is Expected To Run Under OSH]]
+
 
