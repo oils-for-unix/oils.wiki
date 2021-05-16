@@ -3,6 +3,7 @@ See also:
 - [[How To Test OSH]]
 - [[What Is Expected to Run Under OSH]]
 - [[The Biggest Shell Programs in the World]]
+- [[Gradually Upgrading Shell to Oil]]
 
 ### Already Tested
 
