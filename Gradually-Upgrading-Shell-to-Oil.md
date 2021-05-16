@@ -40,6 +40,8 @@ The most common one is probably subshell:
 # No longer valid
 (cd /tmp; ls -l) 
 
+shopt --set oil:basic  # enable new Oil behavior (parsing and runtime)
+
 # the new way to write subshells
 forkwait { cd /tmp; ls -l }  
 
