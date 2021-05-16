@@ -10,7 +10,7 @@ Optional: change the shebang line to something like `#!/usr/local/bin/osh`.
 
 ### New Features
 
-You can now start using features like `var`, `const`, `setvar`, and `proc`.  You can just write them in the middle of your shell program.
+You can now start using features like `var`, `const`, `setvar`, and `proc`.  You can just write them anywhere in the middle of your shell program!
 
 ```
 const name = 'World'
@@ -23,6 +23,8 @@ proc mycopy(src, dest) {        # named parameters!
 mycopy mytest /tmp              # a proc is just like a shell function
 
 ```
+
+(Note: early in Oil's life, the project was aiming for automatic translation from bash to Oil.  This is no longer a goal, although the work could be revived by an interested party.)
 
 ## Step 2: Add `shopt --set oil:basic` To the Top of Your Program
 
