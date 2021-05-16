@@ -20,6 +20,7 @@ var x = {greeting: "Hello $name"}  # A Python/JavaScript-like dictionary, with s
 
 proc mycopy(src, dest) {        # named parameters!
   cp --verbose "$src" "$dest"   # You still need this quoting, which is ugly
+                                # The next step allows you to get rid of it.
 }
 
 mycopy mytest /tmp              # a proc is just like a shell function
