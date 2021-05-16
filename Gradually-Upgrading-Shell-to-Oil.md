@@ -16,31 +16,58 @@ You can now start using features like `var`, `const`, `setvar`, and `proc`.  You
 const name = 'World'
 var x = {greeting: "Hello $name"}  # A Python/JavaScript-like dictionary, with shell strings!
 
-proc mycopy(src, dest) {  # named parameters!
-  cp --verbose $src $dest
+proc mycopy(src, dest) {        # named parameters!
+  cp --verbose "$src" "$dest"   # You still need this quoting, which is ugly
 }
-```
 
+mycopy mytest /tmp              # a proc is just like a shell function
+
+```
 
 ## Step 2: Add `shopt --set oil:basic` To the Top of Your Program
 
+This breaks a few things, but opens up more features.
+
+See [Shell Language Deprecations](http://www.oilshell.org/release/latest/doc/deprecations.html)
+
+The most common one is probably subshell:
+
+```
+(cd /tmp; ls -l)             # No longer valid
+
+forkwait { cd /tmp; ls -l }  # the new way to write subshells
+
+cd /tmp { ls -l }            # Better
+
+```
+
+In exchange for changing your subshell syntax, you get Python-like expressions in `if` and `while`:
+
+```
+if (x > 0) {
+  echo "$x is positive"
+}
+```
+
+You don't have to remember how to type `[ "$x" -gt 0 ]` or `[[ $x -gt 0 ]]` or `test "$x" -gt 0`, or the differences between them.  Oil has Python-like expressions.
+
+Other changes:
+
+- One of the biggest changes is [Simple Word Evaluation](http://www.oilshell.org/release/latest/doc/simple-word-eval.html).  This means you can now write `cp --verbose $src $dest` without the quotes.
+  - You can also splice an array with `cp --verbose @list_of_files $dest`.  This doesn't mangle your filenames!
+- If you had something like `echo @foo` in your shell script, you should change it to `echo '@foo'` to avoid invoking splicing.  The `@` is only special at the beginning of a word.
 
 
+## Step 3: Run with `bin/oil`
 
-TODO: Fill this out
+This breaks more things, and is still subject to change.  That said, I encourage you  to try it and tell me what happens!  Dozens of people have given feedback on the language and improved it.
 
-
-Good question, I will write something up and post it here!
-
-It will look something like this:
-
-1. Change the shebang line as you say. This may uncover some problems (e.g. `ble.sh` found arithmetic expression bugs when running under OSH)
-   * You can use a bunch of features like var, const, setvar, proc now
-1. Add `shopt --set oil:basic` to the top of your program. This may uncover more problems, and it will also unlock even more new features. Probably the biggest change is quoting / simple word eval.
+[[Where To Send Feedback]]
 
 
 ## Related
 
+- More motivation for upgrading at [[Why Use Oil?]](https://www.oilshell.org/why.html)
 - [[What Is Expected To Run Under OSH]]
 
 
