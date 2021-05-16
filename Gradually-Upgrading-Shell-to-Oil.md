@@ -65,7 +65,7 @@ Other changes:
 
 - One of the biggest changes is [Simple Word Evaluation](http://www.oilshell.org/release/latest/doc/simple-word-eval.html).  This means you can now write `cp --verbose $src $dest` without the quotes.
   - You can also splice an array with `cp --verbose @list_of_files $dest`.  This doesn't mangle your filenames!
-- If you had something like `echo @foo` in your shell script, you should change it to `echo '@foo'` to avoid invoking splicing.  The `@` is only special at the beginning of a word.
+- If you had something like `echo @mylabel` in your shell script, you should change it to `echo '@mylabel'`  (with quotes) to avoid invoking splicing.  The `@` is only special at the beginning of a word.
 
 ## Step 3: Run with `bin/oil`
 
