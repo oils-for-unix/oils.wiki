@@ -26,3 +26,7 @@ TODO: Document these further.
 - `shopt -s parse_dynamic_arith` -- for `(( ${prefix}foo = bar ))`
 - `shopt -s compat_array` -- `${array}` is `${array[0]}`
 
+## Related
+
+- [[Gradually Upgrading Shell to Oil]]
+
