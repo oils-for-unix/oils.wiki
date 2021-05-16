@@ -13,6 +13,8 @@ Optional: change the shebang line to something like `#!/usr/local/bin/osh`.
 You can now start using features like `var`, `const`, `setvar`, and `proc`.  You can just write them anywhere in the middle of your shell program!
 
 ```
+: ${x=default}   # old-style shell code
+
 const name = 'World'
 var x = {greeting: "Hello $name"}  # A Python/JavaScript-like dictionary, with shell strings!
 
@@ -62,10 +64,9 @@ Other changes:
   - You can also splice an array with `cp --verbose @list_of_files $dest`.  This doesn't mangle your filenames!
 - If you had something like `echo @foo` in your shell script, you should change it to `echo '@foo'` to avoid invoking splicing.  The `@` is only special at the beginning of a word.
 
-
 ## Step 3: Run with `bin/oil`
 
-This breaks more things, and is still subject to change.  That said, I encourage you  to try it and tell me what happens!  Dozens of people have given feedback on the language and improved it.
+This breaks more things, and is still subject to change.  That said, I encourage you to try it and tell me what happens!  Dozens of people have given feedback on the language and improved it.
 
 [[Where To Send Feedback]]
 
@@ -74,5 +75,4 @@ This breaks more things, and is still subject to change.  That said, I encourage
 
 - More motivation for upgrading: [Why Use Oil?](https://www.oilshell.org/why.html)
 - [[What Is Expected To Run Under OSH]]
-
 
