@@ -29,6 +29,12 @@ mycopy mytest /tmp              # a proc is just like a shell function
 
 (Note: early in Oil's life, the project was aiming for automatic translation from bash to Oil.  This is no longer a goal, although the work could be revived by an interested party.)
 
+## Run Tests If You Have Them
+
+If you have a test suite for your program, run it with OSH, e.g. `osh foo_test.sh`.
+
+Oil is currently able to run the git test framework, and it may run others.  TODO: Add more to [[Shell Programs That Run Under OSH]].  (Oil should also have its own test framework in the future.)
+
 ## Step 2: Add `shopt --set oil:basic` To the Top of Your Program
 
 This breaks a few things, but opens up more features.
