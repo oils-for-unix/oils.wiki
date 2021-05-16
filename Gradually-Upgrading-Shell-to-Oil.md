@@ -35,11 +35,14 @@ See [Shell Language Deprecations](http://www.oilshell.org/release/latest/doc/dep
 The most common one is probably subshell:
 
 ```
-(cd /tmp; ls -l)             # No longer valid
+# No longer valid
+(cd /tmp; ls -l) 
 
-forkwait { cd /tmp; ls -l }  # the new way to write subshells
+# the new way to write subshells
+forkwait { cd /tmp; ls -l }  
 
-cd /tmp { ls -l }            # Better
+# Better.  Saving and restoring state is done with blocks, not processes!
+cd /tmp { ls -l }            
 
 ```
 
