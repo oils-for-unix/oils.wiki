@@ -17,6 +17,8 @@ Every language seems to have an internal DSL for shell commands.  This approach 
 
 [[zxpy|https://github.com/tusharsadhwani/zxpy]] zx-inspired shell scripting tool in Python.
 
+[[aush|https://github.com/kbd/aush]] - *aush is a Python library to make calling other programs and getting their output as easy as possible. It's intended to be the best possible melding of shell scripting and Python*
+
 ([Feedback on lobste.rs on the differences between these libraries](https://lobste.rs/s/p1hict/zxpy_tool_for_shell_scripting_python#c_8l5pa3))
 
 ### Lisp-y Languages
