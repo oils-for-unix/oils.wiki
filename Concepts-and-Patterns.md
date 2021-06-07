@@ -2,12 +2,15 @@ Things I've Named
 
 
 - Patterns
-  - Table-Map-Concat Pattern
   - Shell Functions / procs
     - Bernstein Chaining / Chain Loading
     - $0 Dispatch Pattern (sudo, xargs -P, find -exec)
+    - "Task file" pattern -- with `runproc`
     - Proc-like: argv -> status, and stdin/stdout/stderr
       - command annotations can tame this generality, but we want proc-like
+  - Table-Map-Concat Pattern
+    - you can add a column to a table in parallel
+  - data dependencies: shell vs. make/Ninja
   - Versionless Interchange Format
     - lines of text, JSON
     - Oil: QSN, QTT ([[QTSV]])
