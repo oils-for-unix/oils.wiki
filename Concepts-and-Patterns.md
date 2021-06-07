@@ -17,6 +17,7 @@ These are meant to help you understand what the Oil language is about, and how t
 - Naming: Oil and metal (big iron).  Plants and animals.
 - *A New Jersey Design with an MIT Implementation Style* (Oil is a mix of practical and principled)
 - *Unix without the 70's style macro processing*
+- Shell is **where software starts** (because it's the language of user space; it bootstraps the rest of the system; all language package managers use it)
 
 ## Concepts
 
