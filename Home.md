@@ -8,6 +8,7 @@ Welcome to the oil wiki!
 - [[Migration Guide]]
 - [[Where To Send Feedback]]
 - [[Why Use Oil?]]
+- [[Concepts and Patterns]]
 
 ## For Developers
 
