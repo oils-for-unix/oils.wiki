@@ -28,13 +28,14 @@ These are meant to help you understand what the Oil language is about, and how t
   - Shell, Unix kernel, Plan 9, REST, etc.
 - String Safety: proper escaping.  (sort of an analogy to memory safety)
 
-- Implementation Concepts
-  - Lossless Syntax Tree
-  - Lexer Modes (for principled parsing)
-  - Lexing as non-recursive and parsing as recursive
-  - Coprocesses
-    - stateful: headless mode
-    - stateless: capers (not implemented yet)
+### Implementation Concepts
+
+- Lossless Syntax Tree
+- Lexer Modes (for principled parsing)
+- Lexing as non-recursive and parsing as recursive
+- Coprocesses
+  - stateful: headless mode
+  - stateless: capers (not implemented yet)
 
 
 ## Shell Programming Patterns
