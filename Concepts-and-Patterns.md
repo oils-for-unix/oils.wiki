@@ -8,7 +8,7 @@ These are meant to help you understand what the Oil language is about, and how t
 
 - Oil is our upgrade path from bash to a better language and runtime. (the evolutionary view)
 - It's for Python and JavaScript users who avoid shell. (the clean slate view)
-- Shell is the language of **heterogeneity** and **diversity** (different languages, different evaluation models, different performance characteristics)
+- Shell is the language of **heterogeneity** and **diversity** (a mix of languages, evaluation models, devices, operating systems, networks, performance characteristics, etc.)
 - Shell is about **ad hoc reuse**.  It's for gluing together things that weren't meant to be glued together.  Oil lets you do this correctly.
 - Shell is the language of process-based concurrency.  It can use all your cores.
 - Shell is a "meta-language" -- in a few senses.  Generating source code in other languages.  Building source code.  Measuring the output of running programs.
