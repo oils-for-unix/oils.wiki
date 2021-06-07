@@ -12,9 +12,9 @@ These are meant to help you understand what the Oil language is about, and how t
 - It's for Python and JavaScript users who avoid shell. (the clean slate view)
 - Shell is the language of **heterogeneity** and **diversity** (a mix of languages, evaluation models, devices, operating systems, networks, performance characteristics, etc.)
 - Shell is about **ad hoc reuse**.  It's for gluing together things that weren't meant to be glued together.  Oil lets you do this correctly.
-- Shell is the language of process-based concurrency.  It can use all your cores.
+- Shell is the language of **process-based concurrency**.  It can use all your cores.
 - It's for describing the architecture of distributed systems: **processes** and **ports**.
-- Shell is a "meta-language" -- in a few senses.  Generating source code in other languages.  Building source code.  Measuring the output of running programs.
+- Shell is a **"meta-language"** -- in a few senses.  Generating source code in other languages.  Building source code.  Measuring the output of running programs.
 - *The shitty language rehabilitation project*: Oil lets you make your "devops sludge" nicer, incrementally.  Old sludge: sh, make, awk, m4.  New sludge: YAML, JSON, Go templates, etc.
 - Naming: Oil and metal (big iron).  Plants and animals.
 - *A New Jersey Design with an MIT Implementation Style* (Oil is a mix of practical and principled)
