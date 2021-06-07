@@ -1,4 +1,23 @@
+# Slogans, Concepts, Patterns, and Fallacies
+
 Things I've Named
+
+These are meant to help you understand what the Oil language is about, and how to program in it!
+
+## Slogans
+
+- Oil is our upgrade path from bash to a better language and runtime.
+- It's for Python and JavaScript users who avoid shell.
+- Shell is the language of **heterogeneity**.  It's for gluing together things that weren't meant to be glued together.
+- Shell is the language of process-based concurrency.  It can use all your cores.
+- Shell is a "meta-language" -- in a few senses.  Generating source code in other languages.  Building source code.  Measuring the output of running programs.
+
+
+## Concepts
+
+- Perlis-Thompson Principle
+  - Shell, Unix kernel, Plan 9, REST, etc.
+- String Safety: proper escaping.  (sort of an analogy to memory safety)
 
 
 - Patterns
@@ -19,9 +38,6 @@ Things I've Named
     - lines of text, JSON
     - Oil: QSN, QTT ([[QTSV]])
   - Feature Detection, not Version Detection
-- Perlis-Thompson Principle
-  - Shell, Unix kernel, Plan 9, REST, etc.
-- String Safety: proper escaping.  (sort of an analogy to memory safety)
 - Implementation
   - Lossless Syntax Tree
   - Lexer Modes (for principled parsing)
@@ -29,5 +45,11 @@ Things I've Named
   - Coprocesses
     - stateful: headless mode
     - stateless: capers (not implemented yet)
+
+## Fallacies
+
+- The Python replaces shell fallacy.  It's not either-or.  The unix philosophy is for shell to invoke tools in Python.
+- PHP straight-line code fallacy.  However we often **want** this!  We want people to have simple ways of reasoning.
+- Fine-grained types are always better (from a code perspective, but not from a systems/architecture perspective)
 
 
