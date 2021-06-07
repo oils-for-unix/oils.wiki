@@ -14,7 +14,7 @@ These are meant to help you understand what the Oil language is about, and how t
 - Shell is a "meta-language" -- in a few senses.  Generating source code in other languages.  Building source code.  Measuring the output of running programs.
 - Oil lets you make your "devops sludge" nicer, incrementally.  Old sludge: sh, make, awk, m4.  New sludge: YAML, JSON, Go templates, etc.
 - Naming: Oil and metal (big iron).  Plants and animals.
-- *A New Jersey Design with an MIT Style*
+- *A New Jersey Design with an MIT Implementation Style*
 
 ## Concepts
 
