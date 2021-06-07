@@ -21,6 +21,7 @@ Things I've Named
   - Feature Detection, not Version Detection
 - Perlis-Thompson Principle
   - Shell, Unix kernel, Plan 9, REST, etc.
+- String Safety: proper escaping.  (sort of an analogy to memory safety)
 - Implementation
   - Lossless Syntax Tree
   - Lexer Modes (for principled parsing)
