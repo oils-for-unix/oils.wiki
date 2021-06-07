@@ -65,6 +65,7 @@ These are meant to help you understand what the Oil language is about, and how t
 - PHP straight-line code fallacy.  However we often **want** this!  We want people to have simple ways of reasoning.
 - Fine-grained types are always better (from a code perspective, but not from a systems/architecture perspective)
 - Processes are slow fallacy
-- Strings are slow fallacy (examples: grep, etc.  I think QTT is good too)
+- Strings are slow fallacy (examples: grep, etc.  I think QTT has advantages over graphs of objects in memory too)
+
 
 
