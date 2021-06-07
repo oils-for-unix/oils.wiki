@@ -40,7 +40,7 @@ These are meant to help you understand what the Oil language is about, and how t
       - command annotations can tame this generality, but we want proc-like
     - Proc as function: stdout is the "return value" (like Elvish).  Return value
       is for errors.
-  - Table-Map-Concat Pattern
+  - Parallel Task-Row-Result-Column Pattern
     - you can add a column to a table in parallel
   - data dependencies: shell vs. make/Ninja
   - Versionless Interchange Format
