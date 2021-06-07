@@ -22,11 +22,12 @@ These are meant to help you understand what the Oil language is about, and how t
 
 ## Concepts
 
-- Policy vs. Mechanism; Control Plane vs. Data Plane.
-  * Shell is about policies and the control plane.
 - Perlis-Thompson Principle
   - Shell, Unix kernel, Plan 9, REST, etc.
 - String Safety: proper escaping.  (sort of an analogy to memory safety)
+- Process Based Concurrency
+- Policy vs. Mechanism; Control Plane vs. Data Plane.
+  * Shell is about policies and the control plane.
 
 ### Implementation Concepts
 
