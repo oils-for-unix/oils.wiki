@@ -63,4 +63,7 @@ These are meant to help you understand what the Oil language is about, and how t
 - The Python replaces shell fallacy.  It's not either-or.  The unix philosophy is for shell to invoke tools in Python.
 - PHP straight-line code fallacy.  However we often **want** this!  We want people to have simple ways of reasoning.
 - Fine-grained types are always better (from a code perspective, but not from a systems/architecture perspective)
+- Processes are slow fallacy
+- Strings are slow fallacy (examples: grep, etc.  I think QTT is good too)
+
 
