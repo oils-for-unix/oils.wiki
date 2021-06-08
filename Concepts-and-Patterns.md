@@ -60,6 +60,10 @@ These are meant to help you understand what the Oil language is about, and how t
   - Oil: QSN, QTT ([[QTSV]])
 - Feature Detection, not Version Detection
 
+## Anti-Patterns
+
+- The YAML problem.  The sh-in-{yaml,docker,systemd,chef,vagrant,python} problem.
+
 ## Fallacies
 
 - Shell is a bad language.  It used to be, but Oil made it good! :)
