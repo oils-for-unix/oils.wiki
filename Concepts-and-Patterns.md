@@ -29,6 +29,7 @@ These are meant to help you understand what the Oil language is about, and how t
 - Process Based Concurrency
 - Policy vs. Mechanism; Control Plane vs. Data Plane.
   * Shell is about policies and the control plane.
+- REPL as a debugger for distributed state (since conventional debuggers don't work)
 
 ### Implementation Concepts
 
@@ -38,7 +39,6 @@ These are meant to help you understand what the Oil language is about, and how t
 - Coprocesses
   - stateful: headless mode
   - stateless: capers (not implemented yet)
-
 
 ## Shell Programming Patterns
 
@@ -67,6 +67,11 @@ These are meant to help you understand what the Oil language is about, and how t
 - Fine-grained types are always better (from a code perspective, but not from a systems/architecture perspective)
 - Processes are slow fallacy
 - Strings are slow fallacy (examples: grep, etc.  I think QTT has advantages over graphs of objects in memory too)
+- You can't extend your type system across the network
+  - distributed upgrade problem
+  - language heterogeneity problem (and "old code" problem)
+  - Google felt these scaling limits
+
 
 
 
