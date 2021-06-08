@@ -70,7 +70,9 @@ These are meant to help you understand what the Oil language is about, and how t
 - You can't extend your type system across the network
   - distributed upgrade problem
   - language heterogeneity problem (and "old code" problem)
-  - Google felt these scaling limits
+  - Google felt these scaling limits.  protobufs worked well, to a point
+
+
 
 
 
