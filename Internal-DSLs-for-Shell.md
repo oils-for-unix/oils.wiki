@@ -67,6 +67,8 @@ Every language seems to have an internal DSL for shell commands.  This approach 
 
 [[FuncShell – A Haskell-based alternative to awk|https://news.ycombinator.com/item?id=14236830]] -- Also has links to [[sqawk|https://github.com/dbohdan/sqawk]] in SQL, [[luawk|https://github.com/HeinrichHartmann/luawk]] in Lua.
 
+[myawk: shell/AWK/Perl-like scripting in OCaml](http://okmij.org/ftp/ML/myawk/index.html) -- by Oleg.  *The library myawk is a small OCaml library for quick, rough and ready scripts. It is meant as a lightweight and less idiosyncratic replacement for AWK (let alone Perl) -- and also as an exploration and demonstration of a better alternative to shell pipes.* Numerous familiar complaints about shell on this page too!
+
 ## Internal Build Tool DSLs
 
 As with shells, each language community has explored idea of using their language to express build rules.
