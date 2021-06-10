@@ -87,6 +87,8 @@ Related: [[ExternalResources]]
 
 [[Bish|https://github.com/tdenniston/bish]] -- *Bish is a lightweight language created to bring shell scripting into the 21st century. It gives programmers the comfort of modern syntax but compiles to Bash*.  Written in C++.  Looks more like JavaScript than a shell though.
 
+[[daudin|https://github.com/terrycojones/daudin]] -- `daudin` is a UNIX command-line shell based on Python. The aim is to provide an interactive shell that is as convenient to use as the regular shell (in particular providing pipelines) but which has Python as its programming language. By default, `daudin` will use your `SHELL` environment variable (with a `-c` argument) as the shell to execute non-Python commands with.
+
 [[shok|http://shok.io/]] ([[Github|https://github.com/nfomon/shok]]) -- Cross-platform shell, appears to be dormant as of 2014.  [[Hacker News Thread|https://news.ycombinator.com/item?id=6978496]].  Written in C++ (with Boost), and some Python.
 
 [[es shell|https://wryun.github.io/es-shell/]] -- "A shell with higher order functions".  Based on Lisp and has garbage collection.  Influenced by the rc shell.
