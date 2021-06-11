@@ -1,4 +1,4 @@
-# Oil Slogans, Concepts, Patterns, and Fallacies
+# Oil Slogans, Concepts, Patterns, Anti-Patterns, and Fallacies
 
 Things I've Named
 
