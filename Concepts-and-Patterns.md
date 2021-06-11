@@ -30,6 +30,9 @@ These are meant to help you understand what the Oil language is about, and how t
 - Policy vs. Mechanism; Control Plane vs. Data Plane.
   * Shell is about policies and the control plane.
 - REPL as a debugger for distributed state (since conventional debuggers don't work)
+- Principle of Least Power (from Tim Berners-Lee)
+  - this has to do with remote code.  Division between HTML, JavaScript, and CSS.
+  - use eggex where possible 
 
 ### Implementation Concepts
 
@@ -63,6 +66,11 @@ These are meant to help you understand what the Oil language is about, and how t
 ## Anti-Patterns
 
 - The YAML problem.  The sh-in-{yaml,docker,systemd,chef,vagrant,python} problem.
+- Whitespace Joining Antipattern
+  - SSH quoting
+  - eval builtin
+  - echo builtin
+
 
 ## Fallacies
 
