@@ -2,7 +2,7 @@ Up: [[Structured Data in Oil]]
 
 I've mentioned to several people that Oil will have a **table data structure** influenced by the [[R language|https://www.r-project.org/about.html]] for statistical computing.
 
-Why add tables to Oil?  The slogan I'm using is that **the output of "ls" and "ps" are both tables**.  It would be nice to have a uniform way of selecting columns, filtering rows with boolean expression, sorting by a columns, making histograms, etc.
+Why add tables to Oil?  The slogan I'm using is that **the output of "ls" and "ps" are both tables** ([blog post](https://www.oilshell.org/blog/2018/11/30.html#why-write-about-data-frames)).  It would be nice to have a uniform way of selecting columns, filtering rows with boolean expression, sorting by a columns, making histograms, etc.
 
 Why will they be influenced by R?  Because R is a language built around tables (**data frames** in R terminology).  That is, it uses the data model of **heterogeneous typed columns** (contrast with Matlab, which is based on homogeneous vectors/matrices, and Mathematica, which is based on Lisp-like symbols).
 
