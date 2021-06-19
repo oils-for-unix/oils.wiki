@@ -83,6 +83,11 @@ Related: [[ExternalResources]]
 
 [mrsh](https://mrsh.sh/) --  *A minimal POSIX shell*, which is structured as a library and a `/bin/sh` that consumes it.  Written in C99.
 
+[toysh](http://landley.net/toybox/) is part of toybox (written in C).  Note: busybox has forks of ash (Almquist shell) and hush.
+
+[GSH: A POSIX Shell for Windows](https://github.com/AdaCore/gsh) -- *GSH is an implementation of a POSIX shell developed for the Windows platform. The aim of the project is to provide an efficient UNIX shell instantiation for Windows, for non interactive usage.*  Written in Ada!  Event: <https://archive.fosdem.org/2019/schedule/event/ada_shell/>
+
+
 ## Dormant/Historical
 
 [[Bish|https://github.com/tdenniston/bish]] -- *Bish is a lightweight language created to bring shell scripting into the 21st century. It gives programmers the comfort of modern syntax but compiles to Bash*.  Written in C++.  Looks more like JavaScript than a shell though.
