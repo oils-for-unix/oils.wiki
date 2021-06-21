@@ -63,6 +63,12 @@ These are meant to help you understand what the Oil language is about, and how t
   - Oil: QSN, QTT ([[QTSV]])
 - Feature Detection, not Version Detection
 
+## Terms
+
+- procs
+- "first word" -- external binary, builtin, or proc.  (No alias in Oil)
+
+
 ## Anti-Patterns
 
 - The YAML problem.  The sh-in-{yaml,docker,systemd,chef,vagrant,python} problem.
