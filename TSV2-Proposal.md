@@ -2,6 +2,8 @@ Up: [[Structured Data in Oil]]
 
 Related: [[CSTR Proposal]]
 
+Newer: [[QTT]]
+
 8/2020 Update: TSV2 is not yet implemented, but it will likely be called QTSV.  It uses QSN (Quoted String Notation) as a building block.
 
 ### Short Description
