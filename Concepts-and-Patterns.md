@@ -1,4 +1,4 @@
-# Oil Slogans, Fallacies, Concepts, Patterns, and Anti-Patterns
+# Unix Shell: Slogans, Fallacies, Concepts, Patterns, and Anti-Patterns
 
 **UNDER CONSTRUCTION**
 
