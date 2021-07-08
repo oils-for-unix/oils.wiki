@@ -4,6 +4,8 @@
 
 This page is about **how to understand shell**. 
 
+Related: [[Patterns and Anti-Patterns]]
+
 ## Slogans
 
 - Shell is **now a good language**
