@@ -41,7 +41,7 @@ Related: [[Patterns and Anti-Patterns]]
 
 - Perlis-Thompson Principle
   - Shell, Unix kernel, Plan 9, REST, etc.
-- String Safety: proper escaping.  (sort of an analogy to memory safety)
+- String Safety aka String Hygiene: proper escaping.  (sort of an analogy to memory safety)
 - Process Based Concurrency
 - Policy vs. Mechanism; Control Plane vs. Data Plane.
   * Shell is about policies and the control plane.
