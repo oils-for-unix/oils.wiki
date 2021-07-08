@@ -23,6 +23,20 @@ These are meant to help you understand what the Oil language is about, and how t
 - Shell is **where software starts** (because it's the language of user space; it bootstraps the rest of the system; all language package managers use it)
 - Unix programming as **woodworking** (jigs are wood, etc.): <https://oilshell.zulipchat.com/#narrow/stream/266575-blog-ideas/topic/Unix.20Programming.20As.20Woodworking>
 
+
+## Fallacies
+
+- Shell is a bad language.  It used to be, but Oil made it good! :)
+- The Python replaces shell fallacy.  It's not either-or.  The unix philosophy is for shell to invoke tools in Python.
+- PHP straight-line code fallacy.  However we often **want** this!  We want people to have simple ways of reasoning.
+- Fine-grained types are always better (from a code perspective, but not from a systems/architecture perspective)
+- Processes are slow fallacy
+- Strings are slow fallacy (examples: grep, etc.  I think QTT has advantages over graphs of objects in memory too)
+- You can't extend your type system across the network
+  - distributed upgrade problem
+  - language heterogeneity problem (and "old code" problem)
+  - Google felt these scaling limits.  protobufs worked well, to a point
+
 ## Concepts
 
 - Perlis-Thompson Principle
@@ -78,23 +92,4 @@ These are meant to help you understand what the Oil language is about, and how t
   - SSH quoting
   - eval builtin
   - echo builtin
-
-
-## Fallacies
-
-- Shell is a bad language.  It used to be, but Oil made it good! :)
-- The Python replaces shell fallacy.  It's not either-or.  The unix philosophy is for shell to invoke tools in Python.
-- PHP straight-line code fallacy.  However we often **want** this!  We want people to have simple ways of reasoning.
-- Fine-grained types are always better (from a code perspective, but not from a systems/architecture perspective)
-- Processes are slow fallacy
-- Strings are slow fallacy (examples: grep, etc.  I think QTT has advantages over graphs of objects in memory too)
-- You can't extend your type system across the network
-  - distributed upgrade problem
-  - language heterogeneity problem (and "old code" problem)
-  - Google felt these scaling limits.  protobufs worked well, to a point
-
-
-
-
-
 
