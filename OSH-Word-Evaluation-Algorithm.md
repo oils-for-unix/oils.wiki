@@ -1,3 +1,5 @@
+**OBSOLETE**, See <http://www.oilshell.org/release/latest/doc/simple-word-eval.html>
+
 This page documents a portion of the OSH implementation.  It differs significantly from other shells in this respect.
 
 - They tend to use a **homogeneous tree** with various flags on nodes (e.g. `nosplit`, `assignment`, etc.).
