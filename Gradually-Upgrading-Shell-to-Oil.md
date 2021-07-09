@@ -85,5 +85,6 @@ This breaks more things, and is still subject to change.  That said, I encourage
 - More motivation for upgrading: [Why Use Oil?](https://www.oilshell.org/why.html)
 - [Oil Language Idioms](http://www.oilshell.org/release/latest/doc/idioms.html): nicer ways to write code
 - [[What Is Expected To Run Under OSH]]
+- Older: [[Migration Guide]] (Is there anything on this page we should rescue?  Probably `strict:all`)
 
 
