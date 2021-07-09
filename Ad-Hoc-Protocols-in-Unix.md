@@ -16,6 +16,5 @@ Related: [[Unix Tools]]
 
 ### Code over Pipes
 
-- `eval $(ssh-agent)`
-  - The pedantic way would be to double-quote the command substitution.
+- `eval "$(ssh-agent)"`
 - `gcc -M` sends a Makefile fragment
