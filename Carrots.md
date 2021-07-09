@@ -1,3 +1,5 @@
+Related: [[Why Use Oil?]]
+
 ### Why should anyone use OSH over bash?
 
 - **Removed many bash warts** (e.g. with arrays and arithmetic) while still maintaining high compatibility
