@@ -5,12 +5,12 @@ Welcome to the oil wiki!
 - [[How To Test OSH]]
 - [[Shell Programs That Run Under OSH]]
 - [[Oil Deployments]]
-- [[Migration Guide]]
+- [[Migration Guide]] / [[Gradually Upgrading Shell to Oil]]
 - [[Where To Send Feedback]]
 - [[Why Use Oil?]]
 - Shell Advocacy
-  - How to understand shell:  [[Slogans, Fallacies, and Concepts]]
-  - How to use shell: [[Patterns and Anti-Patterns]]
+  - How to understand shell:  [[Slogans, Fallacies, and Concepts]] (under construction)
+  - How to use shell: [[Patterns and Anti-Patterns]] (under construction)
 
 ## For Developers
 
