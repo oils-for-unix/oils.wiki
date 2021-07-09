@@ -4,6 +4,11 @@ This page is about **how to use shell**.
 
 Related: [[Slogans, Fallacies, and Concepts]]
 
+## Terms
+
+- procs
+- "first word" -- external binary, builtin, or proc.  (No alias in Oil)
+
 ## Shell Programming Patterns
 
 - Shell Functions / procs
@@ -19,15 +24,11 @@ Related: [[Slogans, Fallacies, and Concepts]]
 - PPPT: Parameterized Parallel Process Table
   - you can add a column to a table in parallel
 - data dependencies: shell vs. make/Ninja
-- Versionless Interchange Format
-  - lines of text, JSON
-  - Oil: QSN, QTT ([[QTSV]])
-- Feature Detection, not Version Detection
-
-## Terms
-
-- procs
-- "first word" -- external binary, builtin, or proc.  (No alias in Oil)
+- Software Evolution
+  - Versionless Interchange Format
+    - lines of text, JSON
+    - Oil: QSN, QTT ([[QTSV]])
+  - Feature Detection, not Version Detection
 
 
 ## Anti-Patterns
