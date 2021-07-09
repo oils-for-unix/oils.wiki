@@ -1,5 +1,3 @@
-# Patterns and Anti-Patterns
-
 **UNDER CONSTRUCTION**
 
 This page is about **how to use shell**.
