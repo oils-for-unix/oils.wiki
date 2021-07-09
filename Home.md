@@ -21,9 +21,10 @@ Welcome to the oil wiki!
 - [[Git Tips|GitTips]] -- Patterns for using Git on this project.
 - [[Testing the Interactive Shell]] -- a bunch of manual test cases
 - [[Debugging Completion Scripts]] -- the useful `--debug-file` flag!
-- [[Using Zephyr ASDL]]
-- [[Implementing the Oil Expression Language]]
-- [[Fish Oil Brainstorming]]
+- Collaborations
+  - [[Using Zephyr ASDL]]
+  - [[Implementing the Oil Expression Language]]
+  - [[Fish Oil Brainstorming]]
 
 Docs and Writing:
 
@@ -39,7 +40,7 @@ Other:
 Implementation Details
 
 - [[Signal Handling in Oil]]
-- [[OSH Word Evaluation Algorithm]] -- `shopt -s simple_word_eval`
+- [[OSH Word Evaluation Algorithm]] -- `shopt -s simple_word_eval` (obsolete)
 
 ## Reference
 
@@ -52,8 +53,8 @@ Implementation Details
 
 * [[Coprocess Protocol Proposal]]
 * [[Shellac Protocol Proposal]] -- for shell-independent command-line completion.
-* [[TSV2 Proposal]]
-* [[CSTR Proposal]]
+* [[QTT]] (old: [[TSV2 Proposal]])
+* [[QSN]] (old: [[CSTR Proposal]])
 
 ## Other Designs
 
