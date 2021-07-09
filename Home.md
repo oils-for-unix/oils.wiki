@@ -2,12 +2,13 @@ Welcome to the oil wiki!
 
 ## For Users 
 
+- [[Where To Send Feedback]]
 - [[How To Test OSH]]
 - [[Shell Programs That Run Under OSH]]
 - [[Oil Deployments]]
 - [[Migration Guide]] / [[Gradually Upgrading Shell to Oil]]
-- [[Where To Send Feedback]]
-- [[Why Use Oil?]]
+- Drafts
+  - [[Why Use Oil?]] / [[Carrots]]
 - Shell Advocacy
   - How to understand shell:  [[Slogans, Fallacies, and Concepts]] (under construction)
   - How to use shell: [[Patterns and Anti-Patterns]] (under construction)
@@ -33,7 +34,7 @@ Docs and Writing:
 
 Other:
 
-- [[Project Goals]] / [[Carrots]]
+- [[Project Goals]] 
 
 Implementation Details
 
