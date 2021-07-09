@@ -8,7 +8,6 @@ Welcome to the oil wiki!
 - [[Migration Guide]]
 - [[Where To Send Feedback]]
 - [[Why Use Oil?]]
-- [[Concepts and Patterns]]
 - Shell Advocacy
   - How to understand shell:  [[Slogans, Fallacies, and Concepts]]
   - How to use shell: [[Patterns and Anti-Patterns]]
