@@ -1,5 +1,7 @@
 (work in progress)
 
+NEWER: [[Gradually Upgrading Shell to Oil]] (TODO: Consolidate these)
+
 ### Test Whether Your Scripts Parse
 
 If you have a big repo of shell scripts, a quick and easy test for "smoke test" for compatibility is:
