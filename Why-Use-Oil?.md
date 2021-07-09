@@ -1,5 +1,7 @@
 (This is a draft of [Why Use Oil?](http://www.oilshell.org/why.html))
 
+Related: [[Carrots]]
+
 ### For Users Who Want a Compatible Shell
 
 * Oil runs your existing POSIX shell scripts and bash scripts.  It doesn't fragment your codebase and contributors into distinct languages.
