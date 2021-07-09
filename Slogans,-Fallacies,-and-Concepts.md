@@ -7,10 +7,10 @@ Related: [[Patterns and Anti-Patterns]]
 
 ## Slogans
 
+- Oil is our upgrade path from bash to a better language and runtime. (the evolutionary view)
+- It's also for Python and JavaScript users who avoid shell. (the clean slate view)
 - Shell is **now a good language**
   - *Unix without the 70's style macro processing*
-- Oil is our upgrade path from bash to a better language and runtime. (the evolutionary view)
-- It's for Python and JavaScript users who avoid shell. (the clean slate view)
 - Shell is the language of **heterogeneity** and **diversity** (a mix of languages, evaluation models, devices, operating systems, networks, performance characteristics, etc.)
 - Shell is about **ad hoc reuse**.  It's for gluing together things that weren't meant to be glued together.  Oil lets you do this correctly.
 - Shell is the language of **process-based concurrency**.  It can use all your cores.
