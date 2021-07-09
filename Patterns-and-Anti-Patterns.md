@@ -16,7 +16,7 @@ Related: [[Slogans, Fallacies, and Concepts]]
     - command annotations can tame this generality, but we want proc-like
   - Proc as function: stdout is the "return value" (like Elvish).  Return value
     is for errors.
-- (Parallel) Task-Row-Result-Column Pattern
+- PPPT: Parameterized Parallel Process Table
   - you can add a column to a table in parallel
 - data dependencies: shell vs. make/Ninja
 - Versionless Interchange Format
