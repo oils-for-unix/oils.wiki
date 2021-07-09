@@ -1,6 +1,6 @@
-oil: Lexical State.  RHS of = is expression mode.  TODO: Fill out the the rule: = ( ) [ ], vs [ first.
+Oil: <http://www.oilshell.org/release/latest/doc/command-vs-expression-mode.html>
 
-elvish: prefix syntax for arithmetic.  So there's only one mode?  Code can get lispy because () is command substitution.
+elvish: Prefix syntax for arithmetic.  So there's only one mode?  Code can get lispy because () is command substitution.
 
 
 [[Oh Syntax Comparison|https://htmlpreview.github.io/?https://raw.githubusercontent.com/michaelmacinnis/oh/master/doc/comparison.html]]
