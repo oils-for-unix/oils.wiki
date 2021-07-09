@@ -93,6 +93,7 @@ Implementation Details
 
 - [[Feature Detection Is Better than Version Detection]]
 - [[Language Composition Bestiary]]
+  - [[Ad Hoc Protocols in Unix]]
 - [[Exhaustive Test Suite]]
 
 ## Blog Themes / Post Ideas 
