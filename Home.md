@@ -73,28 +73,20 @@ Implementation Details
 
 ## Programming Language Implementation
 
-[[Parsing Case Studies|ParsingCaseStudies]] -- What algorithms and tools do production-quality languages use for parsing?
-
-[[Bootstrapping Case Studies|BootstrappingCaseStudies]] -- How are languages bootstrapped?
-
-[[Lossless Syntax Tree Pattern]]
-
-[[Language Subsets]] -- an abstract but practical way of specifying a language
-
-[[Compact AST Representation]]
-
-[[Architecture of Various Interpreters]]
-
-[[Implementing Debuggers]]
+- [[Parsing Case Studies|ParsingCaseStudies]] -- What algorithms and tools do production-quality languages use for parsing?
+- [[Bootstrapping Case Studies|BootstrappingCaseStudies]] -- How are languages bootstrapped?
+- [[Lossless Syntax Tree Pattern]]
+- [[Language Subsets]] -- an abstract but practical way of specifying a language
+- [[Compact AST Representation]]
+- [[Architecture of Various Interpreters]]
+- [[Implementing Debuggers]]
 
 ## Programming Language Design
 
 - [[Language Data Models]]
 - [[Language Design and Theory of Computation]]
-
-
 - [[Metaprogramming]]
-- [[Metaprogramming Use Cases]]
+  - [[Metaprogramming Use Cases]]
 - [[Partial Evaluation]]
 
 ## Programming Patterns
