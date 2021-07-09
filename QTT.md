@@ -1,11 +1,11 @@
 # QTT: Quoted, Typed Tables
 
 * Older: [[TSV2 Proposal]]
+* Official docs under construction: <http://www.oilshell.org/release/latest/doc/qtt.html>
 
 ## Links
 
 * Related: [[QSN]]
-* Official docs TODO
 
 ## Issues
 
