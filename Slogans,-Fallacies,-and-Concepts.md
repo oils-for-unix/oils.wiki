@@ -1,4 +1,3 @@
-# Slogans, Fallacies, and Concepts
 
 **UNDER CONSTRUCTION**
 
