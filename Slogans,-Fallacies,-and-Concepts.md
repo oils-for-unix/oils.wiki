@@ -40,17 +40,25 @@ Related: [[Patterns and Anti-Patterns]]
 
 ## Concepts
 
-- Perlis-Thompson Principle
-  - Shell, Unix kernel, Plan 9, REST, etc.
 - String Safety aka String Hygiene: proper escaping.  (sort of an analogy to memory safety)
 - Process Based Concurrency
 - Policy vs. Mechanism; Control Plane vs. Data Plane.
   * Shell is about policies and the control plane.
 - REPL as a debugger for distributed state (since conventional debuggers don't work)
+- Code- vs. Data- Centric.  Unix is Data-Centric.  Windows, iOS, Android, and the cloud are code-centric. 
+
+### Software Architecture Principles
+
+- Perlis-Thompson Scaling Principle
+  - Shell, Unix kernel, Plan 9, REST, etc.
 - Principle of Least Power (from Tim Berners-Lee)
   - this has to do with remote code.  Division between HTML, JavaScript, and CSS.
   - use eggex where possible 
-- Code- vs. Data- Centric.  Unix is Data-Centric.  Windows, iOS, Android, and the cloud are code-centric. 
+- Extensibility Principle (TODO: need a name for this)
+  - Browser features should be explainable in JavaScript: [Extensible Web Manifesto](https://extensiblewebmanifesto.org/)
+  - SQL features should be explainable in SQL: [Against SQL](https://scattered-thoughts.net/writing/against-sql/).  Good example of flink windowing vs SQL windowing.  SQL windowing is hard-coded and even requires custom syntax (somewhat like shell's string operators!)
+- End-to-End Principle
+
 
 ### Implementation Concepts
 
