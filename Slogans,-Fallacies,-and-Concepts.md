@@ -50,6 +50,7 @@ Related: [[Patterns and Anti-Patterns]]
 - Principle of Least Power (from Tim Berners-Lee)
   - this has to do with remote code.  Division between HTML, JavaScript, and CSS.
   - use eggex where possible 
+- Code- vs. Data- Centric.  Unix is Data-Centric.  Windows, iOS, Android, and the cloud are code-centric. 
 
 ### Implementation Concepts
 
