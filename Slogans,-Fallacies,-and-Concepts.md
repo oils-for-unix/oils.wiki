@@ -46,6 +46,7 @@ Related: [[Patterns and Anti-Patterns]]
   * Shell is about policies and the control plane.
 - REPL as a debugger for distributed state (since conventional debuggers don't work)
 - Code- vs. Data- Centric.  Unix is Data-Centric.  Windows, iOS, Android, and the cloud are code-centric. 
+- **Situated Language** (via Rich Hickey and Clojure).  Some programs are entangled with the world, and entangled with data.  The model has to be discovered and can't be planned up front.  Shell scripts have this flavor and Oil is a good language for such programs.
 
 ### Software Architecture Principles
 
