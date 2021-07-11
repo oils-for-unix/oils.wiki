@@ -20,7 +20,7 @@ Related: [[Patterns and Anti-Patterns]]
 - Naming: Oil and metal (big iron).  Plants and animals.
 - *A New Jersey Design with an MIT Implementation Style* (Oil is a mix of practical and principled)
 - Shell is **where software starts** (because it's the language of user space; it bootstraps the rest of the system; all language package managers use it)
-- Unix programming as **woodworking** (jigs are wood, etc.): <https://oilshell.zulipchat.com/#narrow/stream/266575-blog-ideas/topic/Unix.20Programming.20As.20Woodworking>
+- [Unix Programming Is Like Woodworking](https://www.oilshell.org/blog/2021/07/blog-backlog-1.html#slogans) as **woodworking** (jigs are wood, etc.)
 - *Unix Shell Should Be the Center of User-Centric Computing*.  Shell is a language-oriented interface that does what you say!  It doesn't "nudge" you in certain directions with dark patterns.
 - **When Models and Reality Collide, Reality Wins** <https://lobste.rs/s/9rrxbh/on_types#c_qanywm>
 - **New Unix Sludge Is Worse Than Old Sludge** <https://www.oilshell.org/blog/2021/07/blog-backlog-1.html#slogans>
