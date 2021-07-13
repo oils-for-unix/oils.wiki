@@ -17,7 +17,7 @@ Oil will parse text so you don't have to!
 ### Design Docs
 
 - [QSN: A Familiar String Interchange Format](https://www.oilshell.org/release/latest/doc/qsn.html) -- spec done, encoder done, still need decoder
-- [QTSV](https://www.oilshell.org/release/latest/doc/qtsv.html) -- An extension to TSV that builds on top of QSN.
+- [QTT](https://www.oilshell.org/release/latest/doc/qtsv.html) -- An extension to TSV that builds on top of QSN.
   - older: [[TSV2 Proposal]] 
 - [[each Keyword in Oil]] -- augments xargs, uses TSV2
 - [[Explicit Framing Protocol Proposal]]
