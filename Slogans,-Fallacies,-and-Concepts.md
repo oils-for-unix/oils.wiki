@@ -48,7 +48,7 @@ Related: [[Patterns and Anti-Patterns]]
   * Shell is about policies and the control plane.
 - REPL as a debugger for distributed state (since conventional debuggers don't work)
 - Code- vs. Data- Centric.  Unix is Data-Centric.  Windows, iOS, Android, and the cloud are code-centric. 
-- **Data Over Code Principle**: 
+- **Data Over Code Principle**
   - [Status Update: the Backbone of the Interpreter](https://www.oilshell.org/blog/2016/11/29.html) (Fred Brooks and Torvalds)
   - <https://old.reddit.com/r/oilshell/comments/ogfh1a/blog_bankruptcy_part_1_of_2/h57z3cy/?context=3> (Rob Pike and Eric Raymond)
     - <http://www.catb.org/%7Eesr/writings/taoup/html/ch01s06.html#id2878263>
