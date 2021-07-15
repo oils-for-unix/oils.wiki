@@ -55,7 +55,7 @@ Related: [[Patterns and Anti-Patterns]]
 
 ### Software Architecture Principles
 
-- Perlis-Thompson Scaling Principle
+- **Perlis-Thompson Scaling Principle**
   - Shell, Unix kernel, Plan 9, REST, etc.
 - Principle of Least Power (from Tim Berners-Lee)
   - this has to do with remote code.  Division between HTML, JavaScript, and CSS.
