@@ -27,7 +27,7 @@ Related: [[Slogans, Fallacies, and Concepts]]
 - Software Evolution
   - Versionless Interchange Format
     - lines of text, JSON
-    - Oil: QSN, QTT ([[QTSV]])
+    - Oil: [[QSN]], [[QTT]]
   - Feature Detection, not Version Detection
 - Avoid Mini-Languages in Other Tools
   - `xargs -I {}` can be replaced with a shell function and `$1`
