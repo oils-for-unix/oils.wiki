@@ -5,7 +5,7 @@
 
 ## Links
 
-* Related: [[QSN]]
+* Built on top of [[QSN]]: Quoted String Notation
 
 ## Issues
 
