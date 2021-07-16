@@ -29,7 +29,11 @@ Related: [[Slogans, Fallacies, and Concepts]]
     - lines of text, JSON
     - Oil: QSN, QTT ([[QTSV]])
   - Feature Detection, not Version Detection
-
+- Avoid Mini-Languages in Other Tools
+  - `xargs -I {}` can be replaced with a shell function and `$1`
+  - `'\n'` in cut, xargs, etc. can be replaced with `$'\n'`
+  - `xargs -L` special tokenization rules should just be `-n`
+  - `find -exec foo +` (for batching args) can also be replaced with `find -print0 | xargs -0` (avoiding weird `;` vs. `+`)
 
 ## Anti-Patterns
 
