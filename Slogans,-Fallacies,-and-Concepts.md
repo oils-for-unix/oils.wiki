@@ -26,6 +26,12 @@ Related: [[Patterns and Anti-Patterns]]
 - **New Unix Sludge Is Worse Than Old Sludge** <https://www.oilshell.org/blog/2021/07/blog-backlog-1.html#slogans>
 - [Kubernetes is Multics](http://www.oilshell.org/blog/2021/07/blog-backlog-2.html)
 
+### Interactive Shell Slogans
+
+Regarding the [[Headless Shell]]
+
+* The shell UI should **have** a terminal, it shouldn't **be** a terminal
+* The shell is a **language-oriented** interface, but it doesn't have to be a **terminal-oriented** one
 
 ## Fallacies
 
