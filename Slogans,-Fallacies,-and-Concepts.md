@@ -28,7 +28,7 @@ Related: [[Patterns and Anti-Patterns]]
 
 ### Interactive Shell Slogans
 
-Regarding the [[Headless Shell]]
+Regarding the **Headless Shell** [[Headless Mode]]
 
 * The shell UI should **have** a terminal, it shouldn't **be** a terminal
 * The shell is a **language-oriented** interface, but it doesn't have to be a **terminal-oriented** one
