@@ -1,7 +1,7 @@
 [[Project Goals]]
 
 
-* Research for Oil: [[How Interactive Shells Work]] / [[Headless Mode]]
+* Research for Oil: [[How Interactive Shells Work]]
 * [[Testing the Interactive Shell]] -- for Oil Releases
 * [[Alternative Shells]] -- a big list
 * [[Headless Mode]]
