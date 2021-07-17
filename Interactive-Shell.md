@@ -13,11 +13,8 @@
 ### Rich Command Shells
 
 - [[Rich Command Shells|http://waywardmonkeys.org/2014/10/10/rich-command-shells]] ([[Hacker News Comments|https://news.ycombinator.com/item?id=8436309]]) -- Nice article with screenshots!
-
 - [[TermKit|https://github.com/unconed/TermKit]] -- Interesting but defunct project that makes the Unix paradigm graphical.
-
 - [[pigshell|http://pigshell.com/v/0.6.4/]] ([[Github repo|https://github.com/pigshell/pigshell]]) -- "unix the web".  Type "cat /usr/doc/README.html" there.  Pretty interesting.
-
 - [[Xiki|http://xsh.org/|Xiki]] -- nice screencast.  You can interactively navigate the output of "ls".  This project actually had a Kickstarter campaign, although some people seem to [[complaining about the lack of status updates|https://groups.google.com/forum/#!topic/xiki/JNDedZmRr-Q]].
 
 ### Rich Terminals
