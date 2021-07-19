@@ -61,6 +61,9 @@ Regarding the **Headless Shell** [[Headless Mode]]
     - <http://www.catb.org/%7Eesr/writings/taoup/html/ch01s06.html#id2878263>
   - could also be *Data-Centric Principle* ?  This is a claim about correctness and design of software.  There's also a claim about respecting the user (Windows, iOS,  Android don't)
 - **Situated Language** (via Rich Hickey and Clojure).  Many programs are entangled with "the world", and entangled with real data.  The model has to be discovered, and changes over time.  Shell scripts often have this flavor, and Oil is a good language for such programs.
+- *distributed shell script* -- a shell script that runs on multiple computers [[Distributed Shell]]
+- *parasitic shell script* -- a shell script that reuses entire proprietary cloud platforms!  i.e. Travis CI, or AWS Lambda, etc.
+  - you keep the *control plane*, but the *data plane* is outsourced
 
 ### Software Architecture Principles
 
