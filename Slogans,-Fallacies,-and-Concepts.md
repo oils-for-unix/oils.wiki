@@ -93,3 +93,9 @@ In a distributed system, "shell scripts" are the autopoietic part.
   - stateful: headless mode
   - stateless: capers (not implemented yet)
 
+## Analogies
+
+- Oil vs. Metal (shell as essential lubricant)
+- Plants vs. Animals
+- Fascia vs organs
+- Autopoietic vs Allopoietic
