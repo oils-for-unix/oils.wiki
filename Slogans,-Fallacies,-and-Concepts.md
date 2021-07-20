@@ -64,6 +64,12 @@ Regarding the **Headless Shell** [[Headless Mode]]
 - *distributed shell script* -- a shell script that runs on multiple computers [[Distributed Shell]]
 - *parasitic shell script* -- a shell script that reuses entire proprietary cloud platforms!  i.e. Travis CI, or AWS Lambda, etc.
   - you keep the *control plane*, but the *data plane* is outsourced
+- Allopoiesis vs. Autopoiesis, from Richard Gabriel's [Design Beyond Human Abilities](https://dreamsongs.com/Files/DesignBeyondHumanAbilitiesSimp.pdf) (PDF)
+
+> The structure of a system made this way would be of the allopoietic part of it -- the part that does what the  
+designers intended, such as banking or web serving -- embedded in the autopoietic part, which would be responsible, in a sense, for keeping the overall system alive.
+
+In a distributed system, "shell scripts" are the autopoietic part.
 
 ### Software Architecture Principles
 
