@@ -10,6 +10,7 @@ Related: [[Patterns and Anti-Patterns]]
 - Oil is our upgrade path from bash to a better language and runtime. (the evolutionary view) 
 - It's also for Python and JavaScript users who avoid shell. (the clean slate view)
   - *Shell should be more like the dynamic languages that won* (Python, JavScript, Ruby, PHP, etc.)
+- Oil adds the **missing declarative part** to shell (via Ruby-like blocks)
 - Shell is **now a good language**
   - *Unix without the 70's style macro processing*
 - Shell is the language of **heterogeneity** and **diversity** (a mix of languages, evaluation models, devices, operating systems, networks, performance characteristics, etc.)
