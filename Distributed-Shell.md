@@ -76,5 +76,5 @@ Old: [[Project Goals]]
 * POSH (moving code to data)
 * PUSH, a DISC Shell: <https://citeseerx.ist.psu.edu/viewdoc/download?doi=10.1.1.461.1152&rep=rep1&type=pdf>
 * dgsh -- directed graph shell (Unix domain sockets)
-* Walker Shell -- fork join
+* Walker Shell: forks, joins, cycles, and key-value aggregation
 
