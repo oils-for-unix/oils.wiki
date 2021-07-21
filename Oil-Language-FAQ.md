@@ -5,10 +5,13 @@ See also: <https://www.oilshell.org/release/latest/doc/oil-language-faq.html> (n
 
 ## Design of the Syntax
 
-### Why is there an explicit setvar keyword?
+### Why is there an explicit `setvar` keyword?
 
-Oil has both expression mode and command mode, and it's consistent if we say that expressions are introduced to the right of `var`, `const`, and `setvar`. It's also "huffman coded" as mutation with `setvar` is less common than `const`, IMO.
+It's more consistent to parse and explain if we say that expressions are introduced to the right of `var`, `const`, and `setvar`.  Recall that Oil has both expression mode and command mode.
 
-Note that a bare `x = 42` does work for config files in Oil, but that requires `shopt --set parse_equals`.  We want something that does **not** change between `oil:basic` and `oil:all`.  That is, we want **two** languages (OSH and Oil), not three!
+It's also "huffman coded" as mutation with `setvar` is less common than `const`, IMO.
+
+Note that a bare `x = 42` does work for config files in Oil, but that requires `shopt --set parse_equals` (because `x = 42` in shell runs a **command** named `x` with arguments `=` and `42`!).  We want something that does **not** change between `oil:basic` and `oil:all`.  That is, we want **two** languages (OSH and Oil), not three!
 
 In shell/OSH you can do `x=mystr` (no spaces); in Oil it's `setvar x = 'mystr'` (quotes required).
+
