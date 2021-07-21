@@ -25,6 +25,11 @@ It's an abstraction that can be thought of as **either** a "procedure" or "proce
 
 July 2021: The `func` construct will likely be built **on top of** `proc`, but it isn't done yet.
 
+### Why `d->key` rather than `d.key` ?
+
+I wanted to emphasize that the key may not exist.  I think the `d.key` syntax should be reserved for a more static record.
+
+Also, Python has a distinction between dict keys and object attributes.  (But JavaScript doesn't.)
 
 ### More
 
