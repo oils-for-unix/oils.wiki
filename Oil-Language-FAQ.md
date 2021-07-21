@@ -31,6 +31,11 @@ I wanted to emphasize that the key may not exist.  I think the `d.key` syntax sh
 
 Also, Python has a distinction between dict keys and object attributes.  (But JavaScript doesn't.)
 
+### Why is there both `!` and `not` ?
+
+The `!` inverts an exit code; while the `not` operator inverts a Python- / JS- like boolean.
+
+
 ### More
 
 
