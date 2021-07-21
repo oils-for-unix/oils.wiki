@@ -48,6 +48,9 @@ Regarding the **Headless Shell** [[Headless Mode]]
   - language heterogeneity problem (and "old code" problem)
   - Google felt these scaling limits.  protobufs worked well, to a point
 
+Related to empirical software engineering: [The Soviet-Harvard Fallacy](https://lobste.rs/s/v4unx3/i_ing_hate_science#c_pslfkq).  In contrast, Unix is absorbed through apprenticeship.  Neal Stephenson says that *Unix is our Gilgamesh epic*.
+
+
 ## Concepts
 
 - String Safety aka String Hygiene: proper escaping.  (sort of an analogy to memory safety)
