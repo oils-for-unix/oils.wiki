@@ -31,6 +31,13 @@ I wanted to emphasize that the key may not exist.  I think the `d.key` syntax sh
 
 Also, Python has a distinction between dict keys and object attributes.  (But JavaScript doesn't.)
 
+### What's the difference between `d->key` and `d['key']` ?
+
+The former is syntactic sugar for the latter.  You could `d['key']` everywhere, and the program would still work.
+
+If you have a key like `d['with spaces']`, you have to use the bracketed form.  Something like `d->with spaces` is a syntax error because of the space.
+
+
 ### Why is there both `!` and `not` ?
 
 The `!` inverts an exit code; while the `not` operator inverts a Python- / JS- like boolean.
