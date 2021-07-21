@@ -39,6 +39,5 @@ The `!` is only accepted in command mode; and `not` is only accepted in expressi
 
 ### More
 
-
-See <https://www.oilshell.org/release/latest/doc/oil-language-faq.html> (needs editing)
-
+- [Oil Language Warts](https://www.oilshell.org/release/latest/doc/warts.html)
+- <https://www.oilshell.org/release/latest/doc/oil-language-faq.html> (needs editing)
