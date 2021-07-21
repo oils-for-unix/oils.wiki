@@ -37,6 +37,10 @@ The `!` inverts an exit code; while the `not` operator inverts a Python- / JS- l
 
 The `!` is only accepted in command mode; and `not` is only accepted in expression mode.
 
+### Why the colon in `read :x` and `json read :x` ?
+
+It's a "pseudo-sigil" that means "this variable is mutated" or "this variable is referenced".  It's optional but I think it makes the code easier to read.
+
 ### More
 
 - [Oil Language Warts](https://www.oilshell.org/release/latest/doc/warts.html)
