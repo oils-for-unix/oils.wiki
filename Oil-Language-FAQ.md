@@ -19,6 +19,13 @@ But we want a syntax for mutation that does **not** change between `oil:basic` a
 
 In shell/OSH it's `x=mystr` (no spaces); in Oil it's `setvar x = 'mystr'` (quotes required).
 
+### Why is the keyword called `proc` ?
+
+It's an abstraction that can be thought of as **either** a "procedure" or "process".  Like an external binary, it can serve both purposes.
+
+July 2021: The `func` construct will likely be built **on top of** `proc`, but it isn't done yet.
+
+
 ### More
 
 
