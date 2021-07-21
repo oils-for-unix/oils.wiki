@@ -1,7 +1,9 @@
 
 This is an initial cut of FAQ based on [questions from lobste.rs](https://lobste.rs/s/9dcsmn/tour_oil_language#c_vdakjz).
 
-See also: <https://www.oilshell.org/release/latest/doc/oil-language-faq.html> (needs editing)
+You may want to read [A Tour of the Oil Language](http://www.oilshell.org/release/latest/doc/oil-language-tour.html) **before** this FAQ.
+
+
 
 ## Design of the Syntax
 
@@ -16,4 +18,9 @@ Note that a bare `x = 42` does work for config files in Oil, but that requires `
 But we want a syntax for mutation that does **not** change between `oil:basic` and `oil:all`.  That is, we want **two** languages (OSH and Oil), not three!
 
 In shell/OSH it's `x=mystr` (no spaces); in Oil it's `setvar x = 'mystr'` (quotes required).
+
+### More
+
+
+See <https://www.oilshell.org/release/latest/doc/oil-language-faq.html> (needs editing)
 
