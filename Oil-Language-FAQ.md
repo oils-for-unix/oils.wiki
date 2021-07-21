@@ -35,6 +35,7 @@ Also, Python has a distinction between dict keys and object attributes.  (But Ja
 
 The `!` inverts an exit code; while the `not` operator inverts a Python- / JS- like boolean.
 
+The `!` only works in command mode; and `not` only works in expression mode.
 
 ### More
 
