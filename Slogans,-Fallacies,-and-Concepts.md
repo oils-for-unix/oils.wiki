@@ -31,7 +31,8 @@ Related: [[Patterns and Anti-Patterns]]
   - It's where pipelines happen
   - It's where containers happen (and traditional dropping of privileges)
   - Contrast with: Windows, and Virtual Machines.  They're TOO sandboxed.  You want a mix of isolation and sharing.
-  - TOOD: Link fork() in the road paper.
+  - TODO: Link fork() in the road paper.
+- *Cloud Platforms like Github Actions are capable, but the languages are weak*
 
 ### Interactive Shell Slogans
 
