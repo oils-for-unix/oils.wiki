@@ -26,7 +26,12 @@ Related: [[Patterns and Anti-Patterns]]
 - *Unix Shell Should Be the Center of User-Centric Computing*.  Shell is a language-oriented interface that does what you say!  It doesn't "nudge" you in certain directions with dark patterns.
 - **When Models and Reality Collide, Reality Wins** <https://lobste.rs/s/9rrxbh/on_types#c_qanywm>
 - **New Unix Sludge Is Worse Than Old Sludge** <https://www.oilshell.org/blog/2021/07/blog-backlog-1.html#slogans>
-- [Kubernetes is Multics](http://www.oilshell.org/blog/2021/07/blog-backlog-2.html)
+- [Kubernetes is Our Generation's Multics](http://www.oilshell.org/blog/2021/07/blog-backlog-2.html)
+- *The Stuff That Happens Betweewn fork() and exec() is Very Important*
+  - It's where pipelines happen
+  - It's where containers happen (and traditional dropping of privileges)
+  - Contrast with: Windows, and Virtual Machines.  They're TOO sandboxed.  You want a mix of isolation and sharing.
+  - TOOD: Link fork() in the road paper.
 
 ### Interactive Shell Slogans
 
