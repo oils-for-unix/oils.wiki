@@ -38,6 +38,7 @@ Related: [[Slogans, Fallacies, and Concepts]]
 ## Anti-Patterns
 
 - The YAML problem.  The sh-in-{yaml,docker,systemd,chef,vagrant,python} problem.
+  - actually 2 variants of this: sh-in-YAML, and YAML-based languages like Github Actions (and Gitlab)
 - Whitespace Joining Antipattern
   - SSH quoting
   - eval builtin
