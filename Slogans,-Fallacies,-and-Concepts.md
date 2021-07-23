@@ -92,7 +92,8 @@ In a distributed system, "shell scripts" are the autopoietic part.
   - Browser features should be explainable in JavaScript: [Extensible Web Manifesto](https://extensiblewebmanifesto.org/)
   - SQL features should be explainable in SQL: [Against SQL](https://scattered-thoughts.net/writing/against-sql/).  Good example of flink windowing vs SQL windowing.  SQL windowing is hard-coded and even requires custom syntax (somewhat like shell's string operators!)
 - End-to-End Principle
-
+- Framework vs Library: Who holds `main()`?
+  * systemd and Kubernetes hold main(), and there is a strong rationale for that.  But there's value to holding main() in shell (doing things that can't be done in a framework)
 
 ### Implementation Concepts
 
