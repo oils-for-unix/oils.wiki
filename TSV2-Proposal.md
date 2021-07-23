@@ -1,10 +1,10 @@
 Up: [[Structured Data in Oil]]
 
-Related: [[CSTR Proposal]]
+Now named **[[QTT]]: Quoted, Typed Tables**
 
-Newer: [[QTT]]: Quoted, Typed Tables
+QTT is an interchange format for tables that's a graceful upgrade of TSV.  A TSV file is a valid QTT file.
 
-8/2020 Update: TSV2 is not yet implemented, but it will likely be called QTSV.  It uses QSN (Quoted String Notation) as a building block.
+It uses [[QSN]] (Quoted String Notation) as a building block.
 
 ### Short Description
 
