@@ -34,6 +34,7 @@ Related: [[Patterns and Anti-Patterns]]
   - TODO: Link fork() in the road paper.
 - *Cloud Platforms like Github Actions are capable, but the languages are weak*
 - *Data before Code; Protocols Before Services*.  The Kubernetes diagram talks too much about services and not enough about protocols!
+  - this is the rule of representation applies to distributed systems.
 
 ### Interactive Shell Slogans
 
