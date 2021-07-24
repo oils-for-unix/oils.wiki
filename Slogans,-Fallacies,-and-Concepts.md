@@ -33,8 +33,9 @@ Related: [[Patterns and Anti-Patterns]]
   - Contrast with: Windows, and Virtual Machines.  They're TOO sandboxed.  You want a mix of isolation and sharing.
   - TODO: Link fork() in the road paper.
 - *Cloud Platforms like Github Actions are capable, but the languages are weak*
-- *Data before Code; Protocols Before Services*.  The Kubernetes diagram talks too much about services and not enough about protocols!
+- *Data before Code; Protocols before Services*.  The Kubernetes diagram talks too much about services and not enough about protocols!
   - this is the rule of representation applies to distributed systems.
+  - *data over code; stateless over stateful, explicit state over implicit state * (Urbit)
 
 ### Interactive Shell Slogans
 
