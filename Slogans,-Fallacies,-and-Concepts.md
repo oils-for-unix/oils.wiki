@@ -53,6 +53,8 @@ Regarding the **Headless Shell** [[Headless Mode]]
   - distributed upgrade problem
   - language heterogeneity problem (and "old code" problem)
   - Google felt these scaling limits.  protobufs worked well, to a point
+- Fallacy: Operating Systems Should Have Records (this can be layered on top in the shell layer!)
+  * Unix explicitly rejected records
 
 Related to empirical software engineering: [The Soviet-Harvard Fallacy](https://lobste.rs/s/v4unx3/i_ing_hate_science#c_pslfkq).  In contrast, Unix is absorbed through apprenticeship.  Neal Stephenson says that *Unix is our Gilgamesh epic*.
 
