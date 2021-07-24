@@ -100,6 +100,14 @@ In a distributed system, "shell scripts" are the autopoietic part.
 - Framework vs Library: Who holds `main()`?
   * systemd and Kubernetes hold main(), and there is a strong rationale for that.  But there's value to holding main() in shell (doing things that can't be done in a framework)
 
+### Systems Thinking vs. Code Thinking
+
+* Fallacies
+* Things vs. The *Relationship between Things*.
+  * code vs. data
+  * protocols vs. services/processes
+
+
 ### Implementation Concepts
 
 - Lossless Syntax Tree
