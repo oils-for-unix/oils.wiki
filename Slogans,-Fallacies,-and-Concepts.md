@@ -90,6 +90,7 @@ In a distributed system, "shell scripts" are the autopoietic part.
 
 - **Perlis-Thompson Scaling Principle**
   - Shell, Unix kernel, Plan 9, REST, etc.
+- The **Perlis-Thompson Prophesy** -- the cloud will converge on **single concepts** for distributed OS concepts.  (It won't be Kubernetes; it's not expressive enough or simple enough to be a narrow waist.)
 - Principle of Least Power (from Tim Berners-Lee)
   - this has to do with remote code.  Division between HTML, JavaScript, and CSS.
   - use eggex where possible 
@@ -99,6 +100,7 @@ In a distributed system, "shell scripts" are the autopoietic part.
 - End-to-End Principle
 - Framework vs Library: Who holds `main()`?
   * systemd and Kubernetes hold main(), and there is a strong rationale for that.  But there's value to holding main() in shell (doing things that can't be done in a framework)
+- Typed-API-Style vs. Unix Text Style.  The former is what multics did.  It's arguably easier to use.  But the second style scales and evolves better (over decades!)
 
 ### Systems Thinking vs. Code Thinking
 
