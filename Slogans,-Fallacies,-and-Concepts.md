@@ -58,8 +58,11 @@ Regarding the **Headless Shell** [[Headless Mode]]
   - Google felt these scaling limits.  protobufs worked well, to a point
 - Fallacy: Operating Systems Should Have Records (this can be layered on top in the shell layer!)
   * Unix explicitly rejected records, while earlier systems had them.  This was the right choice (for scaling / ubiquity).
+  * this is the "typed API style" as opposed to Unix Text Style
+    * https://blog.rfox.eu/en/Programming/Programmers_critique_of_missing_structure_of_operating_systems.html
+    * also "missed opportunities of static types" -- these are both "wrong"
 
-Related to empirical software engineering: [The Soviet-Harvard Fallacy](https://lobste.rs/s/v4unx3/i_ing_hate_science#c_pslfkq).  In contrast, Unix is absorbed through apprenticeship.  Neal Stephenson says that *Unix is our Gilgamesh epic*.
+Related to empirical software engineering: [The Soviet-Harvard Delusion](https://lobste.rs/s/v4unx3/i_ing_hate_science#c_pslfkq).  In contrast, Unix is absorbed through apprenticeship.  Neal Stephenson says that *Unix is our Gilgamesh epic*.
 
 
 ## Concepts
