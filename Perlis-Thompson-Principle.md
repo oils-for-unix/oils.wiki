@@ -21,9 +21,17 @@ Long definition:
 > When introducing a new concept, define a way to reduce it to an existing concept.
 
 
-## The "Narrow Waist", "Thin Waist", "Hourglass Model", or "Distinguished Layer"
+## The "Narrow Waist": A Special Case of the Perlis-Thompson Principle.
 
-This is a special case of the Perlis-Thompson Principle.
+
+Also known as:
+
+* Thin Waist
+* Hourglass Model
+* "Distinguished Layer" in networking
+* Lowest Common Denoinator
+
+
 
 TODO: Links Here
 
