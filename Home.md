@@ -12,6 +12,8 @@ Welcome to the oil wiki!
 - Shell Advocacy
   - How to understand shell:  [[Slogans, Fallacies, and Concepts]] (under construction)
   - How to use shell: [[Patterns and Anti-Patterns]] (under construction)
+- Software Architecture
+  - [[Perlis-Thompson Principle]]
 - [[Oil Language FAQ]]
 
 ## For Developers
