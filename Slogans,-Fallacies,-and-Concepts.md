@@ -131,5 +131,6 @@ In a distributed system, "shell scripts" are the autopoietic part.
 - Oil vs. Metal (shell as essential lubricant)
 - Plants vs. Animals
 - Fascia vs big organs (heart, lungs)
-- Autopoietic vs Allopoietic
+- Autopoietic vs Allopoietic (Richard Gabriel)
+
 
