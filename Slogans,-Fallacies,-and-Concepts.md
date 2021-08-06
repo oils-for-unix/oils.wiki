@@ -122,6 +122,10 @@ In a distributed system, "shell scripts" are the autopoietic part.
   - stateful: headless mode
   - stateless: capers (not implemented yet)
 
+### Concepts That Need a Name
+
+- Hacker News Quote: *My problem with k8s, is that you learn OS concepts, and then k8s / docker shits all over them.*.  This is a special case of the Perlis-Thompson principle.  The new abstractions should "reduce" in some way to the old ones.  There should be a "principle of extension" or something.
+
 ## Analogies
 
 - Oil vs. Metal (shell as essential lubricant)
