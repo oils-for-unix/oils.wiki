@@ -33,6 +33,12 @@ TODO: Links Here
 
 TODO: Links here
 
+## Related
+
+- [[Slogans, Fallacies, and Concepts]] -- Understanding shell.
+- [[Patterns and Anti-Patterns]] -- Using shell.
+
+
 
 
 
