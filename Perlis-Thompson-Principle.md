@@ -21,8 +21,9 @@ Long definition:
 > When introducing a new concept, define a way to reduce it to an existing concept.
 
 
-## The "Narrow Waist": A Special Case of the Perlis-Thompson Principle.
+## The "Narrow Waist": A Special Case of the Perlis-Thompson Principle
 
+It relates to data structures, interchange formats, and network protocols.  But not "concepts" or "notions" in general, like Unix processes.
 
 Also known as:
 
