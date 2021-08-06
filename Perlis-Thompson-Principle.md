@@ -10,7 +10,16 @@ I wrote 4 blog posts that mention it, starting in July 2021, but the series isn'
 - https://www.oilshell.org/blog/2021/07/cloud-review.html
 - https://www.oilshell.org/blog/2021/08/history-trivia.html
 
-The last one gives a definition: *Software that uses fewer concepts, data structures, and types composes more easily, and evolves more gracefully.*
+The last one hints at a short definition: *Software with fewer concepts composes, evolves, and scales more easily*.
+
+Long definition:
+
+> Consider using fewer concepts, data structures, and types in foundational software.
+> 
+> This style allows for more composition and ad hoc reuse.  It evolves and scales more gracefully.
+>
+> When introducing a new concept, define a way to reduce it to an existing concept.
+
 
 ## The "Narrow Waist", "Thin Waist", "Hourglass Model", or "Distinguished Layer"
 
