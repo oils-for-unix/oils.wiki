@@ -14,7 +14,7 @@ I wrote 4 blog posts that mention it, starting in July 2021, but the series isn'
 
 ## Definitions
 
-Here's a literal translation of what Perlis and Thompson said:
+Here's a literal summary of what Perlis and Thompson said:
 
 > Write software where everything is an X (e.g. a string, pointer, cons cell, table, vector, window, etc.)
 
