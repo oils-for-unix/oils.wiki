@@ -65,7 +65,7 @@ TODO: Links here
 
 ## Counterpoints / Fallacies
 
-The Perlis-Thompson Principle goes against the intuition of many programmers.  They are weighing the tradeoffs from a **code** perspective, not a **systems** perspective.
+The Perlis-Thompson Principle goes against the intuition of many programmers.  They are weighing the tradeoffs from a **code** perspective, not a **systems** perspective.  Those perspectives can lead to opposite conclusions.
 
 - [On the Missed Opportunities of Static Types](https://lobste.rs/s/izpz2n/on_missed_opportunities_static_types).  There is a tradeoff: more types give you some easy safety checks, but can inhibit composition!
 
