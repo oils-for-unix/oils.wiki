@@ -9,7 +9,7 @@ I wrote 4 blog posts that mention it, starting in July 2021, but the series isn'
 - [Summer Blog Backlog: Distributed Systems](https://www.oilshell.org/blog/2021/07/blog-backlog-2.html)
 - [Blog Review: Distributed Systems](https://www.oilshell.org/blog/2021/07/cloud-review.html)
 - [Unix Shell: History and Trivia](https://www.oilshell.org/blog/2021/08/history-trivia.html)
-  - [Long comment by me](https://lobste.rs/s/ww7fw4/unix_shell_history_trivia) explaining the narrow waist idea from various angles
+  - [My comments on this article](https://lobste.rs/s/ww7fw4/unix_shell_history_trivia) explaining the narrow waist idea from various angles
 
 The last post hints at a **short definition** of the principle:
 
