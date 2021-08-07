@@ -43,7 +43,7 @@ Here's a long definition:
 
 ### What Is it?  What are other names for it?
 
-It relates to data structures, interchange formats, and network protocols.  But not "concepts" or "notions" in general, like Unix processes.
+A software ecosystem that uses a narrow waist is following the Perlis-Thompson Principle in a particular way.  The narrow waist idea relates to **data**: data structures, interchange formats, and network protocols.  The Perlis-Thompson principle is arguably more general and refers to "concepts" like Unix processes and Emacs buffers that aren't quite data.
 
 It's also known as:
 
