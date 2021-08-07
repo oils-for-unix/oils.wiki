@@ -25,7 +25,7 @@ Long definition:
 ## Key Concepts / Terms / Slogans
 
 - Writing `O(M + N)` code instead of `O(M * N)`.  Huge difference!
-- Coding the Perimeter vs. Coding the Area
+- Coding the Perimeter vs. Coding the Area (from the Unix vs. Google video)
 
 
 ## The "Narrow Waist": A Special Case of the Perlis-Thompson Principle
