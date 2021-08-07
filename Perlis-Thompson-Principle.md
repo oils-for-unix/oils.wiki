@@ -66,7 +66,7 @@ applications and hardware
 * [Everything is an X](https://lukeplant.me.uk/blog/posts/everything-is-an-x-pattern/) by Luke Plant (11/2020).  Talks about programming languages and user interfaces like Emacs.
   * https://news.ycombinator.com/item?id=25078209
   * https://lobste.rs/s/g7c661/everything_is_x
-  * https://old.reddit.com/r/ProgrammingLanguages/comments/lliyuo/are_there_any_interesting_programming_languages/ -- My comment with 70 upvotes.  *Most** good programming languages have this flavor!
+  * https://old.reddit.com/r/ProgrammingLanguages/comments/lliyuo/are_there_any_interesting_programming_languages/ -- My comment with 70 upvotes.  **Most** good programming languages have this flavor!
     * C has an equivalence between arrays and pointers: `a[i] == *(a + i) == *(i + a) == i[a]` !  Doug McIlroy mentioned this in regard to Dennis Ritchie's genius.
 * [Unix and Microservice Platforms](https://lobste.rs/s/mjo19d/unix_microservice_platforms) by Brandon Bloom.  Refers to the Unix vs. Google video.  Good example of microservices vs. auth/monitoring/metrics/etc.  
 * [My Comment on "On Unix Composability"](https://lobste.rs/s/wprseq/on_unix_composability#c_wjyjwq) -- SSH transport solves and O(M * N * K) problem: (apps like ssh, scp, git, rsync) X (auth methods like password or public key) X method of encryption
