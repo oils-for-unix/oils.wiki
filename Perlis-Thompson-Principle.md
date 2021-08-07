@@ -5,14 +5,14 @@ This is an idea in software architecture.  It relates to the design of foundatio
 
 I wrote 4 blog posts that mention it, starting in July 2021, but the series isn't done yet:
 
-- https://www.oilshell.org/blog/2021/07/blog-backlog-1.html
-- https://www.oilshell.org/blog/2021/07/blog-backlog-2.html
-- https://www.oilshell.org/blog/2021/07/cloud-review.html
-- https://www.oilshell.org/blog/2021/08/history-trivia.html
+- [Summer Blog Backlog: Understanding and Using Shell](https://www.oilshell.org/blog/2021/07/blog-backlog-1.html)
+- [Summer Blog Backlog: Distributed Systems](https://www.oilshell.org/blog/2021/07/blog-backlog-2.html)
+- [Blog Review: Distributed Systems](https://www.oilshell.org/blog/2021/07/cloud-review.html)
+- [Unix Shell: History and Trivia](https://www.oilshell.org/blog/2021/08/history-trivia.html)
 
 The last one hints at a short definition:
 
-> Software with fewer concepts composes, evolves, and scales more easily
+> Software with fewer concepts composes, evolves, and scales more easily.
 
 Long definition:
 
