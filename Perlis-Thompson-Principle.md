@@ -74,6 +74,11 @@ applications and hardware
 * [Glue: The Dark Matter of Software](https://lobste.rs/s/euswuc/glue_dark_matter_software).  Makes an explicit claim that N features requires O(N^2) glue code.  References the Unix vs. Google video.
   * Author is working on a programming language Objective S.
 
+I've been thinking about this for a long time!
+
+- [Comment echoing an objection to Bret Victor's work](https://news.ycombinator.com/item?id=6131335) (2013).  It makes an explicit `O(M * N)` argument.
+- [Comment on Doug McIlroy's Unix Taste Comments](https://news.ycombinator.com/item?id=11875040) (2016).  *Everything is a file*, etc.
+
 ## Counterpoints / Fallacies
 
 The Perlis-Thompson Principle goes against the intuition of many programmers.  They are weighing the tradeoffs from a **code** perspective, not a **systems** perspective.  Those perspectives can lead to opposite conclusions.
