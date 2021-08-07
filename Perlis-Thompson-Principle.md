@@ -29,9 +29,9 @@ Also known as:
 
 * Thin Waist
 * Hourglass Model
-* "Distinguished Layer" in networking
-* Lowest Common Denoinator
-
+* Lowest Common Denominator
+* Networking Terms: "Distinguished Layer" or "Spanning Layer"
+  * This 2019 article tries to formalize it with math, but I'm not sure how useful that idea is: https://cacm.acm.org/magazines/2019/7/237714-on-the-hourglass-model/fulltext
 
 
 TODO: Links Here
