@@ -62,6 +62,7 @@ applications and hardware
 
 ## Links on The Perlis-Thompson Principle in General
 
+* [Extremist Programming](http://blog.ezyang.com/2012/11/extremist-programming/) (2012).  *What if everything were a function?  What if everything were an object?*
 * [Everything is an X](https://lukeplant.me.uk/blog/posts/everything-is-an-x-pattern/) by Luke Plant (11/2020).  Talks about programming languages and user interfaces like Emacs.
   * https://news.ycombinator.com/item?id=25078209
   * https://lobste.rs/s/g7c661/everything_is_x
