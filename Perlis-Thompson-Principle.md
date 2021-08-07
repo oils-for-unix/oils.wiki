@@ -10,7 +10,7 @@ I wrote 4 blog posts that mention it, starting in July 2021, but the series isn'
 - [Blog Review: Distributed Systems](https://www.oilshell.org/blog/2021/07/cloud-review.html)
 - [Unix Shell: History and Trivia](https://www.oilshell.org/blog/2021/08/history-trivia.html)
 
-The last one hints at a short definition:
+The last post hints at a **short definition** of the principle:
 
 > Software with fewer concepts composes, evolves, and scales more easily.
 
