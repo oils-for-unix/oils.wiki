@@ -12,21 +12,23 @@ I wrote 4 blog posts that mention it, starting in July 2021, but the series isn'
 - [Unix Shell: History and Trivia](https://www.oilshell.org/blog/2021/08/history-trivia.html)
   - [My comments on this article](https://lobste.rs/s/ww7fw4/unix_shell_history_trivia) explaining the narrow waist idea from various angles
 
-Original definition, which I consider obsolete/inaccurate:
+## Definitions
+
+Here's a literal translation of what Perlis and Thompson said:
 
 > Write software where everything is an X (string, pointer, cons cell, table, vector, window, etc.)
 
-Both Perlis and Thompson explicitly say this: use a *single* data structure, or *single* notion.  However I think that is too absolute and there are caveats.
+They say to use a *single* data structure, or *single* notion.  However I think that is too absolute, and there are caveats.
 
-The last post hints at a **revised, short definition** of the principle:
+Here's a **revised, short definition** of the principle:
 
-> Software with fewer concepts composes, evolves, and scales more easily.
+> Software with fewer concepts composes, scales, and evolves more easily.
 
-Long definition:
+Here's a long definition:
 
 > Consider using fewer concepts, data structures, and types in foundational software like programming languages and operating systems.
 > 
-> This style allows for more composition and ad hoc reuse.  It evolves and scales more gracefully.
+> This style allows for more composition and ad hoc reuse.  It scales in multiple dimensions.  It evolves gracefully (and messily) over decades.
 >
 > When introducing a new concept, define a way to reduce it to an existing concept.
 
