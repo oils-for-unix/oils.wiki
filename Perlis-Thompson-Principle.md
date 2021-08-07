@@ -73,6 +73,13 @@ Just to show the the concept isn't vacuous:
 - MS Word files or Excel spreadsheets.  These formats are too complicated, to the point that they're tied to specific applications.  A CSV file is a (bad) narrow waist -- you export it from Excel so you can read it into other applications.
 - JPEG.  It's optimized for small size and display.  To support other operations, like various kinds of editing, it's converted to a format that's easier to work with.
 
+### Textbook References (TODO)
+
+- TODO: There should be a networking textbook that talks about narrow waists / hourglass
+- TODO: There should also be a compiler textbook.  I know I've seen a diagram of IRs as a waist between programming languages and CPU architectures.
+
+Not sure about OS textbooks, but the concept definitely applies there too.
+
 ### Links on Narrow Waists
 
 - [HTTP: An Evolvable Narrow Waist For a Future Internet](https://www2.eecs.berkeley.edu/Pubs/TechRpts/2012/EECS-2012-5.pdf) (PDF, 2010).  This and Van Jacobsen's Named Data Networking introduced me to the concept of a narrow waist.  (Even though it's in both networking and compiler textbooks.)
