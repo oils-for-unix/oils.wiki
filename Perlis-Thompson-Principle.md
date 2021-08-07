@@ -53,15 +53,12 @@ applications and hardware
 - Pandoc is a narrow waist between document formats.  Instead of writing `O(N^2)` document converters, you design an IR, and write N translators **to** the IR, and N translators *from** the IR. 
 - Byte streams / Unix-style text are a narrow waist between storage/networking abstractions and application-specific schemas
 
-
-TODO: More links on narrow waists here
+### Links on Narrow Waists
 
 - [My HN Comment on the Kubernetes-Multics analogy](https://news.ycombinator.com/item?id=27914632): I trace the narrow waist to Kleinrock via Brewer, but there might be a more original reference
-- Unix vs. Google video, etc.
+- [Unix vs. Google](https://www.youtube.com/watch?v=3Ea3pkTCYx4), a 2016 video by Kevin Greer.  Has visualizations of Unix vs. Multics: coding the area vs. coding the perimeter.  `O(M * N)` problems.
 
-## Resources on The Perlis-Thompson Principle
-
-TODO: Links here
+## Links on The Perlis-Thompson Principle in General
 
 * [Unix and Microservice Platforms](https://lobste.rs/s/mjo19d/unix_microservice_platforms) by Brandon Bloom.  Refers to the Unix vs. Google video.  Good example of microservices vs. auth/monitoring/metrics/etc.  
 
