@@ -1,12 +1,23 @@
 Spitballing a distributed OS design following the [[Perlis-Thompson Principle]].
 
+Short answer: shell scripts and git :-)
+
+* git needs a couple augmentations:
+  * The notion of a "pointer" to a tree in another git repository, or a flat blob (leaf).  This creates a big uniform namespace where each subtree is a **value** (in the Rich Hickey sense), and it has a short hash as an immutable identifier (to be concrete, let's say it looks like `K-abcd0123`)
+  * A way to "listen" to for updates across a subtree.  The simplest version of this could literally be implemented using `inotify()`?
+    * For example, we might have a hierarchy `/users/alice` and `/oci-images/myapp/`.  Some scripts/applets might want to listen for changes to `/users` in order to commit another file, or listen for changes to `/oci-images/myapp/` in order to deploy new versions.
+
+
 ## Summary of Simplifications
 
-- Single storage and networking abstraction.  Logically, there's no separate repos for Debian / PyPI / Docker images.  They all live behind one abstraction and are identified by KIDs
-- There's no "networking or RPC".  It's based on versioned state synchronization,  like `git pull`.
+- Unified storage and networking (somewhat like Plan 9).  There's no "networking or RPC".  It's based on versioned state synchronization, like `git pull`.
+- Single storage namespace.  Logically, there are not separate repos for Debian / PyPI / Docker images.  They all live behind one abstraction and are identified by KIDs
 - No separation between WAN and LAN.  It can run across a WAN.
-- The authoritative state has an implementation that can run on a single node.
+- The "master" state has two implementations: single node or Paxos.  But it's polymorphic.
 - It's built to be easily turned up / bootstrapped and doesn't have an "inner platform effect".  There's no another distributed OS below it that distributes its binaries and has its own auth system.
+- Uses only process-based concurrency.  There are no threads and no goroutines.
+- There is a single shell language for coordinating processes :)
+
 
 ## Comparison
 
