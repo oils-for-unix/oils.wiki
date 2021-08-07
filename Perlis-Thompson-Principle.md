@@ -105,7 +105,7 @@ I've been thinking about this for a long time!
 - [Comment echoing an objection to Bret Victor's work](https://news.ycombinator.com/item?id=6131335) (2013).  I make an explicit `O(M * N)` argument.
   - *I was waiting for him to mention what I think of as the Unix/Plan 9/REST principle the whole time* -- that is what I was calling the Perlis-Thompson principle in my head in 2013
 - [Comment on Doug McIlroy's Unix Taste Comments](https://news.ycombinator.com/item?id=11875040) (2016).  *Everything is a file*, etc.
-- [The web is a modest and brilliant extensio of Unix](https://news.ycombinator.com/item?id=26861751).  Unlike Kubernetes and Unix, the new concepts compose with the old ones!  It doesn't "shit all over" OS abstractions.
+- [The web was a modest and brilliant extension of Unix](https://news.ycombinator.com/item?id=26861751) (2021).  Unlike Kubernetes and Unix, the new concepts compose with the old ones!  It doesn't "shit all over" OS abstractions.
 
 
 ## Counterpoints / Fallacies
