@@ -2,7 +2,7 @@ Spitballing a distributed OS design following the [[Perlis-Thompson Principle]].
 
 ## Summary of Simplifications
 
-- Single storage .  Logically, there's no separate repos for Debian / PyPI / Docker images.  They all live behind one abstraction and are identified by KIDs
+- Single storage and networking abstraction.  Logically, there's no separate repos for Debian / PyPI / Docker images.  They all live behind one abstraction and are identified by KIDs
 - There's no "networking or RPC".  It's based on versioned state synchronization,  like `git pull`.
 - No separation between WAN and LAN.  It can run across a WAN.
 - The authoritative state has an implementation that can run on a single node.
