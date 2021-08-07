@@ -61,6 +61,9 @@ TODO: More links on narrow wists here
 
 TODO: Links here
 
+* [Unix and Microservice Platforms](https://lobste.rs/s/mjo19d/unix_microservice_platforms) by Brandom Bloom.  Refers to the Unix vs. Google video.  Good example of microservices vs. auth/monitoring/metrics/etc.  
+
+
 ## Related
 
 - [[Slogans, Fallacies, and Concepts]] -- Understanding shell.
