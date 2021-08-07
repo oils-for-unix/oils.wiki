@@ -1,11 +1,20 @@
 Spitballing a distributed OS design following the [[Perlis-Thompson Principle]].
 
+## Before Reading This
+
+- Understand Borg (since that's my background).  This system makes sense from first principles, but it's easier to explain as a "diff".
+- Read "A Better Kubernetes from the Ground Up".  This page doesn't have much overlap with that one, but it's worthwhile to see the "diff".  
+- Kubernetes is Our Generation's Multics, and "cloud review" -- a distributed OS should be a bunch of shell scripts.
+
+## Short Answer
+
 Short answer: shell scripts and git :-)
 
 * git needs a couple augmentations:
   * The notion of a "pointer" to a tree in another git repository, or a flat blob (leaf).  This creates a big uniform namespace where each subtree is a **value** (in the Rich Hickey sense), and it has a short hash as an immutable identifier (to be concrete, let's say it looks like `K-abcd0123`)
   * A way to "listen" to for updates across a subtree.  The simplest version of this could literally be implemented using `inotify()`?
     * For example, we might have a hierarchy `/users/alice` and `/oci-images/myapp/`.  Some scripts/applets might want to listen for changes to `/users` in order to commit another file, or listen for changes to `/oci-images/myapp/` in order to deploy new versions.
+
 
 
 ## Summary of Simplifications
@@ -17,6 +26,11 @@ Short answer: shell scripts and git :-)
 - It's built to be easily turned up / bootstrapped and doesn't have an "inner platform effect".  There's no another distributed OS below it that distributes its binaries and has its own auth system.
 - Uses only process-based concurrency.  There are no threads and no goroutines.
 - There is a single shell language for coordinating processes :)
+- It's a *source-based* OS.  You push source code (like Heroku) and build configuration, and the system spins up processes to build it into a binary / OCI image that can be deployed to many machines.  Both the source code and binary image are identified with KIDs.
+  - Being source-based means that distributed debugging and tracing tools can always refer back to source code.  The system knows more about what's running on it than just opaque containers.
+- There's no geographic split like "AWS regions".  The cluster manager itself can manage nodes across a WAN, i.e. across multiple geographic regions.  It's based on synchronization of state.
+  - Applications like databases could have some notion of region if they want, but the cluster manager doesn't.
+
 
 
 ## Comparison
@@ -42,12 +56,7 @@ An OS is a mediator between applications, people, and hardware.  That's it.  Thi
   - Hosting another copy of itself: It needs to compose. 
     - There is a "virtualization theorem" for hardware; likewise we want some kind of "virtualization" for a distributed.  Not because this is necessarily a great idea, but because it's a test of the power of the abstractions developed.  Arguably, the fact that VMs and containers exist is a sign of a deficit in the design of a Unix process.  A process **was** a virtual machine, except where it leaked and caused problems.
 
-## Design ideas
 
-- It's a *source-based* OS.  You push source code (like Heroku) and build configuration, and the system spins up processes to build it into a binary / OCI image that can be deployed to many machines.  Both the source code and binary image are identified with KIDs.
-  - Being source-based means that distributed debugging and tracing tools can always refer back to source code.  The system knows more about what's running on it than just opaque containers.
-- There's no split like "AWS regions".  The cluster manager itself can manage nodes across a WAN, i.e. across multiple geographic regions.  It's based on synchronization of state.
-  - Applications like databases could have some notion of region if they want, but the cluster manager doesn't.
 
 ## More
   
