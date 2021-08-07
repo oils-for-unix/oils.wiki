@@ -63,6 +63,11 @@ TODO: Links here
 
 * [Unix and Microservice Platforms](https://lobste.rs/s/mjo19d/unix_microservice_platforms) by Brandon Bloom.  Refers to the Unix vs. Google video.  Good example of microservices vs. auth/monitoring/metrics/etc.  
 
+## Counterpoints / Fallacies
+
+The Perlis-Thompson Principle goes against the intuition of many programmers.  They are weighing the tradeoffs from a **code** perspective, not a **systems** perspective.
+
+- [On the Missed Opportunities of Static Types](https://lobste.rs/s/izpz2n/on_missed_opportunities_static_types).  There is a tradeoff: more types give you some easy safety checks, but can inhibit composition!
 
 ## Related
 
