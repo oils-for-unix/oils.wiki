@@ -54,8 +54,9 @@ applications and hardware
 - Byte streams / Unix-style text are a narrow waist between storage/networking abstractions and application-specific schemas
 
 
-TODO: More links on narrow wists here
+TODO: More links on narrow waists here
 
+- [My HN Comment on the Kubernetes-Multics analogy](https://news.ycombinator.com/item?id=27914632): I trace the narrow waist to Kleinrock via Brewer, but there might be a more original reference
 - Unix vs. Google video, etc.
 
 ## Resources on The Perlis-Thompson Principle
