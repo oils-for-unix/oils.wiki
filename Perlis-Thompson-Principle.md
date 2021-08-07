@@ -150,9 +150,7 @@ shared libraries is a separate job.
 
 - [[Slogans, Fallacies, and Concepts]] -- Understanding shell.
 - [[Patterns and Anti-Patterns]] -- Using shell.
-
-
-
+- [[Composable Distributed OS]] -- Applying the Perlis-Thompson Principle
 
 
 
