@@ -1,7 +1,8 @@
 
 **UNDER CONSTRUCTION**
 
-The Perlis-Thompson Principle is an idea in software architecture.  It's arguably the most important idea in software architecture, because it explains the evolution and scaling of the largest and longest-lived software systems, like Unix and the Web.
+The Perlis-Thompson Principle is an idea in software architecture.  It's arguably the most important one, because it explains the evolution and scaling of the largest and longest-lived software systems, like Unix and the Web.  It also suggests where they fall short.
+
 
 I wrote 4 blog posts that mention it, starting in July 2021, but the series isn't done yet:
 
