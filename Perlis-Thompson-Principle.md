@@ -104,6 +104,9 @@ The Perlis-Thompson Principle goes against the intuition of many programmers.  T
   - A function in C is not a function in Python is not a function in Rust.  You need a lowest common denominator, or you require O(N^2) glue.  I remember someone actually writing to write a specific R-Java bridge rather than using IPC.
 - [Shells Should Shell Out](https://www.oilshell.org/blog/2021/01/philosophy-design.html#shells-should-shell-out).  I question the two-tiered design of PowerShell, Elvish, and nushell.  cmdlets aren't processes.  They need semantic rules to convert between internal and external representations.
   - Argument: The lowest common denominator between a PowerShell script and an Elvish script is a Bourne shell script :)  Byte streams are the lowest common denominator.
+- [Programmer's Critique of Missing Structure of Operating Systems](https://blog.rfox.eu/en/Programming/Programmers_critique_of_missing_structure_of_operating_systems.html) (2020).  A long article lamenting the repetitiveness of parsing a plethora of data formats.  It's reaching toward ideas like a single-level store.
+  - My response: This could be done in an "application framework".  The problem is nobody can agree on the lowest common denominator.  There's no reason to think that putting more code in the kernel will solve this problem.
+  - An operating system has two "sides": one part faces the hardware, and one part faces applications.  He wants the OS to do more work for applications.  I think a tighter goal for the operating system is to proivde a minimal abstraction to virtualize and share hardware, while providing safety and isolation.  It should make applications "possible"; making applications "easy" and factoring into shared libraries is a separate job.
 
 ## Related
 
