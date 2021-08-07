@@ -63,6 +63,8 @@ applications and hardware
 
 ## Links on The Perlis-Thompson Principle in General
 
+Common threads here: either "everything is an X", or explicit nonlinear codebase scaling problems -- `O(M * N)` or `O(N^2)`.
+
 * [Extremist Programming](http://blog.ezyang.com/2012/11/extremist-programming/) (2012).  *What if everything were a function?  What if everything were an object?*
 * [Everything is an X](https://lukeplant.me.uk/blog/posts/everything-is-an-x-pattern/) by Luke Plant (11/2020).  Talks about programming languages and user interfaces like Emacs.
   * https://news.ycombinator.com/item?id=25078209
