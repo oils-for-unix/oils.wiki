@@ -58,8 +58,8 @@ applications and hardware
 ### Links on Narrow Waists
 
 - [HTTP: An Evolvable Narrow Waist For a Future Internet](https://www2.eecs.berkeley.edu/Pubs/TechRpts/2012/EECS-2012-5.pdf) (PDF, 2010).  This and Van Jacobsen's Named Data Networking introduced me to the concept of a narrow waist.  (Even though it's in both networking and compiler textbooks.)
-- [My HN Comment on the Kubernetes-Multics analogy](https://news.ycombinator.com/item?id=27914632): I trace the narrow waist to Kleinrock via Brewer, but there might be a more original reference
-- [Unix vs. Google](https://www.youtube.com/watch?v=3Ea3pkTCYx4), a 2016 video by Kevin Greer.  Has visualizations of Unix vs. Multics: coding the area vs. coding the perimeter.  `O(M * N)` problems.
+- [My HN Comment on the Kubernetes-Multics analogy](https://news.ycombinator.com/item?id=27914632) (2021): I trace the narrow waist to Kleinrock via Brewer, but there might be a more original reference
+- [Unix vs. Google](https://www.youtube.com/watch?v=3Ea3pkTCYx4) (2016): a video by Kevin Greer.  Has visualizations of Unix vs. Multics: coding the area vs. coding the perimeter.  `O(M * N)` problems.
 
 ## Links on The Perlis-Thompson Principle in General
 
@@ -69,11 +69,11 @@ Common threads here: either "everything is an X", or explicit nonlinear codebase
 * [Everything is an X](https://lukeplant.me.uk/blog/posts/everything-is-an-x-pattern/) by Luke Plant (11/2020).  Talks about programming languages and user interfaces like Emacs.
   * https://news.ycombinator.com/item?id=25078209
   * https://lobste.rs/s/g7c661/everything_is_x
-* [Are There Any Interesting Programming Languages Based on Particular Data Structures?](https://old.reddit.com/r/ProgrammingLanguages/comments/lliyuo/are_there_any_interesting_programming_languages/) -- My comment with 70 upvotes.  **Most** good programming languages have this flavor!
+* [Are There Any Interesting Programming Languages Based on Particular Data Structures?](https://old.reddit.com/r/ProgrammingLanguages/comments/lliyuo/are_there_any_interesting_programming_languages/) (2021) -- My comment with 70 upvotes.  **Most** good programming languages have this flavor!
     * C has an equivalence between arrays and pointers: `a[i] == *(a + i) == *(i + a) == i[a]` !  Doug McIlroy mentioned this in regard to Dennis Ritchie's genius.
-* [Unix and Microservice Platforms](https://lobste.rs/s/mjo19d/unix_microservice_platforms) by Brandon Bloom.  Refers to the Unix vs. Google video.  Good example of microservices vs. auth/monitoring/metrics/etc.  
-* [My Comment on "On Unix Composability"](https://lobste.rs/s/wprseq/on_unix_composability#c_wjyjwq) -- SSH transport solves and O(M * N * K) problem: (apps like ssh, scp, git, rsync) X (auth methods like password or public key) X method of encryption
-* [Glue: The Dark Matter of Software](https://lobste.rs/s/euswuc/glue_dark_matter_software).  Makes an explicit claim that N features requires O(N^2) glue code.  References the Unix vs. Google video.
+* [Unix and Microservice Platforms](https://lobste.rs/s/mjo19d/unix_microservice_platforms) (2021) by Brandon Bloom.  Refers to the Unix vs. Google video.  Good example of microservices vs. auth/monitoring/metrics/etc.  
+* [My Comment on "On Unix Composability"](https://lobste.rs/s/wprseq/on_unix_composability#c_wjyjwq) (2021) -- SSH transport solves and O(M * N * K) problem: (apps like ssh, scp, git, rsync) X (auth methods like password or public key) X method of encryption
+* [Glue: The Dark Matter of Software](https://lobste.rs/s/euswuc/glue_dark_matter_software) (2021).  Makes an explicit claim that N features requires O(N^2) glue code.  References the Unix vs. Google video.
   * Author is working on a programming language Objective S.
 
 I've been thinking about this for a long time!
@@ -85,9 +85,9 @@ I've been thinking about this for a long time!
 
 The Perlis-Thompson Principle goes against the intuition of many programmers.  They are weighing the tradeoffs from a **code** perspective, not a **systems** perspective.  Those perspectives can lead to opposite conclusions.
 
-- [On the Missed Opportunities of Static Types](https://lobste.rs/s/izpz2n/on_missed_opportunities_static_types).  There is a tradeoff: more types give you some easy safety checks, but can inhibit composition!
-- [A Case Against Text Protocols](https://lobste.rs/s/vl9o4z/case_against_text_protocols#c_wsdhsm) -- My "Unix text as a narrow waist" comment argues against a common misunderstanding.  Text is the reason we have good tools.  As an example, it doesn't make sense to make an WASM editor and WASM version control system.  Instead the binary WASM format is projected on to text, and we use text editors and SCMs like git.
-- [FFI Fallacy on the Vale Programming Language](https://news.ycombinator.com/item?id=25162706)
+- [On the Missed Opportunities of Static Types](https://lobste.rs/s/izpz2n/on_missed_opportunities_static_types) (2021).  There is a tradeoff: more types give you some easy safety checks, but can inhibit composition!
+- [A Case Against Text Protocols](https://lobste.rs/s/vl9o4z/case_against_text_protocols#c_wsdhsm) (2021).  My "Unix text as a narrow waist" comment argues against a common misunderstanding.  Text is the reason we have good tools.  As an example, it doesn't make sense to make an WASM editor and WASM version control system.  Instead the binary WASM format is projected on to text, and we use text editors and SCMs like git.
+- [FFI Fallacy on the Vale Programming Language](https://news.ycombinator.com/item?id=25162706) (2021)
   - People who advocate "standardized" RPC systems are often attached to a similar fallacy.
   - A function in C is not a function in Python is not a function in Rust.  You need a lowest common denominator, or you require O(N^2) glue.  I remember someone actually writing to write a specific R-Java bridge rather than using IPC.
 
