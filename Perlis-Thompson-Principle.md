@@ -63,6 +63,13 @@ applications and hardware
 - Byte streams / Unix-style text are a narrow waist between storage/networking abstractions and application-specific schemas
 - [SQL is a Narrow Waist](https://lobste.rs/s/snflhf/why_is_sql_so_successful#c_4wuqbi) (Jamie Brandon)
 
+### What Isn't a Narrow Waist?
+
+Just to show the the concept isn't vacuous:
+
+- MS Word files or Excel spreadsheets.  These formats are too complicated, to the point that they're tied to specific applications.  A CSV file is a (bad) narrow waist -- you export it from Excel so you can read it into other applications.
+- JPEG.  It's optimized for small size and display.  To support other operations, like various kinds of editing, it's converted to a format that's easier to work with.
+
 ### Links on Narrow Waists
 
 - [HTTP: An Evolvable Narrow Waist For a Future Internet](https://www2.eecs.berkeley.edu/Pubs/TechRpts/2012/EECS-2012-5.pdf) (PDF, 2010).  This and Van Jacobsen's Named Data Networking introduced me to the concept of a narrow waist.  (Even though it's in both networking and compiler textbooks.)
