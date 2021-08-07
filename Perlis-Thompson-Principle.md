@@ -11,6 +11,10 @@ I wrote 4 blog posts that mention it, starting in July 2021, but the series isn'
 - [Unix Shell: History and Trivia](https://www.oilshell.org/blog/2021/08/history-trivia.html)
   - [My comments on this article](https://lobste.rs/s/ww7fw4/unix_shell_history_trivia) explaining the narrow waist idea from various angles
 
+Original definition, which I consider obsolete/inaccurate:
+
+> Everything is an X (both Perlis and Thompson explicitly say this)
+
 The last post hints at a **short definition** of the principle:
 
 > Software with fewer concepts composes, evolves, and scales more easily.
