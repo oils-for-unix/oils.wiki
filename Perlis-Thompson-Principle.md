@@ -102,6 +102,7 @@ The Perlis-Thompson Principle goes against the intuition of many programmers.  T
 - [FFI Fallacy on the Vale Programming Language](https://news.ycombinator.com/item?id=25162706) (2020)
   - People who advocate "standardized" RPC systems are often attached to a similar fallacy.
   - A function in C is not a function in Python is not a function in Rust.  You need a lowest common denominator, or you require O(N^2) glue.  I remember someone actually writing to write a specific R-Java bridge rather than using IPC.
+- [Shells Should Shell Out](https://www.oilshell.org/blog/2021/01/philosophy-design.html#shells-should-shell-out).  I question the two-tiered design of PowerShell, Elvish, and nushell.  cmdlets aren't processes.  They need semantic rules to convert between internal and external representations.
 
 ## Related
 
