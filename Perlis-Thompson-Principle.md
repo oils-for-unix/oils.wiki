@@ -87,7 +87,7 @@ Common threads here: either "everything is an X", or explicit nonlinear codebase
 * [My Comment on "On Unix Composability"](https://lobste.rs/s/wprseq/on_unix_composability#c_wjyjwq) (2021) -- SSH transport solves and O(M * N * K) problem: (apps like ssh, scp, git, rsync) X (auth methods like password or public key) X method of encryption
 * [Glue: The Dark Matter of Software](https://lobste.rs/s/euswuc/glue_dark_matter_software) (2021).  Makes an explicit claim that N features requires O(N^2) glue code.  References the Unix vs. Google video.
   * Author is working on a programming language Objective S.
-* [Why file systems have loose coupling and your protocol doesn't](https://programmingisterrible.com/post/67568917018/why-filesystems-have-loose-coupling-and-your-protocol)
+* [Why file systems have loose coupling and your protocol doesn't](https://programmingisterrible.com/post/67568917018/why-filesystems-have-loose-coupling-and-your-protocol) (2013)
   * RPC style vs. File system style.  Plan 9 uses the latter.
   * *This design is often called the “Uniform Interface Constraint”, and is present in one of the more popular protocols, HTTP.*.  This has a bearing on whether you can write transparent middleboxes, e.g. a cache.   You can write a generic HTTP cache, but not a generic RPC cache (because you don't know what the methods are and if they're idempotent, etc.)
 
