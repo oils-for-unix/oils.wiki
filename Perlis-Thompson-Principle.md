@@ -31,9 +31,11 @@ Long definition:
 
 ## The "Narrow Waist": A Special Case of the Perlis-Thompson Principle
 
+### What Is it?  What are other names for it?
+
 It relates to data structures, interchange formats, and network protocols.  But not "concepts" or "notions" in general, like Unix processes.
 
-Also known as:
+It's also known as:
 
 * Thin Waist
 * Hourglass Model
