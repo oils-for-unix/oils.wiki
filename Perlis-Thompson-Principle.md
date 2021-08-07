@@ -61,7 +61,7 @@ applications and hardware
 ## Links on The Perlis-Thompson Principle in General
 
 * [Unix and Microservice Platforms](https://lobste.rs/s/mjo19d/unix_microservice_platforms) by Brandon Bloom.  Refers to the Unix vs. Google video.  Good example of microservices vs. auth/monitoring/metrics/etc.  
-* [My Comment on "On Unix Composability](https://lobste.rs/s/wprseq/on_unix_composability#c_wjyjwq) -- SSH transport solves and O(M * N * K) problem: (apps like ssh, scp, git, rsync) X (auth methods like password or public key) X method of encryption
+* [My Comment on "On Unix Composability"](https://lobste.rs/s/wprseq/on_unix_composability#c_wjyjwq) -- SSH transport solves and O(M * N * K) problem: (apps like ssh, scp, git, rsync) X (auth methods like password or public key) X method of encryption
 
 ## Counterpoints / Fallacies
 
