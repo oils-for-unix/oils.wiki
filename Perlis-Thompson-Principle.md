@@ -20,6 +20,11 @@ Long definition:
 >
 > When introducing a new concept, define a way to reduce it to an existing concept.
 
+## Key Concepts / Terms / Slogans
+
+- Writing `O(M + N)` code instead of `O(M * N)`.  Huge difference!
+- Coding the Perimeter vs. Coding the Area
+
 
 ## The "Narrow Waist": A Special Case of the Perlis-Thompson Principle
 
@@ -33,8 +38,20 @@ Also known as:
 * Networking Terms: "Distinguished Layer" or "Spanning Layer"
   * This 2019 article tries to formalize it with math, but I'm not sure how useful that idea is: https://cacm.acm.org/magazines/2019/7/237714-on-the-hourglass-model/fulltext
 
+### Prominent Examples of Narrow Waists
 
-TODO: Links Here
+This idea spans operating systems, networking, and programming languages.
+
+- TCP/IP is a narrow waist between physical issues like wired/wireless and application protocols like the web, e-mail, IRC, Usenet, etc.
+  - The narrow waist of the Internet has arguably moved to HTTP over time, with e-mail, chat, Usenet-style discussions all migrating to web apps
+- An operating system API like POSIX is a narrow waist between
+applications and hardware
+- LLVM is a narrow waist between programming languages and computer architectures
+- Pandoc is a narrow waist between document formats.  Instead of writing `O(N^2)` document converters, you design an IR, and write N translators **to** the IR, and N translators *from** the IR. 
+- Byte streams / Unix-style text are a narrow waist between storage/networking abstractions and application-specific schemas
+
+
+TODO: More links on narrow wists here
 
 - Unix vs. Google video, etc.
 
