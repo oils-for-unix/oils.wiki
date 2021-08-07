@@ -1,7 +1,7 @@
 
 **UNDER CONSTRUCTION**
 
-This is an idea in software architecture.  It relates to the design of foundational software like operating systems and programming languages.
+The Perlis-Thompson Principle is an idea in software architecture.  It relates to the design of foundational software like operating systems and programming languages.
 
 I wrote 4 blog posts that mention it, starting in July 2021, but the series isn't done yet:
 
