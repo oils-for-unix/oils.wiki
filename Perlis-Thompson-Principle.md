@@ -57,7 +57,7 @@ applications and hardware
 
 ### Links on Narrow Waists
 
-- [HTTP as a Narrow Waist of a Future Internet](https://www2.eecs.berkeley.edu/Pubs/TechRpts/2012/EECS-2012-5.pdf) (PDF, 2010).  This and Van Jacobsen's Named Data Networking introduced me to the concept of a narrow waist.  (Even though it's in both networking and compiler textbooks.)
+- [HTTP: An Evolvable Narrow Waist For a Future Internet](https://www2.eecs.berkeley.edu/Pubs/TechRpts/2012/EECS-2012-5.pdf) (PDF, 2010).  This and Van Jacobsen's Named Data Networking introduced me to the concept of a narrow waist.  (Even though it's in both networking and compiler textbooks.)
 - [My HN Comment on the Kubernetes-Multics analogy](https://news.ycombinator.com/item?id=27914632): I trace the narrow waist to Kleinrock via Brewer, but there might be a more original reference
 - [Unix vs. Google](https://www.youtube.com/watch?v=3Ea3pkTCYx4), a 2016 video by Kevin Greer.  Has visualizations of Unix vs. Multics: coding the area vs. coding the perimeter.  `O(M * N)` problems.
 
