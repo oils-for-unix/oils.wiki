@@ -69,6 +69,7 @@ TODO: Links here
 The Perlis-Thompson Principle goes against the intuition of many programmers.  They are weighing the tradeoffs from a **code** perspective, not a **systems** perspective.  Those perspectives can lead to opposite conclusions.
 
 - [On the Missed Opportunities of Static Types](https://lobste.rs/s/izpz2n/on_missed_opportunities_static_types).  There is a tradeoff: more types give you some easy safety checks, but can inhibit composition!
+- [A Case Against Text Protocols](https://lobste.rs/s/vl9o4z/case_against_text_protocols#c_wsdhsm) -- My "Unix text as a narrow waist" comment argues against a common misunderstanding.  Text is the reason we have good tools.  As an example, it doesn't make sense to make an WASM editor and WASM version control system.  Instead the binary WASM format is projected on to text, and we use text editors and SCMs like git.
 
 ## Related
 
