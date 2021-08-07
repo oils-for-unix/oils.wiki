@@ -25,6 +25,7 @@ Long definition:
 
 ## Key Concepts / Terms / Slogans
 
+- "Everything is an X"
 - Writing `O(M + N)` code instead of `O(M * N)`.  Huge difference!
 - Coding the Perimeter vs. Coding the Area (from the Unix vs. Google video)
 
