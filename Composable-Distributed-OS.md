@@ -1,5 +1,27 @@
 Spitballing a distributed OS design following the [[Perlis-Thompson Principle]].
 
+## Summary of Simplifications
+
+- Single storage .  Logically, there's no separate repos for Debian / PyPI / Docker images.  They all live behind one abstraction and are identified by KIDs
+- There's no "networking or RPC".  It's based on versioned state synchronization,  like `git pull`.
+- No separation between WAN and LAN.  It can run across a WAN.
+- The authoritative state has an implementation that can run on a single node.
+- It's built to be easily turned up / bootstrapped and doesn't have an "inner platform effect".  There's no another distributed OS below it that distributes its binaries and has its own auth system.
+
+## Comparison
+
+- Web as a modest and humble (and this brilliant) extension of Unix.  This design is for a very minimal extension of UNix.
+- It changes the file system to use distributed syncable state with global IDs (KIDs)
+- It uses contained processes.
+- It uses existing auth mechanisms
+
+So those are the three concepts: running code, data (control plane or data plane), and some form of identity.
+
+An OS is a mediator between applications, people, and hardware.  That's it.  This is the minimal system to achieve those goals.
+
+
+## Use Cases
+
 - Use Cases span the gamut.  It scales down as well as scales up.
   - Hosting Static Files.  You need something like nginx and a file system.
   - Hosting simple database-backed web apps (like Heroku does, e.g. "12 factor apps")
@@ -9,10 +31,15 @@ Spitballing a distributed OS design following the [[Perlis-Thompson Principle]].
   - Hosting another copy of itself: It needs to compose. 
     - There is a "virtualization theorem" for hardware; likewise we want some kind of "virtualization" for a distributed.  Not because this is necessarily a great idea, but because it's a test of the power of the abstractions developed.  Arguably, the fact that VMs and containers exist is a sign of a deficit in the design of a Unix process.  A process **was** a virtual machine, except where it leaked and caused problems.
 
-- Design ideas
-  - It's a *source-based* OS.  You push source code (like Heroku) and build configuration, and the system spins up processes to build it into a binary / OCI image that can be deployed to many machines.  Both the source code and binary image are identified with KIDs.
-  - Being source-based means that distributed debugging and tracing tools can always refer back to source code.  The system knows more about what's running on it than just opaque containers.
+## Design ideas
 
+- It's a *source-based* OS.  You push source code (like Heroku) and build configuration, and the system spins up processes to build it into a binary / OCI image that can be deployed to many machines.  Both the source code and binary image are identified with KIDs.
+  - Being source-based means that distributed debugging and tracing tools can always refer back to source code.  The system knows more about what's running on it than just opaque containers.
+- There's no split like "AWS regions".  The cluster manager itself can manage nodes across a WAN, i.e. across multiple geographic regions.  It's based on synchronization of state.
+  - Applications like databases could have some notion of region if they want, but the cluster manager doesn't.
+
+## More
+  
 
 - The Inner Platform effect and the Bootstrapping Problem
   - We want to solve this.
@@ -20,6 +47,16 @@ Spitballing a distributed OS design following the [[Perlis-Thompson Principle]].
 - There is a single storage abstraction and single namespace.  Let's call it a "Keg" to be concrete.
   - Think of Keg as a wrapper over git.  It supports versioning and differential compression.  It can efficiently hold 1,000 copies of a 1 GiB container (possibly by using "pointers".
     Programs can read and write its content with the regular POSIX file system API, not a RPC wrapper.
+- Contrast to the cloud
+  - there is no separate Debian repository or PyPI repository.  We import those all into a Keg and assign them a KID.
+  - there is no separate Docker image repository
+  - there is no separate thing to store membership
+
+- The "master" holds authoriative State, and has at least two implementations.
+  - A single machine implementation.  It just stores everything on a file system, like a git repo.  A single machine can be very reliable -- more reliable than an entire AWS region, because those have single points of failure and misconfigurations.
+  - A implementation that uses Paxos.  This probably isn't necessary.  If the master is down, then it just means you can't deploy new code or stop processes.  All the mayors will maintain the integrity of the images they're assigned to run.
+
+
 
 - Everything is a KID.  A KID can be thought of as a value (in the Rich Hickey sense), and also a  distributed pointer.  It's a handle to versioned data.
   - To be concrete, let's write it as K-0123abcd.  This is a hex number.
