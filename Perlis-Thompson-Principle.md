@@ -91,6 +91,7 @@ Common threads here: either "everything is an X", or explicit nonlinear codebase
 I've been thinking about this for a long time!
 
 - [Comment echoing an objection to Bret Victor's work](https://news.ycombinator.com/item?id=6131335) (2013).  I make an explicit `O(M * N)` argument.
+  - *I was waiting for him to mention what I think of as the Unix/Plan 9/REST principle the whole time* -- that is what I was calling the Perlis-Thompson principle in my head in 2013
 - [Comment on Doug McIlroy's Unix Taste Comments](https://news.ycombinator.com/item?id=11875040) (2016).  *Everything is a file*, etc.
 
 ## Counterpoints / Fallacies
