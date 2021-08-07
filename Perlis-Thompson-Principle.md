@@ -16,7 +16,7 @@ The last one hints at a short definition:
 
 Long definition:
 
-> Consider using fewer concepts, data structures, and types in foundational software.
+> Consider using fewer concepts, data structures, and types in foundational software like programming languages and operating systems.
 > 
 > This style allows for more composition and ad hoc reuse.  It evolves and scales more gracefully.
 >
