@@ -15,7 +15,7 @@ Original definition, which I consider obsolete/inaccurate:
 
 > Write software where everything is an X (string, pointer, cons cell, table, vector, window, etc.)
 
-(both Perlis and Thompson explicitly say this)
+Both Perlis and Thompson explicitly say this: use a *single* data structure, or *single* notion.  However I think that is too absolute and there are caveats.
 
 The last post hints at a **revised, short definition** of the principle:
 
