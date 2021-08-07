@@ -62,6 +62,9 @@ applications and hardware
 
 ## Links on The Perlis-Thompson Principle in General
 
+* [Everything is an X](https://lukeplant.me.uk/blog/posts/everything-is-an-x-pattern/) by Luke Plant (11/2020).  Talks about programming languages and user interfaces like Emacs.
+  * https://news.ycombinator.com/item?id=25078209
+  * https://lobste.rs/s/g7c661/everything_is_x
 * [Unix and Microservice Platforms](https://lobste.rs/s/mjo19d/unix_microservice_platforms) by Brandon Bloom.  Refers to the Unix vs. Google video.  Good example of microservices vs. auth/monitoring/metrics/etc.  
 * [My Comment on "On Unix Composability"](https://lobste.rs/s/wprseq/on_unix_composability#c_wjyjwq) -- SSH transport solves and O(M * N * K) problem: (apps like ssh, scp, git, rsync) X (auth methods like password or public key) X method of encryption
 
