@@ -13,7 +13,7 @@ I wrote 4 blog posts that mention it, starting in July 2021, but the series isn'
 
 Original definition, which I consider obsolete/inaccurate:
 
-> Everything is an X
+> Write software where everything is an X (string, pointer, cons cell, table, vector, window, etc.)
 
 (both Perlis and Thompson explicitly say this)
 
