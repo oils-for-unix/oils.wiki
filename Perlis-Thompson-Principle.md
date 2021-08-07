@@ -10,7 +10,9 @@ I wrote 4 blog posts that mention it, starting in July 2021, but the series isn'
 - https://www.oilshell.org/blog/2021/07/cloud-review.html
 - https://www.oilshell.org/blog/2021/08/history-trivia.html
 
-The last one hints at a short definition: *Software with fewer concepts composes, evolves, and scales more easily*.
+The last one hints at a short definition:
+
+> Software with fewer concepts composes, evolves, and scales more easily
 
 Long definition:
 
