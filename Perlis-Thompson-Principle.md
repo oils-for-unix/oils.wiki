@@ -70,6 +70,8 @@ applications and hardware
     * C has an equivalence between arrays and pointers: `a[i] == *(a + i) == *(i + a) == i[a]` !  Doug McIlroy mentioned this in regard to Dennis Ritchie's genius.
 * [Unix and Microservice Platforms](https://lobste.rs/s/mjo19d/unix_microservice_platforms) by Brandon Bloom.  Refers to the Unix vs. Google video.  Good example of microservices vs. auth/monitoring/metrics/etc.  
 * [My Comment on "On Unix Composability"](https://lobste.rs/s/wprseq/on_unix_composability#c_wjyjwq) -- SSH transport solves and O(M * N * K) problem: (apps like ssh, scp, git, rsync) X (auth methods like password or public key) X method of encryption
+* [Glue: The Dark Matter of Software](https://lobste.rs/s/euswuc/glue_dark_matter_software).  Makes an explicit claim that N features requires O(N^2) glue code.  References the Unix vs. Google video.
+  * Author is working on a programming language Objective S.
 
 ## Counterpoints / Fallacies
 
