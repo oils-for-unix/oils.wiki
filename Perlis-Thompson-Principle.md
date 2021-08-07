@@ -83,6 +83,15 @@ Just to show the the concept isn't vacuous:
   - *It can be indexed and searched efficiently, even by hand. It can be translated. It can be produced and consumed at variable speeds. It is asynchronous. It can be compared, diffed, clustered, corrected, summarized and filtered algorithmically. It permits multiparty editing.* 
   - This is a restatement of what Perlis said: *It's better to have 100 functions on 1 data structure than 10 functions and 10 data structures*.
 
+### The Networking Community Explicitly Thinks In Terms of the Narrow Waist / Hourglass
+
+It doesn't appear that the operating systems community does!  And definitely not the "cloud" operating system vendors.
+
+* https://www.iab.org/wp-content/IAB-uploads/2010/11/hourglass-london-ietf.pdf (2001)
+* https://arxiv.org/ftp/arxiv/papers/1607/1607.07183.pdf
+* https://rh.gatech.edu/news/69297/study-shows-how-internets-architecture-got-its-hourglass-shape
+* https://people.eecs.berkeley.edu/~kubitron/cs262/lectures/lec02-E2E-SystemR.pdf
+
 ## Links on The Perlis-Thompson Principle in General
 
 Common threads here: either "everything is an X", or explicit nonlinear codebase scaling problems -- `O(M * N)` or `O(N^2)`.
