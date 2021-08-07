@@ -79,6 +79,9 @@ The Perlis-Thompson Principle goes against the intuition of many programmers.  T
 
 - [On the Missed Opportunities of Static Types](https://lobste.rs/s/izpz2n/on_missed_opportunities_static_types).  There is a tradeoff: more types give you some easy safety checks, but can inhibit composition!
 - [A Case Against Text Protocols](https://lobste.rs/s/vl9o4z/case_against_text_protocols#c_wsdhsm) -- My "Unix text as a narrow waist" comment argues against a common misunderstanding.  Text is the reason we have good tools.  As an example, it doesn't make sense to make an WASM editor and WASM version control system.  Instead the binary WASM format is projected on to text, and we use text editors and SCMs like git.
+- [FFI Fallacy on the Vale Programming Language](https://news.ycombinator.com/item?id=25162706)
+  - People who advocate "standardized" RPC systems are often attached to a similar fallacy.
+  - A function in C is not a function in Python is not a function in Rust.  You need a lowest common denominator, or you require O(N^2) glue.  I remember someone actually writing to write a specific R-Java bridge rather than using IPC.
 
 ## Related
 
