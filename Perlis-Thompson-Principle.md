@@ -68,6 +68,10 @@ applications and hardware
 - [HTTP: An Evolvable Narrow Waist For a Future Internet](https://www2.eecs.berkeley.edu/Pubs/TechRpts/2012/EECS-2012-5.pdf) (PDF, 2010).  This and Van Jacobsen's Named Data Networking introduced me to the concept of a narrow waist.  (Even though it's in both networking and compiler textbooks.)
 - [My HN Comment on the Kubernetes-Multics analogy](https://news.ycombinator.com/item?id=27914632) (2021): I trace the narrow waist to Kleinrock via Brewer, but there might be a more original reference
 - [Unix vs. Google](https://www.youtube.com/watch?v=3Ea3pkTCYx4) (2016): a video by Kevin Greer.  Has visualizations of Unix vs. Multics: coding the area vs. coding the perimeter.  `O(M * N)` problems.
+- [Always Bet on Text](https://graydon2.dreamwidth.org/193447.html) (Graydon Hoare, 2014).  [196 HN Comments](https://news.ycombinator.com/item?id=8451271).
+  - *Text is everything. My thoughts on this are quite absolute: text is the most powerful, useful, effective communication technology ever, period.*
+  - *It can be indexed and searched efficiently, even by hand. It can be translated. It can be produced and consumed at variable speeds. It is asynchronous. It can be compared, diffed, clustered, corrected, summarized and filtered algorithmically. It permits multiparty editing.* 
+  - This is a restatement of what Perlis said: *It's better to have 100 functions on 1 data structure than 10 functions and 10 data structures*.
 
 ## Links on The Perlis-Thompson Principle in General
 
