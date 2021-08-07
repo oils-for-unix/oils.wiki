@@ -90,6 +90,7 @@ Common threads here: either "everything is an X", or explicit nonlinear codebase
 * [Why file systems have loose coupling and your protocol doesn't](https://programmingisterrible.com/post/67568917018/why-filesystems-have-loose-coupling-and-your-protocol) (2013)
   * RPC style vs. File system style.  Plan 9 uses the latter.
   * *This design is often called the “Uniform Interface Constraint”, and is present in one of the more popular protocols, HTTP.*.  This has a bearing on whether you can write transparent middleboxes, e.g. a cache.   You can write a generic HTTP cache, but not a generic RPC cache (because you don't know what the methods are and if they're idempotent, etc.)
+  * Fielding's REST dissertation has a fairly clear description of the Uniform Interface Constraint and the resulting tradeoffs: <https://www.ics.uci.edu/~fielding/pubs/dissertation/rest_arch_style.htm>
 
 
 I've been thinking about this for a long time!
