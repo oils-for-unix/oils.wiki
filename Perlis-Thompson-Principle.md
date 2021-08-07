@@ -55,6 +55,7 @@ applications and hardware
 - LLVM is a narrow waist between programming languages and computer architectures
 - Pandoc is a narrow waist between document formats.  Instead of writing `O(N^2)` document converters, you design an IR, and write N translators **to** the IR, and N translators *from** the IR. 
 - Byte streams / Unix-style text are a narrow waist between storage/networking abstractions and application-specific schemas
+- [SQL is a Narrow Waist](https://lobste.rs/s/snflhf/why_is_sql_so_successful#c_4wuqbi) (Jamie Brandon)
 
 ### Links on Narrow Waists
 
