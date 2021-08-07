@@ -10,6 +10,8 @@ Spitballing a distributed OS design following the [[Perlis-Thompson Principle]].
 
 Short answer: shell scripts and git :-)
 
+Key point: Borg/Kubernetes are the **control** plane, not the data plane.  They deal with extremely little data and can be written in interpreted languages.  The kernel is a very fast data plane, and you just have to use it correctly.
+
 * git needs a couple augmentations:
   * The notion of a "pointer" to a tree in another git repository, or a flat blob (leaf).  This creates a big uniform namespace where each subtree is a **value** (in the Rich Hickey sense), and it has a short hash as an immutable identifier (to be concrete, let's say it looks like `K-abcd0123`)
   * A way to "listen" to for updates across a subtree.  The simplest version of this could literally be implemented using `inotify()`?
