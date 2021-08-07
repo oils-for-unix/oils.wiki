@@ -145,8 +145,11 @@ shared libraries is a separate job.
 - [Shells Should Shell Out](https://www.oilshell.org/blog/2021/01/philosophy-design.html#shells-should-shell-out) (2021).  I question the two-tiered design of PowerShell, Elvish, and nushell.  cmdlets aren't processes.  They need semantic rules to convert between internal and external representations.
   - Argument: The lowest common denominator between a PowerShell script and an Elvish script is a Bourne shell script :)  Byte streams are the lowest common denominator.
 
+## Related Concepts
 
-## Related
+- "Desugaring" in compilers.  Design a simpler IR that your language reduces to.  This simplifies the back end of the compiler and aids reasoning about correectness.  (I recall Walter Bright of D saying that Andrei Alexandrescu really pushed for more desugaring in the semantics of in D 2.0, the second version of the D language.)
+
+## Related Pages
 
 - [[Slogans, Fallacies, and Concepts]] -- Understanding shell.
 - [[Patterns and Anti-Patterns]] -- Using shell.
