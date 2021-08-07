@@ -13,9 +13,11 @@ I wrote 4 blog posts that mention it, starting in July 2021, but the series isn'
 
 Original definition, which I consider obsolete/inaccurate:
 
-> Everything is an X (both Perlis and Thompson explicitly say this)
+> Everything is an X
 
-The last post hints at a **short definition** of the principle:
+(both Perlis and Thompson explicitly say this)
+
+The last post hints at a **revised, short definition** of the principle:
 
 > Software with fewer concepts composes, evolves, and scales more easily.
 
