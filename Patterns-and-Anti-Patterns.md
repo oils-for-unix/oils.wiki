@@ -44,6 +44,9 @@ Related: [[Slogans, Fallacies, and Concepts]]
   - eval builtin
   - echo builtin
 - [I'm Too Lazy to Write a Lexer](http://www.oilshell.org/blog/2021/04/find-test.html).  Instead I'll just use the `argv` array.  Used by `find`, `test`, and `expr`.
+- Deserialize a huge blob -> trivial in-memory operation -> Serialize huge blob.  This is bad for performance.
+  - instead use lazy deserialization
+
 
 ----
 
