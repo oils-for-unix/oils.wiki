@@ -8,8 +8,9 @@ Spitballing a distributed OS design following the [[Perlis-Thompson Principle]].
 
 ## Short Answer
 
-Short answer: shell scripts and git :-)
+Short answer: shell scripts, FastCGI scripts, and git :-)  Loosely coupled, concurrent processes and versioned, hierarchical data.
 
+ 
 Key point: Borg/Kubernetes are the **control** plane, not the data plane.  They deal with extremely little data and can be written in interpreted languages.  The kernel is a very fast data plane, and you just have to use it correctly.
 
 * git needs a couple augmentations:
