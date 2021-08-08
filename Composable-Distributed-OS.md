@@ -27,7 +27,7 @@ Key point: Borg/Kubernetes are the **control** plane, not the data plane.  They 
 - No separation between WAN and LAN.  It can run across a WAN.
 - The "master" state has two implementations: single node or Paxos.  But it's polymorphic.
 - It's built to be easily turned up / bootstrapped and doesn't have an "inner platform effect".  There's no another distributed OS below it that distributes its binaries and has its own auth system.
-- Uses only process-based concurrency.  There are no threads and no goroutines.
+- Uses only process-based concurrency.  There are no threads and no goroutines.  (This solves O(M * N) problems in distributed tracing and debugging, which are very important.)
 - There is a single shell language for coordinating processes :)
 - It's a *source-based* OS.  You push source code (like Heroku) and build configuration, and the system spins up processes to build it into a binary / OCI image that can be deployed to many machines.  Both the source code and binary image are identified with KIDs.
   - Being source-based means that distributed debugging and tracing tools can always refer back to source code.  The system knows more about what's running on it than just opaque containers.
