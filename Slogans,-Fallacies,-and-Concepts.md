@@ -36,6 +36,7 @@ Related: [[Patterns and Anti-Patterns]]
 - *Data before Code; Protocols before Services*.  The Kubernetes diagram talks too much about services and not enough about protocols!
   - this is the rule of representation applies to distributed systems.
   - *data over code; stateless over stateful, explicit state over implicit state * (Urbit)
+- Tables, Objects, and Documents: QTT, JSON, and HTML
 
 ### Interactive Shell Slogans
 
