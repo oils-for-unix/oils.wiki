@@ -33,7 +33,8 @@ Key point: Borg/Kubernetes are the **control** plane, not the data plane.  They 
   - Being source-based means that distributed debugging and tracing tools can always refer back to source code.  The system knows more about what's running on it than just opaque containers.
 - There's no geographic split like "AWS regions".  The cluster manager itself can manage nodes across a WAN, i.e. across multiple geographic regions.  It's based on synchronization of state.
   - Applications like databases could have some notion of region if they want, but the cluster manager doesn't.
-
+- Controversial: no types or schemas!  
+  * Schemas are another possibly incommensurable "concept"; types inhibit metaprogramming and generic operations, and [are anti-modular](https://gbracha.blogspot.com/2011/06/types-are-anti-modular.html).  All of this has a bearing on distributed systems.  Instead I would use Hickey's style of interfaces: "strengthen a promise" and "relax a requirement".  
 
 
 ## Comparison
