@@ -19,7 +19,6 @@ Key point: Borg/Kubernetes are the **control** plane, not the data plane.  They 
     * For example, we might have a hierarchy `/users/alice` and `/oci-images/myapp/`.  Some scripts/applets might want to listen for changes to `/users` in order to commit another file, or listen for changes to `/oci-images/myapp/` in order to deploy new versions.
 
 
-
 ## Summary of Simplifications
 
 - Unified storage and networking (somewhat like Plan 9).  There's no "networking or RPC".  It's based on versioned state synchronization, like `git pull`.
@@ -35,6 +34,10 @@ Key point: Borg/Kubernetes are the **control** plane, not the data plane.  They 
   - Applications like databases could have some notion of region if they want, but the cluster manager doesn't.
 - Controversial: no types or schemas!  
   * Schemas are another possibly incommensurable "concept"; types inhibit metaprogramming and generic operations, and [are anti-modular](https://gbracha.blogspot.com/2011/06/types-are-anti-modular.html).  All of this has a bearing on distributed systems.  Instead I would use Hickey's style of interfaces: "strengthen a promise" and "relax a requirement".  
+* The data model is REST with the "uniform interface constraint", which is like Plan 9: a hierarchy of tables, objects, and documents.
+  * objects are used for configuration (Oil configuration evaluates to JSON)
+  * tables/relations are used for cluster state and metrics (maybe there are streams which are like infinite tables)
+  * documents are used for the user interface (as well as docs/online help!).  The state of every node has to be reflected a web UI.
 
 
 ## Comparison
