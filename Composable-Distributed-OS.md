@@ -38,7 +38,7 @@ Key point: Borg/Kubernetes are the **control** plane, not the data plane.  They 
   * objects are used for configuration (Oil configuration evaluates to JSON)
   * tables/relations are used for cluster state and metrics (maybe there are streams which are like infinite tables)
   * documents are used for the user interface (as well as docs/online help!).  The state of every node has to be reflected a web UI.
-
+* The system should separate policy and mechanism.  Example: starting or killing a process is a mechanism.  But gracefully restarting 20 copies of a web server is an algorithm (policy) that belongs at a higher layer.  This shouldn't be embedded in the config file for your service; it's part of a different tool -- that launches a remote process that operates on remote processes!
 
 ## Comparison
 
