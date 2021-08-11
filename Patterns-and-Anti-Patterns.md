@@ -17,6 +17,7 @@ Related: [[Slogans, Fallacies, and Concepts]]
   - "Task file" pattern -- with `runproc`
     - no data dependencies?
     - TODO: *Shell Scripts Are Executable Documentation*
+    - Same pattern as https://github.blog/2015-06-30-scripts-to-rule-them-all/ , except they use a DIRECTORY, not a single file
   - Proc-like: argv -> status, and stdin/stdout/stderr
     - command annotations can tame this generality, but we want proc-like
   - Proc as function: stdout is the "return value" (like Elvish).  Return value
