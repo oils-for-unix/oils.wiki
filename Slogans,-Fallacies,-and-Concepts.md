@@ -108,6 +108,9 @@ In a distributed system, "shell scripts" are the autopoietic part.
   * systemd and Kubernetes hold main(), and there is a strong rationale for that.  But there's value to holding main() in shell (doing things that can't be done in a framework)
 - Typed-API-Style vs. Unix Text Style.  The former is what multics did.  It's arguably easier to use.  But the second style scales and evolves better (over decades!)
 - *Service Topology Abstraction* (or maybe a less intimidating term).  The idea that the topology is abstract and can be mapped to physical machines.  We want to run services locally.  We don't hard code ports in source code; we wire services together in shell scripts.
+- The Graceful Upgrade / Thin Layer Principle
+  - The web is a graceful upgrade over Unix and SGML.  It augments the file system hierarchy with URLs and hyperlinks.
+  - Oil is a graceful upgrade of Thompson -> Bourne -> Korn -> bash shell, as they each were of each other.  (Whether you want to call it evolution or design is up for debate.  Oil emphasizes design)
 
 
 ### Systems Thinking vs. Code Thinking
