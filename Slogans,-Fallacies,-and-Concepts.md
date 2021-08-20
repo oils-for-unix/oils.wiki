@@ -36,6 +36,11 @@ Related: [[Patterns and Anti-Patterns]]
 - *Data before Code; Protocols before Services*.  The Kubernetes diagram talks too much about services and not enough about protocols!
   - this is the rule of representation applies to distributed systems.
   - *data over code; stateless over stateful, explicit state over implicit state * (Urbit)
+- *Protocols and Interchange Formats Before In-Memory Data* !
+  - HTML can be processed with DOM or SAX, etc.  
+  - ditto for JSON and jq -- it can cut things down to size first
+  - or grep on QTT
+  - Lazy deserialization, doctools/oil_doc.py, etc.
 - Tables, Objects, and Documents: QTT, JSON, and HTML
 
 ### Interactive Shell Slogans
