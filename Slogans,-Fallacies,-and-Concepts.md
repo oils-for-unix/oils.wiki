@@ -42,6 +42,7 @@ Related: [[Patterns and Anti-Patterns]]
   - or grep on QTT
   - Lazy deserialization, doctools/oil_doc.py, etc.
 - Tables, Objects, and Documents: QTT, JSON, and HTML
+- *Shell-Centric Shell Programming* (see xargs post for examples)
 
 ### Interactive Shell Slogans
 
