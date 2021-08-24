@@ -38,12 +38,14 @@ All of these are obviously supported because Oil is a shell!   But there are adv
     - Lemon parser (like sqlite!): <https://github.com/johnkerl/miller/blob/master/c/parsing/mlr_dsl_parse.y>
   - <https://csvkit.readthedocs.io/en/1.0.3/>
   - <https://github.com/BurntSushi/xsv> -- *A fast CSV command line toolkit written in Rust*
-  - <https://github.com/sustrik/uxy>
+  - <https://github.com/sustrik/uxy> -- parses output of ls and ps into a table-like format, written in Python
 - JSON
   - <https://github.com/benbernard/RecordStream> -- *commandline tools for slicing and dicing JSON records*
   - <https://github.com/aanastasiou/pyjunix>
   - <http://jsonlines.org/> and <http://ndjson.org/> -- what's the difference?
   - <https://github.com/kellyjonbrazil/jc> from <https://news.ycombinator.com/item?id=22366638>
+    - parses output of netstat etc. and outputs JSON.  Similar to uxy above.
+    - [Bringing the Unix Philosophy into the 21st Century](https://lobste.rs/s/ovregk/bringing_unix_philosophy_21st_century) (2019, discussed 8/2021)
   - <https://github.com/tomnomnom/gron> -- convert JSON to `grep`able and `sed`able form, and back.
   - [query-json thread](https://news.ycombinator.com/item?id=24470715) with many links -- *For everyone pining for a Jq with a different syntax: I have a bunch of links to alternatives collected, you might want to try some of them (some may be for different things than JSON)*
   - <https://github.com/tomnomnom/gron> -- Make JSON Greppable
