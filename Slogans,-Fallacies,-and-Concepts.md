@@ -1,11 +1,8 @@
-
 **UNDER CONSTRUCTION**
 
 This page is about **how to understand shell**. 
 
 Related: [[Patterns and Anti-Patterns]]
-
-[Patterns and Anti-Patterns]() -- empty link test
 
 ## Slogans
 
