@@ -67,6 +67,11 @@ Regarding the **Headless Shell** [[Headless Mode]]
   * this is the "typed API style" as opposed to Unix Text Style
     * https://blog.rfox.eu/en/Programming/Programmers_critique_of_missing_structure_of_operating_systems.html
     * also "missed opportunities of static types" -- these are both "wrong"
+- X as Narrow Waist Fallacy: https://lobste.rs/s/sdum3p/if_you_could_rewrite_anything_from#c_yijvsx
+  - some people want ND-JSON, other people want space-separated columns, Elvish wants JSON-like values, nushell wants tables, etc.
+  - the real answer is that byte streams are still the lowest common denominator; documents, objects, and tables are usefully represented as byte streams (HTML/XML, JSON, CSV/TSV/QTT)
+  - It's very difficult to move narrow waists.   It can happen, but wishing doesn't make it happen.  Building does make it happen, but the builders of Elvish/nushell/Rash disagree.
+
 
 Related to empirical software engineering: [The Soviet-Harvard Delusion](https://lobste.rs/s/v4unx3/i_ing_hate_science#c_pslfkq).  In contrast, Unix is absorbed through apprenticeship.  Neal Stephenson says that *Unix is our Gilgamesh epic*.
 
