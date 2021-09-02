@@ -13,7 +13,6 @@
 ### Rich Command Shells
 
 - [[Rich Command Shells|http://waywardmonkeys.org/2014/10/10/rich-command-shells]] ([[Hacker News Comments|https://news.ycombinator.com/item?id=8436309]]) -- Nice article with screenshots!
-- [[TermKit|https://github.com/unconed/TermKit]] -- Interesting but defunct project that makes the Unix paradigm graphical.
 - [[pigshell|http://pigshell.com/v/0.6.4/]] ([[Github repo|https://github.com/pigshell/pigshell]]) -- "unix the web".  Type "cat /usr/doc/README.html" there.  Pretty interesting.
 - [[Xiki|http://xsh.org/|Xiki]] -- nice screencast.  You can interactively navigate the output of "ls".  This project actually had a Kickstarter campaign, although some people seem to [[complaining about the lack of status updates|https://groups.google.com/forum/#!topic/xiki/JNDedZmRr-Q]].
 
@@ -21,6 +20,7 @@
 
 - <https://domterm.org/> -- *A terminal emulator based on web technologies. Beyond solid xterm compatibility, it supports powerful features for REPL (read-eval-print-loop) consoles: Application output can have images, rich text, and links, with structure-based line-breaking (pretty-printing), and folding.*
 - [hyper](https://hyper.is) (<https://github.com/vercel/hyper>) *A Terminal Built on Web Technologies*.  Built with Electron.
+- [[TermKit|https://github.com/unconed/TermKit]] -- Interesting but defunct project that makes the Unix paradigm graphical.
 - [[Terminus: A Terminal Supporting Inline HTML|https://github.com/breuleux/terminus]]
 - [[Schirm|https://github.com/hoeck/schirm]] -- nice screenshot / animation
 - [[Rat|https://www.reddit.com/r/commandline/comments/75ezf1/rat_compose_shell_commands_to_build_interactive/]] -- *Compose Shell Commands to Build Interactive Terminal Applications*.  Uses `git log` as an example.
