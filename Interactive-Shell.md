@@ -19,6 +19,7 @@
 
 ### Rich Terminals
 
+- [hyper](https://hyper.is) (<https://github.com/vercel/hyper>) *A Terminal Built on Web Technologies*.  Built with Electron.
 - [[Terminus: A Terminal Supporting Inline HTML|https://github.com/breuleux/terminus]]
 - [[Schirm|https://github.com/hoeck/schirm]] -- nice screenshot / animation
 - [[Rat|https://www.reddit.com/r/commandline/comments/75ezf1/rat_compose_shell_commands_to_build_interactive/]] -- *Compose Shell Commands to Build Interactive Terminal Applications*.  Uses `git log` as an example.
