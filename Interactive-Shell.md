@@ -19,6 +19,7 @@
 
 ### Rich Terminals
 
+- <https://domterm.org/> -- *A terminal emulator based on web technologies. Beyond solid xterm compatibility, it supports powerful features for REPL (read-eval-print-loop) consoles: Application output can have images, rich text, and links, with structure-based line-breaking (pretty-printing), and folding.*
 - [hyper](https://hyper.is) (<https://github.com/vercel/hyper>) *A Terminal Built on Web Technologies*.  Built with Electron.
 - [[Terminus: A Terminal Supporting Inline HTML|https://github.com/breuleux/terminus]]
 - [[Schirm|https://github.com/hoeck/schirm]] -- nice screenshot / animation
