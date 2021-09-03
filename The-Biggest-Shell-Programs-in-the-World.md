@@ -23,6 +23,7 @@ What programs should be listed?  I'm using "biggest" in the sense of **substanti
   * first commit 2015
 * [xwmx/nb](https://github.com/xwmx/nb) -- 13K lines of bash in [nb](https://github.com/xwmx/nb/blob/master/nb) itself. Over 48K if we count bats tests as bash. 
   * First commit in 2014, but active commit history starts in early 2016.
+* [acme.sh](https://github.com/acmesh-official/acme.sh) -- 7K lines of shell script. Issues and renews certificates.
 
 ### Languages / DSLs
 
