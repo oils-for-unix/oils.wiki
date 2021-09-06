@@ -89,10 +89,9 @@ Related: [[ExternalResources]]
 
 ## Proprietary Shells (upon creation)
 
-**CDL: Component Distribution Language** in [HeliOS, a Parallel Unix-like OS for the Transputer](https://en.wikipedia.org/wiki/HeliOS). ([PDF Book](http://www.transputer.net/hbooks/techref/hbk.pdf)).  It has `|` for compatibility with Unix pipes, but also `^^` for parallel invocation, `<>` for bidirectional pipe, and `|||` for load balancing pipe.  (Some newer shells also have `|||`.)
+**CDL: Component Distribution Language** in [HeliOS, a Parallel Unix-like OS for the Transputer](https://en.wikipedia.org/wiki/HeliOS). ([PDF Book](http://www.transputer.net/hbooks/techref/hbk.pdf)).  It has `|` for compatibility with Unix pipes, but also `^^` for parallel invocation, `<>` for bidirectional pipe, and `|||` for load balancing pipe.  (Some newer "HPC" shells also have the equivalent of `|||`.)  It's now apparently GPLv3.
 
-
-
+[Ch](https://www.softintegration.com/docs/ch/shell/) *is a C language shell and genuine C shell, an alternative to MS-DOS in Windows *.  From [comment by taviso](https://news.ycombinator.com/item?id=26124146).
 
 ## Dormant/Historical
 
