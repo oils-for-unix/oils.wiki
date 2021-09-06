@@ -87,6 +87,12 @@ Related: [[ExternalResources]]
 
 [GSH: A POSIX Shell for Windows](https://github.com/AdaCore/gsh) -- *GSH is an implementation of a POSIX shell developed for the Windows platform. The aim of the project is to provide an efficient UNIX shell instantiation for Windows, for non interactive usage.*  Written in Ada!  Event: <https://archive.fosdem.org/2019/schedule/event/ada_shell/>
 
+## Proprietary Shells (upon creation)
+
+**CDL: Component Distribution Language** in [HeliOS, a Parallel Unix-like OS for the Transputer](https://en.wikipedia.org/wiki/HeliOS). ([PDF Book](http://www.transputer.net/hbooks/techref/hbk.pdf)).  It has `|` for compatibility with Unix pipes, but also `^^` for parallel invocation, `<>` for bidirectional pipe, and `|||` for load balancing pipe.  (Some newer shells also have `|||`.)
+
+
+
 
 ## Dormant/Historical
 
