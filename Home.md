@@ -20,7 +20,7 @@ Welcome to the oil wiki!
 
 - [[Contributing]] / [[Spec Tests]]
   - [[Developing Oil With Nix]]
-- [[Travis CI for Oil]]
+- [[Toil]] / [[Travis CI for Oil]]
 - [[Git Tips|GitTips]] -- Patterns for using Git on this project.
 - [[Testing the Interactive Shell]] -- a bunch of manual test cases
 - [[Debugging Completion Scripts]] -- the useful `--debug-file` flag!
