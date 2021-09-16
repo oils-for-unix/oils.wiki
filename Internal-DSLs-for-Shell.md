@@ -69,6 +69,8 @@ Every language seems to have an internal DSL for shell commands.  This approach 
 
 [myawk: shell/AWK/Perl-like scripting in OCaml](http://okmij.org/ftp/ML/myawk/index.html) -- by Oleg.  *The library myawk is a small OCaml library for quick, rough and ready scripts. It is meant as a lightweight and less idiosyncratic replacement for AWK (let alone Perl) -- and also as an exploration and demonstration of a better alternative to shell pipes.* Numerous familiar complaints about shell on this page too!
 
+[pyp](https://github.com/hauntsaninja/pyp) -- Awk-like tool leveraging the Python interpreter.  *pyp will statically analyse the input code to detect undefined variables. Based on what it finds, it will proceed to transform the AST of the input code as needed. We then compile and execute the result, or if using --explain, unparse the AST back to source code.*  Has magic `lines` variable, etc.
+
 ## Internal Build Tool DSLs
 
 As with shells, each language community has explored idea of using their language to express build rules.
