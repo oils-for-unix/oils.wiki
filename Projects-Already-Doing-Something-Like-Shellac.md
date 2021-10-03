@@ -11,6 +11,7 @@ Back: [[Shell Autocompletion]] / [[Shellac Protocol Proposal]]
 Other projects
 
 - [shell_completion](https://news.ycombinator.com/item?id=19950563) in Rust is not a flag parser, but a shim that allows you to write completion plugins in Rust rather than bash.
+- https://github.com/rsteube/carapace-bin
 
 ## Other protocols
 
