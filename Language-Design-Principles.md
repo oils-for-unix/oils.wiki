@@ -1,13 +1,18 @@
+## OSH Principles
+
 - The **Common Subset Principle** -- OSH is very compatible, but it might not run every last bash script.  However, in those cases, you should be able make small modifications to make your script run under both OSH and bash (sometimes these changes may improve clarity).  In general, OSH shouldn't introduce incompatible semantics for the same syntax.
   - Example: The meaning of `()` in `declare -A assoc=()`  is changed to obey the common subset principle.  It means empty assoc array rather than empty indexed array because the context is clear, and because in bash `declare -A dict` means something different.
+- Static Parsing
+  - Dynamic Parsing (parsing at runtime) Confuses Code and Data.
+- Consider All Interactions Between Language Features (bash doesn't do this, e.g. extended globs)
+
+## General Principles
+
+- Every Feature Should Have Predictable, Linear Performance (extended globs break this rule with backtracking, so they're in OSH but not Oil)
 - Syntax and Semantics Should Correspond
   - The same semantics should use the same syntax
   - Different semantics should use different syntax
   - e.g. discussion in [The Five Meanings of #](http://www.oilshell.org/blog/2016/10/28.html)
-- Static Parsing
-  - Dynamic Parsing (parsing at runtime) Confuses Code and Data.
-- Consider All Interactions Between Language Features (bash doesn't do this, e.g. extended globs)
-- Every Feature Should Have Predictable, Linear Performance (extended globs break this rule with backtracking)
 - Shell has "topped out" in terms of its syntax.  It's too elaborate and unfamiliar.  We won't add more syntax that looks like `${x@P)`, `${x^^}`, `cat <<< 'hi'`, or `exec 2>&-`.
 - The common behavior should be the default behavior.  The short thing should be the right thing.
   - For example, simple word evaluation makes it so that you can use `$var` instead of `"$var"`.  That's almost always what you want.
