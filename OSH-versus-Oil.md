@@ -8,7 +8,9 @@ As of 11/2021, OSH is a lot more mature than Oil.
 
 But they actually run in the same binary and same interpreter!  `bin/osh` and `bin/oil` are **symlinks**.
 
-There are a bunch of global shell options like `shopt --set parse_brace` that change OSH to Oil.  Running `bin/oil` is equivalent to runnin `bin/osh` with the **option group** `shopt --set oil:all`.
+There are a bunch of global shell options like `shopt --set parse_brace` that change OSH to Oil.  Running `bin/oil` is equivalent to running `bin/osh` with the **option group** `shopt --set oil:all`.
+
+## Examples
 
 For examples of the syntax, see [The Simplest Explanation of Oil](https://www.oilshell.org/blog/2020/01/simplest-explanation.html).
 
