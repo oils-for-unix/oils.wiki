@@ -4,11 +4,11 @@ Here is a short guide:
 - `bin/oil` runs the Oil language, a **new** shell language that's designed to be familiar to Python and JavaScript users.  You can **gracefully upgrade** your shell scripts to it, or write brand new scripts in it.
   - See [A Tour of the Oil Language](https://www.oilshell.org/release/latest/doc/oil-language-tour.html)
 
-As of 11/2021, OSH is a lot more **mature** than Oil.
-
 But they actually run in the same binary and same interpreter!  `bin/osh` and `bin/oil` are **symlinks**.
 
 There are a bunch of global shell options like `shopt --set parse_brace` that change OSH to Oil.  Running `bin/oil` is equivalent to running `bin/osh` with the **option group** `shopt --set oil:all`.
+
+(As of 11/2021, OSH is a lot more **mature** than Oil.)
 
 ## Examples
 
