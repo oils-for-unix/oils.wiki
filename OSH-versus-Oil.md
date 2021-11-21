@@ -1,7 +1,7 @@
 Here is a short guide:
 
 - `bin/osh` runs the OSH language, which is extremely compatible with POSIX shell and bash.  It's designed to run existing scripts.
-- `bin/oil` runs the Oil language.  
+- `bin/oil` runs the Oil language, a new but gracefully upgraded language that's designed to be familiar to Python and JavaScript users.
   - See [A Tour of the Oil Language](https://www.oilshell.org/release/latest/doc/oil-language-tour.html)
 
 As of 11/2021, OSH is a lot more mature than Oil.
