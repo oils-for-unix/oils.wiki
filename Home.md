@@ -3,6 +3,7 @@ Welcome to the oil wiki!
 ## For Users 
 
 - [[Where To Send Feedback]]
+- [[OSH versus Oil]]
 - [[How To Test OSH]]
 - [[Shell Programs That Run Under OSH]]
 - [[Oil Deployments]]
