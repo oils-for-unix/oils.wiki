@@ -23,7 +23,7 @@ For examples of the syntax, see [The Simplest Explanation of Oil](https://www.oi
 
 ## Full Option List in `oil:all`
 
-This command lets you see the difference between OSH and Oil in detail!
+This command lets you see the difference between OSH and Oil in detail!  `-s` means that the option is **set** when running in Oil mode, and `-u` means that it's **unset**.
 
 ```
 $ oil -c 'shopt -p oil:all'
