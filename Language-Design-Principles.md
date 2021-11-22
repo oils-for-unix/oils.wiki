@@ -2,9 +2,13 @@
 
 - The **Common Subset Principle** -- OSH is very compatible, but it might not run every last bash script.  However, in those cases, you should be able make small modifications to make your script run under both OSH and bash (sometimes these changes may improve clarity).  In general, OSH shouldn't introduce incompatible semantics for the same syntax.
   - Example: The meaning of `()` in `declare -A assoc=()`  is changed to obey the common subset principle.  It means empty assoc array rather than empty indexed array because the context is clear, and because in bash `declare -A dict` means something different.
-- Static Parsing
+- **Static Parsing**
   - Dynamic Parsing (parsing at runtime) Confuses Code and Data.
-- Consider All Interactions Between Language Features (bash doesn't do this, e.g. extended globs)
+- Consider **Interactions** Between Language Features (bash doesn't do this, e.g. extended globs)
+- Minimize the **combined OSH+Oil language size** to the degree possible.
+  - Often we do have duplicate functionality in OSH and Oil (like arithmetic), but it has to be significantly better.
+  - This partly explains why we keep OSH string literals in Oil, and why bash `declare -i/-a/-A` isn't supported in OSH
+
 
 ## General Principles
 
