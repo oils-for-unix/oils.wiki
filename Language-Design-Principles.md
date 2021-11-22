@@ -11,7 +11,7 @@
 
 ## General Principles
 
-- Oil should be familiar to Python and JavaScript users.  Common features like assignment should behave similarly.
+- Oil should be **familiar to Python and JavaScript users**.  Common features like assignment should behave similarly.
   - This principle has "leaked" into OSH when omitting `declare -i`.  Also to some degree our reluctance to implement $a == ${a[0]} is shaped by this.
 - Every Feature Should Have **Predictable, Linear Performance** (extended globs break this rule with backtracking, so they're in OSH but not Oil)
 - **Syntax and Semantics Should Correspond**
