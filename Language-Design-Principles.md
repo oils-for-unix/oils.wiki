@@ -9,11 +9,12 @@
   - Often we do have duplicate functionality in OSH and Oil (like arithmetic), but it has to be significantly better.
   - This partly explains why we keep OSH string literals in Oil, and why bash `declare -i/-a/-A` isn't supported in OSH
 
-
 ## General Principles
 
-- Every Feature Should Have Predictable, Linear Performance (extended globs break this rule with backtracking, so they're in OSH but not Oil)
-- Syntax and Semantics Should Correspond
+- Oil should be familiar to Python and JavaScript users.  Common features like assignment should behave similarly.
+  - This principle has "leaked" into OSH when omitting `declare -i`.  Also to some degree our reluctance to implement $a == ${a[0]} is shaped by this.
+- Every Feature Should Have **Predictable, Linear Performance** (extended globs break this rule with backtracking, so they're in OSH but not Oil)
+- **Syntax and Semantics Should Correspond**
   - The same semantics should use the same syntax
   - Different semantics should use different syntax
   - e.g. discussion in [The Five Meanings of #](http://www.oilshell.org/blog/2016/10/28.html)
