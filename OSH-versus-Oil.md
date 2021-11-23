@@ -19,7 +19,7 @@ For examples of the syntax, see [The Simplest Explanation of Oil](https://www.oi
 
 - <https://github.com/NixOS/rfcs/pull/99#issuecomment-962495958>
   - Four Features That Justify a New Unix Shell (OSH)
-  - Five Essential Features of the Oil Language (Oil, not done yet)
+  - Five Essential Features of the Oil Language (not done yet)
 
 ## Full Option List in `oil:all`
 
