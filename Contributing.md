@@ -54,8 +54,9 @@ Unit tests are in Python:
 [[Spec Tests]] are written with the `sh_spec.py` framework:
 
     $ test/spec.sh install-shells
-    $ test/spec.sh all     # all in parallel
-    $ test/spec.sh smoke   # a single file -- look at the list of functions
+    $ test/spec.sh osh-all     # all OSH tests in parallel
+    $ test/spec.sh oil-all     # all Oil tests in parallel
+    $ test/spec.sh smoke       # a single file -- look at the list of functions
 
 Output is in `_tmp/spec`.
 
