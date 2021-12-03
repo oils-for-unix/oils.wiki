@@ -34,8 +34,6 @@ Note that this is the **dev build**, which is very different than the **release 
     test/unit.sh minimal      # run most unit tests, takes about a second or two
 
     test/spec.sh smoke        # run a single file -- see spec tests in parallel
-    test/spec.sh osh-all      # run all spec tests in parallel, ~28 seconds on 
-                              # a fast i7 desktop.
 
 After you've run these tests, you're ready to work on Oil!  Details below.
 
@@ -51,9 +49,9 @@ Unit tests are in Python:
 
 (`unit.sh` is a simple wrapper that sets `PYTHONPATH`)
 
-[[Spec Tests]] are written with the `sh_spec.py` framework:
+[[Spec Tests]] are written with the `sh_spec.py` framework.  These currently require `build/dev.sh all` to run.
 
-    $ test/spec.sh install-shells
+
     $ test/spec.sh osh-all     # all OSH tests in parallel
     $ test/spec.sh oil-all     # all Oil tests in parallel
     $ test/spec.sh smoke       # a single file -- look at the list of functions
