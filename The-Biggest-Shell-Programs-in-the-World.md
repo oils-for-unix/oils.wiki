@@ -10,7 +10,7 @@ What programs should be listed?  I'm using "biggest" in the sense of **substanti
 
 ### The List
 
-* [akinomyoga/ble.sh](https://github.com/akinomyoga/ble.sh) -- Bash Line Editor.  fish-like interactive line editor in pure bash!  `out/ble.sh` is 21K lines of code but it looks like there is 30K+ lines of code in the repo.  There are many comments (in Japanese).
+* [akinomyoga/ble.sh](https://github.com/akinomyoga/ble.sh) -- Bash Line Editor.  fish-like interactive line editor in pure bash!  `out/ble.sh` is 29K lines of code (22K SLOC), but it looks like there are 58K+ lines of code in the repo.  There are many comments (in Japanese).
   * [[How Interactive Shells Work]] has a nice overview of how ble.sh works.  It's very sophisticated, using `bind -x` to read raw bytes from the terminal, decoding those itself in mulitiple explicit state machines, maintaining a drawing buffer, updating the buffer, etc.  It has timing and "fibers", etc.
   * [This comment on issue 663](https://github.com/oilshell/oil/issues/663#issuecomment-602147298) has details on the shell parser!  I think this is one of the most sophisticated uses of data structures in shell I've seen.
   * [We are trying to run ble.sh](https://github.com/oilshell/oil/issues/653#issuecomment-599227422) under Oil.  It mostly parses.
@@ -24,6 +24,7 @@ What programs should be listed?  I'm using "biggest" in the sense of **substanti
 * [xwmx/nb](https://github.com/xwmx/nb) -- 13K lines of bash in [nb](https://github.com/xwmx/nb/blob/master/nb) itself. Over 48K if we count bats tests as bash. 
   * First commit in 2014, but active commit history starts in early 2016.
 * [acme.sh](https://github.com/acmesh-official/acme.sh) -- 7K lines of shell script. Issues and renews certificates.
+* [inxi 2.3.56](https://github.com/smxi/inxi/tree/803a4595658f28decd236c6f8660841abc336cea) [obsolete] -- 16K lines of bash. A fork of `infobash` in 2008 (889 lines then). `infobash` has started in 2005. From v2.9, `inxi` is replaced by the Perl implementation.
 
 ### Languages / DSLs
 
