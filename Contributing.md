@@ -49,7 +49,8 @@ Unit tests are in Python:
 
 (`unit.sh` is a simple wrapper that sets `PYTHONPATH`)
 
-[[Spec Tests]] are written with the `sh_spec.py` framework.  These currently require `build/dev.sh all` to run.
+[[Spec Tests]] test Oil against specific versions of existing shells via the `test/sh_spec.py` framework, and require a bit more setup.
+ These require `build/dev.sh all` and the setup in `test/spec-bin.sh`, which is described in [[Spec Tests]].  Ping us on Zulip if you have problems.
 
 
     $ test/spec.sh osh-all     # all OSH tests in parallel
