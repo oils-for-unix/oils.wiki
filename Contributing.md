@@ -37,27 +37,51 @@ Note that this is the **dev build**, which is very different than the **release 
 
 After you've run these tests, you're ready to work on Oil!  Details below.
 
-Running Three Kinds of Tests
-----------------------------
-
+Running Tests
+-------------
 There are three kinds of tests: unit tests, spec tests, and "wild tests".
 
-Unit tests are in Python:
+### Unit Tests 
 
-    $ test/unit.sh minimal   # or 'all' after build/dev.sh all
+You can run the minimal tests after a minimal build:
+
+    $ test/unit.sh minimal
+
+You can run a single test like so:
+
     $ test/unit.sh one osh/word_parse_test.py
+   
+Running the full suite of tests requires a full dev build:
 
-(`unit.sh` is a simple wrapper that sets `PYTHONPATH`)
+    $ build/dev.sh all
+    $ test/unit.sh all
 
-[[Spec Tests]] test Oil against specific versions of existing shells via the `test/sh_spec.py` framework, and require a bit more setup.
- These require `build/dev.sh all` and the setup in `test/spec-bin.sh`, which is described in [[Spec Tests]].  Ping us on Zulip if you have problems.
+#### Notes
 
+- Unit tests are written in Python. 
+- `unit.sh` is a simple wrapper that sets `PYTHONPATH`. 
+
+### Spec Tests
+
+[[Spec Tests]] test Oil against specific versions of existing shells via the `test/sh_spec.py` framework, and require a bit more setup, which is described in [[Spec Tests]].  Ping us on Zulip if you have problems.
+
+First, set up the spec tests as-described in `test/spec-bin.sh`
+
+    $ test/spec-bin.sh download     # Get the right version of every tarball                                                                                     
+    $ test/spec-bin.sh extract-all  # Extract source                                                                                                             
+    $ test/spec-bin.sh build-all    # Compile                                                                                                                    
+    $ test/spec-bin.sh copy-all     # Put them in _deps/spec-bin                                                                                                 
+    $ test/spec-bin.sh test-all     # Run a small smoke test                                                                                                     
+  
+Now you can run the spec tests.
 
     $ test/spec.sh osh-all     # all OSH tests in parallel
     $ test/spec.sh oil-all     # all Oil tests in parallel
     $ test/spec.sh smoke       # a single file -- look at the list of functions
 
 Output is in `_tmp/spec`.
+
+### "Wild Tests"
 
 "Wild tests" test the parser against code in the wild.  We don't have any
 golden data to compare against, but whether the parse succeeds or fails is
