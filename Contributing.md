@@ -65,7 +65,7 @@ Running the full suite of tests requires a full dev build:
 
 [[Spec Tests]] test Oil against specific versions of existing shells via the `test/sh_spec.py` framework, and require a bit more setup.  Ping us on Zulip if you have problems.
 
-First, set up the spec tests as-described in `test/spec-bin.sh` and [[Spec Tests]]:
+First, set up the spec tests as described in `test/spec-bin.sh` and [[Spec Tests]]:
 
     $ test/spec-bin.sh download     # Get the right version of every tarball                                                                                     
     $ test/spec-bin.sh extract-all  # Extract source                                                                                                             
