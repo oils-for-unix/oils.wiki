@@ -18,6 +18,15 @@ In general, run `test/spec.sh FOO` to run the cases in `spec/FOO.test.sh`.  Exam
 
     $ test/spec.sh array       # run spec/array.test.sh
 
+### Note: `test/spec-bin.sh` setup is required to make all pass
+
+See the comments at the top of that file for details.
+
+You may be able to make small changes to Oil without this step.  Generally, `test/spec.sh smoke` is a good indication that the shell is working.
+
+But the whole test suite is very detailed and require **specific versions of shells**.  So to make all spec tests pass, you have to download code and build it, as described at the top of `test/spec-bin.sh`.
+
+
 ### Test-Driven Development
 
 The idea behind the spec tests to **figure out how OSH should behave** (the spec) by taking an **automated survey** of the behavior of other shells.  I follow a test-driven process like this:
