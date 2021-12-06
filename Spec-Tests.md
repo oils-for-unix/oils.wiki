@@ -117,7 +117,6 @@ test -f foo
   * Almost all tests should pass if you run them on an Ubuntu machine with bash 4.4 (e.g. Ubuntu 18.04).
   * However, the tests tickle changes in **minor versions** of all shells, so to get everything to pass, you
     should follow the instructions at the top of `test/spec-bin.sh`.  This builds shells from source.
-    * Making this easier is [issue 159](https://github.com/oilshell/oil/issues/159).
     * The interactive tests (`test/spec.sh interactive`) are known to fail with the default bash install on Ubuntu 18.04. See https://github.com/oilshell/oil/pull/414
   * Right now I run them on Ubuntu 16.04 with the above binaries, but they should run on any Linux distro.
   * OS X: TODO.  This has been tried but people are not regularly using it.
