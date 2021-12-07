@@ -1,4 +1,4 @@
-Soil is a shell program that runs Oil's CI across multiple build services.  See the `soil/` dir in the repo.
+Soil is a shell program that runs Oil's CI across multiple build services.  See the [`soil/` dir](https://github.com/oilshell/oil/tree/master/soil) in the repo.
 
 TODO: Describe this more thoroughly.
 
