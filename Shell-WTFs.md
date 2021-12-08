@@ -54,6 +54,11 @@ Other:
   - use case: matching  `*.py` without `*_test.py` with extended glob: `echo */!(*_test).py`
     * this syntax is confusing!  not at all like regexes!
     * I guess `!(*_test)` is like a negative lookahead and then `.*` ?
+- var ref
+  - `${!ref}` quirks: `set -u` is respected with strings, but not **arrays**
+- Overloaded `!` and `@` syntax: 
+  - `${!ref}` is a var ref, `${a[@]}` is an array, but `${!a[@]}` is not a ref to an array!  It means something totally different.
+  - this means that when substituting var refs, it's hard to know how many args will be generated
 - argumenting parsing: `set -eou pipefail` is a very confusing syntax to parse.  `set -oo` or `set -ee`.
 - Too many sublanguages, most of them fully recursive:
   - command
@@ -221,5 +226,6 @@ A questionable Pattern?  These builtins don't behave like external commands beca
 - `read varname`
 - `getopts SPEC varname`
 - `printf -v name '%s' value`
+
 
 
