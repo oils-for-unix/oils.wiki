@@ -125,6 +125,12 @@ It makes the translator easier to write, and the code should be easier to read a
 - Python exceptions are C++ exceptions
 - Technical note: ASDL makes use of multiple inheritance in C++ to implement first class variant types.  (Rust can't apparently express this.).  This makes the layout slightly more efficient, and note we only don't inherit any fields.  We could do this in plain C without types, but it's nice to have the C++ type system as a sanity check.
 
+*Why didn't you write the whole thing in C++ to begin with?*
+
+bash is at least 140K of C code.  Oil implements most of it, and "engulfs" it in the much richer Oil language.  So you're basically asking why I didn't write 200K or 300K lines of C or C++ by hand :)
+
+Our code is also memory safe by construction, since the metalanguage can't express anything unsafe.  So we aim to have < 10K lines of hand-written code rather than 200K or 300K lines.
+
 ## Why Work on this?  /  What You Get For Free
 
 TODO
