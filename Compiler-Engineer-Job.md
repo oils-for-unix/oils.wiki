@@ -68,6 +68,8 @@ Optional:
 - If you can read the existing code in `oil-native`!  If not, the job isn't probably a good fit.
 - If you understand how Rust is influenced by C++ (positively and negatively) and ML, that's a good sign.  In a similar way, Oil is written with algebraic data types at the core, but we also want it to be efficient.
 - If you consider yourself a "finisher".  We're aiming for a high quality than the average open source project.
+- If you understand this 2013 Mozilla Blog Post *Clawing Our Way Back to Precision* https://blog.mozilla.org/javascript/2013/07/18/clawing-our-way-back-to-precision/
+  - This post is relevant to issues we have, since we also have a precise collector.  I didn't find that many documents describing such issues on real world, deployed language projects.
 
 ## Compensation / Starting Date
 
