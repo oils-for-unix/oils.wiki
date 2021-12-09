@@ -153,7 +153,8 @@ TODO
 ## Milestones
 
 1. Make the existing ~1100 OSH tests pass
-2. Make all the OSH tests pass
+2. Make all the OSH tests pass.  
+   - This is the "delivery" of *Four Features That Justify a New Unix Shell*
 3. Make it fast 
    - maybe optimize the garbage collector itself, or optimize the code to generate less garbage
    - generally we aim to be on par with bash or better.  If OSH is a lot slower than bash in some use case, then that's considered a bug.
@@ -172,7 +173,6 @@ TODO: when is it considered "done" ?  There are corner cases like the `./configu
 
 - Contributors need to be able to run CI
   - Otherwise we're ready to start!
-
 
 ## Fun Stuff in the Future
 
