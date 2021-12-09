@@ -94,6 +94,5 @@ Note that there have been ~47 contributors to Oil's codebase, although none that
 ## Similar Work
 
 - Pyxell (does type checking and C++ code generation in a single pass)
+  - This is done entirely by a talented undergrad!  (who does competitive programming)   Oil probably needs more polish and "production quality", but it's very similar.
 - Languist?
-
-
