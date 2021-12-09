@@ -23,7 +23,9 @@ However, most of the **time** I spent on this issue was in the relatively small 
 
 ## High Level Idea / Work Estimates
 
-You should look at this problem and think *I can do this whole thing* !  Again, we want to translate 40K lines of typed Python to a similar amount of C++.  **And the result has to be debugged and work**! 
+You should look at this problem and think *I can do this whole thing* !  (I believe there are many compiler engineers out there with this skillset.)
+
+Again, we want to translate 40K lines of typed Python to a similar amount of C++.  **And the result has to be debugged and work**! 
 
 - The translator should be around 3K lines of code for a type checker, and maybe 3K lines for a code generator.  You get the parser for free with Python.
 - The C++ runtime is probably 3-5K lines for the data structures and garbage collector.
