@@ -56,7 +56,8 @@ Optional:
   - Probably apply for NLNet sponsorship (an organization sponsoring a lot of Nix projects, I noticed)
   - Github Sponsors (Zig is using this)
   - Solicit donations on the blog (which is popular e.g. on Hacker News)
-- I want to prioritize the **right person** over the funding / compensation.  If the right person shows up, and has a somewhat flexible starting date, I think we can make it happen
+- I want to prioritize the **right person** over the funding / compensation.  If the right person shows up, and has a somewhat flexible starting date, I think we can make it happen.  (I can even front a salary myself, but I would prefer not to.)
+- We should accept **"bids"** from multiple candidates.  But again we are not just choosing the lowest price!  We want the best quality result, at any price.
 - The candidate should provide time estimates of the work above.  It's like a "contracting" position.
 - I think that the person should be paid every 2 weeks, similar to a US Job.
 
