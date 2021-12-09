@@ -67,6 +67,12 @@ Optional:
 
 Location: can be anywhere in the world.  You will probably be video conferencing with me in the US eastern time zone.
 
+## Code Requirements
+
+- Output should be human readable, and run in a debugger  (already done in `oil-native`, must not regress)
+- Should be compatible with common tools like ASAN and profilers (already done in `oil-native`, must not regress)
+- Should compile relatively fast.  We are tracking compile times with GCC and Clang.  (Right now I think the header structure is suboptimal.)
+
 ## Similar Work
 
 - Pyxell (does type checking and C++ code generation in a single pass)
