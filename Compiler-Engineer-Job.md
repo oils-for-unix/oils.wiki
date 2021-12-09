@@ -140,3 +140,11 @@ TODO: when is it considered "done" ?  There are corner cases like the `./configu
 
 - Contributors need to be able to run CI
   - Otherwise we're ready to start!
+
+## Fun Stuff in the Future
+
+This is definitely out of the scope of the project.
+
+But the person who is a good fit for this job might be excited or interested by future work.
+
+TODO: Tea language, bootstrapping, etc.
