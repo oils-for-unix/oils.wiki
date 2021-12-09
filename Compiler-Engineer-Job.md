@@ -90,6 +90,10 @@ Location: can be anywhere in the world.  You will probably be video conferencing
 
 ## Questions
 
+*Who will I be working with?*
+
+Mainly me :)  I will be working on the language, documentation, and improving the (very large) build system.  This mostly shouldn't affect what you're doing, although the code will be evolving.
+
 *Why not do this yourself?*
 
 Basically because it's going too slowly, and potential users like Nix need a fast version of Oil.
@@ -117,10 +121,12 @@ TODO
 
 ## Milestones
 
-1. Make the existing ~1100 tests pass
-2. Make all of them pass
+1. Make the existing ~1100 OSH tests pass
+2. Make all the OSH tests pass
 3. Make it fast 
    - maybe optimize the garbage collector itself, or optimize the code to generate less garbage
+4. Later: Translate the Oil language.  
+   - This depends on some work I have to do, like rewriting the expression evaluator.
 
 TODO: when is it considered "done" ?  There are corner cases like the `./configure` script and extended globs, etc.
 
