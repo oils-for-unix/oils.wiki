@@ -41,7 +41,7 @@ However note that **we already have a working prototype**, which was started in 
 
 - Most important requirement: Strong C++ skills.  (I don't think anyone can learn this on the job.  I've been using C++ for ~20 years, at multiple professional jobs.  I know how everything works, but it's not my main language, and thus I'm slow at it.)
   - Must be familiar with common tools like GDB (CLion), ASAN/Valgrind, etc.
-- Must be familiar with test-driven development.  The entire job can be described as making a bunch of tests pass!
+- Must be comfortable with and enjoy test-driven development.  The entire job can be described as making a bunch of tests pass!
 - Generally speaking, you should be excited about the high level goals of the Oil project.  The blog should not be boring to you :)
 
 More:
