@@ -6,6 +6,7 @@ I'm circulating it for feedback now!
 
 - Project: *Oil is our upgrade path from bash to a better shell and runtime!  It's also for Python and JavaScript users who avoid shell.*
 - Work that needs to be done: Write perhaps 6K lines of a compiler in Python, and 10K lines of C++ for a garbage-collected runtime (probably based on existing working code, which we can talk about).
+  - There is nothing fancy here, it's very much a job in need of solid engineering!
 
 ## More Background
 
@@ -73,7 +74,10 @@ Location: can be anywhere in the world.  You will probably be video conferencing
 
 - Output should be human readable, and run in a debugger  (already done in `oil-native`, must not regress)
 - Should be compatible with common tools like ASAN and profilers (already done in `oil-native`, must not regress)
-- Should compile relatively fast.  We are tracking compile times with GCC and Clang.  (Right now I think the header structure is suboptimal.)
+- Should translate relatively fast.
+- The translator mostly needs to handle our 40K lines of code, so shortcuts should be taken at first.  But eventually the corner cases should turn into hard errors.  (Example: Python flat function scope vs. C++ block scope.   *You can simply ignore* this issue at first, and let the C++ compiler handle it.)
+- The output should compile relatively fast.  We are tracking compile times with GCC and Clang.  (Right now I think the header structure is suboptimal.)
+
 
 ## Questions
 
