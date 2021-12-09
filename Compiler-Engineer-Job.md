@@ -127,7 +127,7 @@ It makes the translator easier to write, and the code should be easier to read a
 
 *Why didn't you write the whole thing in C++ to begin with?*
 
-bash is at least 140K of C code.  Oil implements most of it, and "engulfs" it in the much richer Oil language.  So you're basically asking why I didn't write 200K or 300K lines of C or C++ by hand :)
+bash is at least 140K of C code.  We implement most of it, and "engulf" it in the much richer Oil language.  So you're basically asking why I didn't write 200K or 300K lines of C or C++ by hand :)
 
 Our code is also memory safe by construction, since the metalanguage can't express anything unsafe.  So we aim to have < 10K lines of hand-written code rather than 200K or 300K lines.
 
@@ -169,3 +169,4 @@ This is definitely out of the scope of the project.
 But the person who is a good fit for this job might be excited or interested by future work.
 
 TODO: Tea language, bootstrapping, etc.
+
