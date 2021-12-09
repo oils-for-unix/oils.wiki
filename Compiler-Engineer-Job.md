@@ -82,7 +82,8 @@ Location: can be anywhere in the world.  You will probably be video conferencing
 
 - Output should be human readable, and run in a debugger  (already done in `oil-native`, must not regress)
 - Should be compatible with common tools like ASAN and profilers (already done in `oil-native`, must not regress)
-- Should translate relatively fast.
+- Should be portable C++.  There should be almost zero #ifdefs for specific architectures or OSes.
+- The translator should run relatively fast.
 - The translator mostly needs to handle our 40K lines of code, so shortcuts should be taken at first.  But eventually the corner cases should turn into hard errors.  (Example: Python flat function scope vs. C++ block scope.   *You can simply ignore* this issue at first, and let the C++ compiler handle it.)
 - The output should compile relatively fast.  We are tracking compile times with GCC and Clang.  (Right now I think the header structure is suboptimal.)
 
@@ -119,8 +120,7 @@ TODO
 1. Make the existing ~1100 tests pass
 2. Make all of them pass
 3. Make it fast 
-
-
+   - maybe optimize the garbage collector itself, or optimize the code to generate less garbage
 
 ## Similar Work
 
