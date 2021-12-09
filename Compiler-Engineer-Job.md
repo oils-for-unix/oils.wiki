@@ -64,7 +64,7 @@ Optional:
 - If you like using ASAN, profilers, and other such tools (uftrace).  Maybe you have a nice debugger configuration.
   - (note: Oil has a GDB pretty printer for ASDL data structures)
 - If you can read the existing code in `oil-native`!  If not, the job isn't probably a good fit.
-
+- If you understand how Rust is influenced by C++ (positively and negatively) and ML, that's a good sign.  In a similar way, Oil is written with algebraic data types at the core, but we also want it to be efficient.
 
 ## Compensation / Starting Date
 
