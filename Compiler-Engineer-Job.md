@@ -129,7 +129,7 @@ It makes the translator easier to write, and the code should be easier to read a
 
 bash is at least 140K of C code.  We implement most of it, and "engulf" it in the much richer Oil language.  So you're basically asking why I didn't write 200K or 300K lines of C or C++ by hand :)
 
-Our code is also memory safe by construction, since the metalanguage can't express anything unsafe.  So we aim to have < 10K lines of hand-written native code, rather than 200K or 300K lines.
+Our code is also memory safe by construction, since the metalanguage can't express anything unsafe.  So we aim to have 5-10K lines of hand-written native code, rather than 200K or 300K lines.
 
 ## Why Work on this?  /  What You Get For Free
 
