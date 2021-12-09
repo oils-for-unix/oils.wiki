@@ -29,6 +29,7 @@ Welcome to the oil wiki!
   - [[Using Zephyr ASDL]]
   - [[Implementing the Oil Expression Language]]
   - [[Fish Oil Brainstorming]]
+- [[Compiler Engineer Job]]
 
 Docs and Writing:
 
