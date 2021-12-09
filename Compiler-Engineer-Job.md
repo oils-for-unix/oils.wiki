@@ -17,14 +17,13 @@ And I don't like the "inverted" visitor style.  The current idea is to rewrite t
 
 However, most of the **time** I spent on this issue was in the relatively small C++ runtime.  The garbage collector is a Cheney semi-space collector, and it took me a long time to debug!  It's still not done.
 
-## High Level Idea / Project Scope
+## High Level Idea / Work Estimates
 
-You should look at this problem and think *I can do this whole thing* !
+You should look at this problem and think *I can do this whole thing* !  Again, we want to translate 40K lines of typed Python to a similar amount of C++.  **And the result has to be debugged and work**! 
 
-- Again, we want to translate 40K lines of typed Python to a similar amount of C++.
-- The translator will be 3K lines of code for a type checker, and maybe 3K lines for a code generator.
-- The runtime is probably 3-5K lines for the data structures and garbage collector.
-- The syscall bindings might be another 3K lines.
+- The translator should be around 3K lines of code for a type checker, and maybe 3K lines for a code generator.  You get the parser for free with Python.
+- The C++ runtime is probably 3-5K lines for the data structures and garbage collector.
+- The C++ syscall bindings might be another 3K lines.  This is so you can translate code like `os.execvpe()` to C++.
 
 So the whole job should be approximately 10K to 15K lines of code?
 
@@ -35,11 +34,14 @@ However note that **we already have a working prototype**, which was started in 
 
 - Most important requirement: Strong C++ skills.  (I don't think anyone can learn this on the job.  I've been using C++ for ~20 years, at multiple professional jobs.  I know how everything works, but it's not my main language, and thus I'm slow at it.)
   - Must be familiar with common tools like GDB (CLion), ASAN/Valgrind, etc.
+- Must be familiar with test-driven development.  The entire job can be described as making a bunch of tests pass!
 
 More:
 
 - Good communication skills.  Willing to do code reviews.
 - Willing to work (relatively) in public, and answer questions, receive suggestions, etc.
+- Should be productive in a command line development environment.  We have *many* custom tools strung together with shell scripts.  (They are all automated in the continuous build, which runs on every commit on multiple clouds.)
+
 
 Optional:
 
