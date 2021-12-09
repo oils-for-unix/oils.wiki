@@ -113,6 +113,15 @@ Note that there have been ~47 contributors to Oil's codebase, although none that
 - Note that the estimated ~10K lines of C++ here is the *only* C++ in the Oil project!  We try to avoid writing C++ by hand
   - This also means that this part of the project has to be well-written and well-tested!  Must be of professional quality.
 
+*Why not plain C?*
+
+It makes the translator easier to write, and the code should be easier to read and step through with GDB.
+
+- Python classes are translated to C++ classes; functions are translated to functions
+- `Dict[K, V]` in MyPy is translated to `Dict<K, V>*` in C++
+- Python exceptions are C++ exceptions
+- Technical note: ASDL makes use of multiple inheritance in C++ to implement first class variant types.  (Rust can't apparently express this.).  This makes the layout slightly more efficient, and note we only don't inherit any fields.  We could do this in plain C without types, but it's nice to have the C++ type system as a sanity check.
+
 ## Why Work on this?  /  What You Get For Free
 
 TODO
