@@ -1,0 +1,52 @@
+This is a draft of a "compiler engineer job listing" I hope to post in early 2022.
+
+I'm circulating it for feedback now!
+
+## Brief Description
+
+- Project: *Oil is our upgrade path from bash to a better shell and runtime!  It's also for Python and JavaScript users who avoid shell.*
+- It is written with a high level "executable spec" in a subset of typed Python.  This is ~40K lines of code painstakingly hand-crafted over 5 years!  It recapitulates 50 years of shell history.
+- We have several code generators that translate this spec into ~90K lines of C++.
+- The primary one is called "mycpp", which reuses the MyPy front end.  (A secondary one is Zephyr ASDL, and another important one is re2c.)
+- There is a small C++ runtime implementing **garbage collected, statically typed data structures** like `List<T>`, `Dict<K, V>`, and `Tuple2<A, B>`.  This is a straightforward translation of MyPy's type systems to C++'s (they match quite closely!)
+- This translation passes more than half the OSH spec tests!  1115 out of 1900 or so.
+
+However, **mycpp needs a rewrite**.  It's using the internals of MyPy in a hacky way. 
+
+And I don't like the "inverted" visitor style.  The current idea is to rewrite the type checker with Python's 3.10 `match` statement (only released in October 2021!).  We can reuse the `ast` library which in recent versions of Python supports type comments.
+
+However, most of the **time** I spent on this issue was in the relatively small C++ runtime.  The garbage collector is a Cheney semi-space collector, and it took me a long time to debug!  It's still not done.
+
+## High Level Idea / Project Scope
+
+You should look at this problem and think *I can do this whole thing* !
+
+- Again, we want to translate 40K lines of typed Python to a similar amount of C++.
+- The translator will be 3K lines of code for a type checker, and maybe 3K lines for a code generator.
+- The runtime is probably 3-5K lines for the data structures and garbage collector.
+- The syscall bindings might be another 3K lines.
+
+So the whole job should be approximately 10K to 15K lines of code?
+
+However note that **we already have a working prototype**, which was started in 2019.  It passes over half the tests (though the garbage collector not turned on; it only works on small examples).  So I consider this project "low risk"  in some sense.
+
+## Job Requirements
+
+
+- Most important requirement: Strong C++ skills.  (I don't think anyone can learn this on the job.  I've been using C++ for ~20 years, at multiple professional jobs.  I know how everything works, but it's not my main language, and thus I'm slow at it.)
+  - Must be familiar with common tools like GDB (CLion), ASAN/Valgrind, etc.
+
+More:
+
+- Good communication skills.  Willing to do code reviews.
+- Willing to work (relatively) in public, and answer questions, receive suggestions, etc.
+
+Optional:
+
+- Python.  I think the right person could easily learn this on the job.  Especially the Python 3.10 `match` statement, which very people have used!  Most of the code in the compiler should use that!
+
+## Similar Work
+
+- Pyxell (does type checking and C++ code generation in a single pass)
+- Languist?
+
