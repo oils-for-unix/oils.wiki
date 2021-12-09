@@ -91,6 +91,11 @@ I think this problem can be finished with a big block of time to concentrate on 
 
 Note that there have been ~47 contributors to Oil's codebase, although none that are consistent over many months.
 
+*Why C++?*
+
+- For the widest OS and CPU architecture support.  Shells are used on all sorts of systems.  To easily turn up new systems, the shell should be compiled with the same compiler as the kernel.
+- People have started rewriting Oil in other languages, like Nim and Rust.  I encourage those efforts and hope Oil will have multiple implementations.  But they're not part of the project's core, whereas the C++ version is.
+
 ## Why Work on this?  /  What You Get For Free
 
 TODO
