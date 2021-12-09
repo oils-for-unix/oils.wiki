@@ -13,7 +13,7 @@ I'm circulating it for feedback now!
 - Oil is written as a high level "executable spec" in a subset of typed Python.  This is ~40K lines of code painstakingly hand-crafted over 5 years!  It recapitulates 50 years of shell history.
 - We have several code generators that translate this spec into ~90K lines of C++.
 - The primary one is called "mycpp", which reuses the MyPy front end.  (A secondary one is Zephyr ASDL for algebraic data types, and another important one is re2c.)
-- There is a small C++ runtime implementing **garbage collected, statically typed data structures** like `List<T>`, `Dict<K, V>`, and `Tuple2<A, B>`.  This is a straightforward translation of MyPy's type systems to C++'s (they match quite closely!)
+- There is a small C++ runtime implementing **garbage collected, statically typed data structures** like `List<T>`, `Dict<K, V>`, and `Tuple2<A, B>`.  This is a straightforward translation of MyPy's type system to C++'s (they match quite closely!)
 - This translation passes more than half the OSH spec tests!  1115 out of 1900 or so.
 
 However, **mycpp needs a rewrite**.  It's using the internals of MyPy in a hacky way. 
