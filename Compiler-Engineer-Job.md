@@ -95,6 +95,8 @@ Note that there have been ~47 contributors to Oil's codebase, although none that
 
 - For the widest OS and CPU architecture support.  Shells are used on all sorts of systems.  To easily turn up new systems, the shell should be compiled with the same compiler as the kernel.
 - People have started rewriting Oil in other languages, like Nim and Rust.  I encourage those efforts and hope Oil will have multiple implementations.  But they're not part of the project's core, whereas the C++ version is.
+- Note that the estimated ~10K lines of C++ here is the *only* C++ in the Oil project!  We try to avoid writing C++ by hand
+  - This also means that this part of the project has to be well-written and well-tested!  Must be of professional quality.
 
 ## Why Work on this?  /  What You Get For Free
 
