@@ -43,10 +43,11 @@ However note that **we already have a working prototype**, which was started in 
   - Must be familiar with common tools like GDB (CLion), ASAN/Valgrind, etc.
 - Must be comfortable with and enjoy test-driven development.  The entire job can be described as making a bunch of tests pass!
 - Generally speaking, you should be excited about the high level goals of the Oil project.  The blog should not be boring to you :)
+- Should be goal-oriented and good at prioritizing work.  There are many things about the project may seem inefficient to C++ programmers, and they are from a certain perspective.  However the goal is to make it work first, and then optimize it.  An unoptimized version looks like it will be on par with bash.
 
 More:
 
-- Good communication skills.  Willing to do code reviews.
+- Good communication skills.  Willing to exchange code reviews.
 - Willing to work (relatively) in public, and answer questions, receive suggestions, etc.
   - Bonus but not required: writing blog posts about what you're doing! 
 - Should be productive in a command line development environment.  We have *many* custom tools strung together with shell scripts.  (They are all automated in the continuous build, which runs on every commit on multiple clouds.)
@@ -136,6 +137,7 @@ TODO
 2. Make all the OSH tests pass
 3. Make it fast 
    - maybe optimize the garbage collector itself, or optimize the code to generate less garbage
+   - generally we aim to be on par with bash or better.  If OSH is a lot slower than bash in some use case, then that's considered a bug.
 4. Later: Translate the Oil language.  
    - This depends on some work I have to do, like rewriting the expression evaluator.
 
