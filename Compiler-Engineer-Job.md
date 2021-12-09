@@ -122,10 +122,11 @@ TODO
 3. Make it fast 
    - maybe optimize the garbage collector itself, or optimize the code to generate less garbage
 
+TODO: when is it considered "done" ?  There are corner cases like the `./configure` script and extended globs, etc.
+
 ## Similar Work
 
 - Pyxell (does type checking and C++ code generation in a single pass)
   - This is done entirely by a talented undergrad!  (who does competitive programming)   Oil probably needs more polish and "production quality", but it's very similar.
 - Languist?
-
 
