@@ -85,6 +85,11 @@ Optional:
 
 Location: can be anywhere in the world.  You will probably be video conferencing with me in the US eastern time zone.
 
+### Other details
+
+- All the code will be open source under the existing license (Apache 2)
+
+
 ## Code Requirements
 
 - Output should be human readable, and run in a debugger  (already done in `oil-native`, must not regress)
@@ -167,6 +172,7 @@ TODO: when is it considered "done" ?  There are corner cases like the `./configu
 
 - Contributors need to be able to run CI
   - Otherwise we're ready to start!
+
 
 ## Fun Stuff in the Future
 
