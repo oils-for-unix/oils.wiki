@@ -85,7 +85,7 @@ Location: can be anywhere in the world.  You will probably be video conferencing
 
 Basically because it's going too slowly, and potential users like Nix need a fast version of Oil.
 
-*Why not get open source contributors to do it?*
+*Why not recruit open source contributors to do it?*
 
 I think this problem can be finished with a big block of time to concentrate on it.  I'm spread too thin, and other contributors have jobs.
 
