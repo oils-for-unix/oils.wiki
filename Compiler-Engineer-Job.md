@@ -92,7 +92,7 @@ Location: can be anywhere in the world.  You will probably be video conferencing
 
 *Who will I be working with?*
 
-Mainly me :)  I will be working on the language, documentation, and improving the (very large) build system.  This mostly shouldn't affect what you're doing, although the code will be evolving.
+Mainly me :)  I will be working on the language, documentation, and improving the (very large) build system.  This mostly shouldn't affect what you're doing, although the code will be evolving.  (We catch any regressions in type checking or tests on every commit)
 
 *Why not do this yourself?*
 
@@ -136,3 +136,7 @@ TODO: when is it considered "done" ?  There are corner cases like the `./configu
   - This is done entirely by a talented undergrad!  (who does competitive programming)   Oil probably needs more polish and "production quality", but it's very similar.
 - Languist?
 
+## Prerequisite Work
+
+- Contributors need to be able to run CI
+  - Otherwise we're ready to start!
