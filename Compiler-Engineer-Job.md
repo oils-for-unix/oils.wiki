@@ -55,6 +55,7 @@ More:
 Optional:
 
 - Python.  I think the right person could easily learn this on the job.  Especially the Python 3.10 `match` statement, which very people have used!  Most of the code in the compiler should use that!
+- Assembly language.  The generated code is portable C++, and should be mostly understood by a debugger at the source level.  (The garbage collector requires a "dual view" of memory.)  So C++ experience is more important than assembly language experience.  But assembly language knowledge may help for optimization, though we care about all architectures and not just one.
 
 ## Good Signs ...
 
@@ -83,6 +84,7 @@ Location: can be anywhere in the world.  You will probably be video conferencing
 - Output should be human readable, and run in a debugger  (already done in `oil-native`, must not regress)
 - Should be compatible with common tools like ASAN and profilers (already done in `oil-native`, must not regress)
 - Should be portable C++.  There should be almost zero #ifdefs for specific architectures or OSes.
+  - I will help with automated testing on multiple compilers/architectures to verify this.
 - The translator should run relatively fast.
 - The translator mostly needs to handle our 40K lines of code, so shortcuts should be taken at first.  But eventually the corner cases should turn into hard errors.  (Example: Python flat function scope vs. C++ block scope.   *You can simply ignore* this issue at first, and let the C++ compiler handle it.)
 - The output should compile relatively fast.  We are tracking compile times with GCC and Clang.  (Right now I think the header structure is suboptimal.)
