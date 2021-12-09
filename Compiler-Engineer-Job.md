@@ -75,8 +75,21 @@ Location: can be anywhere in the world.  You will probably be video conferencing
 - Should be compatible with common tools like ASAN and profilers (already done in `oil-native`, must not regress)
 - Should compile relatively fast.  We are tracking compile times with GCC and Clang.  (Right now I think the header structure is suboptimal.)
 
+## Questions
+
+*Why not do this yourself?*
+
+Basically because it's going too slowly, and potential users like Nix need a fast version of Oil.
+
+*Why not get open source contributors to do it?*
+
+I think this problem can be finished with a big block of time to concentrate on it.  I'm spread too thin, and other contributors have jobs.
+
+Note that there have been ~47 contributors to Oil's codebase, although none that are consistent over many months.
+
 ## Similar Work
 
 - Pyxell (does type checking and C++ code generation in a single pass)
 - Languist?
+
 
