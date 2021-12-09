@@ -56,6 +56,14 @@ Optional:
 
 - Python.  I think the right person could easily learn this on the job.  Especially the Python 3.10 `match` statement, which very people have used!  Most of the code in the compiler should use that!
 
+## Good Signs ...
+
+- If you enjoy debugging C++ code!  And then writing tests to make sure the bug never comes back.
+- If you like using ASAN, profilers, and other such tools (uftrace).  Maybe you have a nice debugger configuration.
+  - (note: Oil has a GDB pretty printer for ASDL data structures)
+- If you can read the existing code in `oil-native`!  If not, the job isn't probably a good fit.
+
+
 ## Compensation / Starting Date
 
 - TBD !!  This is a draft.
