@@ -97,6 +97,14 @@ TODO
 
 - A useful project
 - Shell corner cases ironed out.  You are working with the metalanguage, not the language!  So you don't have to know much about shell.  (Although as mentioned, all the dev tools are written in shell + Python)
+- Prototype of all the work that passes over half the tests.
+
+## Milestones
+
+1. Make the existing ~1100 tests pass
+2. Make all of them pass
+3. Make it fast 
+
 
 
 ## Similar Work
