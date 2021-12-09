@@ -35,17 +35,32 @@ However note that **we already have a working prototype**, which was started in 
 - Most important requirement: Strong C++ skills.  (I don't think anyone can learn this on the job.  I've been using C++ for ~20 years, at multiple professional jobs.  I know how everything works, but it's not my main language, and thus I'm slow at it.)
   - Must be familiar with common tools like GDB (CLion), ASAN/Valgrind, etc.
 - Must be familiar with test-driven development.  The entire job can be described as making a bunch of tests pass!
+- Generally speaking, you should be excited about the high level goals of the Oil project.  The blog should not be boring to you :)
 
 More:
 
 - Good communication skills.  Willing to do code reviews.
 - Willing to work (relatively) in public, and answer questions, receive suggestions, etc.
+  - Bonus but not required: writing blog posts about what you're doing! 
 - Should be productive in a command line development environment.  We have *many* custom tools strung together with shell scripts.  (They are all automated in the continuous build, which runs on every commit on multiple clouds.)
 
 
 Optional:
 
 - Python.  I think the right person could easily learn this on the job.  Especially the Python 3.10 `match` statement, which very people have used!  Most of the code in the compiler should use that!
+
+## Compensation / Starting Date
+
+- TBD !!  This is a draft.
+- To be transparent, we will try to get funding from a variety of sources
+  - Probably apply for NLNet sponsorship (an organization sponsoring a lot of Nix projects, I noticed)
+  - Github Sponsors (Zig is using this)
+  - Solicit donations on the blog (which is popular e.g. on Hacker News)
+- I want to prioritize the **right person** over the funding / compensation.  If the right person shows up, and has a somewhat flexible starting date, I think we can make it happen
+- The candidate should provide time estimates of the work above.  It's like a "contracting" position.
+- I think that the person should be paid every 2 weeks, similar to a US Job.
+
+Location: can be anywhere in the world.  You will probably be video conferencing with me in the US eastern time zone.
 
 ## Similar Work
 
