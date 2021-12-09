@@ -91,8 +91,18 @@ I think this problem can be finished with a big block of time to concentrate on 
 
 Note that there have been ~47 contributors to Oil's codebase, although none that are consistent over many months.
 
+## Why Work on this?  /  What You Get For Free
+
+TODO
+
+- A useful project
+- Shell corner cases ironed out.  You are working with the metalanguage, not the language!  So you don't have to know much about shell.  (Although as mentioned, all the dev tools are written in shell + Python)
+
+
 ## Similar Work
 
 - Pyxell (does type checking and C++ code generation in a single pass)
   - This is done entirely by a talented undergrad!  (who does competitive programming)   Oil probably needs more polish and "production quality", but it's very similar.
 - Languist?
+
+
