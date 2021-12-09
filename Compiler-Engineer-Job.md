@@ -43,7 +43,9 @@ However note that **we already have a working prototype**, which was started in 
   - Must be familiar with common tools like GDB (CLion), ASAN/Valgrind, etc.
 - Must be comfortable with and enjoy test-driven development.  The entire job can be described as making a bunch of tests pass!
 - Generally speaking, you should be excited about the high level goals of the Oil project.  The blog should not be boring to you :)
-- Should be goal-oriented and good at prioritizing work.  There are many things about the project may seem inefficient to C++ programmers, and they are from a certain perspective.  However the goal is to make it work first, and then optimize it.  An unoptimized version looks like it will be on par with bash.
+- Should be goal-oriented and good at prioritizing work.
+  - There are many things about the project may seem inefficient to C++ programmers, and they are from a certain perspective.  However the goal is to make it work first, and then optimize it.  An unoptimized version looks like it will be on par with bash.
+  - If you're not skeptical of certain C++ features for their effects on debugability compile times, that is a bad sign
 
 More:
 
@@ -83,6 +85,7 @@ Location: can be anywhere in the world.  You will probably be video conferencing
 ## Code Requirements
 
 - Output should be human readable, and run in a debugger  (already done in `oil-native`, must not regress)
+  - We often choose to avoid "safe" features in favor of ones that can be easily and transparently stepped through in a debugger, similar to C code.  But we're more type safe than C code in general.
 - Should be compatible with common tools like ASAN and profilers (already done in `oil-native`, must not regress)
 - Should be portable C++.  There should be almost zero #ifdefs for specific architectures or OSes.
   - I will help with automated testing on multiple compilers/architectures to verify this.
