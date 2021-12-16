@@ -152,8 +152,10 @@ TODO
 
 ## Milestones
 
+1. First make more tests pass with the existing translator and old runtime.  (2 weeks)
+1. Make Python's `configure` run (the OSH 0.0 milestone!)
 1. Make the existing ~1100 OSH tests pass
-2. Make all the OSH tests pass.  
+2. Make **all** the OSH tests pass.  
    - This is the "delivery" of *Four Features That Justify a New Unix Shell*
 3. Make it fast 
    - maybe optimize the garbage collector itself, or optimize the code to generate less garbage
@@ -173,6 +175,10 @@ TODO: when is it considered "done" ?  There are corner cases like the `./configu
 
 - Contributors need to be able to run CI
   - Otherwise we're ready to start!
+
+## To Discuss
+
+- The new "Tea" translator should run on itself!  So we can compile our code faster.
 
 ## Fun Stuff in the Future
 
