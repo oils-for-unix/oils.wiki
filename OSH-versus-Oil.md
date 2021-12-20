@@ -10,7 +10,7 @@ This means that underneath there isn't a sharp line between OSH and Oil.  (The f
 
 Specifically, there are many global shell options like `shopt --set parse_brace` that change OSH into Oil.  Running `bin/oil` is equivalent to running `bin/osh` with the **option group** `shopt --set oil:all`.  See the full option list below.
 
-(As of 11/2021, OSH is a lot more **mature** than Oil.)
+(As of 12/2021, OSH is a lot more **mature** than Oil.)
 
 
 ## Examples
