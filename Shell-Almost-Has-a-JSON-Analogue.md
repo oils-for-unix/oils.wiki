@@ -67,11 +67,6 @@ dash: 1: printf: %q: invalid directive
 
 ### Lesson for Oil
 
-Shell needs a serialization format!!!  The single-quoted strings in [[TSV2]] will provide this, and more.
+Shell needs a serialization format!!!
 
-I think those single-quoted strings are valid Oil syntax, i.e. it's a proper subset like JSON.  TODO: Check this.
-
-
-
-
-
+Update: This is now [[QSN]].
