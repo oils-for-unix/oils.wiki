@@ -61,11 +61,11 @@ This idea spans operating systems, networking, and programming languages.
   - The narrow waist of the Internet has arguably moved to HTTP over time, with e-mail, chat, Usenet-style discussions all migrating to web apps
 - An operating system API like POSIX is a narrow waist between
 applications and hardware
+  - Win32.  Related: WINE is the most stable ABI for Linux games!
 - LLVM is a narrow waist between programming languages and computer architectures
 - Byte streams / Unix-style text are a narrow waist between storage/networking abstractions and application-specific schemas
 - Pandoc is a narrow waist between document formats.  Instead of writing `O(N^2)` document converters, you design an IR, and write N translators **to** the IR, and N translators **from** the IR. 
 - [SQL is a Narrow Waist](https://lobste.rs/s/snflhf/why_is_sql_so_successful#c_4wuqbi) (Jamie Brandon)
-
 
 ### What Isn't a Narrow Waist?
 
