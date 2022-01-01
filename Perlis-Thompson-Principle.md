@@ -74,7 +74,7 @@ Just to show the the concept isn't vacuous, here are things that are not narrow 
 - **No**: MS Word files or Excel spreadsheets.  These formats are too complicated, to the point that they're tied to specific applications.  On the other hand, a CSV file **is** a narrow waist -- you export it from Excel so you can read it into other applications.
   - CSV is also an example of a **bad** narrow waist.  Not all narrow waists are well designed!  Sometimes they just evolve.  JSON is a better one that was explicitly designed.
 - **No**: JPEG.  It's optimized for small size and display.  To support other operations, like various kinds of editing, it's converted to a format that's easier to work with.
-- **No*: the monolithic "Docker".  But OCI images (derived from Docker) are.
+- **No**: the monolithic "Docker".  But OCI images (derived from Docker) are.
 
 ### Textbook References (TODO)
 
