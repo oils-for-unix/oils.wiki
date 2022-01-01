@@ -74,6 +74,7 @@ Just to show the the concept isn't vacuous, here are things that are not narrow 
 - **No**: MS Word files or Excel spreadsheets.  These formats are too complicated, to the point that they're tied to specific applications.  On the other hand, a CSV file **is** a narrow waist -- you export it from Excel so you can read it into other applications.
   - CSV is also an example of a **bad** narrow waist.  Not all narrow waists are well designed!  Sometimes they just evolve.  JSON is a better one that was explicitly designed.
 - **No**: JPEG.  It's optimized for small size and display.  To support other operations, like various kinds of editing, it's converted to a format that's easier to work with.
+- **No*: the monolithic "Docker".  But OCI images (derived from Docker) are.
 
 ### Textbook References (TODO)
 
@@ -120,6 +121,7 @@ Common threads here: either "everything is an X", or explicit nonlinear codebase
   * RPC style vs. File system style.  Plan 9 uses the latter.
   * *This design is often called the “Uniform Interface Constraint”, and is present in one of the more popular protocols, HTTP.*.  This has a bearing on whether you can write transparent middleboxes, e.g. a cache.   You can write a generic HTTP cache, but not a generic RPC cache (because you don't know what the methods are and if they're idempotent, etc.)
   * Fielding's REST dissertation has a fairly clear description of the Uniform Interface Constraint and the resulting tradeoffs: <https://www.ics.uci.edu/~fielding/pubs/dissertation/rest_arch_style.htm>
+* Concrete Example: [What Color Is Your Function?](https://journal.stuffwithstuff.com/2015/02/01/what-color-is-your-function/) is actually a Perlis-Thompson argument.  It's a problem of composition.
 
 
 I've been thinking about this for a long time!
