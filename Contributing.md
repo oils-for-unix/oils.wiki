@@ -34,7 +34,7 @@ Note that this is the **dev build**, which is very different than the **release 
     test/unit.sh unit frontend/lexer_test.py     # Run an individual unit test
     test/unit.sh minimal      # run most unit tests, takes about a second or two
 
-    test/spec.sh smoke        # run a single file -- see spec tests in parallel
+    test/spec.sh smoke        # run a single file; there are more but this is a good start
 
 After you've run these tests, you're ready to work on Oil!  Details below.
 
