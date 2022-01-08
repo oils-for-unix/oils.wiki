@@ -25,8 +25,9 @@ What programs should be listed?  I'm using "biggest" in the sense of **substanti
   * First commit in 2014, but active commit history starts in early 2016.
 * [acme.sh](https://github.com/acmesh-official/acme.sh) -- 7K lines of shell script. Issues and renews certificates.
 * [inxi 2.3.56](https://github.com/smxi/inxi/tree/803a4595658f28decd236c6f8660841abc336cea) [obsolete] -- 16K lines of bash. A fork of `infobash` in 2008 (889 lines then). `infobash` has started in 2005. From v2.9, `inxi` is replaced by the Perl implementation.
+- [bashforth](https://github.com/Bushmills/Bashforth/blob/master/bashforth) -- At ~3800 lines this isn't huge, but it apparently implements a real programming language.
 
-### Languages / DSLs
+### Shell-Like Languages / DSLs
 
 - [modernish](https://github.com/modernish/modernish) is a portable shell dialect written in shell
 - [bats](https://github.com/bats-core/bats-core) is a DSL for writing tests.  Generates bash code.
