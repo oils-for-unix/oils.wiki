@@ -4,14 +4,14 @@ This is [issue #653](https://github.com/oilshell/oil/issues/653), in particular 
 
 ### Bugs Found by Running Ble.sh
 
-- [ ] [#653](https://github.com/oilshell/oil/issues/653#issuecomment-611830373) 29. BUG: Cannot parse `${arr[@]::}` (Fix [#725](https://github.com/oilshell/oil/pull/725))
+- [ ] [#653](https://github.com/oilshell/oil/issues/653#issuecomment-611830373) 29. BUG: Cannot parse `${arr[@]::}` (Fix [#725](https://github.com/oilshell/oil/pull/725)) (Rejected)
 
 ### Features Needed to Run Ble.sh
 
 - [ ] `bind -x` to get user input.  Can we do something simpler/better at first?
-- [ ] `read -t 0` (Or `select`/`poll`-like feature)
+- [x] `read -t 0` (Or `select`/`poll`-like feature)
   - what C function do we want to wrap?  `select()` on the terminal?
-- [ ] [#146](https://github.com/oilshell/oil/issues/146) NYI: `mapfile` / `readarray` ★ (tests [#666](https://github.com/oilshell/oil/issues/666))
+- [x] [#146](https://github.com/oilshell/oil/issues/146) NYI: `mapfile` / `readarray` ★ (tests [#666](https://github.com/oilshell/oil/issues/666))
 - [ ] [#647](https://github.com/oilshell/oil/issues/647) NYI: `declare -p`, etc.
   - [x] `declare`, `declare -p`  ([#671](https://github.com/oilshell/oil/issues/671))
   - [ ] `declare -f`, `type function` ★
