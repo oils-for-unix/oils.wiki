@@ -8,6 +8,10 @@ I'm circulating it for feedback now!
 - What We Need Done: **Write 4K-8K lines of a compiler in Python, and 3K-10K lines of C++ for a garbage-collected runtime** (probably based on existing working code, which we can talk about).
   - There is nothing fancy here, it's very much a job in need of solid engineering!
 
+## Code Overview
+
+- <https://www.oilshell.org/release/0.9.6/pub/metrics.wwz/line-counts/for-translation.html>
+
 
 ## More Background
 
