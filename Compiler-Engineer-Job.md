@@ -5,8 +5,9 @@ I'm circulating it for feedback now!
 ## Brief Description
 
 - Project: *Oil is our upgrade path from bash to a better shell and runtime!  It's also for Python and JavaScript users who avoid shell.*
-- What We Need Done: Write perhaps 6K lines of a compiler in Python, and 10K lines of C++ for a garbage-collected runtime (probably based on existing working code, which we can talk about).
+- What We Need Done: **Write 4K-8K lines of a compiler in Python, and 3K-10K lines of C++ for a garbage-collected runtime** (probably based on existing working code, which we can talk about).
   - There is nothing fancy here, it's very much a job in need of solid engineering!
+
 
 ## More Background
 
