@@ -3,7 +3,7 @@ Blogged about many of these:
 - parsing bash is undecideable -- arrays vs. associative arrays with `"${a[i+1]}"`
 - word splitting as a hack for lack of arrays
 - `${}` language ambiguity with `${####}` and `${x///}`, etc.
-- `exec {fd}<& input.txt` is a terrible syntax for `fd = open('input.txt')`
+- `exec {fd}< input.txt` is a terrible syntax for `fd = open('input.txt')`
 - `test` builtin ambiguity
 
 Other:
