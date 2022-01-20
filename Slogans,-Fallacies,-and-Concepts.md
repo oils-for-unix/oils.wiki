@@ -43,6 +43,8 @@ Related: [[Patterns and Anti-Patterns]]
 - Tables, Objects, and Documents: QTT, JSON, and HTML
 - *Shell-Centric Shell Programming* (see xargs post for examples)
 - The OS process is the only software abstraction with **hardware support** (the MMU)
+- *Unix Is Equally Inconvenient For Everyone, and That's a Feature* -- https://old.reddit.com/r/ProgrammingLanguages/comments/s7shox/why_static_languages_suffer_from_complexity/htep2dm/
+
 
 
 ### Interactive Shell Slogans
