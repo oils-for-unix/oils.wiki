@@ -13,11 +13,14 @@ Related: [[Alternative Shells]]
 - [Perl 6 Patterns](https://www.perl.com/article/perl-6-grammers-part-1/)
   - Literal strings are quoted; operators are unquoted / unescaped
 - [Verbal Expressions](http://verbalexpressions.github.io/JSVerbalExpressions/) - *A JavaScript library that helps to construct difficult regular expressions*
+- [kleenexp](https://github.com/SonOfLilit/kleenexp) - *modern regular expression syntax everywhere with a painless upgrade path*
 - [Melody](https://github.com/yoav-lavi/melody) - *Melody is a language that compiles to regular expressions and aims to be more easily readable and maintainable*
 
 ## Parsing Libraries
 
 PEG, etc.
+
+- [Rosie Pattern Langauge](https://rosie-lang.org/)
 
 ## Links
 
