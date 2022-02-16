@@ -19,3 +19,8 @@ Related: [[Alternative Shells]]
 
 PEG, etc.
 
+## Links
+
+- <https://wiki.c2.com/?AlternativesToRegularExpressions> (as of 2022, last edited in 2014)
+
+
