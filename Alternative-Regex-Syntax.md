@@ -4,7 +4,7 @@ It's freely editable, so please add your projects here.
 
 Related: [[Alternative Shells]]
 
-## Regex / Regular Languages
+## Regex / Regular Language Projects
 
 - [Oil's Egg Expressions](https://www.oilshell.org/release/latest/doc/eggex.html)
   - Translates to POSIX ERE for use with grep, awk, sed
@@ -18,3 +18,4 @@ Related: [[Alternative Shells]]
 ## Parsing Libraries
 
 PEG, etc.
+
