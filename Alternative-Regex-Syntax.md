@@ -2,13 +2,16 @@ This page lists projects that provide an alternative to traditional regex syntax
 
 It's freely editable, so please add your projects here.
 
+Related: [[Alternative Shells]]
+
 ## List of Projects
 
 - [Oil's Egg Expressions](https://www.oilshell.org/release/latest/doc/eggex.html)
   - Translates to POSIX ERE for use with grep, awk, sed
-  - literal strings are quoted, operators are unquoted / unescaped
+  - Literal strings are quoted; operators are unquoted / unescaped
   - Reuse and composition of of patterns
-- Perl 6 Patterns.
+- [Perl 6 Patterns](https://www.perl.com/article/perl-6-grammers-part-1/)
+  - Literal strings are quoted; operators are unquoted / unescaped
 - [Verbal Expressions](http://verbalexpressions.github.io/JSVerbalExpressions/) - *A JavaScript library that helps to construct difficult regular expressions*
 - [Melody](https://github.com/yoav-lavi/melody) - *Melody is a language that compiles to regular expressions and aims to be more easily readable and maintainable*
 
