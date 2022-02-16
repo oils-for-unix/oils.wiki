@@ -4,7 +4,7 @@ Some of them are more like languages, and some are more interactive.  Some are a
 
 This wiki page is EDITABLE.  If you know of another significant or interesting shell, please add a link.  If it's a DSL embedded in another language (like Python), add it to [[Internal DSLs for Shell]].
 
-Related: [[ExternalResources]]
+Related: [[ExternalResources]] / [[Alternative Regex Syntax]]
 
 ## Active Alternative Shell Languages
     
