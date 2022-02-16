@@ -18,7 +18,7 @@ Related: [[Alternative Shells]]
 
 ### Lisp-Like Syntax
 
-...
+- [Emacs' Rx Expressions](https://www.gnu.org/software/emacs/manual/html_node/elisp/Rx-Notation.html) - *Structured regex notation based on s-expressions built into Emacs*
 
 ## Parsing Libraries
 
