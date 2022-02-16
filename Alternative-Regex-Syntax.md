@@ -16,6 +16,10 @@ Related: [[Alternative Shells]]
 - [kleenexp](https://github.com/SonOfLilit/kleenexp) - *modern regular expression syntax everywhere with a painless upgrade path*
 - [Melody](https://github.com/yoav-lavi/melody) - *Melody is a language that compiles to regular expressions and aims to be more easily readable and maintainable*
 
+### Lisp-Like Syntax
+
+...
+
 ## Parsing Libraries
 
 PEG, etc.
