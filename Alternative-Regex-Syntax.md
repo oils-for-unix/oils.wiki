@@ -4,7 +4,7 @@ It's freely editable, so please add your projects here.
 
 Related: [[Alternative Shells]]
 
-## List of Projects
+## Regex / Regular Languages
 
 - [Oil's Egg Expressions](https://www.oilshell.org/release/latest/doc/eggex.html)
   - Translates to POSIX ERE for use with grep, awk, sed
@@ -15,3 +15,6 @@ Related: [[Alternative Shells]]
 - [Verbal Expressions](http://verbalexpressions.github.io/JSVerbalExpressions/) - *A JavaScript library that helps to construct difficult regular expressions*
 - [Melody](https://github.com/yoav-lavi/melody) - *Melody is a language that compiles to regular expressions and aims to be more easily readable and maintainable*
 
+## Parsing Libraries
+
+PEG, etc.
