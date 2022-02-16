@@ -20,6 +20,8 @@ Related: [[Alternative Shells]]
 
 - [Emacs' Rx Expressions](https://www.gnu.org/software/emacs/manual/html_node/elisp/Rx-Notation.html) - *Structured regex notation based on s-expressions built into Emacs*
 
+- [Scheme Regular Expressions](https://srfi.schemers.org/srfi-115/srfi-115.html) - first introduced in [SCSH](https://scsh.net) as an s-expression based alternative to the more common string based description.
+
 ## Parsing Libraries
 
 PEG, etc.
