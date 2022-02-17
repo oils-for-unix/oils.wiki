@@ -10,7 +10,7 @@ Related: [[Alternative Shells]]
   - Translates to POSIX ERE for use with grep, awk, sed
   - Literal strings are quoted; operators are unquoted / unescaped
   - Reuse and composition of of patterns
-- [Perl 6 Patterns](https://www.perl.com/article/perl-6-grammers-part-1/)
+- [Raku Grammars](https://www.perl.com/article/perl-6-grammers-part-1/)
   - Literal strings are quoted; operators are unquoted / unescaped
 - [Verbal Expressions](http://verbalexpressions.github.io/JSVerbalExpressions/) - *A JavaScript library that helps to construct difficult regular expressions*
 - [kleenexp](https://github.com/SonOfLilit/kleenexp) - *modern regular expression syntax everywhere with a painless upgrade path*
