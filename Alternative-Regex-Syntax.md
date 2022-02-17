@@ -1,6 +1,6 @@
 This page lists projects that provide an alternative to traditional regex syntax, e.g. POSIX `[[:digit:]]+` or Perl `\d+`.
 
-It's freely editable, so please add your projects here.
+**It's freely editable**, so please add your projects here.
 
 Related: [[Alternative Shells]]
 
