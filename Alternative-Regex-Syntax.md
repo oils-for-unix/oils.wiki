@@ -20,6 +20,13 @@ Related: [[Alternative Shells]]
 - [Re](https://github.com/ocaml/ocaml-re) - *An OCaml regular expression library, in addition to Perl, Posix, Emacs, Shell and PCRE syntax, it supports writing regexps using declarative higher level combinators*
 - [Tyre](https://github.com/Drup/tyre) - *A set of combinators to write type-safe regular expressions, allowing automatic extraction and modification of matched groups. In Ocaml, bidirectional*
 
+### Language-Specific
+
+[Lua's Patterns](https://www.lua.org/manual/5.4/manual.html#6.4.1) - Lua's pattern-matching is a (deliberate) subset of what POSIX regular expressions can do. As Roberto Ierusalimschy writes in *Programming in Lua*: "The main reason for this decision is size: a typical implementation of POSIX regular expressions takes more than 4000 lines of code, which is more than half the size of all Lua standard libraries together. In comparison, the implementation of pattern matching in Lua has less than 600 lines" (77, 4th edition).
+
+[Wolfram String Patterns](https://reference.wolfram.com/language/guide/StringPatterns.html) -- *The Wolfram Language's symbolic string patterns provide a compact yet readable basis for sophisticated string operations. Included directly in programs, or symbolically generated on the fly, ...*
+
+
 ### Lisp-Like Syntax
 
 - [Emacs' Rx Expressions](https://www.gnu.org/software/emacs/manual/html_node/elisp/Rx-Notation.html) - *Structured regex notation based on s-expressions built into Emacs*
@@ -31,10 +38,6 @@ Related: [[Alternative Shells]]
 PEG, etc.
 
 - [Rosie Pattern Language](https://rosie-lang.org/)
-
-## Smaller/Simpler Pattern Matching
-
-[Lua's Patterns](https://www.lua.org/manual/5.4/manual.html#6.4.1) - Lua's pattern-matching is a (deliberate) subset of what POSIX regular expressions can do. As Roberto Ierusalimschy writes in *Programming in Lua*: "The main reason for this decision is size: a typical implementation of POSIX regular expressions takes more than 4000 lines of code, which is more than half the size of all Lua standard libraries together. In comparison, the implementation of pattern matching in Lua has less than 600 lines" (77, 4th edition).
 
 ## Links
 
