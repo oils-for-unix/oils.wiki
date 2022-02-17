@@ -14,6 +14,7 @@ Related: [[Alternative Shells]]
   - Literal strings are quoted; operators are unquoted / unescaped
 - [Verbal Expressions](http://verbalexpressions.github.io/JSVerbalExpressions/) - *A JavaScript library that helps to construct difficult regular expressions*
 - [kleenexp](https://github.com/SonOfLilit/kleenexp) - *modern regular expression syntax everywhere with a painless upgrade path*
+- [SRL - Simple Regex Language](https://simple-regex.com/).  *Regular Expressions Made Simple* [Hacker News Comments](https://news.ycombinator.com/item?id=12384862)
 - [Melody](https://github.com/yoav-lavi/melody) - *Melody is a language that compiles to regular expressions and aims to be more easily readable and maintainable*
 
 ### Lisp-Like Syntax
