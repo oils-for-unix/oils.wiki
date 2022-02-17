@@ -28,7 +28,7 @@ Related: [[Alternative Shells]]
 
 PEG, etc.
 
-- [Rosie Pattern Langauge](https://rosie-lang.org/)
+- [Rosie Pattern Language](https://rosie-lang.org/)
 
 ## Links
 
