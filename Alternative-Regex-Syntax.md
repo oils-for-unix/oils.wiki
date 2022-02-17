@@ -32,7 +32,7 @@ PEG, etc.
 
 ## Smaller/Simpler Pattern Matching
 
-[Lua's Patterns](https://www.lua.org/manual/5.4/manual.html#6.4.1) - Lua's pattern-matching is a (deliberate) subset of something like POSIX regular expressions. As Roberto Ierusalimschy writes in *Programming in Lua*: "The main reason for this decision is size: a typical implementation of POSIX regular expressions takes more than 4000 lines of code, which is more than half the size of all Lua standard libraries together. In comparison, the implementation of pattern matching in Lua has less than 600 lines" (77, 4th edition).
+[Lua's Patterns](https://www.lua.org/manual/5.4/manual.html#6.4.1) - Lua's pattern-matching is a (deliberate) subset of what POSIX regular expressions can do. As Roberto Ierusalimschy writes in *Programming in Lua*: "The main reason for this decision is size: a typical implementation of POSIX regular expressions takes more than 4000 lines of code, which is more than half the size of all Lua standard libraries together. In comparison, the implementation of pattern matching in Lua has less than 600 lines" (77, 4th edition).
 
 ## Links
 
