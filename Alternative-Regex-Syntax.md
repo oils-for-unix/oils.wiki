@@ -15,6 +15,7 @@ Related: [[Alternative Shells]]
 - [Verbal Expressions](http://verbalexpressions.github.io/JSVerbalExpressions/) - *A JavaScript library that helps to construct difficult regular expressions*
 - [kleenexp](https://github.com/SonOfLilit/kleenexp) - *modern regular expression syntax everywhere with a painless upgrade path*
 - [SRL - Simple Regex Language](https://simple-regex.com/).  *Regular Expressions Made Simple* [Hacker News Comments](https://news.ycombinator.com/item?id=12384862)
+- [Super Expressive](https://github.com/francisrstokes/super-expressive) - *A zero-dependency JavaScript library for building regular expressions in (almost) natural language* ([Hacker News Comments](https://news.ycombinator.com/item?id=25857753))
 - [Melody](https://github.com/yoav-lavi/melody) - *Melody is a language that compiles to regular expressions and aims to be more easily readable and maintainable*
 
 ### Lisp-Like Syntax
