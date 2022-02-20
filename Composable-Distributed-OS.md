@@ -1,4 +1,4 @@
-Spitballing a distributed OS design following the [[Perlis-Thompson Principle]].
+Spitballing a distributed OS design following the [[Perlis-Thompson Principle]].  (An elaboration on [this lobste.rs subthread](https://lobste.rs/s/ww7fw4/unix_shell_history_trivia#c_mjcz7m) on *Unix Shell: History and Trivia*)
 
 ## Before Reading This
 
