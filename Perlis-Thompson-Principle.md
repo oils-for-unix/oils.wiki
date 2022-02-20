@@ -68,7 +68,7 @@ applications and hardware
 - Pandoc is a narrow waist between document formats.  Instead of writing `O(N^2)` document converters, you design an IR, and write N translators **to** the IR, and N translators **from** the IR. 
 - [SQL is a Narrow Waist](https://lobste.rs/s/snflhf/why_is_sql_so_successful#c_4wuqbi) (Jamie Brandon)
 
-### Unix Philsophy and Narrow Waists
+### Unix Philosophy and Narrow Waists
 
 Unix and shell are centered around:
 
@@ -96,6 +96,7 @@ Just to show the the concept isn't vacuous, here are things that are not narrow 
 ### Examples of M x N Code Explosions
 
 - Language package managers (Python, JavaScript, Rust, ...) vs. operating systems.  This partly explains the XKCD comic -- Python packaging is messy.  (At the very least it's hard to test)
+- Google's cluster management: You're using 3.5 distributed operating systems / cluster managers when you use Kubernetes
 - Some parts of Windows?  Well COM reduces the code explosion, just like Unix pipes do.  It's dynamic / **runtime software composition**, not static / compile time.
 
 
@@ -181,14 +182,9 @@ shared libraries is a separate job.
 - UTF-8!  UTF-8 cleverly uses the 8th bit and "reduces" to ASCII.  Go has a single string type because it's based on UTF-8, while Python has both str and unicode types.  The latter design causes composition issues, like when interfacing with OS paths.
   - Ken Thompson invented UTF-8 so it's no coincidence that it obeys the Perlis-Thompson principle :)
 
-
-
 ## Related Pages
 
 - [[Slogans, Fallacies, and Concepts]] -- Understanding shell.
 - [[Patterns and Anti-Patterns]] -- Using shell.
 - [[Composable Distributed OS]] -- Applying the Perlis-Thompson Principle
-
-
-
 
