@@ -116,6 +116,7 @@ Not sure about OS textbooks, but the concept definitely applies there too.
   - *Text is everything. My thoughts on this are quite absolute: text is the most powerful, useful, effective communication technology ever, period.*
   - *It can be indexed and searched efficiently, even by hand. It can be translated. It can be produced and consumed at variable speeds. It is asynchronous. It can be compared, diffed, clustered, corrected, summarized and filtered algorithmically. It permits multiparty editing.* 
   - This is a restatement of what Perlis said: *It's better to have 100 functions on 1 data structure than 10 functions and 10 data structures*.
+- [On the Hourglass Model](https://cacm.acm.org/magazines/2019/7/237714-on-the-hourglass-model/fulltext) CACM July 2019.  An attempt at formalizing ("Hourglass lemma", "Hourglass theorem", "deployment scalability" i.e. Unix and Internet becoming ubiquitous).  Talks about supporting layers on the bottom and supported applications on the top.  Talks about Unix process creation (which I think is true but could be better explained).  Good to see people thinking about this but I think a "literary" treatment will generate more insights.
 
 ### The Networking Community Explicitly Thinks In Terms of the Narrow Waist / Hourglass
 
