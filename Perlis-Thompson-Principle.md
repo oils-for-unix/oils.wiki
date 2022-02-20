@@ -77,6 +77,10 @@ Just to show the the concept isn't vacuous, here are things that are not narrow 
 - **No**: JPEG.  It's optimized for small size and display.  To support other operations, like various kinds of editing, it's converted to a format that's easier to work with.
 - **No**: the monolithic "Docker".  But OCI images (derived from Docker) are.
 
+### Examples of "Projection" Onto a Narrow Waist
+
+* If your website is served as JavaScript code that executes and renders a page, then it can't be indexed by a search engine.  So what webmasters do is render it as text, "projecting" it on to the narrow waist that search engines understand.
+
 ### Textbook References (TODO)
 
 - TODO: There should be a networking textbook that talks about narrow waists / hourglass
@@ -158,6 +162,7 @@ shared libraries is a separate job.
 - "Desugaring" in compilers.  Design an IR that has fewer concepts that your language reduces to.  This simplifies the back end of the compiler and aids reasoning about correectness.  (I recall Walter Bright of D saying that Andrei Alexandrescu really pushed for more desugaring in the semantics of in D 2.0, the second version of the D language.)
 - UTF-8!  UTF-8 cleverly uses the 8th bit and "reduces" to ASCII.  Go has a single string type because it's based on UTF-8, while Python has both str and unicode types.  The latter design causes composition issues, like when interfacing with OS paths.
   - Ken Thompson invented UTF-8 so it's no coincidence that it obeys the Perlis-Thompson principle :)
+
 
 
 ## Related Pages
