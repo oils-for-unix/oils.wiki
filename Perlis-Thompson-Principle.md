@@ -132,6 +132,10 @@ I've been thinking about this for a long time!
 - [Comment on Doug McIlroy's Unix Taste Comments](https://news.ycombinator.com/item?id=11875040) (2016).  *Everything is a file*, etc.
 - [The web was a modest and humble (and thus brilliant) extension of Unix](https://news.ycombinator.com/item?id=26861751) (2021).  Unlike Kubernetes and Unix, the new concepts compose with the old ones!  It doesn't "shit all over" OS abstractions.
 
+## Special Cases
+
+- Uniform Interface Constraint of REST is arguably an instance of the Perlis-Thompson principle.  Instead of many different styles of API, your system can use one kind of API with generic operations.  (Google's architectural guidance to its engineers moved toward REST in later years.)
+- What Color Is your Function?  Is a Perlis-Thompson Argument.  If you have two different kinds of function, then you have the problem of composing them.
 
 ## Counterpoints / Fallacies
 
