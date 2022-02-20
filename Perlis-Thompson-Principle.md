@@ -81,6 +81,12 @@ Just to show the the concept isn't vacuous, here are things that are not narrow 
 
 * If your website is served as JavaScript code that executes and renders a page, then it can't be indexed by a search engine.  So what webmasters do is render it as text, "projecting" it on to the narrow waist that search engines understand.
 
+### Examples of M x N Code Explosions
+
+- Language package managers (Python, JavaScript, Rust, ...) vs. operating systems.  This partly explains the XKCD comic -- Python packaging is messy.  (At the very least it's hard to test)
+- Some parts of Windows?  Well COM reduces the code explosion, just like Unix pipes do.  It's dynamic / **runtime software composition**, not static / compile time.
+
+
 ### Textbook References (TODO)
 
 - TODO: There should be a networking textbook that talks about narrow waists / hourglass
