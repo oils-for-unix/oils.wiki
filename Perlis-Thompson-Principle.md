@@ -68,6 +68,18 @@ applications and hardware
 - Pandoc is a narrow waist between document formats.  Instead of writing `O(N^2)` document converters, you design an IR, and write N translators **to** the IR, and N translators **from** the IR. 
 - [SQL is a Narrow Waist](https://lobste.rs/s/snflhf/why_is_sql_so_successful#c_4wuqbi) (Jamie Brandon)
 
+### Unix Philsophy and Narrow Waists
+
+Unix and shell are centered around:
+
+- Byte streams / Files
+- File Descriptors
+- File Systems
+- Processes
+- New: OCI Containers (derived from Docker).  This is a new narrow waist.  
+  - It is a live concept!  Just like the narrow waist of the Internet moved from TCP/IP to HTTP.
+
+
 ### What Isn't a Narrow Waist?
 
 Just to show the the concept isn't vacuous, here are things that are not narrow waists:
