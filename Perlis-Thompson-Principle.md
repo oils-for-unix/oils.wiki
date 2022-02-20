@@ -8,9 +8,10 @@ I wrote 4 blog posts that mention it, starting in July 2021, but the series isn'
 
 - [Summer Blog Backlog: Understanding and Using Shell](https://www.oilshell.org/blog/2021/07/blog-backlog-1.html).  This post gives [a short outline of the principle](https://www.oilshell.org/blog/2021/07/blog-backlog-1.html#concepts) and its motivation.
 - [Summer Blog Backlog: Distributed Systems](https://www.oilshell.org/blog/2021/07/blog-backlog-2.html).  This was widely discussed as [Kubernetes Is Our Generation's Multics](https://news.ycombinator.com/item?id=27903720).  Claim: In the future, we'll use a distributed OS that adheres to the Perlis-Thompson Principle.  It will have fewer concepts and compose naturally.  It should use Unix-style language-oriented composition.
-- [Blog Review: Distributed Systems](https://www.oilshell.org/blog/2021/07/cloud-review.html)
-- [Unix Shell: History and Trivia](https://www.oilshell.org/blog/2021/08/history-trivia.html)
+- [Blog Review: Distributed Systems](https://www.oilshell.org/blog/2021/07/cloud-review.html) (July 2021)
+- [Unix Shell: History and Trivia](https://www.oilshell.org/blog/2021/08/history-trivia.html) (August 2021)
   - [My comments on this article](https://lobste.rs/s/ww7fw4/unix_shell_history_trivia) explaining the narrow waist idea from various angles
+- [Retrospective: Software Architecture](http://www.oilshell.org/blog/2021/12/review-arch.html) (December 2021)
 
 ## Definitions
 
