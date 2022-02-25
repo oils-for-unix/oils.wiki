@@ -92,6 +92,15 @@ Just to show the the concept isn't vacuous, here are things that are not narrow 
 ### Examples of "Projection" Onto a Narrow Waist
 
 * If your website is served as JavaScript code that executes and renders a page, then it can't be indexed by a search engine.  So what webmasters do is render it as text, "projecting" it on to the narrow waist that search engines understand.
+* [Greenberg's FFS](https://github.com/mgree/ffs) (file file system)
+  - And most software that uses FUSE.  It borrows the Unix command toolset for a different data structure.
+
+Related
+
+- "Desugaring" in compilers.  Design an IR that has fewer concepts that your language reduces to.  This simplifies the back end of the compiler and aids reasoning about correectness.  (I recall Walter Bright of D saying that Andrei Alexandrescu really pushed for more desugaring in the semantics of in D 2.0, the second version of the D language.)
+- UTF-8!  UTF-8 cleverly uses the 8th bit and "reduces" to ASCII.  Go has a single string type because it's based on UTF-8, while Python has both str and unicode types.  The latter design causes composition issues, like when interfacing with OS paths.
+  - Ken Thompson invented UTF-8 so it's no coincidence that it obeys the Perlis-Thompson principle :)
+
 
 ### Examples of M x N Code Explosions
 
@@ -177,11 +186,6 @@ shared libraries is a separate job.
 - [Shells Should Shell Out](https://www.oilshell.org/blog/2021/01/philosophy-design.html#shells-should-shell-out) (2021).  I question the two-tiered design of PowerShell, Elvish, and nushell.  cmdlets aren't processes.  They need semantic rules to convert between internal and external representations.
   - Argument: The lowest common denominator between a PowerShell script and an Elvish script is a Bourne shell script :)  Byte streams are the lowest common denominator.
 
-## Related Concepts
-
-- "Desugaring" in compilers.  Design an IR that has fewer concepts that your language reduces to.  This simplifies the back end of the compiler and aids reasoning about correectness.  (I recall Walter Bright of D saying that Andrei Alexandrescu really pushed for more desugaring in the semantics of in D 2.0, the second version of the D language.)
-- UTF-8!  UTF-8 cleverly uses the 8th bit and "reduces" to ASCII.  Go has a single string type because it's based on UTF-8, while Python has both str and unicode types.  The latter design causes composition issues, like when interfacing with OS paths.
-  - Ken Thompson invented UTF-8 so it's no coincidence that it obeys the Perlis-Thompson principle :)
 
 ## Related Pages
 
