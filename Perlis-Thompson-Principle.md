@@ -11,6 +11,7 @@ I wrote 4 blog posts that mention it, starting in July 2021, but the series isn'
 - [Blog Review: Distributed Systems](https://www.oilshell.org/blog/2021/07/cloud-review.html) (July 2021)
 - [Unix Shell: History and Trivia](https://www.oilshell.org/blog/2021/08/history-trivia.html) (August 2021)
   - [My comments on this article](https://lobste.rs/s/ww7fw4/unix_shell_history_trivia) explaining the narrow waist idea from various angles
+  - [Similar Debate on Google/zx Release](https://lobste.rs/s/pdpjvo/google_zx_3_0_release#c_wbt31y) with author of Rash shell (related to lowest common denominator)
 - [Retrospective: Software Architecture](http://www.oilshell.org/blog/2021/12/review-arch.html) (December 2021)
 
 ## Definitions
