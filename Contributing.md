@@ -104,11 +104,11 @@ I left a few things out of `build/dev.sh minimal` to make it easier to get start
 To install re2c, follow the instructions at the top of `build/codegen.sh`:
 
 ```
-$ build/codegen.sh download-re2c
-$ build/codegen.sh install-re2c
+$ soil/deps-tar.sh download-re2c
+$ soil/deps-tar.sh install-re2c
 
 # smoke test:
-$ build/codegen.sh re2c --help
+$ ../oil_DEPS/re2c/re2c --help
 ```
 
 To install CommonMark (`cmark`), follow the instructions at the top of `doctools/cmark.sh`.  You download, extract, build, test/install, and do a smoke test of CommonMark, which generates HTML from Markdown.
