@@ -79,7 +79,6 @@ These projects are dormant:
 [Scientific Workflow System](https://en.wikipedia.org/wiki/Scientific_workflow_system) on Wikipedia has a huge list.
 
 - [Cuneiform](https://cuneiform-lang.org/) -- *Cuneiform combines the strong points of functional programming languages, distributed databases, and workflow management systems.*
-  - [Cuneiform: Past, Present, and Future](http://unbounded-places.net/journal/cuneiform-past-present-and-future.html).  Integrates with bash, Perl, Python, and R.
 - [Nextflow](https://www.nextflow.io/) -- an external DSL, e.g. `process { }`.  *Nextflow enables scalable and reproducible scientific workflows using software containers. It allows the adaptation of pipelines written in the most common scripting languages.*
 - [Common Workflow Language](http://www.commonwl.org/) -- *The Common Workflow Language (CWL) is a specification for describing analysis workflows and tools in a way that makes them portable and scalable across a variety of software and hardware environments, from workstations to cluster, cloud, and high performance computing (HPC) environments. CWL is designed to meet the needs of data-intensive science, such as Bioinformatics, Medical Imaging, Astronomy, Physics, and Chemistry.*
 - [SciPipe](https://github.com/scipipe/scipipe) -- *SciPipe is a library for writing scientific workflows (sometimes also called "pipelines") of shell commands that depend on each other, in the Go programming language*
