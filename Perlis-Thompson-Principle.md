@@ -104,12 +104,8 @@ Related
 
 ### Examples of M x N Code Explosions
 
-- Language package managers (Python, JavaScript, Rust, ...) vs. operating systems.  This partly explains the XKCD comic -- Python packaging is messy.  (At the very least it's hard to test)
-- Google's cluster management: You're using 3.5 distributed operating systems / cluster managers when you use Kubernetes
-- Google service turnup (Broccoli Man, etc.)
-  - [Unix and Microservice Platforms](https://lobste.rs/s/mjo19d/unix_microservice_platforms) by Brandom Bloom
-  - auth/metrics/config/monitoring are M things you have to do for every service.
-- Some parts of Windows?  Well COM reduces the code explosion, just like Unix pipes do.  It's dynamic / **runtime software composition**, not static / compile time.
+See [[M by N Code Explosions]]
+
 
 
 ### Textbook References (TODO)
