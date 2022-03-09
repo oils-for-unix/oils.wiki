@@ -9,3 +9,7 @@ Some concrete examples:
   - auth/metrics/config/monitoring are M things you have to do for every service.
 - Some parts of Windows?  Well COM reduces the code explosion, just like Unix pipes do.  It's dynamic / **runtime software composition**, not static / compile time.
 
+Non-open source
+
+- The "Send To" functionality in iOS and Android operating systems.
+
