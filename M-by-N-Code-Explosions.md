@@ -11,7 +11,7 @@ Some concrete examples:
 - NUL terminated vs lines of text
   - 2 formats x N operations
   - `xargs -0` and `grep -z`, `sort -z`, `head -z`
-  - compare with QSN
+  - compare with [[QSN]]
 - Language package managers (Python, JavaScript, Rust, ...) vs. operating systems.  This partly explains the XKCD comic -- Python packaging is messy.  (At the very least it's hard to test)
 - Google's cluster management: You're using 3.5 distributed operating systems / cluster managers when you use Kubernetes
 - Google service turnup (Broccoli Man, etc.)
