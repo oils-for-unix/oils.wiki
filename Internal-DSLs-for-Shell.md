@@ -60,8 +60,9 @@ Every language seems to have an internal DSL for shell commands.  This approach 
 
 [[janestreet/shexp|https://github.com/janestreet/shexp]] -- *Shexp is composed of two parts: a library providing a process monad for shell scripting in OCaml as well as a simple s-expression based shell interpreter. Both provide good debugging support.*
 
-
 [xshell](https://docs.rs/xshell/0.1.8/xshell/) -- *xshell makes it easy to write cross-platform "bash" scripts in Rust*
+
+[Scripting With Go](https://bitfieldconsulting.com/golang/scripting)
 
 ## Internal Awk DSLs
 
