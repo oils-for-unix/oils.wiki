@@ -62,7 +62,7 @@ Every language seems to have an internal DSL for shell commands.  This approach 
 
 [xshell](https://docs.rs/xshell/0.1.8/xshell/) -- *xshell makes it easy to write cross-platform "bash" scripts in Rust*
 
-[Scripting With Go](https://bitfieldconsulting.com/golang/scripting)
+[Scripting With Go](https://bitfieldconsulting.com/golang/scripting) -- *script is a Go library for doing the kind of tasks that shell scripts are good at: reading files, executing subprocesses, counting lines, matching strings, and so on. The author liked the elegant and concise nature of well-crafted shell pipelines, but liked Go even more.*
 
 ## Internal Awk DSLs
 
