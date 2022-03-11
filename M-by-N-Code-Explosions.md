@@ -17,6 +17,8 @@ Some concrete examples:
 - Google service turnup (Broccoli Man, etc.)
   - [Unix and Microservice Platforms](https://lobste.rs/s/mjo19d/unix_microservice_platforms) by Brandom Bloom
   - auth/metrics/config/monitoring are M things you have to do for every service.
+- Protobuf generated code.  
+  - {types ... } x {copy, assign, serialize, deserialize, DebugPrint, ...}
 - Some parts of Windows?  Well COM reduces the code explosion, just like Unix pipes do.  It's dynamic / **runtime software composition**, not static / compile time.
 - Docker
   - duplicates push and pull
