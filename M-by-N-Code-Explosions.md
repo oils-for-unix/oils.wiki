@@ -5,6 +5,7 @@ Some concrete examples:
 - Linux distros!
   - I know this from Oil.  It is annoying to have 10 different distros!  You have M applications and N packaging tasks.  There
     are some tools that try to ameliorate this.
+- Language package managers {Python pip, JavaScript npm, Rust cargo, ...} x {Linux, Windows, OS X, ...}.  This partly explains the XKCD comic -- Python packaging is messy and hard to test.
 - Shell Completion
   - M applications to write completions for, and N shells.
   - This is what **Shellac** ([[Shell Autocompletion]]) was supposed to solve!   However I think most shells including bash are too weak to support it at the "user level"
@@ -12,7 +13,6 @@ Some concrete examples:
   - 2 formats x N operations
   - `xargs -0` and `grep -z`, `sort -z`, `head -z`
   - compare with [[QSN]]
-- Language package managers (Python, JavaScript, Rust, ...) vs. operating systems.  This partly explains the XKCD comic -- Python packaging is messy.  (At the very least it's hard to test)
 - Google's cluster management: You're using 3.5 distributed operating systems / cluster managers when you use Kubernetes
 - Google service turnup (Broccoli Man, etc.)
   - [Unix and Microservice Platforms](https://lobste.rs/s/mjo19d/unix_microservice_platforms) by Brandom Bloom
