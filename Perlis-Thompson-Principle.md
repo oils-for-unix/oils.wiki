@@ -7,8 +7,8 @@ I wrote many blog posts that mention it, starting in July 2021.
 
 Eventually it converged more on **narrow waists**, a very related concept.  These are the two best posts:
 
-- [The Internet Was Designed With a Narrow Waist](//www.oilshell.org/blog/2022/02/diagrams.html)
-- [A Sketch of the Biggest Idea in Software Architecture](//www.oilshell.org/blog/2022/03/backlog-arch.html)
+- [The Internet Was Designed With a Narrow Waist](//www.oilshell.org/blog/2022/02/diagrams.html) (February 2022)
+- [A Sketch of the Biggest Idea in Software Architecture](//www.oilshell.org/blog/2022/03/backlog-arch.html) (March 2022)
 
 Background:
 
