@@ -3,8 +3,14 @@
 
 The Perlis-Thompson Principle is an idea in software architecture.  It's arguably the most important one, because it explains the evolution and scaling of the largest and longest-lived software systems, like Unix and the Web.  It also suggests where they fall short.
 
+I wrote many blog posts that mention it, starting in July 2021.
 
-I wrote 4 blog posts that mention it, starting in July 2021, but the series isn't done yet:
+Eventually it converged more on **narrow waists**, a very related concept.  These are the two best posts:
+
+- [The Internet Was Designed With a Narrow Waist](//www.oilshell.org/blog/2022/02/diagrams.html)
+- [A Sketch of the Biggest Idea in Software Architecture](//www.oilshell.org/blog/2022/03/backlog-arch.html)
+
+Background:
 
 - [Summer Blog Backlog: Understanding and Using Shell](https://www.oilshell.org/blog/2021/07/blog-backlog-1.html).  This post gives [a short outline of the principle](https://www.oilshell.org/blog/2021/07/blog-backlog-1.html#concepts) and its motivation.
 - [Summer Blog Backlog: Distributed Systems](https://www.oilshell.org/blog/2021/07/blog-backlog-2.html).  This was widely discussed as [Kubernetes Is Our Generation's Multics](https://news.ycombinator.com/item?id=27903720).  Claim: In the future, we'll use a distributed OS that adheres to the Perlis-Thompson Principle.  It will have fewer concepts and compose naturally.  It should use Unix-style language-oriented composition.
@@ -13,6 +19,7 @@ I wrote 4 blog posts that mention it, starting in July 2021, but the series isn'
   - [My comments on this article](https://lobste.rs/s/ww7fw4/unix_shell_history_trivia) explaining the narrow waist idea from various angles
   - [Similar Debate on Google/zx Release](https://lobste.rs/s/pdpjvo/google_zx_3_0_release#c_wbt31y) with author of Rash shell (related to lowest common denominator)
 - [Retrospective: Software Architecture](http://www.oilshell.org/blog/2021/12/review-arch.html) (December 2021)
+
 
 ## Definitions
 
