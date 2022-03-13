@@ -10,7 +10,11 @@ Eventually it converged more on **narrow waists**, a very related concept.  Thes
 - [The Internet Was Designed With a Narrow Waist](//www.oilshell.org/blog/2022/02/diagrams.html) (February 2022)
 - [A Sketch of the Biggest Idea in Software Architecture](//www.oilshell.org/blog/2022/03/backlog-arch.html) (March 2022)
 
-Background:
+and this is a survey post:
+
+- [Retrospective: Software Architecture](http://www.oilshell.org/blog/2021/12/review-arch.html) (December 2021)
+
+More Background:
 
 - [Summer Blog Backlog: Understanding and Using Shell](https://www.oilshell.org/blog/2021/07/blog-backlog-1.html).  This post gives [a short outline of the principle](https://www.oilshell.org/blog/2021/07/blog-backlog-1.html#concepts) and its motivation.
 - [Summer Blog Backlog: Distributed Systems](https://www.oilshell.org/blog/2021/07/blog-backlog-2.html).  This was widely discussed as [Kubernetes Is Our Generation's Multics](https://news.ycombinator.com/item?id=27903720).  Claim: In the future, we'll use a distributed OS that adheres to the Perlis-Thompson Principle.  It will have fewer concepts and compose naturally.  It should use Unix-style language-oriented composition.
@@ -18,7 +22,6 @@ Background:
 - [Unix Shell: History and Trivia](https://www.oilshell.org/blog/2021/08/history-trivia.html) (August 2021)
   - [My comments on this article](https://lobste.rs/s/ww7fw4/unix_shell_history_trivia) explaining the narrow waist idea from various angles
   - [Similar Debate on Google/zx Release](https://lobste.rs/s/pdpjvo/google_zx_3_0_release#c_wbt31y) with author of Rash shell (related to lowest common denominator)
-- [Retrospective: Software Architecture](http://www.oilshell.org/blog/2021/12/review-arch.html) (December 2021)
 
 
 ## Definitions
