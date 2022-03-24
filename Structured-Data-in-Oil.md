@@ -61,6 +61,10 @@ All of these are obviously supported because Oil is a shell!   But there are adv
 - More links/projects: <https://lobste.rs/s/zvallq/pretty_csv_viewing_on_command_line>
   - VisiData looks like an interesting UI.
 
+- glib GVariants: <https://blogs.gnome.org/alexl/2012/08/10/rethinking-the-shell-pipeline/>
+  - links to <https://code.google.com/archive/p/hotwire-shell/>
+
+
 ### Examples
 
 Miller:
