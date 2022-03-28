@@ -11,12 +11,18 @@ The [Oil project](https://www.oilshell.org/) needs a compiler engineer with expe
   - There is nothing fancy here -- it's very much a job in need of solid **engineering**!
 - Why are you doing it this way?  What progress have you made?
   - TODO: See [Oil is Being Implemented "Middle Out"]() for a plot of progress.
-- Code Overview
-  - I made an HTML page that lists the code you'll be working with and working near: <https://www.oilshell.org/release/latest/pub/metrics.wwz/line-counts/for-translation.html>.
-  - Note the line counts are quite small.  This is not a 100K line project; it's more like 10K lines.  (The big components like the 40K line OSH intepreter and generated C++ source are inputs and outputs, not code we need to write.)
 - How do I apply?
-  - For now, send mail to andy@oilshell.org introducing yourself, interest, and experiences.  We can chat on https://oilshell.zulipchat.com/ and then have a video call.
-  - I may want to do some kind of "paid interview" which involves making a failing test pass in Oil.
+  - For now, send mail to andy@oilshell.org introducing yourself, interest, and experiences.  We can chat on <https://oilshell.zulipchat.com/> and then have a video call.
+  - I may want to do some kind of "paid interview" which involves making a failing test pass in Oil.  Details to come on the blog.
+
+
+### Code Overview
+
+I made an HTML page that lists the code you'll be working with and working near: <https://www.oilshell.org/release/latest/pub/metrics.wwz/line-counts/for-translation.html>.
+
+Note the line counts are quite small.  This is not a 100K line project; it's more like 10K lines.  (The big components like the 40K line OSH intepreter and generated C++ source are inputs and outputs, not code we need to write.)
+
+
 
 ## Skills Sought
 
