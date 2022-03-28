@@ -30,7 +30,6 @@ In order of importance:
 1. Type systems, and the relationship between types and garbage collection.
    - It's likely that we want to write our own type checker rather than relying on MyPy.
    - If you understand this Mozilla blog post, that's a good sign: [Clawing Our Way Back to Precision](https://blog.mozilla.org/javascript/2013/07/18/clawing-our-way-back-to-precision/) (2013)
-
 1. Python
    - Most of the code is written in Python.  However I think this can be learned on the job, whereas the C++ parts can't.
 
