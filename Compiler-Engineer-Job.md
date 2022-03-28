@@ -4,8 +4,10 @@ The [Oil project](https://www.oilshell.org/) needs a compiler engineer with expe
 
 ## Overview
 
-- What is it?  *Oil is a new Unix shell.  It's our upgrade path from bash to a better shell and runtime!  It's also for Python and JavaScript users who avoid shell.*
-- What do we need done?  **Write a 4K-8K line compiler in Python, and a 3K-10K lines garbage-collected runtime in C++**.  (There is a lot of working code, some of which may need to be written.  We can talk about it).
+- What is it?
+  - *Oil is a new Unix shell.  It's our upgrade path from bash to a better shell and runtime!  It's also for Python and JavaScript users who avoid shell.*
+- What do we need done?
+  - **Write a 4K-8K line compiler in Python, and a 3K-10K lines garbage-collected runtime in C++**.  (There is a lot of working code, some of which may need to be rewritten.  We can talk about it).
   - There is nothing fancy here, it's very much a job in need of solid engineering!
 - TODO: See [Oil is Being Implemented "Middle Out"]() for a plot of progress.
 
