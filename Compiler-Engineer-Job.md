@@ -1,16 +1,36 @@
-This is a draft of a "compiler engineer job listing" I hope to post in early 2022.
+## Summary
 
-I'm circulating it for feedback now!
+The [Oil project](https://www.oilshell.org/) needs a compiler engineer with experience in **C++ and garbage collectors** to help "finish" the project!  We're funding it through a mix of grants and donations, and I encourage discussions about compensation.  (More information is expected in April 2022.)
 
-## Brief Description
+## Overview
 
-- Project: *Oil is our upgrade path from bash to a better shell and runtime!  It's also for Python and JavaScript users who avoid shell.*
-- What We Need Done: **Write 4K-8K lines of a compiler in Python, and 3K-10K lines of C++ for a garbage-collected runtime** (probably based on existing working code, which we can talk about).
+- What is Oil?  *It's a new Unix shell.  It's our upgrade path from bash to a better shell and runtime!  It's also for Python and JavaScript users who avoid shell.*
+- What do we need done?  **Write a 4K-8K line compiler in Python, and a 3K-10K lines garbage-collected runtime in C++**.  (There is a lot of working code, some of which may need to be written.  We can talk about it).
   - There is nothing fancy here, it's very much a job in need of solid engineering!
+- TODO: See [Oil is Being Implemented "Middle Out"]() for a plot of progress.
 
 ## Code Overview
 
-- <https://www.oilshell.org/release/0.9.6/pub/metrics.wwz/line-counts/for-translation.html>
+- <https://www.oilshell.org/release/0.9.9/pub/metrics.wwz/line-counts/for-translation.html>
+
+## Skills Sought
+
+In order of importance:
+
+1. C++ experience and knowledge.
+   - Generating correct C++ code with a translator (i.e. C++ that works with all compilers)
+   - Debugging it, analyzing its performance, and optimizing it
+1. Garbage Collectors
+   - We have a working garbage collector, but I found this to be one of the most difficult parts of the project!
+1. Test-driven and terminal-based workflow
+   - The job is very metrics-driven; the idea is to "make more tests pass".  I've found that this strategy enables a lot of creativity and productivity!
+1.
+
+General attributes
+
+1. You should consider yourself a "finisher".  You should be able to prioritize work and not get lost in micro-optimization (although there are plenty of opportunities for such skills on the project).  This is not a research project; the goal is to make a production quality shell.
+1. Good communication skills.  You should be able to explain your work.
+   - Bonus: you can write nice blog posts.  I frequently do this, e.g. with posts tagged #[project-updates](http://www.oilshell.org/blog/tags.html?tag=project-updates#project-updates), and I find it helps me organize work and attract new contributors.
 
 
 ## More Background
