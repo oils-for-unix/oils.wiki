@@ -14,6 +14,9 @@ The [Oil project](https://www.oilshell.org/) needs a compiler engineer with expe
 - Code Overview
   - I made an HTML page that lists the code you'll be working with and working near: <https://www.oilshell.org/release/latest/pub/metrics.wwz/line-counts/for-translation.html>.
   - Note the line counts are quite small.  This is not a 100K line project; it's more like 10K lines.  (The big components like the 40K line OSH intepreter and generated C++ source are inputs and outputs, not code we need to write.)
+- How do I apply?
+  - For now, send mail to andy@oilshell.org introducing yourself, interest, and experiences.  We can chat on https://oilshell.zulipchat.com/ and then have a video call.
+  - I may want to do some kind of "paid interview" which involves making a failing test pass in Oil.
 
 ## Skills Sought
 
@@ -47,7 +50,6 @@ General attributes desired:
   - (note: Oil has a GDB pretty printer for ASDL data structures)
 - If you can read the existing code in `oil-native`!  If not, the job isn't probably a good fit.
 - If you understand how Rust is influenced by C++ (positively and negatively) and ML, that's a good sign.  In a similar way, Oil is written with algebraic data types at the core, but we also want it to be efficient.
-- If you consider yourself a "finisher".  We're aiming for a high quality than the average open source project.
 - Understanding the Mozilla blog post above -- or better, pointing to even more relevant references!
   - This post is relevant since we also have a precise collector.  I didn't find that many documents describing such issues on real world, deployed language projects.  Our GC is also meant to be 100% portable C++.
 
