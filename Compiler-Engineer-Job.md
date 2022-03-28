@@ -28,7 +28,12 @@ In order of importance:
    - We have a working garbage collector, but I found this to be one of the most difficult parts of the project!
 1. Test-driven and terminal-based workflow
    - The job is very metrics-driven; the idea is to "make more tests pass".  I've found that this strategy enables a lot of creativity and productivity!
-1.
+1. Type systems, and the relationship between types and garbage collection.
+   - If you understand this Mozilla blog post, that's a good sign: [Clawing Our Way Back to Precision](https://blog.mozilla.org/javascript/2013/07/18/clawing-our-way-back-to-precision/) (2013)
+   - It's likely that we want to write our own type checker rather than relying on MyPy.
+1. Python
+   - Most of the code is written in Python.  However I think this can be learned on the job, whereas the C++ parts can't.
+
 
 General attributes
 
