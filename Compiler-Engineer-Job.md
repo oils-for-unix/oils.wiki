@@ -10,12 +10,9 @@ The [Oil project](https://www.oilshell.org/) needs a compiler engineer with expe
   - **Write a 4K-8K line compiler in Python, and a 3K-10K lines garbage-collected runtime in C++**.  (There is a lot of working code, some of which may need to be rewritten.  We can talk about it).
   - There is nothing fancy here, it's very much a job in need of solid engineering!
 - TODO: See [Oil is Being Implemented "Middle Out"]() for a plot of progress.
-
-## Code Overview
-
-I made an HTML page that lists the code you'll be working with and working near: <https://www.oilshell.org/release/latest/pub/metrics.wwz/line-counts/for-translation.html>.
-
-Somehow this looks big on the page, but note the line counts are quite small.  This is not a 100K line project; it's more like 10K lines.
+- Code Overview
+  - I made an HTML page that lists the code you'll be working with and working near: <https://www.oilshell.org/release/latest/pub/metrics.wwz/line-counts/for-translation.html>.
+  - Somehow this looks big on the page, but note the line counts are quite small.  This is not a 100K line project; it's more like 10K lines.
 
 ## Skills Sought
 
@@ -24,23 +21,35 @@ In order of importance:
 1. C++ experience and knowledge.
    - Generating correct C++ code with a translator (i.e. C++ that works with all compilers)
    - Debugging it, analyzing its performance, and optimizing it
+   - Comfortable using standard tools like gdb / CLion, ASAN, etc.
 1. Garbage Collectors
    - We have a working garbage collector, but I found this to be one of the most difficult parts of the project!
-1. Test-driven and terminal-based workflow
+1. Test-driven and terminal-based workflow (on some kind of Unix)
    - The job is very metrics-driven; the idea is to "make more tests pass".  I've found that this strategy enables a lot of creativity and productivity!
 1. Type systems, and the relationship between types and garbage collection.
-   - If you understand this Mozilla blog post, that's a good sign: [Clawing Our Way Back to Precision](https://blog.mozilla.org/javascript/2013/07/18/clawing-our-way-back-to-precision/) (2013)
    - It's likely that we want to write our own type checker rather than relying on MyPy.
+   - If you understand this Mozilla blog post, that's a good sign: [Clawing Our Way Back to Precision](https://blog.mozilla.org/javascript/2013/07/18/clawing-our-way-back-to-precision/) (2013)
+
 1. Python
    - Most of the code is written in Python.  However I think this can be learned on the job, whereas the C++ parts can't.
-
 
 General attributes
 
 1. You should consider yourself a "finisher".  You should be able to prioritize work and not get lost in micro-optimization (although there are plenty of opportunities for such skills on the project).  This is not a research project; the goal is to make a production quality shell.
 1. Good communication skills.  You should be able to explain your work.
    - Bonus: you can write nice blog posts.  I frequently do this, e.g. with posts tagged #[project-updates](http://www.oilshell.org/blog/tags.html?tag=project-updates#project-updates), and I find it helps me organize work and attract new contributors.
+1. Generally speaking, you should be excited about the high level goals of the Oil project.  The blog should not be boring to you :)
 
+## Good Signs ...
+
+- If you enjoy debugging C++ code!  And then writing tests to make sure the bug never comes back.
+- If you like using ASAN, profilers, and other such tools (uftrace).  Maybe you have a nice debugger configuration.
+  - (note: Oil has a GDB pretty printer for ASDL data structures)
+- If you can read the existing code in `oil-native`!  If not, the job isn't probably a good fit.
+- If you understand how Rust is influenced by C++ (positively and negatively) and ML, that's a good sign.  In a similar way, Oil is written with algebraic data types at the core, but we also want it to be efficient.
+- If you consider yourself a "finisher".  We're aiming for a high quality than the average open source project.
+- Understanding the Mozilla blog post above -- or better, pointing to even more relevant references!
+  - This post is relevant since we also have a precise collector.  I didn't find that many documents describing such issues on real world, deployed language projects.  Our GC is also meant to be 100% portable C++.
 
 ## More Background
 
@@ -70,40 +79,7 @@ So the whole job should be approximately 10K to 15K lines of code?
 
 However note that **we already have a working prototype**, which was started in 2019.  It passes over half the tests (though the garbage collector not turned on; it only works on small examples).  So I consider this project "low risk"  in some sense.
 
-## Job Requirements
 
-
-- Most important requirement: Strong C++ skills.  (I don't think anyone can learn this on the job.  I've been using C++ for ~20 years, at multiple professional jobs.  I know how everything works, but it's not my main language, and thus I'm slow at it.)
-  - Must be familiar with common tools like GDB (CLion), ASAN/Valgrind, etc.
-- Must be comfortable with and enjoy test-driven development.  The entire job can be described as making a bunch of tests pass!
-- Generally speaking, you should be excited about the high level goals of the Oil project.  The blog should not be boring to you :)
-- Should be goal-oriented and good at prioritizing work.
-  - There are many things about the project may seem inefficient to C++ programmers, and they are from a certain perspective.  However the goal is to make it work first, and then optimize it.  An unoptimized version looks like it will be on par with bash.
-  - If you're not skeptical of certain C++ features for their effects on debugability compile times, that is a bad sign
-
-More:
-
-- Good communication skills.  Willing to exchange code reviews.
-- Willing to work (relatively) in public, and answer questions, receive suggestions, etc.
-  - Bonus but not required: writing blog posts about what you're doing! 
-- Should be productive in a command line development environment.  We have *many* custom tools strung together with shell scripts.  (They are all automated in the continuous build, which runs on every commit on multiple clouds.)
-
-
-Optional:
-
-- Python.  I think the right person could easily learn this on the job.  Especially the Python 3.10 `match` statement, which very people have used!  Most of the code in the compiler should use that!
-- Assembly language.  The generated code is portable C++, and should be mostly understood by a debugger at the source level.  (The garbage collector requires a "dual view" of memory.)  So C++ experience is more important than assembly language experience.  But assembly language knowledge may help for optimization, though we care about all architectures and not just one.
-
-## Good Signs ...
-
-- If you enjoy debugging C++ code!  And then writing tests to make sure the bug never comes back.
-- If you like using ASAN, profilers, and other such tools (uftrace).  Maybe you have a nice debugger configuration.
-  - (note: Oil has a GDB pretty printer for ASDL data structures)
-- If you can read the existing code in `oil-native`!  If not, the job isn't probably a good fit.
-- If you understand how Rust is influenced by C++ (positively and negatively) and ML, that's a good sign.  In a similar way, Oil is written with algebraic data types at the core, but we also want it to be efficient.
-- If you consider yourself a "finisher".  We're aiming for a high quality than the average open source project.
-- If you understand this 2013 Mozilla Blog Post *Clawing Our Way Back to Precision* https://blog.mozilla.org/javascript/2013/07/18/clawing-our-way-back-to-precision/
-  - This post is relevant to issues we have, since we also have a precise collector.  I didn't find that many documents describing such issues on real world, deployed language projects.
 
 ## Compensation / Starting Date
 
