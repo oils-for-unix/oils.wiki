@@ -19,25 +19,25 @@ The [Oil project](https://www.oilshell.org/) needs a compiler engineer with expe
 
 In order of importance:
 
-1. C++ experience and knowledge.
+1. Hard-won **C++** experience and knowledge
    - Generating correct C++ code with a translator (i.e. C++ that works with all compilers)
    - Debugging it, analyzing its performance, and optimizing it
    - Comfortable using standard tools like gdb / CLion, ASAN, etc.
-1. Garbage Collectors
+1. Understanding of **Garbage Collection**
    - We have a working garbage collector, but I found this to be one of the most difficult parts of the project!
-1. Test-driven and terminal-based workflow (on some kind of Unix)
+1. **Test-driven and terminal-based workflow** (on some kind of Unix)
    - The job is very metrics-driven; the idea is to "make more tests pass".  I've found that this strategy enables a lot of creativity and productivity!
-1. Type systems, and the relationship between types and garbage collection.
+1. **Type systems**, and the relationship between types and garbage collection.
    - It's likely that we want to write our own type checker rather than relying on MyPy.
    - If you understand this Mozilla blog post, that's a good sign: [Clawing Our Way Back to Precision](https://blog.mozilla.org/javascript/2013/07/18/clawing-our-way-back-to-precision/) (2013)
-1. Python
+1. **Python**
    - Most of the code is written in Python.  However I think this can be learned on the job, whereas the C++ parts can't.
 
-General attributes
+General attributes desired:
 
 1. You should consider yourself a "finisher".  You should be able to prioritize work and not get lost in micro-optimization (although there are plenty of opportunities for such skills on the project).  This is not a research project; the goal is to make a production quality shell.
-1. Good communication skills.  You should be able to explain your work.
-   - Bonus: you can write nice blog posts.  I frequently do this, e.g. with posts tagged #[project-updates](http://www.oilshell.org/blog/tags.html?tag=project-updates#project-updates), and I find it helps me organize work and attract new contributors.
+1. You should have good communication skills, and be able to explain your work.  (We encourage applicants in any country; however English is used for all docs and communication.)
+   - Bonus: if you can write nice blog posts.  I frequently do this, e.g. with posts tagged #[project-updates](http://www.oilshell.org/blog/tags.html?tag=project-updates#project-updates), and I find it helps me organize work and attract new contributors.
 1. Generally speaking, you should be excited about the high level goals of the Oil project.  The blog should not be boring to you :)
 
 ## Good Signs ...
