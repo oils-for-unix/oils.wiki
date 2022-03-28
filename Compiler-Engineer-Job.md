@@ -9,7 +9,8 @@ The [Oil project](https://www.oilshell.org/) needs a compiler engineer with expe
 - What do we need done?
   - Write a **4K-8K line compiler in Python**, and a **3K-10K lines garbage-collected runtime in C++**.  (There is a lot of working code, some of which may need to be rewritten.  We can talk about it.)
   - There is nothing fancy here, it's very much a job in need of solid engineering!
-- TODO: See [Oil is Being Implemented "Middle Out"]() for a plot of progress.
+- Why are you doing it this way?  What progress have you made?
+  - TODO: See [Oil is Being Implemented "Middle Out"]() for a plot of progress.
 - Code Overview
   - I made an HTML page that lists the code you'll be working with and working near: <https://www.oilshell.org/release/latest/pub/metrics.wwz/line-counts/for-translation.html>.
   - Note the line counts are quite small.  This is not a 100K line project; it's more like 10K lines.  (The big components like the 40K line OSH intepreter and generated C++ source are inputs and outputs, not code we need to write.)
