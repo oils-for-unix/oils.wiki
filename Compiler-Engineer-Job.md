@@ -35,10 +35,10 @@ In order of importance:
 
 General attributes desired:
 
-1. You should consider yourself a "finisher".  You should be able to prioritize work and not get lost in micro-optimization (although there are plenty of opportunities for such skills on the project).  This is not a research project; the goal is to make a production quality shell.
-1. You should have good communication skills, and be able to explain your work.  (We encourage applicants in any country; however English is used for all docs and communication.)
+1. You should consider yourself a **"finisher"**.  You should be able to prioritize work and not get lost in micro-optimization (although there are plenty of opportunities for such skills on the project).  This is not a research project; the goal is to make a production quality shell.
+1. You should have good **communication skills**, and be able to explain your work.  (We encourage applicants in any country; however English is used for all docs and communication.)
    - Bonus: if you can write nice blog posts.  I frequently do this, e.g. with posts tagged #[project-updates](http://www.oilshell.org/blog/tags.html?tag=project-updates#project-updates), and I find it helps me organize work and attract new contributors.
-1. Generally speaking, you should be excited about the high level goals of the Oil project.  The blog should not be boring to you :)
+1. Generally speaking, you should be excited about the high level **goals of the Oil project**.  The blog should not be boring to you :-)
 
 ## Good Signs ...
 
