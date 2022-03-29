@@ -14,6 +14,8 @@ The [Oil project](https://www.oilshell.org/) needs a compiler engineer with expe
 - How do I apply?
   - For now, send mail to andy@oilshell.org introducing yourself, interest, and experiences.  We can chat on <https://oilshell.zulipchat.com/> and then have a video call.
   - I may want to do some kind of "paid interview" which involves making a failing test pass in Oil.  Details to come on the blog.
+- How long does it last?
+  - At least 3 months.  It depends on funding, but I could easily imagine 12 - 24 months of work.
 
 
 ### Code Overview
