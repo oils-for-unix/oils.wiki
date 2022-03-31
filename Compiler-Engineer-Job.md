@@ -22,8 +22,7 @@ The [Oil project](https://www.oilshell.org/) needs a compiler engineer with expe
 
 I made an HTML page that lists the code you'll be working with and working near: <https://www.oilshell.org/release/latest/pub/metrics.wwz/line-counts/for-translation.html>.
 
-Note the line counts are quite small.  This is not a 100K line project; it's more like 10K lines.  (The big components like the 40K line OSH intepreter and generated C++ source are inputs and outputs, not code we need to write.)
-
+Note the line counts are quite small.  This is not a 100K line project; it's more like 10K lines.  (The big components are inputs and outputs to the compiler, **not** code we need to write.)
 
 
 ## Skills Sought
