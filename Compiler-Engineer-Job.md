@@ -52,7 +52,7 @@ General attributes desired:
 
 ## Good Signs ...
 
-- If you think **our C++ is ugly**!  That means you have ideas on how to make it better.  What exists is a proof of concept, designed to show the strategy will work and can perform well.  There are many improvements that can be made.  If you are convinced a complete rewrite is necessary, then please make a case that it's feasible justified by a survey of the code.
+- If you think **our C++ is ugly**!  That means you have ideas on how to make it better.  What exists is a proof of concept, designed to show the strategy will work and can perform well.  There are many improvements that can be made, and certain parts that must be rewritten.  If you're convinced a complete rewrite is necessary, then maybe you can make an argument it's feasible, justified by a survey of the code?
 - If you enjoy debugging C++ code!  And then writing tests to make sure the bug never comes back.
 - If you like using ASAN, profilers, and other such tools (uftrace).  Maybe you have a nice debugger configuration.
   - (note: Oil has a GDB pretty printer for ASDL data structures)
