@@ -35,6 +35,8 @@ Every language seems to have an internal DSL for shell commands.  This approach 
 
 [[rash|http://rash-lang.org]] -- Racket #lang for shell scripting and interaction.  Allows pipelines to mix processes and Racket functions, has user-definable pipeline operators, lets you embed normal Racket and shell-style Rash code within each other, and inherits all of Racket's features.
 
+[[scsh-process|http://wiki.call-cc.org/eggref/5/scsh-process]] -- chicken scheme
+
 ### Other Dynamic Languages
 
 [Julia](https://docs.julialang.org/en/v1/manual/running-external-programs/) —- like Ruby, it has backticks syntax. Unlike Ruby, backticks return a command object, so no escaping of arguments is necessary.
