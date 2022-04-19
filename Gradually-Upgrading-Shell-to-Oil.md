@@ -1,4 +1,4 @@
-The slogan of Oil is that it's **our upgrade path from bash to a better language and runtime*.
+The slogan of Oil is that it's *our upgrade path from bash to a better language and runtime*.
 
 How exactly does that work?  This page will give you an idea.  Written in response to [this lobste.rs thread](https://lobste.rs/s/d9xics/bourne_shell_bash_aren_t_right_languages).
 
