@@ -21,7 +21,7 @@ What programs should be listed?  I'm using "biggest" in the sense of **substanti
 * [romkatv/powerlevel10k](https://github.com/romkatv/powerlevel10k) -- 12K lines of zsh scripts in the directory `internal/`.  There are other 8K lines of configs and helper scripts.  First commit in 2014.
 * [dylanaraps/neofetch](https://github.com/dylanaraps/neofetch) -- 10K lines of bash 3.2.  Displays system information.  May also do something interesting with images (?)
   * first commit 2015
-* [xwmx/nb](https://github.com/xwmx/nb) -- 13K lines of bash in [nb](https://github.com/xwmx/nb/blob/master/nb) itself. Over 48K if we count bats tests as bash. 
+* [xwmx/nb](https://github.com/xwmx/nb) -- 24K LoC (19K SLoC) of bash in [nb](https://github.com/xwmx/nb/blob/master/nb) itself. An additional 86K LoC (55K SLoC) if we count bats tests as bash. 
   * First commit in 2014, but active commit history starts in early 2016.
 * [acme.sh](https://github.com/acmesh-official/acme.sh) -- 7K lines of shell script. Issues and renews certificates.
 * [inxi 2.3.56](https://github.com/smxi/inxi/tree/803a4595658f28decd236c6f8660841abc336cea) [obsolete] -- 16K lines of bash. A fork of `infobash` in 2008 (889 lines then). `infobash` has started in 2005. From v2.9, `inxi` is replaced by the Perl implementation.
