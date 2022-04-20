@@ -98,6 +98,10 @@ Implementation Details
   - [[Metaprogramming Use Cases]]
 - [[Partial Evaluation]]
 
+## Systems Design
+
+- [[Recommended Reading]]
+
 ## Programming Patterns
 
 - [[Feature Detection Is Better than Version Detection]]
