@@ -59,8 +59,6 @@ Related: [[ExternalResources]] / [[Alternative Regex Syntax]]
 
 [[Ergonomica|https://github.com/ergonomica/ergonomica]] -- A shell written in Python using some libraries like python-prompt-toolkit.  I'm including it in this section rather than grouping it with `xonsh` below because it appears to have its own language.  It has map and filter, not sure about other constructs.
 
-[[Batsh|https://github.com/BYVoid/Batsh]] -- *A language that compiles to Bash and Windows Batch*.  Written in OCaml.  Not that active.  Looks a bit like JavaScript, i.e. not a shell-like syntax.
-
 [Magritte](https://github.com/prg-titech/magritte) -- *[Magritte is] a general-purpose language that is viable as a shell scripting language.  Like shells, it manages concurrent processes which are composed [... with pipes]. Unlike traditional pipes, Magritte pipes can process rich values.  [The language has] features such as data structures and lambda functions with lexical scope, as well as systems for automatic process cleanup and error handling. The syntax is  designed for command-line usability.  This work presents an implementation, along with a proposed method of integration with a POSIX system.* ([72-page thesis](http://files.jneen.net/academic/thesis.pdf))
 
 [Marcel](https://github.com/geophile/marcel) (<https://www.marceltheshell.org/>) -- *The main idea is to rely on piping as the primary means of composition, as with any Unix or Linux shell. However, instead of passing strings from one command to the next, marcel passes Python values: builtin types such as lists, tuples, strings, and numbers; but also objects representing files and processes.*  Written in Python.
@@ -78,6 +76,10 @@ Related: [[ExternalResources]] / [[Alternative Regex Syntax]]
 [NYoSh](https://github.com/CampagneLaboratory/NYoSh) -- A shell implemented in jetbrains MPS. Paper: [Composable languages for bioinformatics: the NYoSh experiment](https://peerj.com/articles/241/)
 
 ## Translators / Transpilers
+
+[[Batsh|https://github.com/BYVoid/Batsh]] -- *A language that compiles to Bash and Windows Batch*.  Written in OCaml.  Not that active.  Looks a bit like JavaScript, i.e. not a shell-like syntax.
+
+[cotowali](https://github.com/cotowali/cotowali).  *A statically typed scripting language that transpile into POSIX sh*.  Written in V.  [Hacker News Thread](https://news.ycombinator.com/item?id=30802186).
 
 [powscript](https://github.com/coderofsalvation/powscript) - *transpiler written in bash: painless shellscript, indentbased, coffee for the shell*.  Big bash codebase!
 
