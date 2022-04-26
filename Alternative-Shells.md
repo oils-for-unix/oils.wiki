@@ -33,7 +33,7 @@ Related: [[ExternalResources]] / [[Alternative Regex Syntax]]
 [marcel](https://marceltheshell.org) -- Commands pipe Python values instead of strings. No "sublanguages", instead Python function are
 used to customize commands. Scripting is done in Python, by importing a module containing marcel's features. Includes commands for database access and distributed execution (sending same command to all nodes of a cluster and integrating results).
 
-### Shell/Python Hybrids (similar to Oil!)
+### Shell/Python Hybrids (same spirit as Oil!)
 
 [[xonsh|http://xon.sh/index.html]] -- Xonsh is a Python-powered, cross-platform, Unix-gazing shell language and command prompt. The language is a superset of Python 3.5+ with additional shell primitives that you are used to from Bash and IPython. It works on all major systems including Linux, OSX, and Windows. Xonsh is meant for the daily use of experts and novices.
 
@@ -44,12 +44,6 @@ used to customize commands. Scripting is done in Python, by importing a module c
 [[Shell++|https://github.com/alexst07/shell-plus-plus]]  *I wanted a language that runs shell commands like Bash, and manipulate data structure with the ease of Python, I searched, but I did not find any that met my requirements, so I decided to use my free time to create one.*  Written in C++.  (clean code!)
 
 [Hush](https://hush-shell.github.io/) -- *While being somewhat similar to scripting languages like Lua, Python and Ruby, ... Hush strives to feel pretty much like Bash when it comes to shell capabilities.*.  Written in Rust.  [Hacker News Thread](https://news.ycombinator.com/item?id=31163083).
-
-
-
-
-https://news.ycombinator.com/item?id=31163083
-
 
 ### More
 
