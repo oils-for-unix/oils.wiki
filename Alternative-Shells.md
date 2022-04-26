@@ -31,7 +31,7 @@ Related: [[ExternalResources]] / [[Alternative Regex Syntax]]
 [liljencrantz/crush](https://github.com/liljencrantz/crush) -- *an attempt to make a traditional command line shell that is also a modern programming language. It has the features one would expect from a modern programming language like a type system, closures and lexical scoping, but with a syntax geared toward both batch and interactive shell usage.*  Written in Rust.  (from the original author of fish)
 
 [marcel](https://marceltheshell.org) -- Commands pipe Python values instead of strings. No "sublanguages", instead Python function are
-used to customize commands. Scripting is done in Python, by importing a module containing marcel's features.
+used to customize commands. Scripting is done in Python, by importing a module containing marcel's features. Includes commands for database access and distributed execution (sending same command to all nodes of a cluster and integrating results).
 
 ### Shell/Python Hybrids (similar to Oil!)
 
