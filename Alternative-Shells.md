@@ -30,6 +30,9 @@ Related: [[ExternalResources]] / [[Alternative Regex Syntax]]
 
 [liljencrantz/crush](https://github.com/liljencrantz/crush) -- *an attempt to make a traditional command line shell that is also a modern programming language. It has the features one would expect from a modern programming language like a type system, closures and lexical scoping, but with a syntax geared toward both batch and interactive shell usage.*  Written in Rust.  (from the original author of fish)
 
+[marcel](https://marceltheshell.org) -- Commands pipe Python values instead of strings. No "sublanguages", instead Python function are
+used to customize commands. Scripting is done in Python, by importing a module containing marcel's features.
+
 ### Shell/Python Hybrids (similar to Oil!)
 
 [[xonsh|http://xon.sh/index.html]] -- Xonsh is a Python-powered, cross-platform, Unix-gazing shell language and command prompt. The language is a superset of Python 3.5+ with additional shell primitives that you are used to from Bash and IPython. It works on all major systems including Linux, OSX, and Windows. Xonsh is meant for the daily use of experts and novices.
