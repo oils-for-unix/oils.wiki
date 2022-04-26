@@ -43,6 +43,14 @@ used to customize commands. Scripting is done in Python, by importing a module c
 
 [[Shell++|https://github.com/alexst07/shell-plus-plus]]  *I wanted a language that runs shell commands like Bash, and manipulate data structure with the ease of Python, I searched, but I did not find any that met my requirements, so I decided to use my free time to create one.*  Written in C++.  (clean code!)
 
+[Hush](https://hush-shell.github.io/) -- *While being somewhat similar to scripting languages like Lua, Python and Ruby, ... Hush strives to feel pretty much like Bash when it comes to shell capabilities.*.  Written in Rust.  [Hacker News Thread](https://news.ycombinator.com/item?id=31163083).
+
+
+
+
+https://news.ycombinator.com/item?id=31163083
+
+
 ### More
 
 [[Neugram|https://github.com/neugram/ng/blob/master/docs/shell.md]] -- there is a command language with `$$`, but the control flow looks like Go rather than shell.  Pipes?
