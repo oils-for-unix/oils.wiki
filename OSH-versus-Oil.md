@@ -19,13 +19,24 @@ For examples of the syntax, see [The Simplest Explanation of Oil](https://www.oi
 
 ## What's the Difference between `strict:all`, `oil:basic`, and `oil:all` ?
 
-
 - `strict:all`. Use this if you want to run the same script under **multiple shells**, like bash and OSH.
-- `oil:basic`. Use this if you're **upgrading** existing script, and dropping compatibility with other shells. You can use new Oil features, but you won't have to change your existing code too much.
+- `oil:basic`. Use this if you're **upgrading** existing script, and dropping compatibility with other shells.
+   - You can use new Oil features, but you won't have to worry about every last `strict_` bug.  
+   - You can start writing `if (x > 0) { echo 'positive' }` without worrying about unrelated breakage.
 - `oil:all`. Use this for a brand **new** program.
   - This is equivalent to running bin/oil rather than bin/osh.
 
+
 [What Options Should I Use For a New Script?](https://www.oilshell.org/blog/2021/12/backlog-language.html#what-shell-options-should-i-use-for-a-new-script)
+
+## What are the use cases for OSH and Oil?
+
+Here's another way of phrasing the same info above.
+
+1. Run **old** scripts as is (no options)
+2. **Improve** old scripts while keeping compatibility with `sh` or `bash` (`strict:all`)
+3. Start **upgrading** old scripts, dropping compatibility (`oil:basic`)
+4. Write **new** scripts (`oil:all` or `bin/oil`)
 
 
 ## More Detail
