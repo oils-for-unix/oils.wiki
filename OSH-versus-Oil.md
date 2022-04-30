@@ -17,6 +17,16 @@ Specifically, there are many global shell options like `shopt --set parse_brace`
 
 For examples of the syntax, see [The Simplest Explanation of Oil](https://www.oilshell.org/blog/2020/01/simplest-explanation.html).
 
+## What's the Difference between `strict:all`, `oil:basic`, and `oil:all` ?
+
+
+- `strict:all`. Use this if you want to run the same script under **multiple shells**, like bash and OSH.
+- `oil:basic`. Use this if you're **upgrading** existing script, and dropping compatibility with other shells. You can use new Oil features, but you won't have to change your existing code too much.
+- `oil:all`. Use this for a brand **new** program.
+  - This is equivalent to running bin/oil rather than bin/osh.
+
+[What Options Should I Use For a New Script?](https://www.oilshell.org/blog/2021/12/backlog-language.html#what-shell-options-should-i-use-for-a-new-script)
+
 
 ## More Detail
 
