@@ -17,7 +17,7 @@ What programs should be listed?  I'm using "biggest" in the sense of **substanti
   * First commit in 2015 with 8K LoC / 6 SLoC. The actual development has started in 2013.
 * [bashdb](http://bashdb.sourceforge.net/), the bash debugger.  ~14K lines of bash.  Interesting history: [[Implementing Debuggers]]
 * [drwetter/testssl.sh](https://github.com/drwetter/testssl.sh) -- 21K lines of bash in a single file!  Appears to be hand-written.  History: *Back in 2006 it started with a few openssl commands...*.  (Hit issue #606 parsing it.)
-* [Simplenetes: Kubernetes in 17K lines of Shell](https://github.com/simplenetes-io/simplenetes).  [Hacker News Thread](https://news.ycombinator.com/item?id=26661223).  Amazing!
+* [Simplenetes: Kubernetes in 17K lines of Shell](https://github.com/simplenetes-io/simplenetes).  Amazing!  But seems dormant.  [Hacker News Thread](https://news.ycombinator.com/item?id=26661223).
   * Related to [my bold claim here](https://www.oilshell.org/blog/2021/07/cloud-review.html#another-bold-claim)
 * [rkhunter](https://en.wikipedia.org/wiki/Rkhunter) ([official site](http://rkhunter.sourceforge.net/)) -- 21K lines of Bourne shell written from 2003-2018!
 * [romkatv/powerlevel10k](https://github.com/romkatv/powerlevel10k) -- 12K lines of zsh scripts in the directory `internal/`.  There are other 8K lines of configs and helper scripts.  First commit in 2014.
