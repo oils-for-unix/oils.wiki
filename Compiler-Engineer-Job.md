@@ -1,6 +1,7 @@
 ## Summary
 
-The [Oil project](https://www.oilshell.org/) needs a compiler engineer with experience in **C++ and garbage collection** to help "finish" the project!  We're funding it through a mix of grants and donations, and I encourage discussions about compensation.  (More information is expected in April 2022.)
+The [Oil project](https://www.oilshell.org/) needs a compiler engineer with experience in **C++ and garbage collection** to help "finish" the project!  We have a 50K euro grant from [NLnet](https://nlnet.nl) to pay someone, and I'm also collecting donations with [Github sponsors](https://github.com/sponsors/oilshell).
+
 
 ## Overview
 
