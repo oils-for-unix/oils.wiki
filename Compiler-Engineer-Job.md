@@ -11,7 +11,7 @@ The [Oil project](https://www.oilshell.org/) needs a compiler engineer with expe
   - Write a **4K-8K line compiler in Python**, and a **3K-10K lines garbage-collected runtime in C++**.  (There is a lot of working code, some of which may need to be rewritten.  We can talk about it.)
   - There is nothing fancy here -- it's very much a job in need of solid **engineering**!
 - Why are you doing it this way?  What progress have you made?
-  - TODO: See [Oil is Being Implemented "Middle Out"]() for a plot of progress.
+  - See [Oil is Being Implemented "Middle Out"](https://www.oilshell.org/blog/2022/03/middle-out.html) for a plot of progress.
 - How do I apply?
   - For now, send mail to andy@oilshell.org introducing yourself, interest, and experiences.  We can chat on <https://oilshell.zulipchat.com/> and then have a video call.
   - I may want to do some kind of "paid interview" which involves making a failing test pass in Oil.  Details to come on the blog.
