@@ -68,9 +68,10 @@ General attributes desired:
 
 I don't want to "overspecify" the job.  I can see it going a few ways.
 
-1. Another person could "own" the whole task of translating Oil to C++.  That means you can totally rewrite it if you don't like the solutions I've come up with!  I would like to learn a few things.
-2. We could split the project in half, and have someone work on the Python front end, and someone work on the runtime.  I would act as the coordinator.
+1. One person could **"own" the whole task** of translating Oil to C++.  That means you can totally rewrite it if you don't like the solutions I've come up with!  I would like to learn a few things.
+2. We could split the project **in half**, and have someone work on the Python front end, and someone work on the runtime.  I would act as the coordinator.
    - This might lose some opportunity for creative, holistic solutions.  I like to solve problems end-to-end.
+3. Or any other division of labor that makes sense, and moves the project forward.
 
 So when I talk to people about this job, I'd like to know what kind of role you're interested in.
 
@@ -79,9 +80,10 @@ So when I talk to people about this job, I'd like to know what kind of role you'
 There are a few different starting points / approaches I can imagine.
 
 - Continue making the spec tests go up **without** garbage collection.  This is useful for dipping your toes in, and I think easier than working with the garbage collector.
-- Enhance the existing `mycpp` codebase to work with the garbage collector.  (As mentioned on the blog, it currently works only on `mycpp/examples`.  It still needs to be hooked up to the `oil-native` translation.)
+- Enhance the existing `mycpp` codebase to translate `oil-native` with  garbage collection.  This work should be guided by spec tests.  (As mentioned on the blog, it currently works only on `mycpp/examples`.  It still needs to be hooked up to the `oil-native` translation.)
 - Rewrite the Python front end with Python 3.10 pattern matching.
-  - Make the tests in `mycpp/examples` pass again
+  - At first, this should be guided by the tests in `mycpp/examples`.
+
 
 ### Trial Period
 
