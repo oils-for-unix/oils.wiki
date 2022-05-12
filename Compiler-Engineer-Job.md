@@ -76,7 +76,7 @@ So when I talk to people about this job, I'd like to know what kind of role you'
 
 ### Trial Period
 
-I understand that most people have never "worked for" an open source project!  I have tried to reduce and explain the risk by documenting everything on the blog (see below).
+I understand that most people have never "worked for" an open source project!  I've tried to reduce and explain the risk by documenting everything on the blog (see below).
 
 But if you want to jump in, but aren't sure if you'll like it, I think a one- or two- week **trial period for both sides** makes sense.  You would still get paid for your work, but you wouldn't be under the obligation to finish "everything".
 
