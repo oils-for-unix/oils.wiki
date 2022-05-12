@@ -74,6 +74,15 @@ I don't want to "overspecify" the job.  I can see it going a few ways.
 
 So when I talk to people about this job, I'd like to know what kind of role you're interested in.
 
+### Subprojects
+
+There are a few different starting points / approaches I can imagine.
+
+- Continue making the spec tests go up **without** garbage collection.  This is useful for dipping your toes in, and I think easier than working with the garbage collector.
+- Enhance the existing `mycpp` codebase to work with the garbage collector.  (As mentioned on the blog, it currently works only on `mycpp/examples`.  It still needs to be hooked up to the `oil-native` translation.)
+- Rewrite the Python front end with Python 3.10 pattern matching.
+  - Make the tests in `mycpp/examples` pass again
+
 ### Trial Period
 
 I understand that most people have never "worked for" an open source project!  I've tried to reduce and explain the risk by documenting everything on the blog (see below).
@@ -87,5 +96,7 @@ I also understand that many people qualified for this job are likely employed!
 
 - [Oil is Being Implemented "Middle Out"](https://www.oilshell.org/blog/2022/03/middle-out.html)
 - [Brief Descriptions of a Python to C++ Translator](https://www.oilshell.org/blog/2022/05/mycpp.html)
+
+-----
 
 [[Compiler Engineer Notes]]
