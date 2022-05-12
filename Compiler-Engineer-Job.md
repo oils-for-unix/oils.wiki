@@ -51,6 +51,7 @@ General attributes desired:
    - Bonus: if you can write nice blog posts.  I frequently do this, e.g. with posts tagged #[project-updates](http://www.oilshell.org/blog/tags.html?tag=project-updates#project-updates), and I find it helps me organize work and attract new contributors.
 1. Generally speaking, you should be excited about the high level **goals of the Oil project**.  The blog should not be boring to you :-)
 
+
 ## Good Signs ...
 
 - If you think **our C++ is ugly**!  That means you have ideas on how to make it better.  What exists is a proof of concept, designed to show the strategy will work and can perform well.  There are many improvements that can be made, and certain parts that must be rewritten.  If you're convinced a complete rewrite is necessary, then maybe you can make an argument it's feasible, justified by a survey of the code?
@@ -61,5 +62,30 @@ General attributes desired:
 - If you understand how Rust is influenced by C++ (positively and negatively) and ML, that's a good sign.  In a similar way, Oil is written with algebraic data types at the core, but we also want it to be efficient.
 - Understanding the Mozilla blog post above -- or better, pointing to even more relevant references!
   - This post is relevant since we also have a precise collector.  I didn't find that many documents describing such issues on real world, deployed language projects.  Our GC is also meant to be 100% portable C++.
+
+
+## Flexibility
+
+I don't want to "overspecify" the job.  I can see it going a few ways.
+
+1. Another person could "own" the whole task of translating Oil to C++.  That means you can totally rewrite it if you don't like the solutions I've come up with!  I would like to learn a few things.
+2. We could split the project in half, and have someone work on the Python front end, and someone work on the runtime.  I would act as the coordinator.
+   - This might lose some opportunity for creative, holistic solutions.  I like to solve problems end-to-end.
+
+So when I talk to people about this job, I'd like to know what kind of role you're interested in.
+
+### Trial Period
+
+I understand that most people have never "worked for" an open source project!  I have tried to reduce and explain the risk by documenting everything on the blog (see below).
+
+But if you want to jump in, but aren't sure if you'll like it, I think a one- or two- week **trial period for both sides** makes sense.  You would still get paid for your work, but you wouldn't be under the obligation to finish "everything".
+
+I also understand that many people qualified for this job are likely employed!
+
+
+## Background Knowledge / Links
+
+- [Oil is Being Implemented "Middle Out"](https://www.oilshell.org/blog/2022/03/middle-out.html)
+- [Brief Descriptions of a Python to C++ Translator](https://www.oilshell.org/blog/2022/05/mycpp.html)
 
 [[Compiler Engineer Notes]]
