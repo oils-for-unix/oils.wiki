@@ -9,21 +9,21 @@ The [Oil project](https://www.oilshell.org/) needs a compiler engineer with expe
   - *Oil is a new Unix shell.  It's our upgrade path from bash to a better shell and runtime!  It's also for Python and JavaScript users who avoid shell.*
 - What do we need done?
   - Write a **4K-8K line compiler in Python**, and a **3K-10K lines garbage-collected runtime in C++**.  (There is a lot of working code, some of which may need to be rewritten.  We can talk about it.)
-  - There is nothing fancy here -- it's very much a job in need of solid **engineering**!
+  - This is a job very much in need of solid **engineering**!  (i.e. it's not a research project)
 - Why are you doing it this way?  What progress have you made?
-  - See [Oil is Being Implemented "Middle Out"](https://www.oilshell.org/blog/2022/03/middle-out.html) for a plot of progress.
+  - See [Oil is Being Implemented "Middle Out"](https://www.oilshell.org/blog/2022/03/middle-out.html), which includes a plot of progress.
 - How do I apply?
-  - For now, send mail to andy@oilshell.org introducing yourself, interest, and experiences.  We can chat on <https://oilshell.zulipchat.com/> and then have a video call.
-  - I may want to do some kind of "paid interview" which involves making a failing test pass in Oil.  Details to come on the blog.
+  - Please send mail to andy@oilshell.org introducing yourself, interest, and experiences.  We can also chat on <https://oilshell.zulipchat.com/> or have a video call.  then have a video call.
+  - It may make sense to have some kind of "paid intro period", which could involve making a few failing test pass in Oil.  The idea is that after a short period of work, you should know if it's something you want to do more of.
 - How long does it last?
-  - At least 3 months.  It depends on funding, but I could easily imagine 12 - 24 months of work.
+  - At least 3 months, but I can easily imagine 12 - 24 months of work.
 
 
 ### Code Overview
 
 I made an HTML page that lists the code you'll be working with and working near: <https://www.oilshell.org/release/latest/pub/metrics.wwz/line-counts/for-translation.html>.
 
-Note the line counts are quite small.  This is not a 100K line project; it's more like 10K lines.  (The big components are inputs and outputs to the compiler, **not** code we need to write.)
+Note the line counts are quite small!  This is not a 100K line project; it's more like 10K lines.  (The big components are inputs and outputs to the compiler, **not** code we need to write.)
 
 
 ## Skills Sought
@@ -37,18 +37,18 @@ In order of importance:
 1. Understanding of **Garbage Collection**
    - We have a working garbage collector, but I found this to be one of the most difficult parts of the project!
 1. **Test-driven and terminal-based workflow** (on some kind of Unix)
-   - The job is very metrics-driven; the idea is to "make more tests pass".  I've found that this strategy enables a lot of creativity and productivity!
+   - A large part of the job is very metrics-driven; the idea is to "make more tests pass".  I've found that this strategy enables a lot of creativity and productivity!
 1. **Type systems**, and the relationship between types and garbage collection.
-   - It's likely that we want to write our own type checker rather than relying on MyPy.
+   - We may want to write our own type checker rather than relying on MyPy, but we can discuss it.
    - If you understand this Mozilla blog post, that's a good sign: [Clawing Our Way Back to Precision](https://blog.mozilla.org/javascript/2013/07/18/clawing-our-way-back-to-precision/) (2013)
 1. **Python**
    - Most of the code is written in Python.  However I think this can be learned on the job, whereas the C++ parts can't.
 
 General attributes desired:
 
-1. You should consider yourself a **"finisher"**.  You should be able to prioritize work and not get lost in micro-optimization (although there are plenty of opportunities for such skills on the project).  This is not a research project; the goal is to make a production quality shell.
-1. You should have good **communication skills**, and be able to explain your work.  (We encourage applicants in any country; however English is used for all docs and communication.)
-   - Bonus: if you can write nice blog posts.  I frequently do this, e.g. with posts tagged #[project-updates](http://www.oilshell.org/blog/tags.html?tag=project-updates#project-updates), and I find it helps me organize work and attract new contributors.
+1. You should consider yourself a **"finisher"**.  You should be able to prioritize work and not get lost in micro-optimization (although I hope to get to the point where we can do some fun micro-optimizations!).  Again, this is not a research project; the goal is to make a production quality shell.
+1. You should have good **communication skills**, and be able to explain your work.  (I encourage applicants in any country, though English is used for all docs and communication.)
+   - Bonus: if like writing blog posts.  I frequently do this, e.g. with posts tagged #[project-updates](http://www.oilshell.org/blog/tags.html?tag=project-updates#project-updates), and I find it helps me organize work and attract new contributors.
 1. Generally speaking, you should be excited about the high level **goals of the Oil project**.  The blog should not be boring to you :-)
 
 
@@ -68,7 +68,7 @@ General attributes desired:
 
 I don't want to "overspecify" the job.  I can see it going a few ways.
 
-1. One person could **"own" the whole task** of translating Oil to C++.  That means you can totally rewrite it if you don't like the solutions I've come up with!  I would like to learn a few things.
+1. One person could **"own" the whole task** of translating Oil to C++.  That means you can totally rewrite it if you don't like the solutions I've come up with!  I would like to learn some things from you!
 2. We could split the project **in half**, and have someone work on the Python front end, and someone work on the runtime.  I would act as the coordinator.
    - This might lose some opportunity for creative, holistic solutions.  I like to solve problems end-to-end.
 3. Or any other division of labor that makes sense, and moves the project forward.
