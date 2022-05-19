@@ -13,7 +13,7 @@ The [Oil project](https://www.oilshell.org/) needs a compiler engineer with expe
 - Why are you doing it this way?  What progress have you made?
   - See [Oil is Being Implemented "Middle Out"](https://www.oilshell.org/blog/2022/03/middle-out.html), which includes a plot of progress.
 - How do I apply?
-  - Please send mail to andy@oilshell.org introducing yourself, interest, and experiences.  We can also chat on <https://oilshell.zulipchat.com/> or have a video call.  then have a video call.
+  - Please send mail to andy@oilshell.org introducing yourself, interest, and experiences.  We can also chat on <https://oilshell.zulipchat.com/> or have a video call.
   - It may make sense to have some kind of "paid intro period", which could involve making a few failing test pass in Oil.  The idea is that after a short period of work, you should know if it's something you want to do more of.
 - How long does it last?
   - At least 3 months, but I can easily imagine 12 - 24 months of work.
