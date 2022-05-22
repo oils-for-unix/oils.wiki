@@ -1,7 +1,7 @@
 ## OSH Principles
 
 - The **Common Subset Principle** -- OSH is very compatible, but it might not run every last bash script.  However, in those cases, you should be able make small modifications to make your script run under both OSH and bash (sometimes these changes may improve clarity).  In general, OSH shouldn't introduce incompatible semantics for the same syntax.
-  - Example: `echo X > @(*.py)` means the same thing as `echo X > '@(*.py)'` in bash (yes really).  OSH disallows the former for clarity, but the latter is in the common subset of OSH and bash.
+  - Example: In bash, `echo X > @(*.py)` means the same thing as `echo X > '@(*.py)'` (yes really).  OSH disallows the former for clarity, but the latter is in the common subset of OSH and bash.
   - Example: The meaning of `()` in `declare -A assoc=()`  is changed to obey the common subset principle.  It means empty assoc array rather than empty indexed array because the context is clear, and because in bash `declare -A dict` means something different.
 - **Static Parsing**
   - Dynamic Parsing (parsing at runtime) Confuses Code and Data.
