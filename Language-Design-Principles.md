@@ -14,6 +14,13 @@
   * Early on, I wanted to take over `set` for assignment (leaving all options for `shopt`.  But now it's `setvar`.  It was tempting to take it over, but a bad idea.
   * `cols` could have been `select`, but that rare feature was taken.
   * Exception `shopt -s simple_word_eval`.  But most people are surprised by splitting, so it's justified.
+
+Blog: [HOW OSH Is Designed / Why OSH Isn't Bash](http://www.oilshell.org/blog/2021/11/recent-progress.html#how-osh-is-designed-why-osh-isnt-bash)
+
+## Oil Principles
+
+- Oil should be **familiar to Python and JavaScript users**.  Common features like assignment should behave similarly.
+  - This principle has "leaked" into OSH when omitting `declare -i`.  Also to some degree our reluctance to implement $a == ${a[0]} is shaped by this.
 - **Don't break the interactive shell / top level / examples printed in books**
   - e.g. Don't break redirect syntax
   - TODO: Don't break `PYTHONPATH=. foo.py`, at least at the top level.
@@ -21,8 +28,6 @@
 
 ## General Principles
 
-- Oil should be **familiar to Python and JavaScript users**.  Common features like assignment should behave similarly.
-  - This principle has "leaked" into OSH when omitting `declare -i`.  Also to some degree our reluctance to implement $a == ${a[0]} is shaped by this.
 - Every Feature Should Have **Predictable, Linear Performance** (extended globs break this rule with backtracking, so they're in OSH but not Oil)
 - **Syntax and Semantics Should Correspond**
   - The same semantics should use the same syntax
