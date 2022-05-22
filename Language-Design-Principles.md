@@ -24,6 +24,10 @@ Blog: [HOW OSH Is Designed / Why OSH Isn't Bash](http://www.oilshell.org/blog/20
 - **Don't break the interactive shell / top level / examples printed in books**
   - e.g. Don't break redirect syntax
   - TODO: Don't break `PYTHONPATH=. foo.py`, at least at the top level.
+- There Should Only Be **One Kind of Expression**
+  - Shell has [3 to 4 recursive expression languages](https://www.oilshell.org/blog/2019/02/07.html#list-of-sublanguages): arith, bool, word.  And bash has regexes.
+  - In contrast, Oil has just **one** expression language.  Note that eggexes are "first class".
+  - Exception: Globs are still a separate expression language. (But in Oil, they're unchanged and compatible.  And they don't have recursive structure, unlike extended globs.)
 
 
 ## General Principles
@@ -38,10 +42,6 @@ Blog: [HOW OSH Is Designed / Why OSH Isn't Bash](http://www.oilshell.org/blog/20
   - For example, simple word evaluation makes it so that you can use `$var` instead of `"$var"`.  That's almost always what you want.
   - `read -r` should have been the default in bash -- i.e. it inhibits backslash processing, which most people didn't intend with `read`
   - Note that `bin/oil` has all the right defaults with `shopt --set oil:all`.  `bin/osh` is compatible.
-- There Should Only Be **One Kind of Expression**
-  - Shell has [3 to 4 recursive expression languages](https://www.oilshell.org/blog/2019/02/07.html#list-of-sublanguages): arith, bool, word.  And bash has regexes.
-  - In contrast, Oil has just **one** expression language.  Note that eggexes are "first class".
-  - Exception: Globs are still a separate expression language. (But in Oil, they're unchanged and compatible.  And they don't have recursive structure, unlike extended globs.)
 - **Avoid inventing syntax that doesn't exist in any other language**.  Most of Oil should look familiar to programmers and shell users.
   - `@` has precedent in Perl, PowerShell, etc.
   - the expression syntax comes from Python, JavaScript, etc.
