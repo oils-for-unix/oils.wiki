@@ -1,5 +1,7 @@
 ## OSH Principles
 
+OSH is a "cleaned up shell/bash" and heavily constrained by compatibility.  But there are edge cases where we have to **make choices**.  The spec tests have uncovered dozens of cases where  existing shells disagree, so we have to make a choice!
+
 - The **Common Subset Principle** -- OSH is very compatible, but it might not run every last bash script.  However, in those cases, you should be able make small modifications to make your script run under both OSH and bash (sometimes these changes may improve clarity).  In general, OSH shouldn't introduce incompatible semantics for the same syntax.
   - Example: In bash, `echo X > @(*.py)` means the same thing as `echo X > '@(*.py)'` (yes really).  OSH disallows the former for clarity, but the latter is in the common subset of OSH and bash.
   - Example: The meaning of `()` in `declare -A assoc=()`  is changed to obey the common subset principle.  It means empty assoc array rather than empty indexed array because the context is clear, and because in bash `declare -A dict` means something different.
@@ -19,6 +21,11 @@ Blog: [HOW OSH Is Designed / Why OSH Isn't Bash](http://www.oilshell.org/blog/20
 
 ## Oil Principles
 
+Oil is less constrained by compatibility, although there is still some consideration for it.
+
+
+- It's to be a smooth ugprade from OSH.  Avoid "wild" breakage.
+  - We keep all the good concepts and throw out some bad ones.
 - Oil should be **familiar to Python and JavaScript users**.  Common features like assignment should behave similarly.
   - This principle has "leaked" into OSH when omitting `declare -i`.  Also to some degree our reluctance to implement $a == ${a[0]} is shaped by this.
 - **Don't break the interactive shell / top level / examples printed in books**
