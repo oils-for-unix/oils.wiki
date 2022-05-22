@@ -24,8 +24,9 @@ Blog: [HOW OSH Is Designed / Why OSH Isn't Bash](http://www.oilshell.org/blog/20
 Oil is less constrained by compatibility, although there is still some consideration for it.
 
 
-- It's to be a smooth ugprade from OSH.  Avoid "wild" breakage.
+- It should be a smooth ugprade from OSH.  Avoid "wild" breakage.
   - We keep all the good concepts and throw out some bad ones.
+- It should be **explainable** as clean slate language!  This principle is heavily in conflict with the first, but there were surprisingly  few compromises necessasry!
 - Oil should be **familiar to Python and JavaScript users**.  Common features like assignment should behave similarly.
   - This principle has "leaked" into OSH when omitting `declare -i`.  Also to some degree our reluctance to implement $a == ${a[0]} is shaped by this.
 - **Don't break the interactive shell / top level / examples printed in books**
