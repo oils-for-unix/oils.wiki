@@ -9,7 +9,9 @@
   - Often we do have duplicate functionality in OSH and Oil (like arithmetic), but it has to be significantly better.
   - This partly explains why we keep OSH string literals in Oil, and why bash `declare -i/-a/-A` isn't supported in OSH
   - It also explains some constraints on the syntax, i.e. that we only have a `ShCommand` lexer mode, and no `OilCommand` lexer mode
-
+- **Don't break the interactive shell / top level / examples printed in books**
+  - e.g. Don't break redirect syntax
+  - TODO: Don't break `PYTHONPATH=. foo.py`
 
 ## General Principles
 
