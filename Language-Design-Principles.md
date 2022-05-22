@@ -55,6 +55,7 @@
 - You should be able to express arbitrary byte strings.  Everything should be "8-bit clean" by default.
 - UTF-8 is an optional (but common) layer on top.  (Ditto for other encodings.)
 - You should be able to use existing Unix tools with new protocols.  (e.g. `grep` still works with lines of QSN.  In contrast, the `\0` delimited format of `find -print0` is doesn't work with `grep`.)
+  - This is a **narrow waist** argument -- conforming to the waist enables **code reuse**
 
 (referring to: [[CSTR Proposal]] and [[TSV2 Proposal]].  And the deferred [[Shellac Protocol Proposal]], and [[Coprocess Protocol Proposal]])
 
