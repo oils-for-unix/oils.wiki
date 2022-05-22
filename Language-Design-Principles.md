@@ -9,9 +9,14 @@
   - Often we do have duplicate functionality in OSH and Oil (like arithmetic), but it has to be significantly better.
   - This partly explains why we keep OSH string literals in Oil, and why bash `declare -i/-a/-A` isn't supported in OSH
   - It also explains some constraints on the syntax, i.e. that we only have a `ShCommand` lexer mode, and no `OilCommand` lexer mode
+- **Don't Silently Change What Code Means**.  Instead choose a new syntax
+  * `setvar` instead of `set`.  It was tempting to take it over, but a bad idea.
+  * `cols` could have been `select`, but that rare feature was taken.
+  * Exception `shopt -s simple_word_eval`.  But most people are surprised by splitting, so it's justified.
 - **Don't break the interactive shell / top level / examples printed in books**
   - e.g. Don't break redirect syntax
-  - TODO: Don't break `PYTHONPATH=. foo.py`
+  - TODO: Don't break `PYTHONPATH=. foo.py`, at least at the top level.
+
 
 ## General Principles
 
