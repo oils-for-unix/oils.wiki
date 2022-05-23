@@ -31,6 +31,21 @@ Each one is a mix of declarative (key-value pairs) and imperative (shell code)
 - What does upstart, etc.? use
 - sysvinit is shell scripts with special names -- metadata and names.
 
+### Cluster Task Config
+
+- Kubernetes Config 
+  - YAML
+  - similar to Borg config
+
+### App Server Configuration
+
+Difference: These probably **don't have shell** ?  They don't shell out as far as I know.  But maybe they can use key-value pairs.
+
+
+- Nginx config
+  - custom language, which inspired UCL / HCL
+- Bind DNS?
+
 ### CI Services
 
 - travis YAML
@@ -48,18 +63,6 @@ Each one is a mix of declarative (key-value pairs) and imperative (shell code)
 - Chef / Puppet (Ruby?)
 - Vagrant VM build
   - Ruby DSL
-
-### Cluster Task Config
-
-- Kubernetes Config 
-  - YAML
-  - similar to Borg config
-
-### Server Configuration
-
-- Nginx config
-  - custom language, which inspired UCL / HCL
-- Bind DNS?
 
 ### Languages (not platforms)
 
