@@ -9,6 +9,94 @@
 
 ## Use Cases 
 
+Each one is a mix of declarative (key-value pairs) and imperative (shell code)
+
+### Build systems
+
+- Particularly generating **Ninja** files.  Because you need it for the repo, and it's an easier way of unifying shell and make
+  - note: does this just print to stdout immediately?  it's not generating structured data?
+  - existing: cmake, etc.
+
+### Distro Package Definitions
+
+- Debian -- mish-mash of text files and shell
+- Arch Linux -- shell
+- Alpine Linux -- shell where they try to parse key-value pairs
+- Nix -- custom language
+- Gentoo -- Python
+
+### Init Daemons
+
+- systemd -- custom language that embeds shell
+- What does upstart, etc.? use
+- sysvinit is shell scripts with special names -- metadata and names.
+
+### CI Services
+
+- travis YAML
+- sourcehut  YAML
+- Github Actions YAML
+- Gitlab CI YAML
+
+### Docker containers (both build and runtime)
+
+- Custom Dockerfile DSL with shell 
+
+### VM and infrastructure provisioning
+
+- Ansible (Python?)
+- Chef / Puppet (Ruby?)
+- Vagrant VM build
+  - Ruby DSL
+
+### Cluster Task Config
+
+- Kubernetes Config 
+  - YAML
+  - similar to Borg config
+
+### Server Configuration
+
+- Nginx config
+  - custom language, which inspired UCL / HCL
+- Bind DNS?
+
+### Languages (not platforms)
+
+- Awk (predicate / action)
+- Find (predicate / action)
+- Make (graph
+- lexers / parsers
+  - re2c, yacc, etc .
+- State machine dialects?
+  - P language?
+
+
+## Stretch 
+
+- schema languages (protobuf, ASDL) -- this could cause nesting?
+  - ASDL in Oil / Tea would be cool but I think it requires custom syntax ... for type definitions
+
+----
+
+Summary
+
+- Custom languages
+  - CMake
+  - Starlark for Bazel, etc.
+  - Nix
+  - Nginx
+- YAML
+  -  all CI services and Kubernetes
+- Ruby and Python
+  - Chef / Puppet / Ansible
+- Mix of shell and tiny files / comments / hacks
+  - Linux distros
+
+
+
+
+
 - Configuring continuous builds: `.travis.yml`,  sourcehut, Github actions.  All these embed shell.
 - Configuring containers: Docker files embed shell
 - Configuring and specifying system images: Ansible, Puppet, etc. embed shell.
@@ -52,3 +140,11 @@
 - <https://github.com/shazow/shazow.net/blob/master/.github/workflows/publish.yml>
   - from <https://lobste.rs/s/oeelem/using_github_issues_as_hugo_frontend_with>
 
+
+## Appendix: Oil Builtins  Using Blocks (not config)
+
+- fork, forkwait, cd
+- shopt, shvar
+- push-registers
+- try
+- argparse, describe
