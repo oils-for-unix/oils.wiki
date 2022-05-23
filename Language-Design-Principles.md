@@ -27,6 +27,7 @@ Oil is less constrained by compatibility, although there is still some considera
 - It should be a **smooth ugprade** from OSH.  Avoid "wild" breakage.
   - We keep all the good concepts and throw out some bad ones.
 - It should be **explainable** as clean slate language!  This principle is heavily in conflict with the first, but there were surprisingly  few compromises necessasry!
+  * See [A Tour of the Oil Language](https://www.oilshell.org/release/latest/doc/oil-language-tour.html)
 - Oil should be **familiar to Python and JavaScript users**.  Common features like assignment should behave similarly.
   - This principle has "leaked" into OSH when omitting `declare -i`.  Also to some degree our reluctance to implement $a == ${a[0]} is shaped by this.
 - **Don't break the interactive shell / top level / examples printed in books**
