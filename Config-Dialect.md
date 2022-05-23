@@ -7,6 +7,13 @@
 
 - `.hay` ?  Hay Ain't YAML
 
+## Design Questions
+
+- Do we need nested definitions of "hay" procs?  Dialects within dialects?
+  - or is it a flat namespace?
+  - or a compromise is that it can be nested, but the **evaluation** can be flat
+
+
 ## Use Cases 
 
 Each one is a mix of declarative (key-value pairs) and imperative (shell code)
