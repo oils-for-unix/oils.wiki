@@ -1,11 +1,11 @@
-
 ## Slogans
 
 - *YAML Is a Really Bad Syntax for a Shell Script*
+- *Oil Adds the Missing Declarative Part to Shell*
 
 ## File Extension
 
-- `.fig` ?  Continuing with the food theme. 
+- `.hay` ?  Hay Ain't YAML
 
 ## Use Cases 
 
