@@ -25,7 +25,7 @@ Each one is a mix of declarative (key-value pairs) and imperative (shell code)
 - Nix -- custom language
 - Gentoo -- Python
 
-### Init Daemons
+### Init Daemon Service Definition
 
 - systemd -- custom language that embeds shell
 - What does upstart, etc.? use
@@ -38,7 +38,7 @@ Each one is a mix of declarative (key-value pairs) and imperative (shell code)
 - Github Actions YAML
 - Gitlab CI YAML
 
-### Docker containers (both build and runtime)
+### Containers Provisioning (both build and runtime)
 
 - Custom Dockerfile DSL with shell 
 
