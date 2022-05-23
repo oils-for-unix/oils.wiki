@@ -15,7 +15,8 @@ OSH is a "cleaned up shell/bash" and heavily constrained by compatibility.  But 
 - **Don't Silently Change What Code Means**.  Instead choose a new syntax
   * Early on, I wanted to take over `set` for assignment (leaving all options for `shopt`.  But now it's `setvar`.  It was tempting to take it over, but a bad idea.
   * `cols` could have been `select`, but that rare feature was taken.
-  * Exception `shopt -s simple_word_eval`.  But most people are surprised by splitting, so it's justified.
+  * An exception is `shopt -s simple_word_eval`, which silently changes the meaning of unquoted `$x`.  But most people are surprised by the splitting; that is, many shell scripts only operate correctly on names without spaces.  So in many cases this option will silently fix bugs.
+
 
 Blog: [HOW OSH Is Designed / Why OSH Isn't Bash](http://www.oilshell.org/blog/2021/11/recent-progress.html#how-osh-is-designed-why-osh-isnt-bash)
 
