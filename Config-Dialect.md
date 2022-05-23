@@ -21,9 +21,10 @@ Each one is a mix of declarative (key-value pairs) and imperative (shell code)
 
 - Debian -- mish-mash of text files and shell
 - Arch Linux -- shell
-- Alpine Linux -- shell where they try to parse key-value pairs
+- Alpine Linux -- shell where they try to parse shell in shell!  (similar to bash auto-completion)
 - Nix -- custom language
-- Gentoo -- Python
+- Guix -- Guile scheme
+- Gentoo -- ebuilds Python
 
 ### Init Daemon Service Definition
 
@@ -71,18 +72,14 @@ Difference: These probably **don't have shell** ?  They don't shell out as far a
 - Make (graph
 - lexers / parsers
   - re2c, yacc, etc .
-- State machine dialects?
-  - P language?
+- Stretch:
+  - schema languages (protobuf, ASDL) -- this could cause nesting?
+    - ASDL in Oil / Tea would be cool but I think it requires custom syntax ... for type definitions
+  - State machine dialects?
+    - P language?
+  - Annotations like the pash and posh optimizers use: <https://github.com/oilshell/oil/issues/867>
 
-
-## Stretch 
-
-- schema languages (protobuf, ASDL) -- this could cause nesting?
-  - ASDL in Oil / Tea would be cool but I think it requires custom syntax ... for type definitions
-
-----
-
-Summary
+## Summary of Use Cases by Existing Language
 
 - Custom languages
   - CMake
@@ -96,19 +93,6 @@ Summary
 - Mix of shell and tiny files / comments / hacks
   - Linux distros
 
-
-
-
-
-- Configuring continuous builds: `.travis.yml`,  sourcehut, Github actions.  All these embed shell.
-- Configuring containers: Docker files embed shell
-- Configuring and specifying system images: Ansible, Puppet, etc. embed shell.
-- Build dialect: for "declarative" dependency info
-- Awk dialect: for columns and the schema
-- Package managers: for declarative package metadata (Alpine is missing this in shell; Gentoo ebuilds are too; etc.)
-  - And express roughly the same thing as Nix expressions.  And Guix expressions, although they seem to use some nontrivial Guile language mechanisms.
-- init daemons -- they need declarative metadata and shell scripts
-- Annotations like the pash and posh  optimizers use: <https://github.com/oilshell/oil/issues/867>
 
 ## Comments That Add Color
 
