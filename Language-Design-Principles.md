@@ -23,7 +23,6 @@ Blog: [HOW OSH Is Designed / Why OSH Isn't Bash](http://www.oilshell.org/blog/20
 
 Oil is less constrained by compatibility, although there is still some consideration for it.
 
-
 - It should be a smooth ugprade from OSH.  Avoid "wild" breakage.
   - We keep all the good concepts and throw out some bad ones.
 - It should be **explainable** as clean slate language!  This principle is heavily in conflict with the first, but there were surprisingly  few compromises necessasry!
@@ -36,6 +35,9 @@ Oil is less constrained by compatibility, although there is still some considera
   - Shell has [3 to 4 recursive expression languages](https://www.oilshell.org/blog/2019/02/07.html#list-of-sublanguages): arith, bool, word.  And bash has regexes.
   - In contrast, Oil has just **one** expression language.  Note that eggexes are "first class".
   - Exception: Globs are still a separate expression language. (But in Oil, they're unchanged and compatible.  And they don't have recursive structure, unlike extended globs.)
+- **Avoid single-letter flags** and names.  This was OK in the 70's but no longer scales!
+  - For example, `shopt --set`  is better than `shopt -s`;  `test --file` is better than `test -f`
+
 
 
 ## General Principles
@@ -45,6 +47,7 @@ Oil is less constrained by compatibility, although there is still some considera
   - The same semantics should use the same syntax
   - Different semantics should use different syntax
   - e.g. discussion in [The Five Meanings of #](http://www.oilshell.org/blog/2016/10/28.html)
+  - e.g. `find -type f` and the *I'm too lazy to write a lexer pattern* is BANNED!
 - Shell has "topped out" in terms of its syntax.  It's too elaborate and unfamiliar.  We won't add more syntax that looks like `${x@P)`, `${x^^}`, `cat <<< 'hi'`, or `exec 2>&-`.
 - The common behavior should be the **default behavior**.  The short thing should be the right thing.
   - For example, simple word evaluation makes it so that you can use `$var` instead of `"$var"`.  That's almost always what you want.
