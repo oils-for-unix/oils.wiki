@@ -22,7 +22,7 @@ The [[Contributing]] page has more details.  Also see [[Spec Tests]].
 
 
 
-## 2. Get `_bin/cxx-dbg/osh_eval -c 'echo hi' Working
+## 2. Get `_bin/cxx-dbg/osh_eval -c 'echo hi'` Working
 
 This is `oil-native`, the C++ translation.  This is a bit harder to run.
 
@@ -31,7 +31,7 @@ Instructions are in [mycpp/README.md](https://github.com/oilshell/oil/blob/maste
 Again let us know if anything doesn't work!
 
 
-### Run the Spec Tests
+### Run the Same Spec Tests Against `oil-native`
 
 ```
 ~/git/oilshell/oil$ test/spec-cpp.sh run-with-osh-eval smoke
