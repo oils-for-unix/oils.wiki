@@ -90,3 +90,7 @@ shopt -s strict_word_eval
 shopt -u xtrace_details
 shopt -s xtrace_rich
 ```
+
+## Related
+
+[[Gradually Upgrading OSH to Oil]]
