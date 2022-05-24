@@ -26,7 +26,16 @@ The [[Contributing]] page has more details.  Also see [[Spec Tests]].
 
 This is `oil-native`, the C++ translation.  This is a bit harder to run.
 
-Instructions are in [mycpp/README.md](https://github.com/oilshell/oil/blob/master/mycpp/README.md).
+Instructions are in [mycpp/README.md](https://github.com/oilshell/oil/blob/master/mycpp/README.md).  This may take slightly longer.
+
+The basic idea is that we have:
+
+1. A Python program that depends on MyPy (called `mycpp`)
+2. That **translates** another Python program to C++
+3. Then we compile the C++.
+
+And the build system uses Python that generates Ninja.
+
 
 Again let us know if anything doesn't work!
 
