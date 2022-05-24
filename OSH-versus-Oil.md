@@ -93,4 +93,4 @@ shopt -s xtrace_rich
 
 ## Related
 
-[[Gradually Upgrading OSH to Oil]]
+[[Gradually Upgrading Shell to Oil]]
