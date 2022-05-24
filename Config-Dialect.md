@@ -74,6 +74,11 @@ Difference: These probably **don't have shell** ?  They don't shell out as far a
 - Vagrant VM build
   - Ruby DSL
 
+### Data Structures / DSLs
+
+- SVG DSL ?
+- Graphviz?
+
 ### Languages (not platforms)
 
 - Awk (predicate / action)
