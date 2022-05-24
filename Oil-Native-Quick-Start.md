@@ -32,7 +32,7 @@ The basic idea is that we have:
 
 1. A Python program that depends on MyPy (called `mycpp`)
 2. That **translates** another Python program to C++
-3. Then we compile the C++.
+3. Then we **compile** the C++.
 
 And the build system uses Python that generates Ninja.
 
