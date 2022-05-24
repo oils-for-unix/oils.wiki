@@ -2,7 +2,7 @@
 
 OSH is a "cleaned up shell/bash" and heavily constrained by compatibility.  But there are edge cases where we have to **make choices**.  The spec tests have uncovered dozens of cases where  existing shells disagree, so we have to make a choice!
 
-- The **Common Subset Principle** -- In general, OSH shouldn't introduce incompatible semantics for the same syntax and be very compatible. But it might not run every last bash script.  However, in those cases, you should be able make small modifications to make your script run under both OSH and bash (most often these changes are to improve clarity).
+- The **Common Subset Principle** -- In general, OSH shouldn't introduce incompatible semantics for the same syntax and be very compatible with its legacy shells. It might not run every last bash script. However, in those cases, you should be able make small modifications to make your script run under both OSH and bash (most often these changes are to improve clarity).
    - Example: In bash, `echo X > @(*.py)` means the same thing as `echo X > '@(*.py)'` (yes really).  OSH disallows the former for clarity, but the latter is in the common subset of OSH and bash.
    - Example: The meaning of `()` in `declare -A assoc=()`  is changed to obey the common subset principle.  It means empty assoc array rather than empty indexed array because the context is clear, and because in bash `declare -A dict` means something different.
 - **Static Parsing**
