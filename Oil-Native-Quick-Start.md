@@ -60,3 +60,11 @@ Example: <http://travis-ci.oilshell.org/github-jobs/2022-05-23__17-34-18.wwz/_tm
 
 
    
+## Pick a Test To Make Pass
+
+TODO: Chat with me on https://oilshell.zulipchat.com/ about this.  Some tests are much easier than others.
+
+I made ~300 tests pass in 4-5 days back in March!  See [Oil 0.9.9 Made a Big Leap](https://www.oilshell.org/blog/2022/03/middle-out.html#oil-099-made-a-big-leap). 
+
+But it's also possible that 1 test will take 2 weeks!  
+
