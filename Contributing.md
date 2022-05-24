@@ -82,16 +82,19 @@ Now you can run the spec tests.
 
 Output is in `_tmp/spec`.
 
-### "Wild Tests"
+### Other Test Suites
 
-"Wild tests" test the parser against code in the wild.  We don't have any
-golden data to compare against, but whether the parse succeeds or fails is
-useful for shaking out bugs, sort of like a fuzz test.
+There are many other test suites which are reported on:
 
-    $ test/wild.sh this-repo
+1. The [/release/$VERSION/quality.html](https://www.oilshell.org/release/0.10.0/quality.html) page on every release
+2. The "Soil" continuous build at <http://travis-ci.oilshell.org/github-jobs/>
 
-This will run the parser on shell scripts in this repo, and put the output in
-`_tmp/wild/oil-parsed`, which you can view with a web browser.
+For example, you can run
+
+    test/parse-errors.sh all
+
+To see a big demonstration of parse errors.  I use this to supplement the spec tests when changing the syntax of the language.
+
 
 Running `build/dev.sh all`
 --------------------------
