@@ -9,13 +9,13 @@ OSH is a "cleaned up shell/bash" and heavily constrained by compatibility.  But 
   - Dynamic Parsing (parsing at runtime) Confuses Code and Data.
 - Consider **Interactions** Between Language Features (bash doesn't do this, e.g. extended globs)
 - Minimize the **combined OSH+Oil language size** to the degree possible.
-  - Often we do have duplicate functionality in OSH and Oil (like arithmetic), but it has to be significantly better.
+  - Where Oil duplicates functionality from OSH (like arithmetic), it has to be significantly better.
   - This partly explains why we keep OSH string literals in Oil, and why bash `declare -i/-a/-A` isn't supported in OSH
   - It also explains some constraints on the syntax, i.e. that we only have a `ShCommand` lexer mode, and no `OilCommand` lexer mode
 - **Don't Silently Change What Code Means**.  Instead choose a new syntax
   * Early on, I wanted to take over `set` for assignment (leaving all options for `shopt`.  But now it's `setvar`.  It was tempting to take it over, but a bad idea.
   * `cols` could have been `select`, but that rare feature was taken.
-  * An exception is `shopt -s simple_word_eval`, which silently changes the meaning of unquoted `$x`.  But most people are surprised by the splitting; that is, many shell scripts only operate correctly on names without spaces.  So in many cases this option will silently fix bugs.
+  * An exception is `shopt -s simple_word_eval`, which does (silently) change the meaning of unquoted `$x`.  But most newcomers and even some long-time shell users are surprised by the splitting; that is, many shell scripts actually only operate correctly on names without spaces.  So in many cases this option will silently fix bugs, but will require adding an explicit split() where looping over unquoted variables.
 
 
 Blog: [HOW OSH Is Designed / Why OSH Isn't Bash](http://www.oilshell.org/blog/2021/11/recent-progress.html#how-osh-is-designed-why-osh-isnt-bash)
