@@ -10,7 +10,7 @@ A framing from: https://github.com/oilshell/oil/pull/1145
 ### Fixed with Basic OSH -- you get it for free, with compatibility
 
 1. Static Parsing enables better error messages and tools.  (TODO: color error messages)
-2. Fix common problems while retaining **compatibiity with other shells** -- `shopt --set `strict:all`).  The "runtime linter".
+2. Fix common problems while retaining **compatibiity with other shells** -- `shopt --set strict:all`).  The "runtime linter".
 3. Safely process used supplied-data (QSN and `shopt --unset unsafe_word_eval`)
 
 
