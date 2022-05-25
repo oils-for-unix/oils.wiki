@@ -18,14 +18,14 @@ A large number of new Oil features: Python-like expressions, Eggex, named and ty
 
 ### Fixed With a Seamless Upgrade with `oil:upgrade`
 
-3. Eliminate Quoting Hell / !qefs / Simple Word Evaluation
-3. Reliable Error Handling (`command_sub_errexit`, `try` and more)
+4. Eliminate Quoting Hell / !qefs / Simple Word Evaluation
+5. Reliable Error Handling (`command_sub_errexit`, `try` and more)
 
 Even more features unlocked (with `parse_paren`):  Ruby-like blocks for DSLs, which enables QTT / functions / coprocesses
 
 ### Oil (`oil:all` and `bin/oil`)
 
-5. A clean shell-like language with almost no legacy!
+6. A clean shell-like language with almost no legacy!
 
 ## Seven Features of Oil 
 
