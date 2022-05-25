@@ -31,9 +31,7 @@ Note that many of these are on by default.
 1. QTT and Tabular Data (TODO)
 1. Functions and Coprocesses (TODO)
 
-
-
-## Older (moved to [Why Use Oil?](http://www.oilshell.org/why.html)
+## Older (moved to [Why Use Oil?](http://www.oilshell.org/why.html))
 
 
 ### For Users Who Want a Compatible Shell
