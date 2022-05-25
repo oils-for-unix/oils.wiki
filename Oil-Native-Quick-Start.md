@@ -15,6 +15,7 @@ smoke.test.sh
 case    line    dash    bash    mksh    osh
   0       4     pass    pass    pass    pass    builtin
   1       8     pass    pass    pass    pass    command sub
+...
 ```
 
 The [[Contributing]] page has more details.  Also see [[Spec Tests]].
