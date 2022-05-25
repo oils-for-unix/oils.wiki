@@ -10,19 +10,16 @@ A framing from: https://github.com/oilshell/oil/pull/1145
 1. Static Parsing enables better error messages and tools.  (TODO: color error messages)
 2. Safely process used supplied-data (QSN and `shopt --unset unsafe_word_eval`)
 
-But also: Python-like expressions, Eggex, named and typed arguments to procs, new builtins, etc.
-
-Upgrades:
+A large number of new Oil features: Python-like expressions, Eggex, named and typed arguments to procs, new builtins, ... (see below)
 
 ### Fixed With a Seamless Upgrade with `oil:upgrade`
 
 3. Eliminate Quoting Hell / !qefs / Simple Word Evaluation
 3. Reliable Error Handling (`command_sub_errexit`, `try` and more)
 
-But also: Ruby-like blocks for DSLs, which enables QTT / functions / coprocesses
+Even more features unlocked (with `parse_paren`):  Ruby-like blocks for DSLs, which enables QTT / functions / coprocesses
 
-
-### Five Features of Oil Ugprades 
+### Seven Features of Oil 
 
 Note that many of these are on by default.
 
@@ -30,10 +27,9 @@ Note that many of these are on by default.
 1. Egg Expressions for Statically Parsed and Composable Regexes
 1. Ruby-like blocks and typed arguments for DSLs 
 1. Enhanced modularity with Procs
+1. Test framework and argument parsing (TODO)
 1. QTT and Tabular Data (TODO)
 1. Functions and Coprocesses (TODO)
-
-
 
 
 
