@@ -1,3 +1,9 @@
+
+**NOTE: This wiki breaks rendering the table**
+
+** ---->> the working version is at: https://github.com/oilshell/oil/issues/1142**
+
+
 ## Oil Usage
 
 |       Task    |  Usage  |
