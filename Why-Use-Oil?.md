@@ -25,7 +25,7 @@ Even more features unlocked (with `parse_paren`):  Ruby-like blocks for DSLs, wh
 
 5. A clean shell-like language with almost no legacy!
 
-### Seven Features of Oil 
+## Seven Features of Oil 
 
 Note that many of these are on by default.
 
