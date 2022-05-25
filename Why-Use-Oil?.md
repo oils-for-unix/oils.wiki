@@ -21,6 +21,10 @@ A large number of new Oil features: Python-like expressions, Eggex, named and ty
 
 Even more features unlocked (with `parse_paren`):  Ruby-like blocks for DSLs, which enables QTT / functions / coprocesses
 
+### Fixed With Oil
+
+5. A clean shell-like language with almost no legacy!
+
 ### Seven Features of Oil 
 
 Note that many of these are on by default.
