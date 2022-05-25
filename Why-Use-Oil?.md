@@ -1,6 +1,9 @@
 
 Related: [[Carrots]]
 
+This is a **DRAFT**.  On the site:  [Why Use Oil?](http://www.oilshell.org/why.html))
+
+
 ## Why Upgrade to OSH and Oil (2022) ?
 
 A framing from: https://github.com/oilshell/oil/pull/1145
