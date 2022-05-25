@@ -10,7 +10,9 @@ A framing from: https://github.com/oilshell/oil/pull/1145
 ### Fixed with Basic OSH -- you get it for free, with compatibility
 
 1. Static Parsing enables better error messages and tools.  (TODO: color error messages)
-2. Safely process used supplied-data (QSN and `shopt --unset unsafe_word_eval`)
+2. Fix common problems while retaining **compatibiity with other shells** -- `shopt --set `strict:all`).  The "runtime linter".
+3. Safely process used supplied-data (QSN and `shopt --unset unsafe_word_eval`)
+
 
 A large number of new Oil features: Python-like expressions, Eggex, named and typed arguments to procs, new builtins, ... (see below)
 
@@ -21,7 +23,7 @@ A large number of new Oil features: Python-like expressions, Eggex, named and ty
 
 Even more features unlocked (with `parse_paren`):  Ruby-like blocks for DSLs, which enables QTT / functions / coprocesses
 
-### Fixed With Oil
+### Oil (`oil:all` and `bin/oil`)
 
 5. A clean shell-like language with almost no legacy!
 
