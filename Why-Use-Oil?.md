@@ -25,10 +25,10 @@ Even more features unlocked (with `parse_paren`):  Ruby-like blocks for DSLs, wh
 
 Note that many of these are on by default.
 
-1. Python-like expressions on typed data
-1. Egg Expressions for Statically Parsed and Composable Regexes
+1. Assignment keywords (`var`, `const`, `setvar`) and Python-like expressions on typed data
+1. Egg Expressions for Statically Parsed and Composable Regexes -- `/ d+ /`
 1. Ruby-like blocks and typed arguments for DSLs 
-1. Enhanced modularity with Procs
+1. Procs have signatures and fixed scoping
 1. Test framework and argument parsing (TODO)
 1. QTT and Tabular Data (TODO)
 1. Functions and Coprocesses (TODO)
