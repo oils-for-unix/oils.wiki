@@ -69,3 +69,7 @@ I made ~300 tests pass in 4-5 days back in March!  See [Oil 0.9.9 Made a Big Lea
 
 But it's also possible that 1 test will take 2 weeks!  
 
+## Related
+
+- [[Compiler Engineer Job]]
+- [[Where Contributors Have Problems]]
