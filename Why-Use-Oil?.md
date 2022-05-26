@@ -7,6 +7,8 @@ This is a **DRAFT**.  On the site:  [Why Use Oil?](http://www.oilshell.org/why.h
 
 https://github.com/oilshell/oil/pull/1145#issuecomment-1138108066
 
+Can consolidate it
+
 ## Why Upgrade to OSH and Oil (2022) ?
 
 A framing from: https://github.com/oilshell/oil/pull/1145
