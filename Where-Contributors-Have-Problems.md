@@ -39,9 +39,11 @@ I learned not to ignore certain compiler warnings!  (e.g. [issue 1128: -Wreturn-
 
 ## 4. Abstraction and Metalanguages
 
-This is a little fuzzy, but I believe that it can be a stretch for some people to view Python syntax as something other than Python.  We are using a subset of statically typed Python as a metalanguage for Oil.  This is so it can be translated to fast C++.
+This is a little fuzzy, but I believe that it can be a stretch for some people to view **Python syntax** as something other than Python.
 
-**However**, if you make something cool work in Oil, in Python, **you don't have to translate it to C++**!  You should send it to us **first**, and then we'll talk about the translation.  If it's very cool, then I might be motivated to merge it before translation!
+We thinking of it differently.  It's a subset of statically typed Python, used as a **metalanguage** for Oil.  This is so it can be translated to fast C++.
+
+However, if you make something cool work in Oil, in Python, **you don't have to translate it to C++**!  You should send it to us **first**, and then we'll talk about the translation.  If it's very cool, then I might be motivated to merge it before translation!
 
 ## Conclusion
 
