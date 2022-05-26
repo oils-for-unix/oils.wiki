@@ -35,7 +35,7 @@ I spent a lot of time in the debugger.
 
 I learned not to ignore certain compiler warnings!  (e.g. [issue 1128: -Wreturn-type](https://github.com/oilshell/oil/issues/1128))
 
-- **BUT** for the initial stage of the NLNet grant project, I suggest we work on pushing the **1496** `test/spec-cpp` number up to the **1775** `test/spec.sh number, **without garbage collection** (as I've been doing).  This will move the project forward, and prevent us from getting stuck in the mud.
+- **BUT** for the initial stage of the NLNet grant project, I suggest we work on pushing the **1496** `test/spec-cpp` number up to the **1775** `test/spec.sh` number, **without garbage collection** (as I've been doing).  This will move the project forward, and prevent us from getting stuck in the mud.
 
 ## 4. Abstraction and Metalanguages
 
