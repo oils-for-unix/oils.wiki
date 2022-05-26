@@ -53,6 +53,8 @@ If none of that phases you, then you might be a great person to work on Oil!  I'
 
 And of course the reason I started the project is that I became a much better programming by **automating everything with shell**!
 
-[The Simplest Explanation of Oil](https://www.oilshell.org/blog/2020/01/simplest-explanation.html)
+Related:
 
+- [The Simplest Explanation of Oil](https://www.oilshell.org/blog/2020/01/simplest-explanation.html)
+- [[Compiler Engineer Job]]
 
