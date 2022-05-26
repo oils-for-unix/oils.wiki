@@ -25,7 +25,7 @@ Even more features unlocked (with `parse_paren`):  Ruby-like blocks for DSLs, wh
 
 ### Oil (`oil:all` and `bin/oil`)
 
-6. A clean shell-like language with almost no legacy!
+6. A clean shell-like language with almost no legacy!  We kept the good parts, got rid of the bad parts, and added useful new features.
 
 ## Seven Features of Oil 
 
