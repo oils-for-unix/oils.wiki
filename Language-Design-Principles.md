@@ -16,6 +16,13 @@ OSH is a "cleaned up shell/bash" and heavily constrained by compatibility.  But 
   * Early on, I wanted to take over `set` for assignment (leaving all options for `shopt`.  But now it's `setvar`.  It was tempting to take it over, but a bad idea.
   * `cols` could have been `select`, but that rare feature was taken.
   * An exception is `shopt -s simple_word_eval`, which does (silently) change the meaning of unquoted `$x`.  But most newcomers and even some long-time shell users are surprised by the splitting; that is, many shell scripts actually only operate correctly on names without spaces.  So in many cases this option will silently fix bugs, but will require adding an explicit split() where looping over unquoted variables.
+- **Local reasoning** about code.  You shouldn't have to look at the top of the file constantly to figure out how code behaves.
+  - Blocks like `shopt --set errexit { }` allow local reasoning, rather than setting the global permanently
+  - `redefine_proc` prevents distant definitions from clobbering your code
+  - TODO: tag procs with `oil:all` ?  [issue 1147](https://github.com/oilshell/oil/issues/1147)
+
+
+  
 
 
 Blog: [HOW OSH Is Designed / Why OSH Isn't Bash](http://www.oilshell.org/blog/2021/11/recent-progress.html#how-osh-is-designed-why-osh-isnt-bash)
