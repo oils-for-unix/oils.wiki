@@ -6,7 +6,9 @@ But here is a more granular breakdown.
 
 1. Make more spec tests pass **without** the garbage collector.  This is valuable and still moves the project forward.  We want to get from the **1496** number up to **1770** that the Python version passes.
    - See [Oil Is Being Implemented "Middle Out"](https://www.oilshell.org/blog/2022/03/middle-out.html), particularly the plot of progress.
-
+2. Make `oil-native` translate with the new garbage collected runtime.
+   - This will mean re-implementing OS bindings and data structures with the garbage collector's API.
+   - I welcome feedback on the API.
 
 ## Separate Work
 
