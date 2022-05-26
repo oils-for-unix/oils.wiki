@@ -13,6 +13,8 @@
   - Compact Normal Form in Glasgow Haskell Compiler -- reduces both space and garbage collection pressure.
 - Ken Thompson's postfix encoding for regexes (no pointers) is mentioned here: https://swtch.com/~rsc/regexp/regexp1.html
 - Zig PR to use Struct-of-Arrays and Indices in AST.  Proof of concept for other IRs: <https://github.com/ziglang/zig/pull/7920>
+  - Video Explanation: https://media.handmade-seattle.com/practical-data-oriented-design/
+  - Downside: you lose type info since you have integers rather than pointers
 
 ## Compressed Pointers
 
