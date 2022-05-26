@@ -97,10 +97,13 @@ I also understand that many people qualified for this job are likely employed!
 
 ## Background Knowledge / Links
 
-- [Oil is Being Implemented "Middle Out"](https://www.oilshell.org/blog/2022/03/middle-out.html)
-- [Brief Descriptions of a Python to C++ Translator](https://www.oilshell.org/blog/2022/05/mycpp.html)
-- [[Oil Native Quick Start]]
-- [[Where Contributors Have Problems]] -- in the name of transparency!
+- Blog
+  - [Oil is Being Implemented "Middle Out"](https://www.oilshell.org/blog/2022/03/middle-out.html)
+  - [Brief Descriptions of a Python to C++ Translator](https://www.oilshell.org/blog/2022/05/mycpp.html)
+- Wiki
+  - [[Oil Native Quick Start]]
+  - [[Where Contributors Have Problems]] -- in the name of transparency!
+  - [[Task Under NLNet Grant]]
 
 
 ----
