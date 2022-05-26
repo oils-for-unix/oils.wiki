@@ -38,8 +38,7 @@ Oil is less constrained by compatibility, although there is still some considera
 - Oil should be **familiar to Python and JavaScript users**.  Common features like assignment should behave similarly.
   - This principle has "leaked" into OSH when omitting `declare -i`.  Also to some degree our reluctance to implement $a == ${a[0]} is shaped by this.
 - **Don't break the interactive shell / top level / examples printed in books**
-  - e.g. Don't break redirect syntax
-  - TODO: Don't break `PYTHONPATH=. foo.py`, at least at the top level.
+  - e.g. We don't break redirect syntax, and we don't break `PYTHONPATH=. foo.py`
 - There Should Only Be **One Kind of Expression**
   - Shell has [3 to 4 recursive expression languages](https://www.oilshell.org/blog/2019/02/07.html#list-of-sublanguages): arith, bool, word.  And bash has regexes.
   - In contrast, Oil has just **one** expression language.  Note that eggexes are "first class".
