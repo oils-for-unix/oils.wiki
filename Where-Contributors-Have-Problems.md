@@ -1,0 +1,43 @@
+Back to [[Contributing]]
+
+This page documents where Oil contributors typically have problems.  As of May 2022, the project has existed for 6 years now, and Github says there have been 51 contributors.  I would say at least 30 of them contributed code (as opposed to fixing typos, which is welcome).  Thank you for all the help!
+
+The goal of this page is to attract the **right** kind of contributor, by being up front about what to expect.
+
+## 1. Trying to use OS X to develop Oil.
+
+I've noticed that many contributors try to work on OS X.  I tried this at first too, but now I use a Linux VM under VirtualBox when I'm on OS X.
+
+A primary reason is that [[Spec Tests]] run against many shells, some of which aren't built for OS X.  A secondary reason is that it's not clear what version of bash and Python are installed on OS X (although this is also an issue on Linux).
+
+## 2. Terminal-based Workflow
+
+I use vim, grep, and tmux to navigate the code.  Everything is highly automated with shell scripts.
+
+However I've noticed that some people don't feel productive with this shell-based workflow.  There is a lot of code generation dong by custom tools, which means that it is somewhat fundamental.  (That is, IDEs often don't work well with code generation.)
+
+I am not a zealot about this, as I also use JetBrains CLion to debug C++, because I need a GUI to do that!
+
+## 3. C and C++
+
+There are no "guard rails" for `oil-native`!  I had a lot of problems with the garbage collector and mysterious seg faults.
+
+I spent a lot of time in the debugger.
+
+I learned not to ignore certain compiler warnings!  (e.g. [issue 1128: -Wreturn-type](https://github.com/oilshell/oil/issues/1128))
+
+**BUT** for the initial stage of the NLNet grant project, I suggest we work on pushing the **1496** `test/spec-cpp` number up to the **1775** `test/spec.sh number, **without garbage collection** (as I've been doing).  This will move the project forward, and prevent us from getting stuck in the mud.
+
+## 4. Abstraction and Metalanguages
+
+This is a little fuzzy, but I believe that it can be a stretch for some people to view Python syntax as something other than Python.  We are using a subset of statically typed Python as a metalanguage for Oil.  This is so it can be translated to fast C++.
+
+**However**, if you make something cool work in Oil, in Python, **you don't have to translate it to C++**!  You should send it to us **first**, and then we'll talk about the translation.  If it's very cool, then I might be motivated to merge it before translation!
+
+## Conclusion
+
+If none of that phases you, then you might be a great person to work on Oil!  I'm still engaged with this project after many years because it's allowed for an extremely high **pace of learning**.  I have become a much better programmer by working on it.
+
+And of course the reason I started the project is that I became a much better programming by **automating everything with shell**!
+
+[The Simplest Explanation of Oil](https://www.oilshell.org/blog/2020/01/simplest-explanation.html#oil-is-for-programmers-who-avoid-shell)
