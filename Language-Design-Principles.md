@@ -10,7 +10,7 @@ OSH is a "cleaned up shell/bash" and heavily constrained by compatibility.  But 
 - Consider **Interactions** Between Language Features (bash doesn't do this, e.g. extended globs)
 - Minimize the **combined OSH+Oil language size** to the degree possible.
   - Where Oil duplicates functionality from OSH (like arithmetic), it has to be significantly better.
-  - This partly explains why we keep OSH string literals in Oil, and why bash `declare -i/-a/-A` isn't supported in OSH
+  - This partly explains why we keep OSH string literals in Oil, and why bash `declare -a/-A` behave differently in Oil, and why `declare -i` isn't supported.
   - It also explains some constraints on the syntax, i.e. that we only have a `ShCommand` lexer mode, and no `OilCommand` lexer mode
 - **Don't Silently Change What Code Means**.  Instead choose a new syntax
   * Early on, I wanted to take over `set` for assignment (leaving all options for `shopt`.  But now it's `setvar`.  It was tempting to take it over, but a bad idea.
