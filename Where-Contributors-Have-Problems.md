@@ -57,4 +57,5 @@ Related:
 
 - [The Simplest Explanation of Oil](https://www.oilshell.org/blog/2020/01/simplest-explanation.html)
 - [[Compiler Engineer Job]]
+- [[Oil Native Quick Start]]
 
