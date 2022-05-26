@@ -35,7 +35,7 @@ I spent a lot of time in the debugger.
 
 I learned not to ignore certain compiler warnings!  (e.g. [issue 1128: -Wreturn-type](https://github.com/oilshell/oil/issues/1128))
 
-**BUT** for the initial stage of the NLNet grant project, I suggest we work on pushing the **1496** `test/spec-cpp` number up to the **1775** `test/spec.sh number, **without garbage collection** (as I've been doing).  This will move the project forward, and prevent us from getting stuck in the mud.
+- **BUT** for the initial stage of the NLNet grant project, I suggest we work on pushing the **1496** `test/spec-cpp` number up to the **1775** `test/spec.sh number, **without garbage collection** (as I've been doing).  This will move the project forward, and prevent us from getting stuck in the mud.
 
 ## 4. Abstraction and Metalanguages
 
@@ -43,7 +43,9 @@ This is a little fuzzy, but I believe that it can be a stretch for some people t
 
 We thinking of it differently.  It's a subset of statically typed Python, used as a **metalanguage** for Oil.  This is so it can be translated to fast C++.
 
-However, if you make something cool work in Oil, in Python, **you don't have to translate it to C++**!  You should send it to us **first**, and then we'll talk about the translation.  If it's very cool, then I might be motivated to merge it before translation!
+[Oil Is Being Implemented "Middle Out"](https://www.oilshell.org/blog/2022/03/middle-out.html) (March 2022)
+
+- However, if you make something cool work in Oil, in Python, **you don't have to translate it to C++**!  You should send it to us **first**, and then we'll talk about the translation.  If it's very cool, then I might be motivated to merge it before translation!
 
 ## Conclusion
 
@@ -51,4 +53,6 @@ If none of that phases you, then you might be a great person to work on Oil!  I'
 
 And of course the reason I started the project is that I became a much better programming by **automating everything with shell**!
 
-[The Simplest Explanation of Oil](https://www.oilshell.org/blog/2020/01/simplest-explanation.html#oil-is-for-programmers-who-avoid-shell)
+[The Simplest Explanation of Oil](https://www.oilshell.org/blog/2020/01/simplest-explanation.html)
+
+
