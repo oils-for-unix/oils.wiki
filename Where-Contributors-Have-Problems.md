@@ -18,6 +18,15 @@ However I've noticed that some people don't feel productive with this shell-base
 
 I am not a zealot about this, as I also use JetBrains CLion to debug C++, because I need a GUI to do that!
 
+### Hint: The Code Mostly Has a 2-Level Structure
+
+When I need to find something, I simply use grep commands like this:
+
+    $ grep 'oil:basic' */*.py
+
+    $ grep 'lint' */*.sh
+
+
 ## 3. C and C++
 
 There are no "guard rails" for `oil-native`!  I had a lot of problems with the garbage collector and mysterious seg faults.
