@@ -18,8 +18,11 @@ However I've noticed that some people don't feel productive with this shell-base
 
 However:
 
-- I'm not a zealot about this: I also use JetBrains CLion to debug C++, because I need a GUI to debug productively!
 - There were times when the build scripts got messy.  And I fixed them in response to contributor feedback.  If you're having problems please complain about it! :)
+- I'm not a zealot about this: I also use JetBrains CLion to debug C++, because I need a GUI to debug productively!
+  - In a distant utopia, there will be a GUI that is complementary to shell ... I just don't want to lose language-oriented composition and low latency with that evolution.
+
+
 
 
 ### Hint: The Code Mostly Has a 2-Level Structure
