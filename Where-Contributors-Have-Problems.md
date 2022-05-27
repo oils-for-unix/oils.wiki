@@ -33,6 +33,7 @@ When I need to find something, I simply use grep commands like this:
 
     $ grep 'lint' */*.sh
 
+`ctags` and `vim` also work well on the codebase, although I often forget to set it up!  `devtools/ctags.sh` has some shell functions.  And I use `grep -n pattern */*.py > out.txt`, then open up `out.txt` in Vim and jump directly to locations.
 
 ## 3. C and C++
 
