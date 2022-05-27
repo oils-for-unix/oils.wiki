@@ -14,7 +14,7 @@ A primary reason is that [[Spec Tests]] run against many shells, some of which a
 
 I use vim, grep, and tmux to navigate the code.  Everything is highly automated with shell scripts.
 
-However I've noticed that some people don't feel productive with this shell-based workflow.  There is a lot of code generation dong by custom tools, which means that it is somewhat fundamental.  (That is, IDEs often don't work well with code generation.)
+However I've noticed that some people don't feel productive with this shell-based workflow.  There is a lot of code generation done by custom tools, which means that it is somewhat fundamental.  (That is, IDEs often don't work well with code generation.)
 
 However:
 
