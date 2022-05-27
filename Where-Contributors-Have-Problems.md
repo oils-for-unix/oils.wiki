@@ -18,7 +18,7 @@ However I've noticed that some people don't feel productive with this shell-base
 
 However:
 
-- I'm not a zealot about this, as I also use JetBrains CLion to debug C++, because I need a GUI to do that!
+- I'm not a zealot about this: I also use JetBrains CLion to debug C++, because I need a GUI to debug productively!
 - There were times when the build scripts got messy.  And I fixed them in response to contributor feedback.  If you're having problems please complain about it! :)
 
 
