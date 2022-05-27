@@ -61,11 +61,15 @@ We are thinking of it differently.  It's a subset of statically typed Python, us
 
 If none of that phases you, then you might be a great person to work on Oil!  I'm still engaged with this project after many years because it's allowed for an extremely high **pace of learning**.  I have become a much better programmer by working on it.
 
-And of course the reason I started the project is that I became a much better programming by **automating everything with shell**!
+And of course the reason I started the project is that I became a much better programmer by **automating everything with shell**!  I'm able to tackle many subprojects at once because everything is automated and written down.
+
+When I stop working, my mind is able to forget the details of what I did that day.   When I start working, my shell scripts show me where I left off.  They tell me what to do next.
 
 Related:
 
 - [The Simplest Explanation of Oil](https://www.oilshell.org/blog/2020/01/simplest-explanation.html)
 - [[Compiler Engineer Job]]
 - [[Oil Native Quick Start]]
+
+
 
