@@ -16,7 +16,11 @@ I use vim, grep, and tmux to navigate the code.  Everything is highly automated 
 
 However I've noticed that some people don't feel productive with this shell-based workflow.  There is a lot of code generation dong by custom tools, which means that it is somewhat fundamental.  (That is, IDEs often don't work well with code generation.)
 
-I am not a zealot about this, as I also use JetBrains CLion to debug C++, because I need a GUI to do that!
+However:
+
+- I'm not a zealot about this, as I also use JetBrains CLion to debug C++, because I need a GUI to do that!
+- There were times when the build scripts got messy.  And I fixed them in response to contributor feedback.  If you're having problems please complain about it! :)
+
 
 ### Hint: The Code Mostly Has a 2-Level Structure
 
