@@ -53,7 +53,7 @@ We are thinking of it differently.  It's a subset of statically typed Python, us
 
 [Oil Is Being Implemented "Middle Out"](https://www.oilshell.org/blog/2022/03/middle-out.html) (March 2022)
 
-- However, if you make something cool work in Oil, in Python, **you don't have to translate it to C++**!  You should send it to us **first**, and then we'll talk about the translation.  I might be motivated to merge it before translation!
+- However, if you make something cool work in Oil, in Python, **you don't have to translate it to C++**!  (It often works with no effort, though this is not guaranteed.)  You should send it to us **first**, and then we'll talk about the translation.  I might be motivated to merge it before translation!
 
 ## Conclusion
 
