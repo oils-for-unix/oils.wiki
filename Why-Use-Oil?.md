@@ -24,7 +24,7 @@ Features in comparison to contending shells
     native, typed expressions and real data structures* (not broken as in bash): const, var, setvar
     ... : proc
     robust shell I/O idioms*: read --line, read --all, write (and all taking --qsn)
-    reliable errexit (problems solved, enabled by defalt): try boolstatus ...
+    reliable errexit (problems solved, enabled by defalt): try boolstatus* <...>
     reliable error handling*: try {...} case $_status {...}
   
       *No side effect beyond occupying namespace, thus these are even active in plain osh mode by default,
