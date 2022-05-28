@@ -59,7 +59,7 @@ We are thinking of it differently.  It's a subset of statically typed Python, us
 
 ## Conclusion
 
-If none of that phases you, then you might be a great person to work on Oil!  I'm still engaged with this project after many years because it's allowed for an extremely high **pace of learning**.  I have become a much better programmer by working on it.
+If none of that fazes you, then you might be a great person to work on Oil!  I'm still engaged with this project after many years because it's allowed for an extremely high **pace of learning**.  I have become a much better programmer by working on it.
 
 And of course the reason I started the project is that I became a much better programmer by **automating everything with shell**!  I'm able to tackle many subprojects at once because everything is automated and written down.
 
