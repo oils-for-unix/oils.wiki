@@ -8,7 +8,7 @@ This is a common set of questions, enough so that I'm making a wiki page about i
 I don't claim that Oil's strategy is the only way!  (However I will note that every POSIX-compatible shell is written in C, and there are deeper reasons for that than you might expect.  Shell is a thin layer over the Unix kernel, which has an interface specified in C.  Its major dependency is libc.)
 
 
-[How to Rewrite Oil in Nim, C++, D, or Rust (or C)](https://www.oilshell.org/blog/2020/07/blog-roadmap.html#how-to-rewrite-oil-in-nim-c-d-or-rust-or-c) (summer 2020)
+[How to Rewrite Oil in Nim, C++, D, or Rust (or C)](https://www.oilshell.org/blog/2020/07/blog-roadmap.html#how-to-rewrite-oil-in-nim-c-d-or-rust-or-c) (Summer 2020)
 
 
 ## Why Not Use [Dynamic Language With JIT] instead of C++?
