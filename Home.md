@@ -30,6 +30,10 @@ Welcome to the oil wiki!
   - [[Implementing the Oil Expression Language]]
   - [[Fish Oil Brainstorming]]
 - [[Compiler Engineer Job]]
+  - [[Oil Native Quick Start]]
+  - [[Where Contributors Have Problems]]
+- [[FAQ: Why Not Write Oil in X?]]
+
 
 Docs and Writing:
 
