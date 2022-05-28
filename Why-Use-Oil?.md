@@ -5,7 +5,7 @@ This is a **DRAFT**.  On the site:  [Why Use Oil?](http://www.oilshell.org/why.h
 
 ## Concise overview of oilshell features
 
-A first, terse, geek-friendly, plain-text version as starting point:
+A first, terse, plain-text version as starting point:
 
 (Came out of https://github.com/oilshell/oil/pull/1145#issuecomment-1138108066)
 
