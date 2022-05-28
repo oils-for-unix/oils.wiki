@@ -16,4 +16,8 @@ However, a huge part of a shell codebase is lexing and parsing, and I believe th
 
 For example, ocamlyacc is no different than a parser generator in C.  There is no real advantage to OCaml there, and C/C++ are faster.  re2c ended up being a perfect code generator for Oil, and I would have to write OCaml bindings for its generated code, which I don't know how to do.
 
+## Links
+
+- [Zulip: Implementation Language FAQ](https://oilshell.zulipchat.com/#narrow/stream/266575-blog-ideas/topic/Implementation.20Language.20FAQ).  (requires login).  Go, Rust, D, Nim, etc.
+
 
