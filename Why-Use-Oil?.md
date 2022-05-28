@@ -3,11 +3,55 @@ Related: [[Carrots]]
 
 This is a **DRAFT**.  On the site:  [Why Use Oil?](http://www.oilshell.org/why.html)
 
-## Comment from ca2013
+## Concise overview of oilshell features
 
-https://github.com/oilshell/oil/pull/1145#issuecomment-1138108066
+A first, terse, geek-friendly, plain-text version as starting point:
 
-Can consolidate it
+(Came out of https://github.com/oilshell/oil/pull/1145#issuecomment-1138108066)
+
+```
+# The Oilshell Feature List -- A Comparative Overview
+(Only single mentions where best applicable and comparing.)
+
+Features in comparison to contending shells
+
+  osh  --  a POSIX and bash compatible mode (**/bin/osh**)
+     starts fewer processes
+     (backend) interfaces for modern interactive features
+     ...
+
+  oil:upgrade  --  a mode that enables NEW features
+    native, typed expressions and real data structures* (not broken as in bash): const, var, setvar
+    ... : proc
+    robust shell I/O idioms*: read --line, read --all, write (and all taking --qsn)
+    reliable errexit (problems solved, enabled by defalt): try boolstatus ...
+    reliable error handling*: try {...} case $_status {...}
+  
+      * no side effect beyond namespace, thus even active in osh mode by default (may only break in other shells without a fallback)
+  
+  oil:all  --  the final migration target (same as "clean slate" **/bin/oil**)
+    includes all features that oil:upgrade adds to legacy shell
+    disables some bits of shell syntax
+       Now "@..." always means splice, any legacy ext.glob @(...) must be changed to ,(...) 
+    deprecates some shell syntax
+      ...
+    discourages the use of
+      ...
+    
+
+
+Features in comparison to programming languages
+  
+  oil
+    exposes unix system abstractions directly, no unnecessary abstraction layers or verbose syntax
+    allows direct execution of any code or program
+    makes it simple to use all cpu cores
+    has more powerful and simpler loop constructs than Python: for i, key, value in (dict) {...}
+```
+
+
+
+Can consolidate the following into it:
 
 ## Why Upgrade to OSH and Oil (2022) ?
 
