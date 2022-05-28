@@ -15,21 +15,22 @@ A first, terse, plain-text version as starting point:
 
 Features in comparison to contending shells
 
-  osh  --  a POSIX and bash compatible mode (**/bin/osh**)
+  osh  --  The POSIX and bash compatible interpreter (**/bin/osh**).
      starts fewer processes
      (backend) interfaces for modern interactive features
      ...
 
-  oil:upgrade  --  a mode that enables NEW features
+  oil:upgrade  --  The mode that enables NEW features in osh.
     native, typed expressions and real data structures* (not broken as in bash): const, var, setvar
     ... : proc
     robust shell I/O idioms*: read --line, read --all, write (and all taking --qsn)
     reliable errexit (problems solved, enabled by defalt): try boolstatus ...
     reliable error handling*: try {...} case $_status {...}
   
-      * no side effect beyond namespace, thus even active in osh mode by default (may only break in other shells without a fallback)
+      *No side effect beyond namespace, thus it's even active in plain osh mode by default,
+       and may only break in other shells without defining a fallback.
   
-  oil:all  --  the final migration target (same as "clean slate" **/bin/oil**)
+  oil:all  --  The final migration target (mode), same as the "clean slate" **/bin/oil** interpreter.
     includes all features that oil:upgrade adds to legacy shell
     disables some bits of shell syntax
        Now "@..." always means splice, any legacy ext.glob @(...) must be changed to ,(...) 
