@@ -29,5 +29,7 @@ For example, ocamlyacc is no different than a parser generator in C.  There is n
 ## Links
 
 - [Zulip: Implementation Language FAQ](https://oilshell.zulipchat.com/#narrow/stream/266575-blog-ideas/topic/Implementation.20Language.20FAQ).  (requires login).  Go, Rust, D, Nim, etc.
+  - I may copy more links here as necessary
+
 
 
