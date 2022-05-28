@@ -20,17 +20,17 @@ Features in comparison to contending shells
      (backend) interfaces for modern interactive features
      ...
 
-  oil:upgrade  --  The mode that enables NEW features in osh.
+  oil:upgrade  --  The mode that enables NEW features in osh:
     native, typed expressions and real data structures* (not broken as in bash): const, var, setvar
     ... : proc
     robust shell I/O idioms*: read --line, read --all, write (and all taking --qsn)
     reliable errexit (problems solved, enabled by defalt): try boolstatus ...
     reliable error handling*: try {...} case $_status {...}
   
-      *No side effect beyond namespace, thus it's even active in plain osh mode by default,
-       and may only break in other shells without defining a fallback.
+      *No side effect beyond occupying namespace, thus these are even active in plain osh mode by default,
+       and may only break in other shells if not shipping a fallback.
   
-  oil:all  --  The final migration target (mode), same as the "clean slate" **/bin/oil** interpreter.
+  oil:all  --  The final migration target (mode), same as the "clean slate" **/bin/oil** interpreter:
     includes all features that oil:upgrade adds to legacy shell
     disables some bits of shell syntax
        Now "@..." always means splice, any legacy ext.glob @(...) must be changed to ,(...) 
