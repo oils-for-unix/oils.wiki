@@ -15,6 +15,10 @@ I don't claim that Oil's strategy is the only way!  (However I will note that ev
 
 - https://old.reddit.com/r/ProgrammingLanguages/comments/umlo1x/brief_descriptions_of_a_python_to_c_translator/i878m3u/
 
+## Why Not PyPy?
+
+One answer here: https://lobste.rs/s/e6u4zi/garbage_collected_heap_c_shaped_like#c_kgepb7
+
 ## Why Not OCaml?
 
 I think OCaml is probably the "top contender" -- it's has algebraic data types, garbage collection, and a predictable native compiler.
