@@ -57,6 +57,15 @@ We are thinking of it differently.  It's a subset of statically typed Python, us
 
 - However, if you make something cool work in Oil, in Python, **you don't have to translate it to C++**!  (It often works with no effort, though this is not guaranteed.)  You should send it to us **first**, and then we'll talk about the translation.  I feel like not enough contributors have taken advantage of this nice property!
 
+## 5. The Git Repo and Release Tarball Are Different
+
+Several contributors had issues with this difference.  We have both a "dev build" and "release build", which is explained on [[Contributing]].
+
+- The **dev build** is very easy to make.  You should be able to get `bin/osh -c 'echo hi'` running on a Linux machine in less than a minute.
+- Making the **release build** involves a big build process.  It transforms the git repo into the release tarball.  It's mostly automated in the [[Soil]] continuous build.
+
+
+
 ## Conclusion
 
 If none of that fazes you, then you might be a great person to work on Oil!  I'm still engaged with this project after many years because it's allowed for an extremely high **pace of learning**.  I have become a much better programmer by working on it.
@@ -71,7 +80,6 @@ Related:
 - [[Compiler Engineer Job]]
 - [[Oil Native Quick Start]]
 - Followup Regarding Problem 1: [[Can Oil Use Nix?]]
-
 
 
 
