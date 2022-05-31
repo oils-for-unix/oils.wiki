@@ -23,7 +23,7 @@ One answer here: https://lobste.rs/s/e6u4zi/garbage_collected_heap_c_shaped_like
 
 I think OCaml is probably the "top contender" -- it's has algebraic data types, garbage collection, and a predictable native compiler.
 
-However, a huge part of a shell codebase is lexing and parsing, and I believe those are more naturally done with imperative / stateful languages.  (On the other hand, type checking seems more natural in OCaml (?))
+However, a huge part of a shell codebase is lexing and parsing, and I believe those are more naturally done with imperative / stateful languages.  (On the other hand, type checking is probably more natural in OCaml.  I say "probably" because location info and errors tend to drown out attempts at clean, short code.)
 
 For example, ocamlyacc is no different than a parser generator in C.  There is no real advantage to OCaml there, and C/C++ are faster.  re2c ended up being a perfect code generator for Oil, and I would have to write OCaml bindings for its generated code, which I don't know how to do.
 
