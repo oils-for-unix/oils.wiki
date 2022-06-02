@@ -1,6 +1,6 @@
 _NOTE: If anything on this page doesn't work for you, please file a bug!_
 
-(May 2022: [[Oil Native Quick Start]] / [[Where Contributors Have Problems]] / [[Oil Dev Cheat Sheet]] // [[Oil Dev Tips]])
+(Related: [[Oil Native Quick Start]] / [[Where Contributors Have Problems]] / [[Oil Dev Cheat Sheet]] / [[Oil Dev Tips]])
 
 
 Requirements
