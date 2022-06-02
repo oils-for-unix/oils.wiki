@@ -1,4 +1,39 @@
-Context: [[Contributing]]
+The [[Contributing]] page walks you through the dev tools.
+
+Here is a list of commands I often run:
+
+```
+build/dev.sh all  # create the dev build
+
+bin/osh -c 'echo hi'  # directly run dev build
+
+test/unit.sh all  # run all unit tests
+
+test/spec.sh smoke  # run a single test suite
+
+test/spec.sh smoke -r 0 -v  # run a single test 
+
+test/spec.sh osh-all  # run all OSH spec tests
+
+test/spec.sh oil-all  # run all Oil spec tests
+```
+
+Oil-native
+
+```
+build/dev.sh oil-cpp  # translate and compile
+
+_bin/cxx-dbg/osh_eval -c 'echo hi'  # directly run oil-native
+
+build/dev.sh compile-quickly  # if I just want to compile
+
+test/spec-cpp.sh run-with-osh-eval smoke  # run a single suite against oil-native
+
+test/spec-cpp.sh run-with-osh-eval smoke -r 0 -v  # as above
+
+test/spec-cpp.sh all  # run all OSH tests with C++
+```
+
 
 Related:
 
