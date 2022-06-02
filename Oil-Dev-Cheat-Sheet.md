@@ -45,6 +45,7 @@ test/spec-cpp.sh all  # run all OSH tests with C++
 
 Related:
 
+- [mycpp/README.md](https://github.com/oilshell/oil/blob/master/mycpp/README.md)
 - [[Oil Native Quick Start]]
 - [[Compiler Engineer Job]]
 - [[Where Contributors Have Problems]]
