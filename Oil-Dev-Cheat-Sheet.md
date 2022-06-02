@@ -21,7 +21,7 @@ test/spec.sh oil-all  # run all Oil spec tests
 Oil-native
 
 ```
-build/dev.sh oil-cpp  # translate and compile
+build/dev.sh oil-cpp  # translate Python to C++, and compile oil-native
 
 _bin/cxx-dbg/osh_eval -c 'echo hi'  # directly run oil-native
 
