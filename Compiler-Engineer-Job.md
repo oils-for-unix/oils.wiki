@@ -103,6 +103,7 @@ I also understand that many people qualified for this job are likely employed!
 - Wiki
   - [[Oil Native Quick Start]]
   - [[Where Contributors Have Problems]] -- in the name of transparency!
+  - [[Oil Dev Cheat Sheet]]
   - [[Tasks Under NLNet Grant]]
 
 
