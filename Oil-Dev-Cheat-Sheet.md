@@ -7,7 +7,7 @@ build/dev.sh all  # create the dev build
 
 bin/osh -c 'echo hi'  # directly run dev build
 
-test/unit.sh all  # run all unit tests
+test/unit.sh all  # run all Python unit tests
 
 test/spec.sh smoke  # run a single test suite
 
