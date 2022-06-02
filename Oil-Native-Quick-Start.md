@@ -1,3 +1,6 @@
+Context: [[Compiler Engineer Job]]
+
+Related: [[Oil Dev Cheat Sheat]]
 
 ## 1. Get `bin/osh -c 'echo hi'` Working
 
