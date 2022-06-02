@@ -18,6 +18,14 @@ test/spec.sh osh-all  # run all OSH spec tests
 test/spec.sh oil-all  # run all Oil spec tests
 ```
 
+Static Checks
+
+```
+types/oil-slice.sh soil-run  # check types with MyPy
+
+test/lint.sh soil-run  # Python linter (not fast!)
+```
+
 Oil-native
 
 ```
