@@ -22,8 +22,7 @@ However:
 - I'm not a zealot about this: I also use JetBrains CLion to debug C++, because I need a GUI to debug productively!
   - In a distant utopia, there will be a GUI that is complementary to shell ... I just don't want to lose language-oriented composition and low latency with that evolution.
 
-
-
+I wrote [[Oil Dev Cheat Sheet]] to help with this problem.  Let me know if you are confused by it!
 
 ### Hint: The Code Mostly Has a 2-Level Structure
 
