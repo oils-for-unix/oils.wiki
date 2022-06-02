@@ -43,6 +43,8 @@ After you've run these tests, you're ready to work on Oil!  Details below.
 
 Running Tests
 -------------
+
+
 There are three kinds of tests: unit tests, spec tests, and "wild tests".
 
 ### Unit Tests 
@@ -84,6 +86,10 @@ Now you can run the spec tests.
     $ test/spec.sh smoke       # a single file -- look at the list of functions
 
 Output is in `_tmp/spec`.
+
+### Cheat Sheet
+
+See [[Oil Dev Cheat Sheet]] for a quick summary of these commands.
 
 ### Other Test Suites
 
