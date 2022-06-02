@@ -13,7 +13,11 @@ $ bin/oil -n -c 'proc p(x, @y) { echo hi }'
 )
 ```
 
-If you want to see the parse trees, uncomment the `if 0` blocks in `frontend/parse_lib.py`. Those are the entry points into the Oil parser, which uses a pgen2 grammar.
+This is really the "LST" -- [[Lossless Syntax Tree Pattern]]
+
+----
+
+If you want to see the Oil expression **parse trees**, uncomment the `if 0` blocks in `frontend/parse_lib.py`. Those are the entry points into the Oil parser, which uses a pgen2 grammar.
 
 ```
 $ bin/oil -n -c 'proc p(x, @y) { echo hi }'
