@@ -13,6 +13,7 @@ Related: [[Patterns and Anti-Patterns]]
 - Shell is **now a good language**
   - *Unix without the 70's style macro processing*
 - Shell is the language of **heterogeneity** and **diversity** (a mix of languages, evaluation models, devices, operating systems, networks, performance characteristics, etc.)
+  - but without **cacophony**!  (awk / make / YAML are cacophony)
 - Shell is about **ad hoc reuse**.  It's for gluing together things that weren't meant to be glued together.  Oil lets you do this correctly.
 - Shell is the language of **process-based concurrency**.  It can use all your cores.
 - It's for describing the architecture of distributed systems: **processes** and **ports**.
