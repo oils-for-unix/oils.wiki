@@ -13,9 +13,6 @@ In Python, the `oil_lang/grammar_gen.py` tool reads the grammar `oil_lang/gramma
 So instead of outputting Python data structures in "marshal" format, we want to output **C data structures** just like Python itself does it.  (before Python 3.8, when they switched to PEG.)
 
 
-
-
-
 - [Issue 594: Generate Parse Tables for pgen-native, and integrate it into oil-native](https://github.com/oilshell/oil/issues/594).  This is part of the translation to C++.  Right now we only have a slow parser in Python for the Oil expression language.
 
 ## Background
@@ -32,7 +29,6 @@ $ bin/oil --ast-format text -n -c 'echo "hello $name"'
 
 **And** it's already translated to C++:
 
-
 ```
 $ _bin/cxx-dbg/osh_eval  -n -c 'echo "hello $name"'
 (command.Simple
@@ -41,7 +37,28 @@ $ _bin/cxx-dbg/osh_eval  -n -c 'echo "hello $name"'
 ...
 ```
 
-This part does **not** use pgen2.
+This part does **not** use pgen2, because it's just shell.  The Oil language has a `var` keyword, and that parse uses pgen2:
+
+```
+~/git/oilshell/oil$ bin/oil --ast-format text -n -c 'var x = 1 + 2 * 3'
+(command.VarDecl
+  keyword: (Token id:Id.KW_Var span_id:0 val:var)
+  lhs: [(name_type name:(Token id:Id.Expr_Name span_id:2 val:x))]
+  rhs: 
+    (expr.Binary
+      op: (Token id:Id.Arith_Plus span_id:8 val:_)
+      left: (expr.Const c:(Token id:Id.Expr_DecInt span_id:6 val:1))
+      right: 
+        (expr.Binary
+```
+
+However it crashes in C++:
+
+```
+$ _bin/cxx-dbg/osh_eval --ast-format text -n -c 'var x = 1 + 2 * 3'
+osh_eval: cpp/pgen2_parse.cc:8: void parse::Parser::setup(int): Assertion `0' failed.
+Aborted (core dumped)
+```
 
 ## Data Snippets
 
