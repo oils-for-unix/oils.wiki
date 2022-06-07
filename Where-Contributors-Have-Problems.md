@@ -14,8 +14,7 @@ Follow-ups from comments on this:
 
 - [[Can Oil Use Nix?]]
 - [Issue 1153: Run some CI tasks on FreeBSD / OS X](https://github.com/oilshell/oil/issues/1153)
-
-
+- We now have [Gitpod support](https://github.com/oilshell/oil/pull/1156), so you can change some of Oil's code in the browser!
 
 ## 2. We Have a Shell-Based Workflow and Development Environment
 
