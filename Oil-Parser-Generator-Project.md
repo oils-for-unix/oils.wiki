@@ -110,13 +110,15 @@ $ oil_lang/run.sh soil-run
 
 - [cpp/pgen2_parse.cc](https://github.com/oilshell/oil/blob/master/cpp/pgen2_parse.cc) -- where the code currently hits `assert(0)` if you try to parse Oil code.  
   - This is a translation of [pgen2/parse.py](https://github.com/oilshell/oil/blob/master/pgen2/parse.py)!
+- `oil_lang/grammar.pgen2` -- the grammar
 - `oil_lang/grammar_gen.py`
-- `oil_lang/grammar.pgen2`
-- `_devbuild/gen/grammar.marshal` and `_devbuild/gen/grammar_nt.py`  (non-terminals)
+  - this currently generates Python data structures, but we want to generate C data structures, like Python's `pgen.c` does
+  - Python data structures: `_devbuild/gen/grammar.marshal` and `_devbuild/gen/grammar_nt.py`  (non-terminals)
 - `oil_lang/expr_parse.py` -- a wrapper for the generated parser
 - The `pgen2/` directory
   - parse.py and more
 - `pgen-native/` dir -- this is just a copy of Python, imported by a contributor
+
 
 
 
