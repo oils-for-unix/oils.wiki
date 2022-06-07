@@ -11,9 +11,10 @@ But here is a more granular breakdown.
    - This will mean re-implementing OS bindings and data structures with the garbage collector's API.
    - I welcome feedback on the API.
 
-## Separate Work
+## Tasks With No Dependencies
 
-- [Issue 594: Generate Parse Tables for pgen-native, and integrate it into oil-native](https://github.com/oilshell/oil/issues/594).  This is part of the translation to C++.  Right now we only have a slow parser in Python for the Oil expression language.
+- [[Oil Parser Generator Project]]
+
 
 ## Work That Has Dependencies
 
