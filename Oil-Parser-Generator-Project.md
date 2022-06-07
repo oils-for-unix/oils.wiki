@@ -1,12 +1,16 @@
 Back to [[Tasks Under NLNet Grant]]
 
-This is an introduction to an important subproject of https://www.oilshell.org
+This is an introduction to an important subproject of https://www.oilshell.org/
 
 ## Quick Description
 
-We want the Oil expression parser to work in C++, to make it faster.  It already works in Python.
+Oil is developed "middle out", with an "executable spec" in Python, which is then semi-automatically translated to C++.
 
-In Python, the `oil_lang/grammar_gen.py` tool reads the grammar `oil_lang/grammar.pgen2`.  Then it spits out a bunch of parse tables in Python's "marshal" format  At runtime, the `pgen2/` library reads it.  The .
+Much of the code works in C++, but the **expression parser** does not.  It needs special handling.
+
+In Python, the `oil_lang/grammar_gen.py` tool reads the grammar `oil_lang/grammar.pgen2`.  Then it spits out a bunch of parse tables in Python's "marshal" format.  At runtime, the `pgen2/` library reads it.
+
+So instead of outputting Python data structures in "marshal" format, we want to output **C data structures** just like Python itself does it.  (before Python 3.8, when they switched to PEG.)
 
 
 
