@@ -8,7 +8,7 @@ This is an introduction to an important subproject of https://www.oilshell.org/
 
 Oil is developed ["middle out"](https://www.oilshell.org/blog/2022/03/middle-out.html) -- it has an "executable spec" in Python, which is then semi-automatically translated to C++.
 
-Much of the code works in C++, but the **expression parser** does not.  It is a special case of the translatino.
+Much of the code works in C++, but the **expression parser** does not.  It's something of a special case.
 
 In Python, the `oil_lang/grammar_gen.py` tool reads the grammar `oil_lang/grammar.pgen2`.  It produces parse tables in Python's "marshal" format.  At runtime, the `pgen2/` library reads it.
 
