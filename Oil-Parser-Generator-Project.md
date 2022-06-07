@@ -14,7 +14,12 @@ In Python, the `oil_lang/grammar_gen.py` tool reads the grammar `oil_lang/gramma
 
 So instead of outputting these Python data structures, we want to output **C data structures** just like Python itself does it.  (before Python 3.8, when they switched to PEG.)
 
-And we want the `pgen-native` **parser runtime** to be linked into the Oil executable.  It should then interpret those parse tables.
+We want the `pgen-native` **parser runtime** to be linked into the Oil executable.  It should
+
+1. Take input from Oil's lexer
+2. Parse the token stream, using the generated parse tables.  This produces a parse tree.
+3. We have separate code to translate the parse tree to an AST.
+
 
 - [Issue 594: Generate Parse Tables for pgen-native, and integrate it into oil-native](https://github.com/oilshell/oil/issues/594).  This is part of the translation to C++.  Right now we only have a slow parser in Python for the Oil expression language.
 
