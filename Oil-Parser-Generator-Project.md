@@ -18,7 +18,7 @@ We want the `pgen-native` **parser runtime** to be linked into the Oil executabl
 
 1. Take input from Oil's lexer
 2. Parse the token stream, using the generated parse tables.  This produces a parse tree.
-3. We have separate code to translate the parse tree to an AST.
+3. We have separate code to translate the parse tree to an AST, which can be **pretty printed** using the `bin/oil -n` flag (see below).
 
 
 - [Issue 594: Generate Parse Tables for pgen-native, and integrate it into oil-native](https://github.com/oilshell/oil/issues/594).  This is part of the translation to C++.  Right now we only have a slow parser in Python for the Oil expression language.
@@ -117,3 +117,7 @@ $ oil_lang/run.sh soil-run
 ## Related
 
 - [[Oil Native Quick Start]]
+- [[Oil Dev Tips]] -- shows examples of the parse tree and AST
+
+
+
