@@ -4,7 +4,7 @@ This is an introduction to an important subproject of https://www.oilshell.org/
 
 (Note that we also need help on the Python-to-C++ translator.  This work is **separate** from that.  It involves parsing, but otherwise isn't strictly related.)
 
-## Quick Description
+## Description
 
 Oil is developed ["middle out"](https://www.oilshell.org/blog/2022/03/middle-out.html) -- it has an "executable spec" in Python, which is then semi-automatically translated to C++.
 
@@ -12,11 +12,13 @@ Much of the code works in C++, but the **expression parser** does not.  It's som
 
 Oil borrows the parsing approach of **CPython**, which is LL parsing (in the same family as ANTLR.)  Background: [The origins of pgen](http://python-history.blogspot.com/2018/05/the-origins-of-pgen.html) by Guido.
 
-In Oil's Python implementation the `oil_lang/grammar_gen.py` tool reads the grammar `oil_lang/grammar.pgen2`.  It produces parse tables in Python's "marshal" format.  At runtime, the `pgen2/` library reads it.
+----
+
+In Oil's Python implementation, the `oil_lang/grammar_gen.py` tool reads the grammar `oil_lang/grammar.pgen2`.  It produces parse tables in Python's "marshal" format.  At runtime, the `pgen2/` library reads it.
 
 So instead of outputting these Python data structures, we want to output **C data structures** just like Python itself does it.  (before Python 3.8, when they switched to PEG.)
 
-We want the `pgen-native` **parser runtime** to be linked into the Oil executable.  It should
+We want the `pgen-native/` **parser runtime** to be linked into the Oil executable.  It should
 
 1. Take input from Oil's lexer
 2. Parse the token stream, using the generated parse tables.  This produces a parse tree.
