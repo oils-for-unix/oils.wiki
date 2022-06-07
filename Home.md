@@ -21,6 +21,8 @@ Welcome to the oil wiki!
 
 - [[Contributing]] / [[Spec Tests]]
   - [[Developing Oil With Nix]]
+  - [[Oil Native Quick Start]]
+  - [[Where Contributors Have Problems]]
 - [[Toil]] / [[Travis CI for Oil]]
 - [[Git Tips|GitTips]] -- Patterns for using Git on this project.
 - [[Testing the Interactive Shell]] -- a bunch of manual test cases
