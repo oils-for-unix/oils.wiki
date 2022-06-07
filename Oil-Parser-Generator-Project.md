@@ -60,6 +60,9 @@ osh_eval: cpp/pgen2_parse.cc:8: void parse::Parser::setup(int): Assertion `0' fa
 Aborted (core dumped)
 ```
 
+So this is what we want to work.
+
+
 ## Data Snippets
 
 ```
@@ -79,6 +82,14 @@ static arc arcs_0_1[1] = {
 };
 static arc arcs_0_2[1] = {
     {2, 1},
+```
+
+## Acceptance Tests
+
+These test run against Python, but I can make them run against C++ (the .asan variant).
+
+```
+$ oil_lang/run.sh soil-run
 ```
 
 
