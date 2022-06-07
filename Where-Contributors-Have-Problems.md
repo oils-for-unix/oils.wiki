@@ -10,6 +10,13 @@ I've noticed that many contributors try to work on OS X.  I tried this at first 
 
 A primary reason is that [[Spec Tests]] run against many shells, some of which aren't built for OS X.  A secondary reason is that it's not clear what version of bash and Python are installed on OS X (although this is also an issue on Linux).
 
+Follow-ups from comments on this:
+
+- [[Can Oil Use Nix?]]
+- [Issue 1153: Run some CI tasks on FreeBSD / OS X](https://github.com/oilshell/oil/issues/1153)
+
+
+
 ## 2. We Have a Shell-Based Workflow and Development Environment
 
 I use vim, grep, and tmux to navigate the code.  Everything is highly automated with shell scripts.
@@ -78,7 +85,6 @@ Related:
 - [The Simplest Explanation of Oil](https://www.oilshell.org/blog/2020/01/simplest-explanation.html)
 - [[Compiler Engineer Job]]
 - [[Oil Native Quick Start]]
-- Followup Regarding Problem 1: [[Can Oil Use Nix?]]
 
 
 
