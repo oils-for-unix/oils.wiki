@@ -108,6 +108,8 @@ $ oil_lang/run.sh soil-run
 
 ## Relevant Files
 
+- [cpp/pgen2_parse.cc](https://github.com/oilshell/oil/blob/master/cpp/pgen2_parse.cc) -- where the code currently hits `assert(0)` if you try to parse Oil code.  
+  - This is a translation of [pgen2/parse.py](https://github.com/oilshell/oil/blob/master/pgen2/parse.py)!
 - `oil_lang/grammar_gen.py`
 - `oil_lang/grammar.pgen2`
 - `_devbuild/gen/grammar.marshal` and `_devbuild/gen/grammar_nt.py`  (non-terminals)
