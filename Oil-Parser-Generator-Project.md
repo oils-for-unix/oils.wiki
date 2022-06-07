@@ -10,7 +10,9 @@ Oil is developed ["middle out"](https://www.oilshell.org/blog/2022/03/middle-out
 
 Much of the code works in C++, but the **expression parser** does not.  It's something of a special case.
 
-In Python, the `oil_lang/grammar_gen.py` tool reads the grammar `oil_lang/grammar.pgen2`.  It produces parse tables in Python's "marshal" format.  At runtime, the `pgen2/` library reads it.
+Oil borrows the parsing approach of **CPython**, which is LL parsing (in the same family as ANTLR.)  Background: [The origins of pgen](http://python-history.blogspot.com/2018/05/the-origins-of-pgen.html) by Guido.
+
+In Oil's Python implementation the `oil_lang/grammar_gen.py` tool reads the grammar `oil_lang/grammar.pgen2`.  It produces parse tables in Python's "marshal" format.  At runtime, the `pgen2/` library reads it.
 
 So instead of outputting these Python data structures, we want to output **C data structures** just like Python itself does it.  (before Python 3.8, when they switched to PEG.)
 
