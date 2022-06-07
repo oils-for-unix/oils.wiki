@@ -51,6 +51,7 @@ This part does **not** use pgen2.
 - `oil_lang/expr_parse.py` -- a wrapper for the generated parser
 - The `pgen2/` directory
   - parse.py and more
+- `pgen-native/` dir -- this is just a copy of Python, imported by a contributor
 
 
 
