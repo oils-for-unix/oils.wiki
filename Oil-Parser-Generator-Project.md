@@ -2,9 +2,11 @@ Back to [[Tasks Under NLNet Grant]]
 
 This is an introduction to an important subproject of https://www.oilshell.org/
 
+(Note that we also need help on the Python-to-C++ translator.  This work is **separate** from that.  It involves parsing, but otherwise isn't strictly related.)
+
 ## Quick Description
 
-Oil is developed "middle out", with an "executable spec" in Python, which is then semi-automatically translated to C++.
+Oil is developed ["middle out"](https://www.oilshell.org/blog/2022/03/middle-out.html) -- it has an "executable spec" in Python, which is then semi-automatically translated to C++.
 
 Much of the code works in C++, but the **expression parser** does not.  It needs special handling.
 
@@ -12,8 +14,10 @@ In Python, the `oil_lang/grammar_gen.py` tool reads the grammar `oil_lang/gramma
 
 So instead of outputting Python data structures in "marshal" format, we want to output **C data structures** just like Python itself does it.  (before Python 3.8, when they switched to PEG.)
 
+And we want `pgen-native` to be linked into the Oil executable, and it should interpret those parse tables.
 
 - [Issue 594: Generate Parse Tables for pgen-native, and integrate it into oil-native](https://github.com/oilshell/oil/issues/594).  This is part of the translation to C++.  Right now we only have a slow parser in Python for the Oil expression language.
+
 
 ## Background
 
