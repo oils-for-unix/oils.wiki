@@ -19,9 +19,18 @@ I don't claim that Oil's strategy is the only way!  (However I will note that ev
 
 - https://old.reddit.com/r/ProgrammingLanguages/comments/umlo1x/brief_descriptions_of_a_python_to_c_translator/i878m3u/
 
-## Why Not PyPy?
+## Why Not Run the Oil Interpreter with PyPy?
 
 One answer here: https://lobste.rs/s/e6u4zi/garbage_collected_heap_c_shaped_like#c_kgepb7
+
+## Why Not Rewrite the Oil Interpreter in RPython, and generate C without a JIT?
+
+It's possible this would work, but it's much less straightforward than what we're doing.  As far as I understand, building PyPy with RPython can take HOURS.  Building Oil with a C++ compiler takes 30 seconds!
+
+Also my understanding is that RPython is a relatively unpleasant C-like language which just happens to have Python syntax.  It is very low level and explicit.
+
+Whereas our MyPy / Zephyr ASDL dialect is a bit like writing OCaml.  It is high level -- it uses strings as Python-like values, not strings as C-like buffers, etc.
+
 
 ## Why Not OCaml?
 
