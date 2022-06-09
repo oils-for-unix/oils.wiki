@@ -113,18 +113,23 @@ I left a few things out of `build/dev.sh minimal` to make it easier to get start
 1. It doesn't generate a lexer with `re2c`.
 2. It doesn't generate help text, which depends on CommonMark.
 
-To install re2c, follow the instructions at the top of `build/codegen.sh`:
+To install re2c:
 
 ```
-$ soil/deps-tar.sh download-re2c
-$ soil/deps-tar.sh install-re2c
+soil/deps-tar.sh layer-re2c
 
 # smoke test:
 $ ../oil_DEPS/re2c/re2c --help
 ```
 
-To install CommonMark (`cmark`), follow the instructions at the top of `doctools/cmark.sh`.  You download, extract, build, test/install, and do a smoke test of CommonMark, which generates HTML from Markdown.
+To install CommonMark (`cmark`) and smoke test generating HTML from Markdown:
 
+```
+soil/deps-tar.sh layer-cmark
+
+# smoke test
+doctools/cmark.sh demo-ours
+```
 
 Three Kinds of Builds
 ---------------------
