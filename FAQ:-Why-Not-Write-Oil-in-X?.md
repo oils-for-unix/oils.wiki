@@ -29,11 +29,21 @@ For example, ocamlyacc is no different than a parser generator in C.  There is n
 
 - [Good Subthread With Examples of Imperative Programming in OCaml](https://old.reddit.com/r/ProgrammingLanguages/comments/puao1v/im_using_python_now_2013/he2syf8/) -- to my eyes, writing a simple `for` loop and `continue` is awkward (short circuiting).  Shell and parsing are full of such code.
 
+## Why Not Write it By Hand in C++?
+
+I think you could probably "compress" bash's 142K lines of C into 100K lines of C++ or so.  But then the Oil language would bring that to perhaps 200K lines.  I don't think I'm capable of writing 200K lines of C++ from scratch with a good architecture!  (A few people I've worked with probably could, but I can't, and I think even most "good" C++ programmers can't.)
+
+The 10-40K lines of Python let me **aggressively refactor the code for years**!  And after living with this code for many years, I'm happy with how it turned out.
+
+Also:
+
+- [Parsing Shell Is a Bit like Black Box Reverse Engineering](http://www.oilshell.org/blog/2021/12/backlog-assess.html#php-like-productivity-iterating-50-times-a-minute), and the low latency of an interpreter helps.  C++ is slow to compile.
+- Python has garbage collection, and it also turned out to be a rich source of metalanguages: Zephyr ASDL, pgen2, and gradual typing with MyPy.
+
 
 ## Links
 
 - [Zulip: Implementation Language FAQ](https://oilshell.zulipchat.com/#narrow/stream/266575-blog-ideas/topic/Implementation.20Language.20FAQ).  (requires login).  Go, Rust, D, Nim, etc.
   - I may copy more links here as necessary
-
 
 
