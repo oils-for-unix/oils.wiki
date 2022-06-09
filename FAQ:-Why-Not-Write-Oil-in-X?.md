@@ -27,7 +27,7 @@ However, a huge part of a shell codebase is lexing and parsing, and I believe th
 
 For example, ocamlyacc is no different than a parser generator in C.  There is no real advantage to OCaml there, and C/C++ are faster.  re2c ended up being a perfect code generator for Oil, and I would have to write OCaml bindings for its generated code, which I don't know how to do.
 
-- Related: The Morbig project parsed POSIX shell with Menhir (similar to yacc), but Menhir required new features in order for this to work.  Oil handles the much larger bash language, and more.  [How To Parse Shell Like a Programming Language](https://www.oilshell.org/blog/2019/02/07.html) (most work was done in 2016)
+- Related: The Morbig project parsed POSIX shell with Menhir (similar to yacc), but Menhir required new features in order for this to work.  Oil handles the much larger bash language with "lexer modes", recursive descent, and algebraic data types.  See [How To Parse Shell Like a Programming Language](https://www.oilshell.org/blog/2019/02/07.html) (most work was done in 2016)
 - [Good Subthread With Examples of Imperative Programming in OCaml](https://old.reddit.com/r/ProgrammingLanguages/comments/puao1v/im_using_python_now_2013/he2syf8/) -- to my eyes, writing a simple `for` loop and `continue` is awkward (short circuiting).  Shell and parsing are full of such code.
 
 ## Why Not Write it By Hand in C++?
