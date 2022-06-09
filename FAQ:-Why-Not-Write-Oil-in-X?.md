@@ -41,7 +41,12 @@ The 10-40K lines of Python let me **aggressively refactor the code for years**! 
 Also:
 
 - [Parsing Shell Was Like Black Box Reverse Engineering](http://www.oilshell.org/blog/2021/12/backlog-assess.html#php-like-productivity-iterating-50-times-a-minute), and the low latency of an interpreter helps.  C++ is slow to compile.
-- Python has garbage collection, and it also turned out to be a rich source of metalanguages: Zephyr ASDL, pgen2, and gradual typing with MyPy.
+- Python has garbage collection, and it also turned out to be a rich source of metalanguages:
+  - Zephyr ASDL for algebraic data types
+  - pgen2 for LL parsing
+  - a regex parser, which, along with re2c, produces state machines in pure C
+  - Gradual typing with MyPy
+
 
 
 ## Links
