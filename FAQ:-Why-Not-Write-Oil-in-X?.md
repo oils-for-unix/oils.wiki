@@ -10,6 +10,10 @@ I don't claim that Oil's strategy is the only way!  (However I will note that ev
 
 [How to Rewrite Oil in Nim, C++, D, or Rust (or C)](https://www.oilshell.org/blog/2020/07/blog-roadmap.html#how-to-rewrite-oil-in-nim-c-d-or-rust-or-c) (Summer 2020)
 
+## Why Not Go?
+
+[You Can't Write a Portable POSIX Shell in Portable Go](https://lobste.rs/s/77nu3d/oil_s_parser_is_160x_200x_faster_than_it_was#c_nrd35t) due to its threaded runtime, and the fact that it doesn't use libc.  It doesn't necessarily mean Go is a bad choice, but it will cause more work.
+
 
 ## Why Not Use [Dynamic Language With JIT] instead of C++?
 
