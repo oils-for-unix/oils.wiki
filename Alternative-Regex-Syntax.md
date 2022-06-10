@@ -13,9 +13,9 @@ Related: [[Alternative Shells]]
 - [Verbal Expressions](http://verbalexpressions.github.io/JSVerbalExpressions/) - *A JavaScript library that helps to construct difficult regular expressions*
 - [kleenexp](https://github.com/SonOfLilit/kleenexp) - *modern regular expression syntax everywhere with a painless upgrade path*
 - [SRL - Simple Regex Language](https://simple-regex.com/).  *Regular Expressions Made Simple* ([Hacker News Comments](https://news.ycombinator.com/item?id=12384862))
-- [Rulex](https://rulex-rs.github.io/) *A new, portable, regular expression language.* [June 2022 Hacker News Comments](https://news.ycombinator.com/item?id=31690878)
-- [Super Expressive](https://github.com/francisrstokes/super-expressive) - *A zero-dependency JavaScript library for building regular expressions in (almost) natural language* ([Hacker News Comments](https://news.ycombinator.com/item?id=25857753))
 - [Melody](https://github.com/yoav-lavi/melody) - *Melody is a language that compiles to regular expressions and aims to be more easily readable and maintainable* ([Hacker News Comments](https://news.ycombinator.com/item?id=30358554))
+- [Rulex](https://rulex-rs.github.io/) - *A new, portable, regular expression language.* [June 2022 Hacker News Comments](https://news.ycombinator.com/item?id=31690878)
+- [Super Expressive](https://github.com/francisrstokes/super-expressive) - *A zero-dependency JavaScript library for building regular expressions in (almost) natural language* ([Hacker News Comments](https://news.ycombinator.com/item?id=25857753))
 - [Re](https://github.com/ocaml/ocaml-re) - *An OCaml regular expression library, in addition to Perl, Posix, Emacs, Shell and PCRE syntax, it supports writing regexps using declarative higher level combinators*
 - [Tyre](https://github.com/Drup/tyre) - *A set of combinators to write type-safe regular expressions, allowing automatic extraction and modification of matched groups. In Ocaml, bidirectional*
 - [Raku Grammars](https://www.perl.com/article/perl-6-grammers-part-1/)
