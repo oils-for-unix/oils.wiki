@@ -21,6 +21,11 @@ For example, ocamlyacc is no different than a parser generator in C.  There is n
 - Related: The Morbig paper parsed POSIX shell with Menhir (similar to yacc), but Menhir required new features in order for this to work.  Oil handles the much larger bash language with "lexer modes", recursive descent, and algebraic data types.  See [How To Parse Shell Like a Programming Language](https://www.oilshell.org/blog/2019/02/07.html) (most work was done in 2016)
 - [Good Subthread With Examples of Imperative Programming in OCaml](https://old.reddit.com/r/ProgrammingLanguages/comments/puao1v/im_using_python_now_2013/he2syf8/) -- to my eyes, writing a simple `for` loop and `continue` is awkward (short circuiting).  Shell and parsing are full of such code.
 
+## Why not D?
+
+I think D would be another top contender -- it's a "fast systems language" with garbage collection.  It has builtin dictionaries!  (which are used all over Oil)
+
+Though I think we would still want something like Zephyr ASDL for algebraic data types.
 
 ## Why Not Go?
 
