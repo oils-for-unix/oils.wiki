@@ -14,34 +14,18 @@ I don't claim that Oil's strategy is the only way!  (However I will note that ev
 
 [You Can't Write a Portable POSIX Shell in Portable Go](https://lobste.rs/s/77nu3d/oil_s_parser_is_160x_200x_faster_than_it_was#c_nrd35t) due to its threaded runtime, and the fact that it doesn't use libc.  It doesn't necessarily mean Go is a bad choice, but it will cause more work.
 
+## Why Not Rust?
 
-## Why Not Use [Dynamic Language With JIT] instead of C++?
+I think Rust is promising in general, and it's obviously possible with enough effort.
 
-- https://old.reddit.com/r/ProgrammingLanguages/comments/umlo1x/brief_descriptions_of_a_python_to_c_translator/i878m3u/
+But the shell AST is actually a big graph, and the parser is reused in an unusual way for interactive completion, giving it odd ownership semantics.  
 
-## Why Not Run the Oil Interpreter with PyPy?
+Another issue is that garbage collection must occur somewhere -- either in the Oil language or the host language (C++ or Rust). And I think having it in the host language is very nice.  You can write garbage collectors in Rust, but I don't know how to do it.
 
-One answer here: https://lobste.rs/s/e6u4zi/garbage_collected_heap_c_shaped_like#c_kgepb7
+Another answer here: https://old.reddit.com/r/oilshell/comments/ralaw3/backlog_rough_progress_assessments/hnlksxc/
 
-## Why Not Rewrite the Oil Interpreter in RPython, and generate C without a JIT?
+Note that Zephyr ASDL is more expressive than Rust's algebraic data types in at least one dimension.  ([comment on that](https://lobste.rs/s/77nu3d/oil_s_parser_is_160x_200x_faster_than_it_was#c_gu4oaj))
 
-It's possible this would work, but it's much less straightforward than what we're doing.  As far as I understand, building PyPy with RPython can take HOURS.  There is a lot of fancy type inference going on.  In contrast, translating and building `oil-native` with a C++ compiler takes 30 seconds!
-
-Also my understanding is that RPython is a relatively unpleasant C-like language which just happens to have Python syntax.  It is very low level and explicit.
-
-Whereas our MyPy / Zephyr ASDL dialect is a bit like writing OCaml.  It is high level -- it uses strings as Python-like values, not strings as C-like buffers, etc.
-
-
-## Why Not OCaml?
-
-I think OCaml is probably the "top contender" -- it's has algebraic data types, garbage collection, and a predictable native compiler.
-
-However, a huge part of a shell codebase is lexing and parsing, and I believe those are more naturally done with imperative / stateful languages.  (On the other hand, type checking is probably more natural in OCaml.  I say "probably" because location info and errors tend to drown out attempts at clean, short code.)
-
-For example, ocamlyacc is no different than a parser generator in C.  There is no real advantage to OCaml there, and C/C++ are faster.  re2c ended up being a perfect code generator for Oil, and I would have to write OCaml bindings for its generated code, which I don't know how to do.
-
-- Related: The Morbig paper parsed POSIX shell with Menhir (similar to yacc), but Menhir required new features in order for this to work.  Oil handles the much larger bash language with "lexer modes", recursive descent, and algebraic data types.  See [How To Parse Shell Like a Programming Language](https://www.oilshell.org/blog/2019/02/07.html) (most work was done in 2016)
-- [Good Subthread With Examples of Imperative Programming in OCaml](https://old.reddit.com/r/ProgrammingLanguages/comments/puao1v/im_using_python_now_2013/he2syf8/) -- to my eyes, writing a simple `for` loop and `continue` is awkward (short circuiting).  Shell and parsing are full of such code.
 
 ## Why Not Write it By Hand in C++?
 
@@ -78,6 +62,35 @@ It is more like a control flow graph serialized into C, from what I remember.
 
 An explicit goal of Oil's C++ translation is to be able to read, debug, profile the generated code with standard C++ tools, which are  powerful and numerous.  Functions are functions; loops are loops; ifs are ifs; etc.
 
+
+
+## Why Not Use [Dynamic Language With JIT] instead of C++?
+
+- https://old.reddit.com/r/ProgrammingLanguages/comments/umlo1x/brief_descriptions_of_a_python_to_c_translator/i878m3u/
+
+## Why Not Run the Oil Interpreter with PyPy?
+
+One answer here: https://lobste.rs/s/e6u4zi/garbage_collected_heap_c_shaped_like#c_kgepb7
+
+## Why Not Rewrite the Oil Interpreter in RPython, and generate C without a JIT?
+
+It's possible this would work, but it's much less straightforward than what we're doing.  As far as I understand, building PyPy with RPython can take HOURS.  There is a lot of fancy type inference going on.  In contrast, translating and building `oil-native` with a C++ compiler takes 30 seconds!
+
+Also my understanding is that RPython is a relatively unpleasant C-like language which just happens to have Python syntax.  It is very low level and explicit.
+
+Whereas our MyPy / Zephyr ASDL dialect is a bit like writing OCaml.  It is high level -- it uses strings as Python-like values, not strings as C-like buffers, etc.
+
+
+## Why Not OCaml?
+
+I think OCaml is probably the "top contender" -- it's has algebraic data types, garbage collection, and a predictable native compiler.
+
+However, a huge part of a shell codebase is lexing and parsing, and I believe those are more naturally done with imperative / stateful languages.  (On the other hand, type checking is probably more natural in OCaml.  I say "probably" because location info and errors tend to drown out attempts at clean, short code.)
+
+For example, ocamlyacc is no different than a parser generator in C.  There is no real advantage to OCaml there, and C/C++ are faster.  re2c ended up being a perfect code generator for Oil, and I would have to write OCaml bindings for its generated code, which I don't know how to do.
+
+- Related: The Morbig paper parsed POSIX shell with Menhir (similar to yacc), but Menhir required new features in order for this to work.  Oil handles the much larger bash language with "lexer modes", recursive descent, and algebraic data types.  See [How To Parse Shell Like a Programming Language](https://www.oilshell.org/blog/2019/02/07.html) (most work was done in 2016)
+- [Good Subthread With Examples of Imperative Programming in OCaml](https://old.reddit.com/r/ProgrammingLanguages/comments/puao1v/im_using_python_now_2013/he2syf8/) -- to my eyes, writing a simple `for` loop and `continue` is awkward (short circuiting).  Shell and parsing are full of such code.
 
 
 ## Links
