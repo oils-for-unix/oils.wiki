@@ -62,7 +62,9 @@ Also:
 
 ## Nim?
 
-### Translating
+Note: a **manual** translation to Nim is being attempted: https://forum.nim-lang.org/t/6756#42018
+
+### Semi-Automatic Translation
 
 There seems to be a belief that translating Python to Nim is easier than translating Python to C++, but I don't think that's true.  The similar indentation-based syntax doesn't make translation easier; the semantics and libraries are what matter.
 
