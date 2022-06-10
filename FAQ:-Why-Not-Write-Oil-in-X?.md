@@ -60,6 +60,22 @@ Also:
   - a regex parser, which, along with re2c, produces state machines in pure C
   - Gradual typing with MyPy
 
+## Nim?
+
+### Translating
+
+There seems to be a belief that translating Python to Nim is easier than translating Python to C++, but I don't think that's true.  The similar indentation-based syntax doesn't make translatio easier; the semantics and libraries are what matter.
+
+https://old.reddit.com/r/oilshell/comments/gqrixg/oil_08pre5_progress_in_c/frw0sl7/
+
+### Writing From Scratch
+
+From what I understand, I think Nim could be a good language for writing a shell from scratch.  Although one thing I didn't like is that the generated C code is not readable.
+
+It is more like a control flow graph serialized into C, from what I remember.
+
+An explicit goal of Oil's C++ translation is to be able to read, debug, profile the generated code with standard C++ tools, which are  powerful and numerous.  Functions are functions; loops are loops; ifs are ifs; etc.
+
 
 
 ## Links
