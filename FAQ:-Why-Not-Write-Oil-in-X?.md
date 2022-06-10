@@ -64,7 +64,7 @@ Also:
 
 ### Translating
 
-There seems to be a belief that translating Python to Nim is easier than translating Python to C++, but I don't think that's true.  The similar indentation-based syntax doesn't make translatio easier; the semantics and libraries are what matter.
+There seems to be a belief that translating Python to Nim is easier than translating Python to C++, but I don't think that's true.  The similar indentation-based syntax doesn't make translation easier; the semantics and libraries are what matter.
 
 https://old.reddit.com/r/oilshell/comments/gqrixg/oil_08pre5_progress_in_c/frw0sl7/
 
