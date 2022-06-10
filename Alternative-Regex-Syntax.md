@@ -10,15 +10,16 @@ Related: [[Alternative Shells]]
   - Translates to POSIX ERE for use with grep, awk, sed
   - Literal strings are quoted; operators are unquoted / unescaped
   - Reuse and composition of of patterns
-- [Raku Grammars](https://www.perl.com/article/perl-6-grammers-part-1/)
-  - Literal strings are quoted; operators are unquoted / unescaped
 - [Verbal Expressions](http://verbalexpressions.github.io/JSVerbalExpressions/) - *A JavaScript library that helps to construct difficult regular expressions*
 - [kleenexp](https://github.com/SonOfLilit/kleenexp) - *modern regular expression syntax everywhere with a painless upgrade path*
 - [SRL - Simple Regex Language](https://simple-regex.com/).  *Regular Expressions Made Simple* ([Hacker News Comments](https://news.ycombinator.com/item?id=12384862))
+- [Rulex](https://rulex-rs.github.io/) *A new, portable, regular expression language.* [June 2022 Hacker News Comments](https://news.ycombinator.com/item?id=31690878)
 - [Super Expressive](https://github.com/francisrstokes/super-expressive) - *A zero-dependency JavaScript library for building regular expressions in (almost) natural language* ([Hacker News Comments](https://news.ycombinator.com/item?id=25857753))
 - [Melody](https://github.com/yoav-lavi/melody) - *Melody is a language that compiles to regular expressions and aims to be more easily readable and maintainable*
 - [Re](https://github.com/ocaml/ocaml-re) - *An OCaml regular expression library, in addition to Perl, Posix, Emacs, Shell and PCRE syntax, it supports writing regexps using declarative higher level combinators*
 - [Tyre](https://github.com/Drup/tyre) - *A set of combinators to write type-safe regular expressions, allowing automatic extraction and modification of matched groups. In Ocaml, bidirectional*
+- [Raku Grammars](https://www.perl.com/article/perl-6-grammers-part-1/)
+  - Literal strings are quoted; operators are unquoted / unescaped
 - [Lua's Patterns](https://www.lua.org/manual/5.4/manual.html#6.4.1) - Lua's pattern-matching is a (deliberate) subset of what POSIX regular expressions can do. As Roberto Ierusalimschy writes in *Programming in Lua*: "The main reason for this decision is size: a typical implementation of POSIX regular expressions takes more than 4000 lines of code, which is more than half the size of all Lua standard libraries together. In comparison, the implementation of pattern matching in Lua has less than 600 lines" (77, 4th edition).
 - [Wolfram String Patterns](https://reference.wolfram.com/language/guide/StringPatterns.html) -- *The Wolfram Language's symbolic string patterns provide a compact yet readable basis for sophisticated string operations. Included directly in programs, or symbolically generated on the fly, ...*
 - [MUMPS Pattern Match Operator](http://71.174.62.16/Demo/AnnoStd?Frame=Main&Page=a901017) - Circa 1967, present in the 1977 ANSI MUMPS language standard.
