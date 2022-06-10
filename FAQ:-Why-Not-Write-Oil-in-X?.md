@@ -10,6 +10,18 @@ I don't claim that Oil's strategy is the only way!  (However I will note that ev
 
 [How to Rewrite Oil in Nim, C++, D, or Rust (or C)](https://www.oilshell.org/blog/2020/07/blog-roadmap.html#how-to-rewrite-oil-in-nim-c-d-or-rust-or-c) (Summer 2020)
 
+## Why Not OCaml?
+
+I think OCaml is probably the "top contender" -- it's has algebraic data types, garbage collection, and a predictable native compiler.
+
+However, a huge part of a shell codebase is lexing and parsing, and I believe those are more naturally done with imperative / stateful languages.  (On the other hand, type checking is probably more natural in OCaml.  I say "probably" because location info and errors tend to drown out attempts at clean, short code.)
+
+For example, ocamlyacc is no different than a parser generator in C.  There is no real advantage to OCaml there, and C/C++ are faster.  re2c ended up being a perfect code generator for Oil, and I would have to write OCaml bindings for its generated code, which I don't know how to do.
+
+- Related: The Morbig paper parsed POSIX shell with Menhir (similar to yacc), but Menhir required new features in order for this to work.  Oil handles the much larger bash language with "lexer modes", recursive descent, and algebraic data types.  See [How To Parse Shell Like a Programming Language](https://www.oilshell.org/blog/2019/02/07.html) (most work was done in 2016)
+- [Good Subthread With Examples of Imperative Programming in OCaml](https://old.reddit.com/r/ProgrammingLanguages/comments/puao1v/im_using_python_now_2013/he2syf8/) -- to my eyes, writing a simple `for` loop and `continue` is awkward (short circuiting).  Shell and parsing are full of such code.
+
+
 ## Why Not Go?
 
 [You Can't Write a Portable POSIX Shell in Portable Go](https://lobste.rs/s/77nu3d/oil_s_parser_is_160x_200x_faster_than_it_was#c_nrd35t) due to its threaded runtime, and the fact that it doesn't use libc.  It doesn't necessarily mean Go is a bad choice, but it will cause more work.
@@ -80,17 +92,6 @@ Also my understanding is that RPython is a relatively unpleasant C-like language
 
 Whereas our MyPy / Zephyr ASDL dialect is a bit like writing OCaml.  It is high level -- it uses strings as Python-like values, not strings as C-like buffers, etc.
 
-
-## Why Not OCaml?
-
-I think OCaml is probably the "top contender" -- it's has algebraic data types, garbage collection, and a predictable native compiler.
-
-However, a huge part of a shell codebase is lexing and parsing, and I believe those are more naturally done with imperative / stateful languages.  (On the other hand, type checking is probably more natural in OCaml.  I say "probably" because location info and errors tend to drown out attempts at clean, short code.)
-
-For example, ocamlyacc is no different than a parser generator in C.  There is no real advantage to OCaml there, and C/C++ are faster.  re2c ended up being a perfect code generator for Oil, and I would have to write OCaml bindings for its generated code, which I don't know how to do.
-
-- Related: The Morbig paper parsed POSIX shell with Menhir (similar to yacc), but Menhir required new features in order for this to work.  Oil handles the much larger bash language with "lexer modes", recursive descent, and algebraic data types.  See [How To Parse Shell Like a Programming Language](https://www.oilshell.org/blog/2019/02/07.html) (most work was done in 2016)
-- [Good Subthread With Examples of Imperative Programming in OCaml](https://old.reddit.com/r/ProgrammingLanguages/comments/puao1v/im_using_python_now_2013/he2syf8/) -- to my eyes, writing a simple `for` loop and `continue` is awkward (short circuiting).  Shell and parsing are full of such code.
 
 
 ## Links
