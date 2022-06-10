@@ -118,8 +118,11 @@ $ oil_lang/run.sh soil-run
 - The `pgen2/` directory
   - parse.py and more
 - `pgen-native/` dir -- this is just a copy of Python, imported by a contributor
-
-
+- `test/parse-errors.sh` -- this can be used as an acceptance test.  
+  - it is run in the continuous build in Python and C++ : http://travis-ci.oilshell.org/github-jobs/ 
+    - `dev-minimal > parse-errors`
+    - `cpp > parse-errors`
+  - Right now there are `if _is-oil-native` guards to prevent the `assert(0)` from failing in C++!
 
 
 ## Related
