@@ -35,9 +35,9 @@ Though I think we would still want something like Zephyr ASDL for algebraic data
 
 I think Rust is promising in general, and it's obviously possible with enough effort.
 
-But the shell AST is actually a big graph, and the parser is reused in an unusual way for interactive completion, giving it odd ownership semantics.  That is, I think garbage collection is natural for this problem.
+But the shell AST is actually a big graph, and the parser is reused in an unusual way for interactive completion, giving it odd ownership semantics.  I think garbage collection is natural for this problem.
 
-Also, garbage collection must occur somewhere -- either in the Oil language or the host language (C++ or Rust).  I think having it in the host language is very nice.  You can write garbage collectors in Rust, but I don't know how to do it.
+Also, garbage collection must occur somewhere -- either in the Oil language or the host language (C++ / Rust).  I think having it in the host language is very nice.  You can write garbage collectors in (unsafe) Rust, but I don't know how to do it.
 
 - Another answer here: https://old.reddit.com/r/oilshell/comments/ralaw3/backlog_rough_progress_assessments/hnlksxc/
   - GCC and Clang still support many more architectures than the Rust compiler.  I'd like Oil to be built on weird embedded systems with limited compiler support.  That's not a dealbreaker, but it's a consideration.
