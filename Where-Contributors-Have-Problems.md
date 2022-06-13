@@ -42,11 +42,13 @@ When I need to find something, I simply use grep commands like this:
 
 ## 3. A Very Test-Driven Workflow
 
-The shell workflow is also test-driven.  Interpreters and compilers are very intricate, so it's useful to isolate a specific piece of code with a test, and then make it go green.
+The shell workflow is also test-driven.  Interpreters and compilers are very intricate, so it's useful to isolate a specific piece of code with a test (often [[Spec Tests]]), and then make it go green.  
 
-Then make sure that nothing regressed in [[Soil]], our CI system.  These tests run on every commit, and they're published with every release on [the quality.html page](https://www.oilshell.org/release/latest/quality.html)
+Then make sure that nothing regressed in [[Soil]], our CI system.  These tests run on every commit, and they're published with every release on [the quality.html page](https://www.oilshell.org/release/latest/quality.html).
 
-I find that this type of workflow makes collaboration easier, and progress very objective.  However, I've noticed that not every contributor is comfortable with it.  Though I will add that I think it's valuable for any programmer to learn!  It might seem slower in the short term, but it's faster in the long run.
+I find that this type of workflow makes collaboration easier, and progress very objective.  However, I've noticed that not every contributor is comfortable with it.
+
+I should add that I think it's valuable for any programmer to learn!  It might seem slower in the short term, but it's faster in the long run.
 
 ## 4. C and C++
 
