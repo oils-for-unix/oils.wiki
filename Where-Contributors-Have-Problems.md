@@ -40,7 +40,15 @@ When I need to find something, I simply use grep commands like this:
 
 `ctags` and `vim` also work well on the codebase, although I often forget to set it up!  `devtools/ctags.sh` has some shell functions.  And I use `grep -n pattern */*.py > out.txt`, then open up `out.txt` in Vim and jump directly to locations.  (`Ctrl-]`)
 
-## 3. C and C++
+## 3. A Very Test-Driven Workflow
+
+The shell workflow is also test-driven.  The shell is very intricate, so it's useful to isolate a specific piece of code with a test, and then make it go green.
+
+We have many types of tests which run continuously (in [[Soil]]), like [[Spec Tests]].  They are published with every release on [the quality.html page](https://www.oilshell.org/release/latest/quality.html)
+
+I find that this type of workflow makes collaboration easier and progress very objective.  However, I have noticed that not every contributor is comfortable with this style.  Though I will add that I think it's a great thing to learn for any programmer!  It's slower in the short term, but faster in the long run.
+
+## 4. C and C++
 
 There are no "guard rails" for `oil-native`!  I had a lot of problems with the garbage collector and mysterious seg faults.
 
@@ -52,7 +60,7 @@ A garbage collector is inherently unsafe code.  The point of writing it is so th
 
 - **BUT** for the initial stage of the NLNet grant project, I suggest we work on pushing the **1496** `test/spec-cpp` number up to the **1775** `test/spec.sh` number, **without garbage collection** (as I've been doing).  This will move the project forward, and prevent us from getting stuck in the mud.
 
-## 4. Abstraction and Metalanguages
+## 5. Abstraction and Metalanguages
 
 This is a little fuzzy, but I've noticed that it can be a stretch for some programmers to view **Python syntax** as something other than Python.
 
@@ -62,7 +70,7 @@ We are thinking of it differently.  It's a subset of statically typed Python, us
 
 - However, if you make something cool work in Oil, in Python, **you don't have to translate it to C++**!  (It often works with no effort, though this is not guaranteed.)  You should send it to us **first**, and then we'll talk about the translation.  I feel like not enough contributors have taken advantage of this nice property!
 
-## 5. The Git Repo and Release Tarball Are Different
+## 6. The Git Repo and Release Tarball Are Different
 
 Several contributors had issues with this difference.  We have both a "dev build" and "release build", which is explained on [[Contributing]].
 
