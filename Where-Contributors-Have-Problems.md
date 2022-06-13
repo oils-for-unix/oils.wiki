@@ -42,7 +42,7 @@ When I need to find something, I simply use grep commands like this:
 
 ## 3. A Very Test-Driven Workflow
 
-The shell workflow is also test-driven.  Interpreters and compilers are very intricate, so it's useful to isolate a specific piece of code with a test (often [[Spec Tests]]), and then make it go green.  
+The shell workflow is also test-driven.  Interpreters and compilers are very intricate, so it's useful to isolate a specific piece of code with a failing test (often [[Spec Tests]]), and then make it go green.  
 
 Then make sure that nothing regressed in [[Soil]], our CI system.  These tests run on every commit, and they're published with every release on [the quality.html page](https://www.oilshell.org/release/latest/quality.html).
 
