@@ -11,6 +11,7 @@ This page is freely **editable**.
   - *The second, more serious problem that we run into here is root-finding. In my description above, I made HHVM’s root set sound simple (stack, locals, globals) but the reality is quite a bit more complicated than that.*
 - [Implementing a Garbage Collector in C++](https://mras0.github.io/mjs/doc/gc/initial.html) -- about mjs, a JavaScript interpreter
 - [Lock-free Concurrent Garbage Collector for C++](https://old.reddit.com/r/cpp/comments/uyygvb/lockfree_concurrent_garbage_collector_for_c/)
+- [High Performance Garbage Collection in Rust](https://github.com/elliottslaughter/rust-gc-talk) from Elliot Slaughter
 
 
 Lore on another topic: [[Implementing Debuggers]]
