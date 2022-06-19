@@ -95,6 +95,8 @@ Implementation Details
 - [[Compact AST Representation]]
 - [[Architecture of Various Interpreters]]
 - [[Implementing Debuggers]]
+- [[Implementer Lore About Garbage Collection]]
+
 
 ## Programming Language Design
 
