@@ -6,9 +6,11 @@ This page is freely **editable**.
 
 
 - [Clawing Our Way Back to Precision](https://blog.mozilla.org/javascript/2013/07/18/clawing-our-way-back-to-precision/) -- Mozilla, 2013
+- v8 Blog: [High-performance garbage collection for C++](https://v8.dev/blog/high-performance-cpp-gc) (May 2020)
 - [Implementing a Garbage Collector in C++](https://mras0.github.io/mjs/doc/gc/initial.html) -- about mjs, a JavaScript interpreter
 - [Lock-free Concurrent Garbage Collector for C++](https://old.reddit.com/r/cpp/comments/uyygvb/lockfree_concurrent_garbage_collector_for_c/)
 
 
 Lore on another topic: [[Implementing Debuggers]]
+
 
