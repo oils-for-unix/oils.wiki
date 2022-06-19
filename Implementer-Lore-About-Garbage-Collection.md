@@ -6,6 +6,7 @@ This page is freely **editable**.
 
 
 - Mozilla SpiderMonkey: [Clawing Our Way Back to Precision](https://blog.mozilla.org/javascript/2013/07/18/clawing-our-way-back-to-precision/) (2013)
+  - [SpiderMonkey GC Rooting Guide](http://udn.realityripple.com/docs/Mozilla/Projects/SpiderMonkey/GC_Rooting_Guide)
 - v8 Blog: [High-performance garbage collection for C++](https://v8.dev/blog/high-performance-cpp-gc) (May 2020)
 - HHVM: [On Garbage Collection](https://hhvm.com/blog/431/on-garbage-collection) (2012)
   - *The second, more serious problem that we run into here is root-finding. In my description above, I made HHVM’s root set sound simple (stack, locals, globals) but the reality is quite a bit more complicated than that.*
