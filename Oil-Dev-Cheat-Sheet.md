@@ -35,18 +35,38 @@ _bin/cxx-dbg/osh_eval -c 'echo hi'  # directly run oil-native
 
 build/native.sh compile-quickly  # if I just want to compile, and not translate (may change)
 
-test/spec-cpp.sh run-with-osh-eval smoke  # run a single suite against oil-native
+test/spec-cpp.sh run-with-osh-eval-dbg smoke  # run a single suite against oil-native
 
-test/spec-cpp.sh run-with-osh-eval smoke -r 0 -v  # as above
+test/spec-cpp.sh run-with-osh-eval-dbg smoke -r 0 -v  # as above
 
 test/spec-cpp.sh all  # run all OSH tests with C++
 ```
+
+## mycpp
+
+```
+./build.sh all-ninja  # run all test cases.  Look for output in _ninja
+
+# Run an individual task.  The task file is "demanded" to run the examples/length.py file.
+# TODO: Could improve this.  Relies on PYTHONPATH
+
+rm _ninja/tasks/test/length.py.task.txt 
+ninja _ninja/tasks/test/length.py.task.txt 
+```
+
+## Wart: Run Scripts From Root Dir, Except for `mycpp`
+
+- You should generally run `test/spec.sh smoke`, not `cd test; ./spec.sh smoke`.  The latter will **not** work!
+- However `mycpp` is unfortunately an exception!
+  - You should do `cd mycpp; ./build.sh all-ninja`
+
 
 
 Related:
 
 - [mycpp/README.md](https://github.com/oilshell/oil/blob/master/mycpp/README.md)
 - [[Oil Native Quick Start]]
+- [[Oil Dev Tips]]
 - [[Compiler Engineer Job]]
 - [[Where Contributors Have Problems]]
 
