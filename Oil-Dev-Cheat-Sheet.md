@@ -2,7 +2,7 @@ The [[Contributing]] page walks you through the dev tools.
 
 Here is a list of commands I often run.
 
-## Python
+## Oil in Python
 
 ```
 build/dev.sh all  # create the dev build
@@ -42,6 +42,8 @@ test/spec-cpp.sh run-with-osh-eval-dbg smoke  # run a single suite against oil-n
 test/spec-cpp.sh run-with-osh-eval-dbg smoke -r 0 -v  # as above
 
 test/spec-cpp.sh all  # run all OSH tests with C++
+
+test/lint.sh format-oil  # reformat the C++ code.  'git diff' to see the result.
 ```
 
 ## mycpp
