@@ -49,6 +49,7 @@ test/lint.sh format-oil  # reformat the C++ code.  'git diff' to see the result.
 ## mycpp
 
 ```
+cd mycpp  # important
 ./build.sh all-ninja  # run all test cases.  Look for output in _ninja
 
 # Run an individual task.  The task file is "demanded" to run the examples/length.py file.
