@@ -5,8 +5,10 @@ Back to [[Contributing]]
 Example:
 
 ```
-test/spec.sh smoke -r 0 -p > c0  # print the test case to a file
-_bin/cxx-dbg/osh_eval c0         # run the test case
+test/spec.sh smoke -r 0 -p > c0      # print the test case to a file
+_bin/cxx-dbg/osh_eval c0             # run the test case
+gdb --args _bin/cxx-dbg/osh_eval c0  # under GDB
+                                     # 'r' and 'bt' and the most useful commands
 ```
 
 [[Spec Tests]]
