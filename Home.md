@@ -35,6 +35,7 @@ Welcome to the oil wiki!
   - [[Oil Native Quick Start]]
   - [[Where Contributors Have Problems]]
 - [[FAQ: Why Not Write Oil in X?]]
+- [[Oil Windows Port]]
 
 
 Docs and Writing:
