@@ -1,5 +1,17 @@
 Back to [[Contributing]]
 
+## Debugging Outside the Spec Test Framework: Pass `-p` 
+
+Example:
+
+```
+test/spec.sh smoke -r 0 -p > c0  # print the test case to a file
+_bin/cxx-dbg/osh_eval c0         # run the test case
+```
+
+[[Spec Tests]]
+
+
 ## AST and Parse Trees
 
 If you do anything with the AST, use the `-n` flag to preview it
