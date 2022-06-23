@@ -56,7 +56,7 @@ rm _ninja/tasks/test/length.py.task.txt
 ninja _ninja/tasks/test/length.py.task.txt 
 ```
 
-## Wart: Run Scripts From Root Dir, Except for `mycpp`
+## Wart: Run Scripts From Repo Root, Except for `mycpp`
 
 - You should generally run `test/spec.sh smoke`, not `cd test; ./spec.sh smoke`.  The latter will **not** work!
 - However `mycpp` is unfortunately an exception!
@@ -71,4 +71,5 @@ Related:
 - [[Oil Dev Tips]]
 - [[Compiler Engineer Job]]
 - [[Where Contributors Have Problems]]
+
 
