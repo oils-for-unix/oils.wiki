@@ -1,6 +1,8 @@
 The [[Contributing]] page walks you through the dev tools.
 
-Here is a list of commands I often run:
+Here is a list of commands I often run.
+
+## Python
 
 ```
 build/dev.sh all  # create the dev build
@@ -18,7 +20,7 @@ test/spec.sh osh-all  # run all OSH spec tests
 test/spec.sh oil-all  # run all Oil spec tests
 ```
 
-Static Checks
+## Static Checks
 
 ```
 types/oil-slice.sh soil-run  # check types with MyPy
@@ -26,7 +28,7 @@ types/oil-slice.sh soil-run  # check types with MyPy
 test/lint.sh soil-run  # Python linter (not fast!)
 ```
 
-Oil-native
+## oil-native (C++)
 
 ```
 build/dev.sh oil-cpp  # translate Python to C++, and compile oil-native
