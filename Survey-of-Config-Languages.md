@@ -13,8 +13,10 @@ Related surveys: [[Alternative Shells]] / [[Alternative Regex Syntax]]
 ## String-ish, Data-Only Languages
 
 - The informal [INI file format](https://en.wikipedia.org/wiki/INI_file) is used by git for `.git/config`, and I believe Mercurial.
-- XML started as a document language, but it's often used in IDE "project files", like Eclipse and Visual Studio.
-  - XML has tags and attributes, but no arrays, integers, or booleans.
+- [XML][] started as a document language, but it's often used in IDE "project files", like Eclipse and Visual Studio.
+  - [XML][] has tags and attributes, but no arrays, integers, or booleans.
+
+[XML]: https://en.wikipedia.org/wiki/XML
 
 
 ## Typed Data
@@ -38,6 +40,18 @@ These languages allow you to express structured data, but they don't
 - Nix expressions
 - Guile Scheme and GObjects
 - Cue, Jsonnet, Starklark
+- Dhall
 
 - Proprietary / non-open-source: Google's BCL
+
+### Hill I Will Die On: Non-Turing-Complete Config Languages Have No Useful Engineering Properties
+
+* Side effects are the thing that matter, not computation.
+  * TODO: comment links
+
+* Analogy: a language being context-free has no useful engineering properties.  If you think that is true, then you probably misunderstand what context-free means.
+  * In contrast, a language being regular has a very useful engineering property: it can be recognized with a NFA or DFA: in constant space and in O(N) time, where N is the input length.
+  * All "real" parser generators have holes that make them
+
+
 
