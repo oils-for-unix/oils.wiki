@@ -34,12 +34,22 @@ https://toml.io/en/
 - [TOML](https://toml.io/en/) looks a bit like an .INI file, but it has JSON-like types.
 - [sdlang](https://sdlang.org/) -- appears to be used by Oracle, Bank of America, etc.?
 
+## String-ish Template Languagse
+
+Often used for metaprogramming
+
+- Go templates.
+- M4 is used by autotools.
+- CMake is used to generate Make and Ninja files.
 
 ## Programmable Configuration
 
 - Hay -- the only one that's embedded in a shell!
 - UCL -- influenced on Nginx config
 - HCL -- Hashicorp Configuration Language, used by Terraform for AWS.  Similar to UCL.
+- [UCG](https://ucg.marzhillstudios.com/) -- Universal Grammar for Configuration.
+  - It's designed to solve the "templating" problem for JSON, YAML, etc.
+  - Who uses it?
 - Nix expressions
 - Guile Scheme and GObjects
 - Cue, Jsonnet, Starklark
