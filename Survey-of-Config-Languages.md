@@ -10,7 +10,23 @@ This page is **editable**, so feel free to add links below.
 
 Related surveys: [[Alternative Shells]] / [[Alternative Regex Syntax]]
 
-## Data-Only
+## String Data Only
 
-- JSON, e.g. as used by npm in `package.json`.
+- XML started as a document language, but it's often used in IDE "project files", like Eclipse and Visual Studio.
+  - XML has tags and attributes, but no arrays, integers, or booleans.
+
+
+## Typed Data Only
+
+These languages allow you to express structured data, but they don't
+
+- [JSON](https://www.json.org/json-en.html), e.g. as used by npm in `package.json`.
+- YAML is very common in the cloud.
+  - Almost all continuous integration / build services use it: sourcehut, Gitlab CI, Github Actions, Circle CI, Travis CI, etc.
+  - Google App Engine uses it for `app.yaml`
+  - YAML has type confusion, e.g. the boolean `no` vs the string `"no"`.
+
+
+
+
 
