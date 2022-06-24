@@ -12,8 +12,10 @@ Related surveys: [[Alternative Shells]] / [[Alternative Regex Syntax]]
 
 ## String-ish, Data-Only Languages
 
-- The informal [INI file format](https://en.wikipedia.org/wiki/INI_file) is used by git for `.git/config`, and I believe Mercurial.
-- [XML][] started as a document language, but it's often used in IDE "project files", like Eclipse and Visual Studio.
+- The informal [INI file format](https://en.wikipedia.org/wiki/INI_file) expresses key-value pairs in sections.
+  - It's used by git for `.git/config`, and I believe Mercurial.
+- [XML][] started as a document language
+  - But it's often used in IDE "project files", like Eclipse and Visual Studio.
   - [XML][] has tags and attributes, but no arrays, integers, or booleans.
 - [YAML](https://yaml.org/) is (surprisingly) the de facto control plane language of the cloud.
   - Although it has JSON-like types, it's arguably string-ish because it has type confusion, e.g. the boolean `no` vs the string `"no"`.
@@ -29,8 +31,7 @@ These languages allow you to express structured data, but they don't
 
 - [JSON](https://www.json.org/json-en.html), e.g. as used by npm in `package.json`.
 https://toml.io/en/
-
-
+- [TOML](https://toml.io/en/) looks a bit like an .INI file, but it has JSON-like types.
 - [sdlang](https://sdlang.org/) -- appears to be used by Oracle, Bank of America, etc.?
 
 
