@@ -54,12 +54,15 @@ Implementation Details
 - [[Signal Handling in Oil]]
 - [[OSH Word Evaluation Algorithm]] -- `shopt -s simple_word_eval` (obsolete)
 
-## Reference
+## Surveys / Design Comparison
 
-- [[External Resources|ExternalResources]] -- External Resources on Unix shells, programming language design, and implementation
-  - [[Alternative Shells]]
+- [[Alternative Shells]]
   - [[Internal DSLs for Shell]]
+- [[External Resources|ExternalResources]] -- More Shell Resources
+- [[Alternative Regex Syntax]]
+- [[Survey of Config Languages]]
 - [[The Biggest Shell Programs in the World]]
+
 
 ## Protocol Designs
 
