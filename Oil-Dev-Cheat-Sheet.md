@@ -35,6 +35,9 @@ build/dev.sh oil-cpp  # translate Python to C++, and compile oil-native
 
 _bin/cxx-dbg/osh_eval -c 'echo hi'  # directly run oil-native
 
+ninja _bin/cxx-opt/osh_eval  # compile optimized build.  WART: does not translate, see #1173
+
+
 build/native.sh compile-quickly  # if I just want to compile, and not translate (may change)
 
 test/spec-cpp.sh run-with-osh-eval-dbg smoke  # run a single suite against oil-native
