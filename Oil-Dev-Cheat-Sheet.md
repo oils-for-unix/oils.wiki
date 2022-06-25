@@ -37,9 +37,9 @@ _bin/cxx-dbg/osh_eval -c 'echo hi'  # directly run oil-native
 
 ninja _bin/cxx-dbg/osh_eval  # just compile, don't translate
 
-ninja _bin/cxx-opt/osh_eval  # compile optimized build
+ninja _bin/cxx-opt/osh_eval.stripped  # compile optimized build
 
-# note: we should unify everything with Ninja, see bug #1173 
+# NOTE: we should unify everything with Ninja, see bug #1173 
 
 build/native.sh compile-quickly  # compile quickly with a copy of Clang
 
