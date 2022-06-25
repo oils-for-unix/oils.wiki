@@ -55,6 +55,7 @@ These languages allow you to express structured and dynamically typed data, but 
 - [UCG][] (Universal Grammar for Configuration) is designed to solve the "templating" problem for JSON, YAML, etc.
   - *Templates can be difficult to manage without introducing hard to see errors in the serialization format they are generating. Most templating engines aren't aware of the format they are templating*
   - Who uses it?
+- [Nix Expressions Language](https://nixos.wiki/wiki/Nix_Expression_Language) is used to write Nix package definitions.
 - [Jsonnet](https://jsonnet.org/) - *The Data Templating Language*.
   - *Generate config data; Side-effect free; Organize, simplify, unify; Manage sprawling config*
 - [Starlark][]
@@ -66,6 +67,7 @@ These languages allow you to express structured and dynamically typed data, but 
 - [Dhall][]
   - *Dhall is a [programmable configuration language](https://docs.dhall-lang.org/discussions/Programmable-configuration-files.html#) that you can think of as: JSON + functions + types + imports*
 
+
 Proprietary / non-open-source: Google's BCL
 
 [UCL]: https://github.com/vstakhov/libucl
@@ -76,19 +78,19 @@ Proprietary / non-open-source: Google's BCL
 [Dhall]: https://dhall-lang.org/
 
 
-Distro:
 
-- Nix Expressions
-- Guile Scheme and GObjects
 
 ## Programmable Internal DSLs
 
-- [Hay][] -- the only one that's embedded in a shell!
-- Ruby-like blocks in Vagrant, Rake, etc.
+- [Hay](https://www.oilshell.org/release/latest/doc/hay.html)
+ -- the only one that's embedded in a shell!
+- [G-Expressions](https://guix.gnu.org/manual/en/html_node/G_002dExpressions.html) in Guile Scheme are used by the [Guix](https://guix.org) package manager
+- [Ruby][] blocks in Vagrant, Rake, etc.
 - [Tcl][] commands can also be used to define data.
   - [Data Definition and Code Generation in Tcl](https://trs.jpl.nasa.gov/bitstream/handle/2014/7660/03-1728.pdf) (2003, PDF)
 
-[Hay]: https://www.oilshell.org/release/latest/doc/hay.html
+
+[Ruby]: https://www.ruby-lang.org/en/
 [Tcl]: https://en.wikipedia.org/wiki/Tcl
 
 
