@@ -3,11 +3,12 @@
 Config languages let you provide parameters to software, usually at runtime.  For example:
 
 - What flags should we pass to an executable?
-  - What port should a web server listen on?  e.g. `--port 8080`
-  - What optimization level should we pass to the compiler?  `-O0` for debug builds, or `-O2` for release?
-- What environment variables?
-  - PATH, PYTHONPATH, etc.
+  - `--port 80` or `--port 8080` to a web server?
+  - `-O0` to the compiler for debug builds, or `-O2` for release builds?
+- What environment variables?  `PATH`, `PYTHONPATH`, etc.
 - What kind of container or VM should a program run in?
+- How should a process or job be scheduled?
+
 
 This page is **editable**, so feel free to add links below. 
 
