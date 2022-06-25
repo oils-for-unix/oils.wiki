@@ -97,7 +97,7 @@ Proprietary / non-open-source: Google's BCL
 [Dhall]: https://dhall-lang.org/
 
 
-## Internal DSLs - Using a General Purpose Language for Configuration
+## Internal DSLs in General Purpose Languages
 
 - [Hay Ain't YAML - Custom Languages for Unix Systems][hay-doc].  The only config language that's embedded in a shell!  It uses a staged evaluation model.
   - *Oil adds the missing declarative part to shell.*
@@ -119,6 +119,5 @@ Proprietary / non-open-source: Google's BCL
   * [[Alternative Regex Syntax]]
 * Notes on Oil: [[Config Dialect]] / [[Hay]]
 * [lobste.rs thread on Hay, with more comparisons](https://lobste.rs/s/phqsxk/hay_ain_t_yaml_custom_languages_for_unix)
-
 
 
