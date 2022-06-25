@@ -30,7 +30,7 @@ Related surveys: [[Alternative Shells]] / [[Alternative Regex Syntax]]
 [XML]: https://en.wikipedia.org/wiki/XML
 [YAML]: https://yaml.org/
 
-## Languages That Express Typed Data
+## Languages For Typed Data
 
 These languages allow you to express structured and dynamically typed data, but they aren't programmable.  
 
