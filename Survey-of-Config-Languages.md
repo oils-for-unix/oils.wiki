@@ -20,8 +20,8 @@ Related surveys: [[Alternative Shells]] / [[Alternative Regex Syntax]]
   - It's used by git for `.git/config`, and I believe Mercurial.
 - [XML][] started as a document language
   - But it's often used in IDE "project files", like Eclipse and Visual Studio.
-  - It has a model of tags and attributes, but no arrays, integers, or booleans.
-- [YAML](https://yaml.org/) is (surprisingly) the de facto control plane language of the cloud.
+  - It has a model of tags and attributes, but no arrays, integers, booleans, etc.
+- [YAML](https://yaml.org/) is (surprisingly) the de facto control plane language of the cloud!
   - Although it has JSON-like types, it's arguably string-ish because it has type confusion, e.g. the boolean `no` vs the string `"no"`.
   - Almost all continuous integration / build services use it: sourcehut, Gitlab CI, Github Actions, Circle CI, Travis CI, etc.
   - Google App Engine uses it for `app.yaml`
@@ -29,9 +29,9 @@ Related surveys: [[Alternative Shells]] / [[Alternative Regex Syntax]]
 
 [XML]: https://en.wikipedia.org/wiki/XML
 
-## Typed Data
+## Languages That Express Typed Data
 
-These languages allow you to express structured data, but they don't
+These languages allow you to express structured and dynamically typed data, but they aren't programmable.  
 
 - [JSON](https://www.json.org/json-en.html), e.g. as used by npm in `package.json`.
 https://toml.io/en/
@@ -40,16 +40,15 @@ https://toml.io/en/
 
 ## Programmable String-ish Languages
 
-- [Go templates](https://pkg.go.dev/text/template) are used with YAML.
-- M4 is used by autotools.
+- [Go templates](https://pkg.go.dev/text/template) can be used to generate variants of a [YAML][] file.
+- M4 is used by autotools to generate shell and Make.
 - CMake generates Make and Ninja files.
 
 ## Programmable Typed Data
 
-- [UCL][] -- influenced by Nginx config
-- [HCL][] -- Hashicorp Configuration Language, used by Terraform for AWS.  Similar to UCL.
-- [UCG][] -- Universal Grammar for Configuration.
-  - It's designed to solve the "templating" problem for JSON, YAML, etc.
+- [UCL][] (Universal Configuration Language) -- Influenced by the [Nginx](https://en.wikipedia.org/wiki/Nginx) configuration format
+- [HCL][] (Hashicorp Configuration Language) is used by Terraform for AWS.  Similar to UCL.
+- [UCG][] (Universal Grammar for Configuration) is designed to solve the "templating" problem for JSON, YAML, etc.
   - Who uses it?
 - [Jsonnet](https://jsonnet.org/) - *The Data Templating Language*.
 - [Starlark][]
