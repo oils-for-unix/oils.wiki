@@ -74,8 +74,12 @@ Distro:
 
 - [Hay][] -- the only one that's embedded in a shell!
 - Ruby-like blocks in Vagrant, Rake, etc.
+- [Tcl][] commands can also be used to define data.
+  - [Data Definition and Code Generation in Tcl](https://trs.jpl.nasa.gov/bitstream/handle/2014/7660/03-1728.pdf) (2003, PDF)
 
 [Hay]: https://www.oilshell.org/release/latest/doc/hay.html
+[Tcl]: https://en.wikipedia.org/wiki/Tcl
+
 
 
 ### Hill I Will Die On: Non-Turing-Complete Config Languages Have No Useful Engineering Properties
