@@ -79,8 +79,7 @@ Proprietary / non-open-source: Google's BCL
 
 
 
-
-## Programmable Internal DSLs
+## Internal DSLs - Using a General Purpose Language for Configuration
 
 - [Hay](https://www.oilshell.org/release/latest/doc/hay.html)
  -- the only one that's embedded in a shell!
