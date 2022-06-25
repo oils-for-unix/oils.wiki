@@ -14,7 +14,7 @@ This page is **editable**, so feel free to add links below.
 
 Related surveys: [[Alternative Shells]] / [[Alternative Regex Syntax]]
 
-## Data Languages For Strings
+## Languages For String Data
 
 - The informal [INI file format](https://en.wikipedia.org/wiki/INI_file) expresses key-value pairs in sections.
   - It's used by git for `.git/config`, and I believe Mercurial.
