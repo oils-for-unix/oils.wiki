@@ -118,6 +118,7 @@ Proprietary / non-open-source: Google's BCL
   * [[Alternative Shells]]
   * [[Alternative Regex Syntax]]
 * Notes on Oil: [[Config Dialect]] / [[Hay]]
+* [lobste.rs thread on Hay, with more comparisons](https://lobste.rs/s/phqsxk/hay_ain_t_yaml_custom_languages_for_unix)
 
 
 
