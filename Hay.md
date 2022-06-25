@@ -5,6 +5,11 @@ Older notes: [[Config Dialect]]
 Good lobste.rs discussion on the Hay doc https://lobste.rs/s/phqsxk/hay_ain_t_yaml_custom_languages_for_unix
 
 
+## More Slogans
+
+- *YAML Is a Really Bad Syntax for a Shell Script*
+
+
 ## Comments That Add Color
 
 - Syntax for Oil Blocks: <https://news.ycombinator.com/item?id=24945449>
