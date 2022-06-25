@@ -1,8 +1,8 @@
 *Hay* is the declarative part of Oil: https://www.oilshell.org/release/latest/doc/hay.html
 
-Older notes: [[Config Dialect]]
-
-Good lobste.rs discussion on the Hay doc https://lobste.rs/s/phqsxk/hay_ain_t_yaml_custom_languages_for_unix
+- [[Survey of Config Languages]]
+- Older notes: [[Config Dialect]]
+- [Good lobste.rs discussion on the Hay doc](https://lobste.rs/s/phqsxk/hay_ain_t_yaml_custom_languages_for_unix)
 
 
 ## More Slogans
