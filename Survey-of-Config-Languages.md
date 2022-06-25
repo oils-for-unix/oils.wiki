@@ -82,6 +82,8 @@ Distro:
 
 
 
+<!--
+
 ### Hill I Will Die On: Non-Turing-Complete Config Languages Have No Useful Engineering Properties
 
 * Side effects are the thing that matter, not computation.
@@ -91,5 +93,4 @@ Distro:
   * In contrast, a language being regular has a very useful engineering property: it can be recognized with a NFA or DFA: in constant space and in O(N) time, where N is the input length.
   * All "real" parser generators have holes that make them
 
-
-
+-->
