@@ -34,6 +34,8 @@ This page is **editable**, so feel free to add links below.  And feel free to ad
   - Almost all continuous integration / build services use it: sourcehut, Gitlab CI, Github Actions, Circle CI, Travis CI, etc.
   - Google App Engine uses it for `app.yaml`
   - Kubernetes uses it, often with Go Templates (e.g. Helm)
+- Some languages support a limited subset of shell variable syntax. Assignments can refer to previously-defined variables simply, or perhaps with limited extensions.
+  - [environment.d files](https://www.freedesktop.org/software/systemd/man/environment.d.html) support `:+` and `:-`
 
 [XML]: https://en.wikipedia.org/wiki/XML
 [YAML]: https://yaml.org/
