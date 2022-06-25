@@ -1,4 +1,4 @@
-*Hay* is the declarative part of Oil: https://www.oilshell.org/release/latest/doc/hay.htm
+*Hay* is the declarative part of Oil: https://www.oilshell.org/release/latest/doc/hay.html
 
 Older notes: [[Config Dialect]]
 
