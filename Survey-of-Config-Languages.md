@@ -63,7 +63,7 @@ These languages allow you to express structured and dynamically typed data, but 
 - [UCG][] (Universal Grammar for Configuration) is designed to solve the "templating" problem for JSON, YAML, etc.
   - *Templates can be difficult to manage without introducing hard to see errors in the serialization format they are generating. Most templating engines aren't aware of the format they are templating*
   - Who uses it?
-- [Nix Expressions Language](https://nixos.wiki/wiki/Nix_Expression_Language) is used to write Nix package definitions.
+- [Nix Expression Language](https://nixos.wiki/wiki/Nix_Expression_Language) is used to write Nix package definitions.
 - [Jsonnet](https://jsonnet.org/) - *The Data Templating Language*.
   - *Generate config data; Side-effect free; Organize, simplify, unify; Manage sprawling config*
 - [Starlark][]
