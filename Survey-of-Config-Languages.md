@@ -75,7 +75,7 @@ Distro:
 - [Hay][] -- the only one that's embedded in a shell!
 - Ruby-like blocks in Vagrant, Rake, etc.
 
-[Hay]: https://www.oilshell.org/release/latset/doc/hay.html
+[Hay]: https://www.oilshell.org/release/latest/doc/hay.html
 
 
 ### Hill I Will Die On: Non-Turing-Complete Config Languages Have No Useful Engineering Properties
