@@ -10,6 +10,11 @@ This page is **editable**, so feel free to add links below.
 
 Related surveys: [[Alternative Shells]] / [[Alternative Regex Syntax]]
 
+## Programmable Internal DSLs
+
+- Hay -- the only one that's embedded in a shell!
+
+
 ## String-ish, Data-Only Languages
 
 - The informal [INI file format](https://en.wikipedia.org/wiki/INI_file) expresses key-value pairs in sections.
@@ -34,7 +39,7 @@ https://toml.io/en/
 - [TOML](https://toml.io/en/) looks a bit like an .INI file, but it has JSON-like types.
 - [sdlang](https://sdlang.org/) -- appears to be used by Oracle, Bank of America, etc.?
 
-## String-ish Template Languagse
+## Programmable String-ish Languages
 
 Often used for metaprogramming
 
@@ -42,9 +47,8 @@ Often used for metaprogramming
 - M4 is used by autotools.
 - CMake is used to generate Make and Ninja files.
 
-## Programmable Configuration
+## Programmable Typed Data
 
-- Hay -- the only one that's embedded in a shell!
 - UCL -- influenced on Nginx config
 - HCL -- Hashicorp Configuration Language, used by Terraform for AWS.  Similar to UCL.
 - [UCG](https://ucg.marzhillstudios.com/) -- Universal Grammar for Configuration.
@@ -56,6 +60,7 @@ Often used for metaprogramming
 - Dhall
 
 - Proprietary / non-open-source: Google's BCL
+
 
 ### Hill I Will Die On: Non-Turing-Complete Config Languages Have No Useful Engineering Properties
 
