@@ -33,9 +33,8 @@ Related surveys: [[Alternative Shells]] / [[Alternative Regex Syntax]]
 
 These languages allow you to express structured and dynamically typed data, but they aren't programmable.  
 
-- [JSON](https://www.json.org/json-en.html), e.g. as used by npm in `package.json`.
-https://toml.io/en/
-- [TOML](https://toml.io/en/) looks a bit like an .INI file, but it has JSON-like types.
+- [JSON](https://www.json.org/json-en.html) is derived from JavaScript, but it's now available in almost every language.  It's used by node.js in `package.json`.
+- [TOML](https://toml.io/en/) looks like an .INI file, but it has JSON-like types.  It's used by Rust in `Cargo.toml`.
 - [sdlang](https://sdlang.org/) -- appears to be used by Oracle, Bank of America, etc.?
 
 ## Programmable String-ish Languages
