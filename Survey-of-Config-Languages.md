@@ -75,7 +75,7 @@ These languages allow you to express structured and dynamically typed data, but 
   - Who uses it?
 - [Dhall][]
   - *Dhall is a [programmable configuration language](https://docs.dhall-lang.org/discussions/Programmable-configuration-files.html#) that you can think of as: JSON + functions + types + imports*
-  - Note: [Dhall isn't turing complete, but this has no useful engineering properties](https://lobste.rs/s/gcfdnn/why_dhall_advertises_absence_turing).
+  - Note: [Dhall isn't turing complete, but this restriction has no useful engineering properties](https://lobste.rs/s/gcfdnn/why_dhall_advertises_absence_turing).
     - Unconstrained side effects are the thing that matter for configuration, not computation.
     - Analogy: a language being context-free has no useful engineering properties.  But being regular has a very useful engineering property: it can be recognized in constant space and linear time (with a NFA/DFA).
   - Who uses it?
