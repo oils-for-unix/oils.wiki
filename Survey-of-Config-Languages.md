@@ -49,14 +49,23 @@ These languages allow you to express structured and dynamically typed data, but 
 
 ## Programmable Typed Data
 
-- [UCL][] (Universal Configuration Language) -- Influenced by the [Nginx](https://en.wikipedia.org/wiki/Nginx) configuration format
+- [UCL][] (Universal Configuration Language)
+  - *UCL is heavily infused by [nginx](https://en.wikipedia.org/wiki/Nginx) configuration as the example of a convenient configuration system. However, UCL is fully compatible with JSON format and is able to parse json files.*
 - [HCL][] (Hashicorp Configuration Language) is used by Terraform for AWS.  Similar to UCL.
+  - *HCL is a toolkit for creating structured configuration languages that are both human- and machine-friendly, for use with command-line tools. Although intended to be generally useful, it is primarily targeted towards devops tools, servers, etc.*
 - [UCG][] (Universal Grammar for Configuration) is designed to solve the "templating" problem for JSON, YAML, etc.
+  - *Templates can be difficult to manage without introducing hard to see errors in the serialization format they are generating. Most templating engines aren't aware of the format they are templating*
   - Who uses it?
 - [Jsonnet](https://jsonnet.org/) - *The Data Templating Language*.
+  - *Generate config data; Side-effect free; Organize, simplify, unify; Manage sprawling config*
 - [Starlark][]
+  - *Starlark is a [dialect of Python] intended for use as a configuration language. It was designed for the [Bazel](https://bazel.build/) build system*
 - [Cue][]
+  - *Validate, define, and use dynamic and text-based data*
+  - [The Logic of CUE](https://cuelang.org/docs/concepts/logic/)
+  - [CUE History](https://cuelang.org/docs/about/#history) -- *Although it is a very different language, the roots of CUE lie in GCL, the dominant configuration language in use at Google. It was originally designed to configure Borg, the predecessor of Kubernetes.*
 - [Dhall][]
+  - *Dhall is a [programmable configuration language](https://docs.dhall-lang.org/discussions/Programmable-configuration-files.html#) that you can think of as: JSON + functions + types + imports*
 
 Proprietary / non-open-source: Google's BCL
 
