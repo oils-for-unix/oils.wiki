@@ -7,7 +7,7 @@ Config languages let you provide parameters to software, usually at runtime.  Fo
   - `-O0` to the compiler for debug builds, or `-O2` for release builds?
 - What environment variables?  `PATH`, `PYTHONPATH`, etc.
 - What kind of container or VM should a program run in?
-- How should a process or job be scheduled?
+- How should a program be scheduled?  (both locally and remotely)
 
 
 This page is **editable**, so feel free to add links below. 
