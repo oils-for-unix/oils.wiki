@@ -16,7 +16,7 @@ Oil is on the right of that spectrum: [Hay Ain't YAML - Custom Languages for Uni
 [hay-doc]: https://www.oilshell.org/release/latest/doc/hay.html
 
 
-This page is **editable**, so feel free to add links below. 
+This page is **editable**, so feel free to add links below.  And feel free to add notable usages, especially under *Who Uses it?*
 
 
 ## Languages For String Data
@@ -57,6 +57,7 @@ These languages allow you to express structured and dynamically typed data, but 
 
 - [UCL][] (Universal Configuration Language)
   - *UCL is heavily infused by [nginx](https://en.wikipedia.org/wiki/Nginx) configuration as the example of a convenient configuration system. However, UCL is fully compatible with JSON format and is able to parse json files.*
+  - Who uses it?
 - [HCL][] (Hashicorp Configuration Language) is used by Terraform for AWS.  Similar to UCL.
   - *HCL is a toolkit for creating structured configuration languages that are both human- and machine-friendly, for use with command-line tools. Although intended to be generally useful, it is primarily targeted towards devops tools, servers, etc.*
 - [UCG][] (Universal Grammar for Configuration) is designed to solve the "templating" problem for JSON, YAML, etc.
@@ -71,8 +72,13 @@ These languages allow you to express structured and dynamically typed data, but 
   - *Validate, define, and use dynamic and text-based data*
   - [The Logic of CUE](https://cuelang.org/docs/concepts/logic/) -- *Types are Values; The Value Lattic*
   - [CUE History](https://cuelang.org/docs/about/#history) -- *Although it is a very different language, the roots of CUE lie in GCL, the dominant configuration language in use at Google. It was originally designed to configure Borg, the predecessor of Kubernetes.*
+  - Who uses it?
 - [Dhall][]
   - *Dhall is a [programmable configuration language](https://docs.dhall-lang.org/discussions/Programmable-configuration-files.html#) that you can think of as: JSON + functions + types + imports*
+  - Note: [Dhall isn't turing complete, but this has no useful engineering properties](https://lobste.rs/s/gcfdnn/why_dhall_advertises_absence_turing).
+    - Unconstrained side effects are the thing that matter for configuration, not computation.
+    - Analogy: a language being context-free has no useful engineering properties.  But being regular has a very useful engineering property: it can be recognized in constant space and linear time (with a NFA/DFA).
+  - Who uses it?
 
 
 Proprietary / non-open-source: Google's BCL
@@ -97,20 +103,6 @@ Proprietary / non-open-source: Google's BCL
 [Ruby]: https://www.ruby-lang.org/en/
 [Tcl]: https://en.wikipedia.org/wiki/Tcl
 
-
-
-<!--
-
-### Hill I Will Die On: Non-Turing-Complete Config Languages Have No Useful Engineering Properties
-
-* Side effects are the thing that matter, not computation.
-  * TODO: comment links
-
-* Analogy: a language being context-free has no useful engineering properties.  If you think that is true, then you probably misunderstand what context-free means.
-  * In contrast, a language being regular has a very useful engineering property: it can be recognized with a NFA or DFA: in constant space and in O(N) time, where N is the input length.
-  * All "real" parser generators have holes that make them
-
--->
 
 ## Links
 
