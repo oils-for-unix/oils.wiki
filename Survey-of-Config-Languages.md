@@ -12,7 +12,6 @@ Config languages let you provide parameters to software, usually at runtime.  Fo
 
 This page is **editable**, so feel free to add links below. 
 
-Related surveys: [[Alternative Shells]] / [[Alternative Regex Syntax]]
 
 ## Languages For String Data
 
@@ -106,3 +105,13 @@ Distro:
   * All "real" parser generators have holes that make them
 
 -->
+
+## Links
+
+* Related surveys
+  * [[Alternative Shells]]
+  * [[Alternative Regex Syntax]]
+* Notes on Oil: [[Config Dialect]] / [[Hay]]
+
+
+
