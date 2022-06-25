@@ -9,6 +9,12 @@ Config languages let you provide parameters to software, usually at runtime.  Fo
 - What kind of container or VM should a program run in?
 - How should a program be scheduled?  (both locally and remotely)
 
+This page is organized by least expressive (languages for string data) to most expressive (using general-purpose languages for configuration).
+
+Oil is on the right of that spectrum: [Hay Ain't YAML - Custom Languages for Unix Systems][hay-doc].  It's the only config language embedded in a shell!  It uses a staged evaluation model.
+
+[hay-doc]: https://www.oilshell.org/release/latest/doc/hay.html
+
 
 This page is **editable**, so feel free to add links below. 
 
@@ -42,7 +48,8 @@ These languages allow you to express structured and dynamically typed data, but 
 
 ## Programmable String-ish Languages
 
-- [Go templates](https://pkg.go.dev/text/template) can be used to generate variants of a [YAML][] file.
+- [Go templates](https://pkg.go.dev/text/template) are for arbitrary text and HTML.
+  - They are often used to generate variants of a [YAML][] file.
 - M4 is used by autotools to generate shell and Make.
 - CMake generates Make and Ninja files.
 
@@ -78,11 +85,9 @@ Proprietary / non-open-source: Google's BCL
 [Dhall]: https://dhall-lang.org/
 
 
-
 ## Internal DSLs - Using a General Purpose Language for Configuration
 
-- [Hay](https://www.oilshell.org/release/latest/doc/hay.html)
- -- the only one that's embedded in a shell!
+- [Hay Ain't YAML - Custom Languages for Unix Systems][hay-doc].  The only config language that's embedded in a shell!  It uses a staged evaluation model.
 - [G-Expressions](https://guix.gnu.org/manual/en/html_node/G_002dExpressions.html) in Guile Scheme are used by the [Guix](https://guix.gnu.org/) distro
 - [Ruby][] blocks in Vagrant, Rake, etc.
 - [Tcl][] commands can also be used to define data.
