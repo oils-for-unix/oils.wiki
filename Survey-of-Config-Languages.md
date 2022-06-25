@@ -1,18 +1,17 @@
 ## What is a "Config Language"?  What Belongs on this Page?
 
-Config languages let users provide parameters to software, usually at runtime.  For example:
+Config languages let you provide parameters to software, usually at runtime.  For example:
 
-- What port should a web server listen on?
-- What optimization level should we pass to the compiler?  `-O0` for debug builds, or `-O2` for release?
+- What flags should we pass to an executable?
+  - What port should a web server listen on?  e.g. `--port 8080`
+  - What optimization level should we pass to the compiler?  `-O0` for debug builds, or `-O2` for release?
+- What environment variables?
+  - PATH, PYTHONPATH, etc.
 - What kind of container or VM should a program run in?
 
-This page is **editable**, so feel free to add links below.
+This page is **editable**, so feel free to add links below. 
 
 Related surveys: [[Alternative Shells]] / [[Alternative Regex Syntax]]
-
-## Programmable Internal DSLs
-
-- Hay -- the only one that's embedded in a shell!
 
 
 ## String-ish, Data-Only Languages
@@ -41,25 +40,43 @@ https://toml.io/en/
 
 ## Programmable String-ish Languages
 
-Often used for metaprogramming
-
-- Go templates.
+- [Go templates](https://pkg.go.dev/text/template) are used with YAML.
 - M4 is used by autotools.
-- CMake is used to generate Make and Ninja files.
+- CMake generates Make and Ninja files.
 
 ## Programmable Typed Data
 
-- UCL -- influenced on Nginx config
-- HCL -- Hashicorp Configuration Language, used by Terraform for AWS.  Similar to UCL.
-- [UCG](https://ucg.marzhillstudios.com/) -- Universal Grammar for Configuration.
+- [UCL][] -- influenced by Nginx config
+- [HCL][] -- Hashicorp Configuration Language, used by Terraform for AWS.  Similar to UCL.
+- [UCG][] -- Universal Grammar for Configuration.
   - It's designed to solve the "templating" problem for JSON, YAML, etc.
   - Who uses it?
-- Nix expressions
-- Guile Scheme and GObjects
-- Cue, Jsonnet, Starklark
-- Dhall
+- [Jsonnet](https://jsonnet.org/) - *The Data Templating Language*.
+- [Starlark][]
+- [Cue][]
+- [Dhall][]
 
 - Proprietary / non-open-source: Google's BCL
+
+[UCL]: https://github.com/vstakhov/libucl
+[HCL]: https://github.com/hashicorp/hcl
+[UCG]: https://ucg.marzhillstudios.com/
+[Starlark]: https://github.com/bazelbuild/starlark
+[Cue]: https://cuelang.org/
+[Dhall]: https://dhall-lang.org/
+
+
+Distro:
+
+- Nix Expressions
+- Guile Scheme and GObjects
+
+## Programmable Internal DSLs
+
+- [Hay][] -- the only one that's embedded in a shell!
+- Ruby-like blocks in Vagrant, Rake, etc.
+
+[Hay]: https://www.oilshell.org/release/latset/doc/hay.html
 
 
 ### Hill I Will Die On: Non-Turing-Complete Config Languages Have No Useful Engineering Properties
