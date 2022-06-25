@@ -1,19 +1,9 @@
-## Slogans
+This is now [[Hay]]
+
+
+## More Slogans
 
 - *YAML Is a Really Bad Syntax for a Shell Script*
-- *Oil Adds the Missing Declarative Part to Shell*
-- The COWS Pattern: *Configuration in Oil Without Side Effects* (or sometimes WITH side effects!)
-  - (Turing completeness and side effects are confused, e.g. by Dhall)
-
-## File Extension
-
-- `.hay` ?  Hay Ain't YAML
-
-## Design Questions
-
-- Do we need nested definitions of "hay" procs?  Dialects within dialects?
-  - or is it a flat namespace?
-  - or a compromise is that it can be nested, but the **evaluation** can be flat
 
 
 ## Use Cases 
