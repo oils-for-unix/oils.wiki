@@ -13,8 +13,7 @@ This page is **editable**, so feel free to add links below.
 
 Related surveys: [[Alternative Shells]] / [[Alternative Regex Syntax]]
 
-
-## String-ish, Data-Only Languages
+## Data Languages For Strings
 
 - The informal [INI file format](https://en.wikipedia.org/wiki/INI_file) expresses key-value pairs in sections.
   - It's used by git for `.git/config`, and I believe Mercurial.
@@ -55,7 +54,7 @@ https://toml.io/en/
 - [Cue][]
 - [Dhall][]
 
-- Proprietary / non-open-source: Google's BCL
+Proprietary / non-open-source: Google's BCL
 
 [UCL]: https://github.com/vstakhov/libucl
 [HCL]: https://github.com/hashicorp/hcl
