@@ -83,7 +83,7 @@ Proprietary / non-open-source: Google's BCL
 
 - [Hay](https://www.oilshell.org/release/latest/doc/hay.html)
  -- the only one that's embedded in a shell!
-- [G-Expressions](https://guix.gnu.org/manual/en/html_node/G_002dExpressions.html) in Guile Scheme are used by the [Guix](https://guix.org) package manager
+- [G-Expressions](https://guix.gnu.org/manual/en/html_node/G_002dExpressions.html) in Guile Scheme are used by the [Guix](https://guix.gnu.org/) distro
 - [Ruby][] blocks in Vagrant, Rake, etc.
 - [Tcl][] commands can also be used to define data.
   - [Data Definition and Code Generation in Tcl](https://trs.jpl.nasa.gov/bitstream/handle/2014/7660/03-1728.pdf) (2003, PDF)
