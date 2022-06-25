@@ -35,8 +35,11 @@ Related surveys: [[Alternative Shells]] / [[Alternative Regex Syntax]]
 These languages allow you to express structured and dynamically typed data, but they aren't programmable.  
 
 - [JSON](https://www.json.org/json-en.html) is derived from JavaScript, but it's now available in almost every language.  It's used by node.js in `package.json`.
+  * *JavaScript Object Notation is a lightweight data-interchange format. It is easy for humans to read and write. It is easy for machines to parse and generate.*
 - [TOML](https://toml.io/en/) looks like an .INI file, but it has JSON-like types.  It's used by Rust in `Cargo.toml`.
+  * *A config file format for humans.  TOML aims to be a minimal configuration file format that's easy to read due to obvious semantics.*
 - [sdlang](https://sdlang.org/) -- appears to be used by Oracle, Bank of America, etc.?
+  * *SDLang is a simple and concise way to textually represent data. It has an XML-like structure – tags, values and attributes – which makes it a versatile choice for data serialization, configuration files, or declarative languages. Its syntax was inspired by the C family of languages*
 
 ## Programmable String-ish Languages
 
