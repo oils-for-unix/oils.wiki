@@ -20,7 +20,7 @@ Related surveys: [[Alternative Shells]] / [[Alternative Regex Syntax]]
   - It's used by git for `.git/config`, and I believe Mercurial.
 - [XML][] started as a document language
   - But it's often used in IDE "project files", like Eclipse and Visual Studio.
-  - [XML][] has tags and attributes, but no arrays, integers, or booleans.
+  - It has a model of tags and attributes, but no arrays, integers, or booleans.
 - [YAML](https://yaml.org/) is (surprisingly) the de facto control plane language of the cloud.
   - Although it has JSON-like types, it's arguably string-ish because it has type confusion, e.g. the boolean `no` vs the string `"no"`.
   - Almost all continuous integration / build services use it: sourcehut, Gitlab CI, Github Actions, Circle CI, Travis CI, etc.
