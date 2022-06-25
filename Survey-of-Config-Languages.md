@@ -23,10 +23,13 @@ This page is **editable**, so feel free to add links below.  And feel free to ad
 
 - The informal [INI file format](https://en.wikipedia.org/wiki/INI_file) expresses key-value pairs in sections.
   - It's used by git for `.git/config`, and I believe Mercurial.
+  - the [Desktop Entry Specification](https://specifications.freedesktop.org/desktop-entry-spec/latest/ar01s03.html) is a widely used formal extension; particularly note [locale strings](https://specifications.freedesktop.org/desktop-entry-spec/latest/ar01s05.html).
 - [XML][] started as a document language
   - But it's often used in IDE "project files", like Eclipse and Visual Studio.
   - It has a model of tags and attributes, but no arrays, integers, booleans, etc.
+    - But if an [XML schema](https://en.wikipedia.org/wiki/XML_Schema_(W3C)) is specified, it may provide such features.
 - [YAML][] is (surprisingly) the de facto control plane language of the cloud!
+  - Since it also supports object serialization, unsafe deserialization is possible.
   - Although it has JSON-like types, it's arguably string-ish because it has type confusion, e.g. the boolean `no` vs the string `"no"`.
   - Almost all continuous integration / build services use it: sourcehut, Gitlab CI, Github Actions, Circle CI, Travis CI, etc.
   - Google App Engine uses it for `app.yaml`
