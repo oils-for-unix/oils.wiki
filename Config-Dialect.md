@@ -1,12 +1,8 @@
 This is now [[Hay]]
 
 
-## More Slogans
 
-- *YAML Is a Really Bad Syntax for a Shell Script*
-
-
-## Use Cases 
+## Use Cases for Hay
 
 Each one is a mix of declarative (key-value pairs) and imperative (shell code)
 
