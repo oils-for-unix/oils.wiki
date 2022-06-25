@@ -69,7 +69,7 @@ These languages allow you to express structured and dynamically typed data, but 
   - *Starlark is a [dialect of Python] intended for use as a configuration language. It was designed for the [Bazel](https://bazel.build/) build system*
 - [Cue][]
   - *Validate, define, and use dynamic and text-based data*
-  - [The Logic of CUE](https://cuelang.org/docs/concepts/logic/)
+  - [The Logic of CUE](https://cuelang.org/docs/concepts/logic/) -- *Types are Values; The Value Lattic*
   - [CUE History](https://cuelang.org/docs/about/#history) -- *Although it is a very different language, the roots of CUE lie in GCL, the dominant configuration language in use at Google. It was originally designed to configure Borg, the predecessor of Kubernetes.*
 - [Dhall][]
   - *Dhall is a [programmable configuration language](https://docs.dhall-lang.org/discussions/Programmable-configuration-files.html#) that you can think of as: JSON + functions + types + imports*
