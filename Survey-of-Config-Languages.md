@@ -70,6 +70,9 @@ These languages allow you to express structured and dynamically typed data, but 
   - *Templates can be difficult to manage without introducing hard to see errors in the serialization format they are generating. Most templating engines aren't aware of the format they are templating*
   - Who uses it?
 - [Nix Expression Language](https://nixos.wiki/wiki/Nix_Expression_Language) is used to write Nix package definitions.
+- [Nickel](https://nickel-lang.org/) -- influenced by Nix, but it's independent of an application.
+  - *Write complex configurations. Modular, correct and boilerplate-free*
+  - *Merge; Verify & Validate; Reuse*
 - [Jsonnet](https://jsonnet.org/) - *The Data Templating Language*.
   - *Generate config data; Side-effect free; Organize, simplify, unify; Manage sprawling config*
 - [Starlark][]
