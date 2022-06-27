@@ -50,6 +50,7 @@ test/spec-cpp.sh run-with-osh-eval smoke -r 0 -v  # as above
 test/spec-cpp.sh all  # run all OSH tests with C++
 
 test/lint.sh format-oil  # reformat the C++ code.  'git diff' to see the result.
+                         # requires Clang from soil/deps-binary.sh download-clang
 ```
 
 ## mycpp
