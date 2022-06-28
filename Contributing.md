@@ -199,9 +199,12 @@ The general rule is to **follow existing style**.  (TODO: Should we use an auto-
 - C code generally follows Python style (except 2 space indents?)
 - C++ is formated with `clang-format` -- see `test/lint.sh`
 
-OPy Compiler
-------------
+Code Overviews
+--------------
 
-See [opy/README.md](https://github.com/oilshell/oil/blob/master/opy/README.md).  (Note: this will be obsolete when `oil-native` is done.)
+- See [README.md](https://github.com/oilshell/oil/blob/master/README.md)
+- <https://www.oilshell.org/release/latest/pub/metrics.wwz/line-counts/overview.html>
+- <https://www.oilshell.org/release/latest/pub/metrics.wwz/line-counts/for-translation.html>
+
 
 
