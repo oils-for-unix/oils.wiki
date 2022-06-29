@@ -62,7 +62,7 @@ ninja mycpp-all  # run big mycpp-examples test matrix
 
 ninja -j 1 mycpp-all  # run serially to isolate last failure
 
-ninja -t targets all  # list hundreds of targets (variants).  Use with grep.
+ninja -t targets all | sort  # list hundreds of targets (variants).  Use with grep.
 
 ./TASK.sh list  # list unit tests managed by Ninja
 
