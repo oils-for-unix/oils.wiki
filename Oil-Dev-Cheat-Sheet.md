@@ -43,8 +43,6 @@ ninja _bin/cxx-dbg/osh_eval  # just compile, don't translate
 
 ninja _bin/cxx-opt/osh_eval.stripped  # compile optimized build
 
-# NOTE: we should unify everything with Ninja, see bug #1173 
-
 build/native.sh compile-quickly  # compile quickly with a copy of Clang
 
 test/spec-cpp.sh run-with-osh-eval smoke  # run a single suite against oil-native
