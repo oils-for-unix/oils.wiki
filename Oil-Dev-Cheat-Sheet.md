@@ -70,6 +70,8 @@ test/cpp-unit.sh all
 
 _test/bin/examples/parse.asan  # run a test directly
 BENCHMARK=1 _test/bin/examples/parse.opt  # benchmark it
+PYTHONPATH=. mycpp/examples/parse.py
+
 
 # Run a Ninja task.  The task file is "demanded" to run the examples/length.py file.
 # TODO: the dependencies are a little weird here
