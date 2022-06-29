@@ -68,9 +68,9 @@ ninja mycpp-all  # run big mycpp-examples test matrix
 # run 3 unit tests that aren't in Ninja.  We don't have fine-grained deps yet.
 test/cpp-unit.sh all  
 
-_test/bin/examples/parse.asan  # run a test directly
-BENCHMARK=1 _test/bin/examples/parse.opt  # benchmark it
-PYTHONPATH=. mycpp/examples/parse.py
+PYTHONPATH=. mycpp/examples/parse.py      # run python example directly
+_test/bin/examples/parse.asan             # run C++ translation
+BENCHMARK=1 _test/bin/examples/parse.opt  # run optimized binary in benchmark mode
 
 
 # Run a Ninja task.  The task file is "demanded" to run the examples/length.py file.
