@@ -68,20 +68,15 @@ ninja mycpp-all  # run big mycpp-examples test matrix
 # run 3 unit tests that aren't in Ninja.  We don't have fine-grained deps yet.
 test/cpp-unit.sh all  
 
+_test/bin/examples/parse.asan  # run a test directly
+BENCHMARK=1 _test/bin/examples/parse.opt  # benchmark it
+
 # Run a Ninja task.  The task file is "demanded" to run the examples/length.py file.
 # TODO: the dependencies are a little weird here
 
 rm _test/tasks/test/length.py.task.txt
 ninja _test/tasks/test/length.py.task.txt
 ```
-
-### Wart: Run Scripts From Repo Root, Except for `mycpp`
-
-- You should generally run `test/spec.sh smoke`, not `cd test; ./spec.sh smoke`.  The latter will **not** work!
-- However `mycpp` is unfortunately an exception!
-  - You should do `cd mycpp; ./build.sh all-ninja`
-
-
 
 Related:
 
@@ -90,5 +85,4 @@ Related:
 - [[Oil Dev Tips]]
 - [[Compiler Engineer Job]]
 - [[Where Contributors Have Problems]]
-
 
