@@ -73,8 +73,8 @@ ninja -t targets all | sort  # list hundreds of targets (variants).  Use with gr
 test/cpp-unit.sh all  
 
 PYTHONPATH=. mycpp/examples/parse.py      # run python example directly
-_test/bin/examples/parse.asan             # run C++ translation
-BENCHMARK=1 _test/bin/examples/parse.opt  # run optimized binary in benchmark mode
+_test/bin/examples-mycpp/parse.asan             # run C++ translation
+BENCHMARK=1 _test/bin/examples-mycpp/parse.opt  # run optimized binary in benchmark mode
 
 
 # Run a Ninja task.  The task file is "demanded" to run the examples/length.py file.
