@@ -70,7 +70,8 @@ ninja -t targets all | sort  # list hundreds of targets (variants).  Use with gr
 ./TASK.sh mycpp-gc_heap_test.debug
 
 # run 3 unit tests that aren't in Ninja.  We don't have fine-grained deps yet.
-test/cpp-unit.sh all  
+test/cpp-unit.sh all    # or cpp-unit-tests
+asdl/test.sh gc-test    # test on GC
 
 PYTHONPATH=. mycpp/examples/parse.py      # run python example directly
 _test/bin/examples-mycpp/parse.asan             # run C++ translation
