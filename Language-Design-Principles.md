@@ -51,6 +51,8 @@ Oil is less constrained by compatibility, although there is still some considera
 ## General Principles
 
 - Every Feature Should Have **Predictable, Linear Performance** (extended globs break this rule with backtracking, so they're in OSH but not Oil)
+- **Failures** should not be ignored.
+  - Example: in bash, when evaluating `strftime` in printf strings like `%(%Y)T`, if the result overflows a 128 byte buffer, it's silently truncated!
 - **Syntax and Semantics Should Correspond**
   - The same semantics should use the same syntax
   - Different semantics should use different syntax
