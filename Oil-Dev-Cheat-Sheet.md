@@ -50,8 +50,6 @@ asdl/test.sh unit
 cpp/test.sh unit
 
 
-build/native.sh compile-quickly  # compile quickly with a copy of Clang
-
 test/spec-cpp.sh run-with-osh-eval smoke  # run a single suite against oil-native
 
 test/spec-cpp.sh run-with-osh-eval smoke -r 0 -v  # as above
@@ -68,17 +66,23 @@ build/native.sh clean  # remove files created by build/dev.sh oil-cpp
 ## mycpp
 
 ```
+ninja -t targets all | sort  # list hundreds of targets (variants).  Use with grep.
+
 ninja mycpp-all  # run big mycpp-examples test matrix
 
 ninja -j 1 mycpp-all  # run serially to isolate last failure
 
-ninja -t targets all | sort  # list hundreds of targets (variants).  Use with grep.
+PYTHONPATH=. mycpp/examples/parse.py           # run python example directly
+_bin/cxx-asan/mycpp-examples/parse             # run C++ translation
+BENCHMARK=1 _bin/cxx-opt/mycpp-examples/parse  # run optimized binary in benchmark mode
 
-mycpp/test.sh unit  # run unit tests
 
-PYTHONPATH=. mycpp/examples/parse.py      # run python example directly
-_test/bin/examples-mycpp/parse.asan             # run C++ translation
-BENCHMARK=1 _test/bin/examples-mycpp/parse.opt  # run optimized binary in benchmark mode
+mycpp/test.sh unit  # run all mycpp unit tests
+
+_bin/cxx-testgc/mycpp-unit/gc_stress_test               # run an individual test
+_bin/cxx-testgc/mycpp-unit/gc_stress_test -t test_foo   # run an individual case (greatest.h supports -t)
+
+
 
 
 # Run a Ninja task.  The task file is "demanded" to run the examples/length.py file.
@@ -89,12 +93,6 @@ ninja _test/tasks/test/length.py.task.txt
 ```
 
 
-TODO: move test binaries into variant dirs so this works:
-
-```
-_bin/cxx-testgc/unit/mycpp/gc_stress_test  # run an individual test
-_bin/cxx-testgc/unit/mycpp/gc_stress_test -t test_foo  # run an individual case
-```
 
 
 
