@@ -20,6 +20,8 @@ test/spec.sh smoke -r 0 -v  # run a single test
 test/spec.sh osh-all  # run all OSH spec tests
 
 test/spec.sh oil-all  # run all Oil spec tests
+
+build/dev.sh clean  # remove files created by build/dev.sh all
 ```
 
 ## Static Checks
@@ -53,7 +55,10 @@ test/spec-cpp.sh all  # run all OSH tests with C++
 
 test/lint.sh format-oil  # reformat the C++ code.  'git diff' to see the result.
                          # requires Clang from soil/deps-binary.sh download-clang
+
+build/native.sh clean  # remove files created by build/dev.sh oil-cpp
 ```
+
 
 ## mycpp
 
