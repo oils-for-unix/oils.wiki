@@ -45,6 +45,11 @@ ninja _bin/cxx-dbg/osh_eval  # just compile, don't translate
 
 ninja _bin/cxx-opt/osh_eval.stripped  # compile optimized build
 
+# run unit tests in these dirs
+asdl/test.sh unit
+cpp/test.sh unit
+
+
 build/native.sh compile-quickly  # compile quickly with a copy of Clang
 
 test/spec-cpp.sh run-with-osh-eval smoke  # run a single suite against oil-native
@@ -69,14 +74,7 @@ ninja -j 1 mycpp-all  # run serially to isolate last failure
 
 ninja -t targets all | sort  # list hundreds of targets (variants).  Use with grep.
 
-# run unit tests
-asdl/test.sh unit
-cpp/test.sh unit
-mycpp/test.sh unit
-
-_bin/cxx-testgc/unit/mycpp/gc_stress_test  # run an individual test
-_bin/cxx-testgc/unit/mycpp/gc_stress_test -t test_foo  # run an individual case
-
+mycpp/test.sh unit  # run unit tests
 
 PYTHONPATH=. mycpp/examples/parse.py      # run python example directly
 _test/bin/examples-mycpp/parse.asan             # run C++ translation
@@ -89,6 +87,16 @@ BENCHMARK=1 _test/bin/examples-mycpp/parse.opt  # run optimized binary in benchm
 rm _test/tasks/test/length.py.task.txt
 ninja _test/tasks/test/length.py.task.txt
 ```
+
+
+TODO: move test binaries into variant dirs so this works:
+
+```
+_bin/cxx-testgc/unit/mycpp/gc_stress_test  # run an individual test
+_bin/cxx-testgc/unit/mycpp/gc_stress_test -t test_foo  # run an individual case
+```
+
+
 
 Related:
 
