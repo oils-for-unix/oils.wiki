@@ -31,6 +31,8 @@ Though I think we would still want something like Zephyr ASDL for algebraic data
 
 [You Can't Write a Portable POSIX Shell in Portable Go](https://lobste.rs/s/77nu3d/oil_s_parser_is_160x_200x_faster_than_it_was#c_nrd35t) due to its threaded runtime, and the fact that it doesn't use libc.  It doesn't necessarily mean Go is a bad choice, but it will cause more work.
 
+Related comment and discussion about fork and threads: https://news.ycombinator.com/item?id=31741222
+
 ## Why Not Rust?
 
 I think Rust is promising in general, and it's obviously possible with enough effort.
