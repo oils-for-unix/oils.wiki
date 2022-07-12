@@ -46,8 +46,7 @@ Related: [[Patterns and Anti-Patterns]]
 - The OS process is the only software abstraction with **hardware support** (the MMU)
 - *Unix Is Equally Inconvenient For Everyone, and That's a Feature* -- https://old.reddit.com/r/ProgrammingLanguages/comments/s7shox/why_static_languages_suffer_from_complexity/htep2dm/
 - *Processes and Files Are Better Than The Wrong Abstraction*.  Software complexity is related to superfluous abstractions that don't compose (e.g. Docker).  Restoring the simplicity of "code and data" to distributed systems.
-
-
+- Interchange formats (JSON/TSV/HTML) over the network / on disk are **primary**; in-memory representations (struct/classes) are **secondary**.   Most programmers think the opposite, but that's a bias caused by the work they do.
 
 
 ### Interactive Shell Slogans
