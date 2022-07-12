@@ -27,7 +27,7 @@ Related: [[Patterns and Anti-Patterns]]
 - **When Models and Reality Collide, Reality Wins** <https://lobste.rs/s/9rrxbh/on_types#c_qanywm>
 - **New Unix Sludge Is Worse Than Old Sludge** <https://www.oilshell.org/blog/2021/07/blog-backlog-1.html#slogans>
 - [Kubernetes is Our Generation's Multics](http://www.oilshell.org/blog/2021/07/blog-backlog-2.html)
-- *The Stuff That Happens Betweewn fork() and exec() is Very Important*
+- *The Stuff That Happens Between fork() and exec() is Very Important*
   - It's where pipelines happen
   - It's where containers happen (and traditional dropping of privileges)
   - Contrast with: Windows, and Virtual Machines.  They're TOO sandboxed.  You want a mix of isolation and sharing.
@@ -37,6 +37,7 @@ Related: [[Patterns and Anti-Patterns]]
   - this is the rule of representation applies to distributed systems.
   - *data over code; stateless over stateful, explicit state over implicit state * (Urbit)
 - *Protocols and Interchange Formats Over In-Memory Data* !
+  - JSON/TSV/HTML over the network / on disk are **primary**; in-memory representations (struct/classes) are **secondary**.   Most programmers think the opposite, but that's a bias caused by the work they do.
   - HTML can be processed with DOM or SAX, etc.  
   - ditto for JSON and jq -- it can cut things down to size first
   - or grep on QTT
@@ -46,7 +47,6 @@ Related: [[Patterns and Anti-Patterns]]
 - The OS process is the only software abstraction with **hardware support** (the MMU)
 - *Unix Is Equally Inconvenient For Everyone, and That's a Feature* -- https://old.reddit.com/r/ProgrammingLanguages/comments/s7shox/why_static_languages_suffer_from_complexity/htep2dm/
 - *Processes and Files Are Better Than The Wrong Abstraction*.  Software complexity is related to superfluous abstractions that don't compose (e.g. Docker).  Restoring the simplicity of "code and data" to distributed systems.
-- Interchange formats (JSON/TSV/HTML) over the network / on disk are **primary**; in-memory representations (struct/classes) are **secondary**.   Most programmers think the opposite, but that's a bias caused by the work they do.
 
 
 ### Interactive Shell Slogans
