@@ -61,22 +61,6 @@ These languages allow you to express structured and dynamically typed data, but 
 
 ## Programmable Typed Data
 
-- [UCL][] (Universal Configuration Language)
-  - *UCL is heavily infused by [nginx](https://en.wikipedia.org/wiki/Nginx) configuration as the example of a convenient configuration system. However, UCL is fully compatible with JSON format and is able to parse json files.*
-  - Who uses it?
-- [HCL][] (Hashicorp Configuration Language) is used by Terraform for AWS.  Similar to UCL.
-  - *HCL is a toolkit for creating structured configuration languages that are both human- and machine-friendly, for use with command-line tools. Although intended to be generally useful, it is primarily targeted towards devops tools, servers, etc.*
-- [UCG][] (Universal Grammar for Configuration) is designed to solve the "templating" problem for JSON, YAML, etc.
-  - *Templates can be difficult to manage without introducing hard to see errors in the serialization format they are generating. Most templating engines aren't aware of the format they are templating*
-  - Who uses it?
-- [Nix Expression Language](https://nixos.wiki/wiki/Nix_Expression_Language) is used to write Nix package definitions.
-- [Nickel](https://nickel-lang.org/) -- influenced by Nix, but it's independent of an application.
-  - *Write complex configurations. Modular, correct and boilerplate-free*
-  - *Merge; Verify & Validate; Reuse*
-- [Jsonnet](https://jsonnet.org/) - *The Data Templating Language*.
-  - *Generate config data; Side-effect free; Organize, simplify, unify; Manage sprawling config*
-- [Starlark][]
-  - *Starlark is a [dialect of Python] intended for use as a configuration language. It was designed for the [Bazel](https://bazel.build/) build system*
 - [Cue][]
   - *Validate, define, and use dynamic and text-based data*
   - [The Logic of CUE](https://cuelang.org/docs/concepts/logic/) -- *Types are Values; The Value Lattic*
@@ -88,6 +72,23 @@ These languages allow you to express structured and dynamically typed data, but 
     - Unconstrained side effects are the thing that matter for configuration, not computation.
     - Analogy: a language being context-free has no useful engineering properties.  But being regular has a very useful engineering property: it can be recognized in constant space and linear time (with a NFA/DFA).
   - Who uses it?
+- [HCL][] (Hashicorp Configuration Language) is used by Terraform for AWS.  Similar to UCL.
+  - *HCL is a toolkit for creating structured configuration languages that are both human- and machine-friendly, for use with command-line tools. Although intended to be generally useful, it is 
+- [Jsonnet](https://jsonnet.org/) - *The Data Templating Language*.
+  - *Generate config data; Side-effect free; Organize, simplify, unify; Manage sprawling config*
+- [Nickel](https://nickel-lang.org/) -- influenced by Nix, but it's independent of an application.
+  - *Write complex configurations. Modular, correct and boilerplate-free*
+  - *Merge; Verify & Validate; Reuse*
+- [Nix Expression Language](https://nixos.wiki/wiki/Nix_Expression_Language) is used to write Nix package definitions.
+- [Starlark][]
+  - *Starlark is a [dialect of Python] intended for use as a configuration language. It was designed for the [Bazel](https://bazel.build/) build system*
+- [UCG][] (Universal Grammar for Configuration) is designed to solve the "templating" problem for JSON, YAML, etc.
+  - *Templates can be difficult to manage without introducing hard to see errors in the serialization format they are generating. Most templating engines aren't aware of the format they are templating*
+  - Who uses it?
+- [UCL][] (Universal Configuration Language)
+  - *UCL is heavily infused by [nginx](https://en.wikipedia.org/wiki/Nginx) configuration as the example of a convenient configuration system. However, UCL is fully compatible with JSON format and is able to parse json files.*
+  - Who uses it?
+primarily targeted towards devops tools, servers, etc.*
 
 
 Proprietary / non-open-source: Google's BCL
