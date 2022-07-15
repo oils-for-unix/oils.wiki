@@ -63,7 +63,7 @@ These languages allow you to express structured and dynamically typed data, but 
 
 - [Cue][]
   - *Validate, define, and use dynamic and text-based data*
-  - [The Logic of CUE](https://cuelang.org/docs/concepts/logic/) -- *Types are Values; The Value Lattic*
+  - [The Logic of CUE](https://cuelang.org/docs/concepts/logic/) -- *Types are Values; The Value Lattice*
   - [CUE History](https://cuelang.org/docs/about/#history) -- *Although it is a very different language, the roots of CUE lie in GCL, the dominant configuration language in use at Google. It was originally designed to configure Borg, the predecessor of Kubernetes.*
   - Who uses it?
 - [Dhall][]
