@@ -95,12 +95,9 @@ One answer here: https://lobste.rs/s/e6u4zi/garbage_collected_heap_c_shaped_like
 
 ## Why Not Rewrite the Oil Interpreter in RPython, and generate C without a JIT?
 
-It's possible this would work, but it's much less straightforward than what we're doing.  As far as I understand, building PyPy with RPython can take HOURS.  There is a lot of fancy type inference going on.  In contrast, translating and building `oil-native` with a C++ compiler takes 30 seconds!
+EDIT: It's possible that this would work, we have done an experiment along these lines
 
-Also my understanding is that RPython is a relatively unpleasant C-like language which just happens to have Python syntax.  It is very low level and explicit.
-
-Whereas our MyPy / Zephyr ASDL dialect is a bit like writing OCaml.  It is high level -- it uses strings as Python-like values, not strings as C-like buffers, etc.
-
+It's less straightforward than what we're doing, since it has to infer types at build time
 
 
 ## Links
