@@ -89,7 +89,12 @@ These languages allow you to express structured and dynamically typed data, but 
   - *UCL is heavily infused by [nginx](https://en.wikipedia.org/wiki/Nginx) configuration as the example of a convenient configuration system. However, UCL is fully compatible with JSON format and is able to parse json files.*
   - Who uses it?
 primarily targeted towards devops tools, servers, etc.*
-
+- [ytt](https://carvel.dev/ytt) (YAML Templating Tool)
+  - template and patch YAML and text files using Starlark for flow control
+  - modular, hermetic, deterministic, side-effect free
+  - guaranteed valid YAML output (handles value escaping and indentation); aware of YAML structure
+  - Who uses it?
+    - originally designed by VMware for Carvel — packaging, distribution, and deployment for Kubernetes
 
 Proprietary / non-open-source: Google's BCL
 
