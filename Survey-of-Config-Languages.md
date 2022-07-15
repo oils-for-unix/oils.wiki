@@ -93,12 +93,12 @@ primarily targeted towards devops tools, servers, etc.*
 
 Proprietary / non-open-source: Google's BCL
 
-[UCL]: https://github.com/vstakhov/libucl
-[HCL]: https://github.com/hashicorp/hcl
-[UCG]: https://ucg.marzhillstudios.com/
-[Starlark]: https://github.com/bazelbuild/starlark
 [Cue]: https://cuelang.org/
 [Dhall]: https://dhall-lang.org/
+[HCL]: https://github.com/hashicorp/hcl
+[Starlark]: https://github.com/bazelbuild/starlark
+[UCG]: https://ucg.marzhillstudios.com/
+[UCL]: https://github.com/vstakhov/libucl
 
 
 ## Internal DSLs in General Purpose Languages
