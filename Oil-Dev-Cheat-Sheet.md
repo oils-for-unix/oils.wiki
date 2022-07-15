@@ -57,6 +57,11 @@ test/spec-cpp.sh run-with-osh-eval smoke  # run a single suite against oil-nativ
 
 test/spec-cpp.sh run-with-osh-eval smoke -r 0 -v  # as above
 
+test/spec-cpp.sh run-with-osh-eval smoke -r 0 -p > _tmp/0.sh
+_bin/cxx-dbg/osh_val _tmp/0.sh
+
+
+
 test/spec-cpp.sh all  # run all OSH tests with C++
 
 test/lint.sh format-oil  # reformat the C++ code.  'git diff' to see the result.
