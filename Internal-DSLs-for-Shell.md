@@ -60,6 +60,8 @@ Every language seems to have an internal DSL for shell commands.  This approach 
 
 [[HSH in Haskell|https://github.com/jgoerzen/hsh/wiki]] -- *HSH is designed to let you mix and match shell expressions with Haskell programs.*
 
+[[shh in Haskell|https://github.com/luke-clifton/shh/tree/master/shh]] -- *Enables convenient shell-like programming in Haskell. Also wraps GHCi (Haskell's REPL) to act as an alternative shell. The README also discusses other, similar, projects in Haskell*
+
 [[Caml-Shcaml: an OCaml Library for Unix Shell Programming|https://scholar.google.com/scholar?cluster=16784460611035264561&hl]]
 
 [[janestreet/shexp|https://github.com/janestreet/shexp]] -- *Shexp is composed of two parts: a library providing a process monad for shell scripting in OCaml as well as a simple s-expression based shell interpreter. Both provide good debugging support.*
