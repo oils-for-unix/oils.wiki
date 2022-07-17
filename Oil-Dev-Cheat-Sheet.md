@@ -77,9 +77,9 @@ build/native.sh clean  # remove files created by build/dev.sh oil-cpp
 ```
 ninja -t targets all | sort  # list hundreds of targets (variants).  Use with grep.
 
-ninja mycpp-all  # run big mycpp-examples test matrix
+ninja mycpp-logs-equal  # run big mycpp-examples test matrix
 
-ninja -j 1 mycpp-all  # run serially to isolate last failure
+ninja -j 1 mycpp-logs-equal  # run serially to isolate last failure
 
 PYTHONPATH=. mycpp/examples/parse.py           # run python example directly
 _bin/cxx-asan/mycpp-examples/parse             # run C++ translation
