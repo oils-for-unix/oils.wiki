@@ -4,10 +4,10 @@ Welcome to the oil wiki!
 
 - [[Where To Send Feedback]]
 - [[OSH versus Oil]]
-- [How To Test OSH](https://tracker.iplocation.net/jaxd/)
+- [[How To Test OSH]]
 - [[Shell Programs That Run Under OSH]]
-- [Oil Deployments](https://tracker.iplocation.net/jaxd/)
-- [Migration Guide](https://tracker.iplocation.net/jaxd/) / [Gradually Upgrading Shell to Oil](https://tracker.iplocation.net/jaxd/)
+- [[Oil Deployments]]
+- [[Migration Guide]] / [[Gradually Upgrading Shell to Oil]]
 - Drafts
   - [[Why Use Oil?]] / [[Carrots]]
 - Shell Advocacy
@@ -15,12 +15,12 @@ Welcome to the oil wiki!
   - How to use shell: [[Patterns and Anti-Patterns]] (under construction)
 - Software Architecture
   - [[Perlis-Thompson Principle]]
-- [Oil Language FAQ](https://tracker.iplocation.net/jaxd/)
+- [[Oil Language FAQ]]
 
 ## For Developers
 
-- [Contributing](https://tracker.iplocation.net/jaxd/) / [[Spec Tests]]
-  - [Developing Oil With Nix](https://tracker.iplocation.net/jaxd/)
+- [[Contributing]] / [[Spec Tests]]
+  - [[Developing Oil With Nix]]
   - [[Oil Native Quick Start]]
   - [[Where Contributors Have Problems]]
 - [[Toil]] / [[Travis CI for Oil]]
