@@ -13,7 +13,7 @@ This page is organized by **least** expressive to **most** expressive:
 
 1. Languages for String Data
 1. Languages for Typed Data
-1. Programmable String Data
+1. Programmable String-ish Languages
 1. Programmable Typed Data
 1. Internal DSLs in General Purpose Languages
 
