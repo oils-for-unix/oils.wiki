@@ -9,7 +9,15 @@ Config languages let you provide parameters to software, usually at runtime.  Fo
 - What kind of container or VM should a program run in?
 - How should a program be scheduled?  (both locally and remotely)
 
-This page is organized by **least** expressive (languages for string data) to **most** expressive (using general-purpose languages for configuration).  This doesn't imply anything about what solution you should use!
+This page is organized by **least** expressive to **most** expressive:
+
+1. Languages for String Data
+1. Languages for Typed Data
+1. Programmable String Data
+1. Programmable Typed Data
+1. Internal DSLs in General Purpose Languages
+
+This doesn't imply anything about what solution you should use!
 
 Oil is on the right of that spectrum: [Hay Ain't YAML - Custom Languages for Unix Systems][hay-doc].  It's the only config language embedded in a shell!  It uses a staged evaluation model.
 
