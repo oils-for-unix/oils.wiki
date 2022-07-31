@@ -118,6 +118,7 @@ Proprietary / non-open-source: Google's BCL
 - [Hay Ain't YAML - Custom Languages for Unix Systems][hay-doc].  The only config language that's embedded in a shell!  It uses a staged evaluation model.
   - *Oil adds the missing declarative part to shell.*
   - *We need a better control plane language for the cloud.*
+  - *Distributed systems are just code and data / processes and files*.  We avoid introducing concepts that don't compose.
 - [G-Expressions](https://guix.gnu.org/manual/en/html_node/G_002dExpressions.html) in Guile Scheme are used by the [Guix](https://guix.gnu.org/) distro
 - [Ruby][] blocks in Vagrant, Rake, etc.
 - [Tcl][] commands can also be used to define data.
