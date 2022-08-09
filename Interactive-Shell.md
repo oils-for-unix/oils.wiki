@@ -74,6 +74,7 @@
 
 ### Projects
 
+- [haberman/vtparse Terminal Parser](https://github.com/haberman/vtparse)
 - [[AWS Shell – An integrated shell for working with the AWS CLI - Hacker News|https://news.ycombinator.com/item?id=10803698]] 
   - *I'm not sure if this particular tool makes use of it but saws uses the python-prompt-toolkit* - https://github.com/jonathanslenders/python-prompt-toolkit
   - This is interesting, although shoul should interactivity be built into the shell itself.  Programmability of Python is a plus.
