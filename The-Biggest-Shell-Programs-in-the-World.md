@@ -46,6 +46,10 @@ What programs should be listed?  I'm using "biggest" in the sense of **substanti
   * git-completion.bash
   * Docker completion
 * [dyne/Tomb](https://github.com/dyne/Tomb/blob/master/tomb) is a ~3500 line zsh script.
+* [Basalt](https://github.com/hyperupcall/basalt) -- a full-featured package manager in pure Bash (est. ~2021). Although it's only a few thousand lines, there's already a [rich ecosystem](https://github.com/hyperupcall/awesome-basalt) (15+ apps/libs) that includes many thousand more lines. Some _Bash libraries_ include (at various stages of development):
+  * [bash-core](https://github.com/hyperupcall/bash-core), a library for enhancing the `trap` and `shopt` builtins, adding stacktraces, and many essential amenities
+  * [bash-object](https://github.com/hyperupcall/bash-object), a library for constructing arbitrarily nested data structures in pure Bash (nearly 200 tests)
+  * [bash-json](https://github.com/hyperupcall/bash-json), a library for parsing and printing JSON in pure Bash 
 
 ### Links
 
