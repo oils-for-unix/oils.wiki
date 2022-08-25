@@ -42,7 +42,7 @@ build/dev.sh oil-cpp  # translate Python to C++, and compile oil-native
 
 _bin/cxx-dbg/osh_eval -c 'echo hi'  # directly run oil-native
 
-./NINJA_config.py  # generate build.ninja and ./TASK.sh
+./NINJA-config.sh  # generate build.ninja
 
 ninja _bin/cxx-dbg/osh_eval  # just compile, don't translate
 
