@@ -52,6 +52,9 @@ ninja _bin/cxx-opt/osh_eval.stripped  # compile optimized build
 asdl/test.sh unit
 cpp/test.sh unit
 
+# Run all C++ unit tests
+test/cpp-unit.sh soil-run
+
 
 test/spec-cpp.sh run-with-osh-eval smoke  # run a single suite against oil-native
 
@@ -81,17 +84,14 @@ ninja mycpp-logs-equal  # run big mycpp-examples test matrix
 
 ninja -j 1 mycpp-logs-equal  # run serially to isolate last failure
 
-PYTHONPATH=. mycpp/examples/parse.py           # run python example directly
-_bin/cxx-asan/mycpp-examples/parse             # run C++ translation
-BENCHMARK=1 _bin/cxx-opt/mycpp-examples/parse  # run optimized binary in benchmark mode
-
+PYTHONPATH=.:mycpp mycpp/examples/parse.py           # run python example directly
+_bin/cxx-asan/mycpp/examples/parse.mycpp             # run C++ translation
+BENCHMARK=1 _bin/cxx-opt/mycpp/examples/parse.mycpp  # run optimized binary in benchmark mode
 
 mycpp/test.sh unit  # run all mycpp unit tests
 
-_bin/cxx-testgc/mycpp-unit/gc_stress_test               # run an individual test
-_bin/cxx-testgc/mycpp-unit/gc_stress_test -t test_foo   # run an individual case (greatest.h supports -t)
-
-
+_bin/cxx-testgc/mycpp/gc_stress_test               # run an individual test
+_bin/cxx-testgc/mycpp/gc_stress_test -t test_foo   # run an individual case (greatest.h supports -t)
 
 
 # Run a Ninja task.  The task file is "demanded" to run the examples/length.py file.
@@ -100,8 +100,6 @@ _bin/cxx-testgc/mycpp-unit/gc_stress_test -t test_foo   # run an individual case
 rm _test/tasks/test/length.py.task.txt
 ninja _test/tasks/test/length.py.task.txt
 ```
-
-
 
 
 
