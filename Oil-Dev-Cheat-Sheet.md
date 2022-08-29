@@ -49,8 +49,8 @@ ninja _bin/cxx-dbg/osh_eval  # just compile, don't translate
 ninja _bin/cxx-opt/osh_eval.stripped  # compile optimized build
 
 # run unit tests in these dirs
-asdl/test.sh unit
-cpp/test.sh unit
+asdl/TEST.sh unit
+cpp/TEST.sh unit
 
 # Run all C++ unit tests
 test/cpp-unit.sh soil-run
@@ -88,7 +88,7 @@ PYTHONPATH=.:mycpp mycpp/examples/parse.py           # run python example direct
 _bin/cxx-asan/mycpp/examples/parse.mycpp             # run C++ translation
 BENCHMARK=1 _bin/cxx-opt/mycpp/examples/parse.mycpp  # run optimized binary in benchmark mode
 
-mycpp/test.sh unit  # run all mycpp unit tests
+mycpp/TEST.sh unit  # run all mycpp unit tests
 
 _bin/cxx-testgc/mycpp/gc_stress_test               # run an individual test
 _bin/cxx-testgc/mycpp/gc_stress_test -t test_foo   # run an individual case (greatest.h supports -t)
