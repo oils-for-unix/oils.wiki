@@ -7,7 +7,7 @@ IMPORTANT: `source devtools/completion.bash` gives you completion for the "two l
 ## Oil in Python
 
 ```
-build/dev.sh all  # create the dev build
+build/py.sh all  # create the Python dev build
 
 bin/osh -c 'echo hi'  # directly run dev build
 
@@ -30,7 +30,7 @@ build/dev.sh clean  # remove files created by build/dev.sh all
 ## Static Checks
 
 ```
-types/oil-slice.sh soil-run  # check types with MyPy
+devtools/types.sh soil-run  # check types with MyPy
 
 test/lint.sh soil-run  # Python linter (not fast!)
 ```
@@ -38,7 +38,7 @@ test/lint.sh soil-run  # Python linter (not fast!)
 ## oil-native (C++)
 
 ```
-build/dev.sh oil-cpp  # translate Python to C++, and compile oil-native
+build/cpp.sh all  # translate Python to C++, and compile oil-native
 
 _bin/cxx-dbg/osh_eval -c 'echo hi'  # directly run oil-native
 
@@ -71,7 +71,7 @@ test/spec-cpp.sh all  # run all OSH tests with C++
 test/lint.sh format-oil  # reformat the C++ code.  'git diff' to see the result.
                          # requires Clang from soil/deps-binary.sh download-clang
 
-build/native.sh clean  # remove files created by build/dev.sh oil-cpp
+build/clean.sh cpp   # remove files created by build/cpp.sh all
 ```
 
 
