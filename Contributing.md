@@ -116,7 +116,7 @@ I left a few things out of `build/dev.sh minimal` to make it easier to get start
 To install re2c:
 
 ```
-soil/deps-tar.sh layer-re2c
+deps/from-tar.sh layer-re2c
 
 # smoke test:
 $ ../oil_DEPS/re2c/re2c --help
@@ -125,7 +125,7 @@ $ ../oil_DEPS/re2c/re2c --help
 To install CommonMark (`cmark`) and smoke test generating HTML from Markdown:
 
 ```
-soil/deps-tar.sh layer-cmark
+deps/from-tar.sh layer-cmark
 
 # smoke test
 doctools/cmark.sh demo-ours
@@ -144,12 +144,12 @@ Three Kinds of Builds
 # First we need to build a raw Python interpreter, in order to dynamically discover Python dependencies.
 build/dev.sh ubuntu-deps        # or equivalent for other distros
 build/dev.sh yajl-release       # build the git submodule (TODO: perhaps remove this)
-soil/deps-tar.sh layer-cmark
-soil/deps-tar.sh layer-re2c
-soil/deps-tar.sh layer-cpython
-build/dev.sh all
-devtools/release.sh quick-oil-tarball          # build _release/oil.tar with the Makefile and build/*.{sh,py}
-build/test.sh oil-tar           # test that you can build the tarball
+deps/from-tar.sh layer-cmark
+deps/from-tar.sh layer-re2c
+deps/from-tar.sh layer-cpython
+build/py.sh all
+devtools/release.sh quick-oil-tarball      # build _release/oil.tar with the Makefile and build/*.{sh,py}
+devtools/release.sh test-oil-tar           # test that you can build the tarball
 ```
 
 Notes:
