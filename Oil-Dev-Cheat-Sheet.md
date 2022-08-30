@@ -24,7 +24,7 @@ test/spec.sh osh-all  # run all OSH spec tests
 
 test/spec.sh oil-all  # run all Oil spec tests
 
-build/clean.sh
+build/clean.sh  # remove files created by build/py.sh all
 ```
 
 ## Static Checks
