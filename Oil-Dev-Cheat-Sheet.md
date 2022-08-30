@@ -69,7 +69,7 @@ gdb --args _bin/cxx-dbg/osh_eval _tmp/0.sh                    # debug it directl
 test/spec-cpp.sh all  # run all OSH tests with C++
 
 test/lint.sh format-oil  # reformat the C++ code.  'git diff' to see the result.
-                         # requires Clang from soil/deps-binary.sh download-clang
+                         # requires Clang from deps/from-binary.sh download-clang
 
 build/clean.sh  # cleans the C++ build too
 ```
