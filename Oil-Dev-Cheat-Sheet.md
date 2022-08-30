@@ -64,12 +64,13 @@ test/spec-cpp.sh run-with-osh-eval smoke -r 0 -p > _tmp/0.sh  # print code to fi
 _bin/cxx-dbg/osh_eval _tmp/0.sh                               # run it directly
 gdb --args _bin/cxx-dbg/osh_eval _tmp/0.sh                    # debug it directly
 
-
-
 test/spec-cpp.sh all  # run all OSH tests with C++
 
+# download and extract Clang (used for coverage and auto-formatting)
+deps/from-binary.sh download-clang
+deps/from-binary.sh extract-clang
+
 test/lint.sh format-oil  # reformat the C++ code.  'git diff' to see the result.
-                         # requires Clang from deps/from-binary.sh download-clang
 
 build/clean.sh  # cleans the C++ build too
 ```
