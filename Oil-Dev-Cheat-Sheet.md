@@ -24,8 +24,7 @@ test/spec.sh osh-all  # run all OSH spec tests
 
 test/spec.sh oil-all  # run all Oil spec tests
 
-build/clean.sh py   # remove files created by build/py.sh all
-build/clean.sh      # clean everything, equivalent to build/clean.sh all
+build/clean.sh
 ```
 
 ## Static Checks
@@ -72,7 +71,7 @@ test/spec-cpp.sh all  # run all OSH tests with C++
 test/lint.sh format-oil  # reformat the C++ code.  'git diff' to see the result.
                          # requires Clang from soil/deps-binary.sh download-clang
 
-build/clean.sh cpp   # remove files created by build/cpp.sh all
+build/clean.sh  # cleans the C++ build too
 ```
 
 
