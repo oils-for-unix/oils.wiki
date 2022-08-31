@@ -44,7 +44,7 @@ _bin/cxx-dbg/osh_eval -c 'echo hi'  # directly run oil-native
 
 ./NINJA-config.sh  # generate build.ninja
 
-ninja _bin/cxx-dbg/osh_eval  # just compile, don't translate
+ninja _bin/cxx-dbg/osh_eval  
 
 ninja _bin/cxx-opt/osh_eval.stripped  # compile optimized build
 
