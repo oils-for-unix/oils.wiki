@@ -4,7 +4,22 @@ Here is a list of commands I often run.
 
 IMPORTANT: `source devtools/completion.bash` gives you completion for the "two level structure" of shell files and functions.  You can hit tab and then it will complete function names.  (TODO: There is some flakiness if you hit tab in the wrong place, but it generally works.  [#797](https://github.com/oilshell/oil/issues/797)).
 
-## Oil in Python
+## 3 Step Build
+
+First you have to get dependencies, which is described on the [[Contributing]] page.  Example: `deps/from-tar.sh layer-re2c`.
+
+Then here is the normal loop:
+
+```
+build/py.sh all               # now interpreted bin/osh and bin/oil are ready
+./NINJA-config.sh             # crawl Python deps and write build.ninja
+ninja _bin/cxx-dbg/osh_eval   # or any other Ninja target
+```
+
+
+## Details
+
+### Oil in Python
 
 ```
 build/py.sh all  # create the Python dev build
