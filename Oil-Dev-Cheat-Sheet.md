@@ -53,7 +53,7 @@ asdl/TEST.sh unit
 cpp/TEST.sh unit
 
 # Run all C++ unit tests
-test/cpp-unit.sh soil-run
+test/cpp-unit.sh all-tests
 
 
 test/spec-cpp.sh run-with-osh-eval smoke  # run a single suite against oil-native
