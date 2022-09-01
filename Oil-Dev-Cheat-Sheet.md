@@ -16,6 +16,8 @@ build/py.sh all               # now interpreted bin/osh and bin/oil are ready
 ninja _bin/cxx-dbg/osh_eval   # or any other Ninja target
 ```
 
+[[Oil Ninja Build]]
+
 
 ## Details
 
