@@ -157,7 +157,7 @@ Common threads here: either "everything is an X", or explicit nonlinear codebase
     * C has an equivalence between arrays and pointers: `a[i] == *(a + i) == *(i + a) == i[a]` !  Doug McIlroy mentioned this in regard to Dennis Ritchie's genius.
 * [Table-Oriented Programming](https://news.ycombinator.com/item?id=29735298) (2002).  This page advocates "Everything is an X, where X == Table"!  The explicit goal is to reduce the complexity of programming.  Tables admit generic operations.  An array is the "goto" of the collections world.
 * [Unix and Microservice Platforms](https://lobste.rs/s/mjo19d/unix_microservice_platforms) (2021) by Brandon Bloom.  Refers to the Unix vs. Google video.  Good example of microservices vs. auth/monitoring/metrics/etc.  
-* [My Comment on "On Unix Composability"](https://lobste.rs/s/wprseq/on_unix_composability#c_wjyjwq) (2021) -- SSH transport solves and O(M * N * K) problem: (apps like ssh, scp, git, rsync) X (auth methods like password or public key) X method of encryption
+* [My Comment on "On Unix Composability"](https://lobste.rs/s/wprseq/on_unix_composability#c_wjyjwq) (2021) -- SSH transport solves an O(M * N * K) problem: (apps like ssh, scp, git, rsync) X (auth methods like password or public key) X method of encryption
 * [Glue: The Dark Matter of Software](https://lobste.rs/s/euswuc/glue_dark_matter_software) (2021).  Makes an explicit claim that N features requires O(N^2) glue code.  References the Unix vs. Google video.
   * Author is working on a programming language Objective S.
 * [Why file systems have loose coupling and your protocol doesn't](https://programmingisterrible.com/post/67568917018/why-filesystems-have-loose-coupling-and-your-protocol) (2013)
