@@ -47,10 +47,8 @@ The incremental build is correct in almost all cases. EXCEPTIONS:
 - Every header has `#include` guards
 - "traditional" .cc and .h structure (not unity builds)
 - run `test/lint.sh format-cpp` 
-
+  - avoids the problem where you have to "jiggle" include order to make the build pass
+  - there is ONE correct build order for dependencies
 
 Details: <https://google.github.io/styleguide/cppguide.html>
-
-
-
 
