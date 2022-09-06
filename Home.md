@@ -20,9 +20,11 @@ Welcome to the oil wiki!
 ## For Developers
 
 - [[Contributing]] / [[Spec Tests]]
-  - [[Developing Oil With Nix]]
+  - [[Oil Dev Cheat Sheet]] -- useful!
+  - [[Oil Ninja Build]]
   - [[Oil Native Quick Start]]
   - [[Where Contributors Have Problems]]
+  - OLD: [[Developing Oil With Nix]]
 - [[Toil]] / [[Travis CI for Oil]]
 - [[Git Tips|GitTips]] -- Patterns for using Git on this project.
 - [[Testing the Interactive Shell]] -- a bunch of manual test cases
