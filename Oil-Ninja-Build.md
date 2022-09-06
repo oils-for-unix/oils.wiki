@@ -2,7 +2,7 @@ Back to [[Contributing]] / [[Oil Dev Cheat Sheet]]
 
 ## How it Works
 
-1. `./NINJA-config.sh` invokes `build/dynamic_deps.py` to figure out dependencies of code generators, and then calls `NINJA_main.py` to write `build.ninja`, which is the default file that `ninja` looks at.
+1. `./NINJA-config.sh` invokes `build/dynamic_deps.py` to figure out dependencies of code generators, and then calls `build/NINJA_main.py` to write `build.ninja`, which is the default file that `ninja` looks at.
    - `build.ninja` has many targets due to the build variants we use: `dbg`, `opt`, `asan`, `ubsan`, `coverage`, etc.  All of these tools find bugs, help measure performance, or aid tools!!!  And they help us with the GC.
 2. `NINJA_main.py` imports the files `{build,cpp,mycpp}/NINJA_subgraph.py`
 3. Each of those files writes a subset of the NINJA rules (a "subgraph").
