@@ -6,7 +6,8 @@ Back to [[Contributing]] / [[Oil Dev Cheat Sheet]]
    - `build.ninja` has many targets due to the build variants we use: `dbg`, `opt`, `asan`, `ubsan`, `coverage`, etc.  All of these tools find bugs, help measure performance, or let us use other C++ introspection tools!  They help us with the difficult task of writing and testing the garbage-collected C++ runtime.
 2. `NINJA_main.py` imports the files `{build,cpp,mycpp}/NINJA_subgraph.py`
 3. Each of those files writes a subset of the NINJA rules (a "subgraph").
-   - This is a little but like a BUILD file in Google's build system Bazel, but not quite.  We should probably move more toward that structure.
+   - This is a little but like a `BUILD` file in Google's build system Bazel, but not quite.  We should probably move more toward that structure, where the build config lives next to the source files.  That is, EVERY dir will have `NINJA_subgraph.py`, and the build and tests for `osh` could be in `osh/NINJA_subgraph.py`, not in `build/NINJA_subgraph.py`. 
+
 
 ### On Ninja
 
