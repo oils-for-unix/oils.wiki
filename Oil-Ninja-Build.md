@@ -2,9 +2,14 @@ Back to [[Contributing]] / [[Oil Dev Cheat Sheet]]
 
 ## How it Works
 
-1. `./NINJA-config.sh` invokes `build/dynamic_deps.py` to figure out dependencies of code generators, and then calls `build/NINJA_main.py` to write `build.ninja`, which is the default file that `ninja` looks at.
-   - `build.ninja` has many targets due to the build variants we use: `dbg`, `opt`, `asan`, `ubsan`, `coverage`, etc.  All of these tools find bugs, help measure performance, or let us use other C++ introspection tools!  They help us with the difficult task of writing and testing the garbage-collected C++ runtime.
+1. `./NINJA-config.sh` does two things:
+   1. invokes `build/dynamic_deps.py` to figure out dependencies of Python code generators
+   2. then calls `build/NINJA_main.py` to write `build.ninja`, which is the default file that `ninja` looks at.
+
+- `build.ninja` has many targets due to the build variants we use: `dbg`, `opt`, `asan`, `ubsan`, `coverage`, etc.  All of these tools find bugs, help measure performance, or let us use other C++ introspection tools!  They help us with the difficult task of writing and testing the garbage-collected C++ runtime.
+
 2. `NINJA_main.py` imports the files `{build,cpp,mycpp}/NINJA_subgraph.py`
+
 3. Each of those files writes a subset of the NINJA rules (a "subgraph").
    - This is a little but like a `BUILD` file in Google's build system Bazel, but not quite.  We should probably move more toward that structure, where the build config lives next to the source files.  That is, EVERY dir will have `NINJA_subgraph.py`, and the build and tests for `osh` could be in `osh/NINJA_subgraph.py`, not in `build/NINJA_subgraph.py`. 
 
