@@ -39,10 +39,18 @@ The incremental build is correct in almost all cases. EXCEPTIONS:
 2022-09-06
 
 - there is a `GC_RUNTIME` var in `mycpp/NINJA_subgraph.py`
+  - do `./NINJA-config.sh; ninja`
 - there is a list of C++ unit tests in `mycpp/NINJA_subgraph.py`
 
-## TODO: `#include` style, ``#include` guards, dependencies, modules, etc.
+## Include style  
 
-https://google.github.io/styleguide/cppguide.html
+- Every header has `#include` guards
+- "traditional" .cc and .h structure (not unity builds)
+- run `test/lint.sh format-cpp` 
+
+
+Details: <https://google.github.io/styleguide/cppguide.html>
+
+
 
 
