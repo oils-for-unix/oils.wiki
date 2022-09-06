@@ -96,5 +96,18 @@ Related:
 - [[Oil Native Quick Start]]
 - [[Oil Dev Cheat Sheet]]
 
+## 2022-09-06 Update
 
+Our first "grant contributor" Jesse had problems with the build system and [[Soil]] CI.  Though some of that was due to needing to "unify" two separate C++ GC runtime experiments, which is inherently messy.
+
+I made over dozen fixes to each of them, see `#oil-dev` on Zulip.
+
+- `#include` paths are all relative and consistent, e.g. `mycpp/common.h` and `_gen/frontend/syntax.asdl.h`
+- Likewise, Python scripts run with  `PYTHONPATH=.`  from the root
+- [[Oil Ninja Build]] was greatly overhauled and is very incremental / parallel / fast
+  - consistent `_gen/` dir structure
+- `{asdl,cpp,mycpp}/TEST.sh` is more consistent (but could still use improvement)`
+- Soil 
+  - merge to master only on green from `soil-staging`!  Master branch should not be broken!
+  - It's more consistently containerized, and the UI is a bit better
 
