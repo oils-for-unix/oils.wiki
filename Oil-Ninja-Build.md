@@ -44,11 +44,16 @@ The incremental build is correct in almost all cases. EXCEPTIONS:
 
 ## Include style  
 
-- Every header has `#include` guards
+We are using the `clang-format` / IWYU / "Google" style.
+
+Details: <https://google.github.io/styleguide/cppguide.html>
+
+Summary:
+
 - "traditional" .cc and .h structure (not unity builds)
+- Every header has `#include` guards
+- #includes at the top of every file
 - run `test/lint.sh format-cpp` 
   - avoids the problem where you have to "jiggle" include order to make the build pass
   - there is ONE correct build order for dependencies
-
-Details: <https://google.github.io/styleguide/cppguide.html>
 
