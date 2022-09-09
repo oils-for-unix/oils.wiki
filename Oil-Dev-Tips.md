@@ -14,6 +14,12 @@ gdb --args _bin/cxx-dbg/osh_eval c0  # under GDB
 [[Spec Tests]]
 
 
+## Soil CI starts at `soil/worker.sh`
+
+This file defines all the "jobs" and "tasks" you see at <https://travis-ci.oilshell.org/github-actions/>
+
+It's the entry point to dozens of shell scripts!
+
 ## AST and Parse Trees
 
 If you do anything with the AST, use the `-n` flag to preview it
