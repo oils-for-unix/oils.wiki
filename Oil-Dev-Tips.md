@@ -16,7 +16,7 @@ gdb --args _bin/cxx-dbg/osh_eval c0  # under GDB
 
 ## Soil CI starts at `soil/worker.sh`
 
-This file defines all the "jobs" and "tasks" you see at <http://travis-ci.oilshell.org/github-actions/>
+This file defines all the "jobs" and "tasks" you see at <http://travis-ci.oilshell.org/github-jobs/>
 
 It's the entry point to dozens of shell scripts!
 
