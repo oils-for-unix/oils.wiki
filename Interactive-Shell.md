@@ -39,6 +39,12 @@
 - [The Ultimate Guide to Terminal User Interfaces in PowerShell](https://blog.ironmansoftware.com/tui-powershell/)
 - `ble.sh` from [[How Interactive Shells Work]]
 
+### Non-ANSI Terminal Emulators
+
+- [saneterm](https://github.com/nmeum/saneterm) - Modern line-oriented terminal emulator without support for TUIs.
+- Similar to using an Emacs buffer as a terminal emulator
+
+
 ### IDEs
 
 - [[RStudio|https://www.rstudio.com/products/rstudio/features/]] -- Has a REPL and different types of panes for displaying an interacting with data.  Notably, the entire IDE runs on the desktop and it runs in a browser.  I think this is done with Google Web Toolkit.
