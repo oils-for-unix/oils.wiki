@@ -25,10 +25,10 @@ Note that this is the **dev build**, which is very different than the **release 
 
     git submodule update --init --recursive # get dependencies
 
-    build/dev.sh ubuntu-deps  # Python 2 dev headers, etc.
+    build/py.sh ubuntu-deps  # Python 2 dev headers, etc.
                               # Uses sudo apt-get, so it's for Ubuntu/Debian.
                               # may need python2-dev instead of python-dev
-    build/dev.sh minimal      # build help, native/libc.c Python extension
+    build/py.sh minimal      # build help, native/libc.c Python extension
 
     bin/osh                   # sanity check to make sure it works. 
                               # Make sure you have Python 2 installed.
