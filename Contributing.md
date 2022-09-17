@@ -13,8 +13,8 @@ When I'm on a Mac, I use Ubuntu on Virtualbox to develop.
 - Note that OSH does work on OS X for end users, but development is a different story.
 - 3/2020 update: there's a `shell.nix` in the root of the repo that may work on OS X.  Ping us on Zulip if you need help with it.  ([[Developing Oil With Nix]])
 
-Quick Start
------------
+Quick Start with "minimal" build (~2 minutes)
+---------------------------------------------
 
 Note that this is the **dev build**, which is very different than the **release build**, due to Oil's use of code generation!  (In particular, don't run `./configure` when developing Oil.)
 
@@ -25,10 +25,10 @@ Note that this is the **dev build**, which is very different than the **release 
 
     git submodule update --init --recursive # get dependencies
 
-    build/py.sh ubuntu-deps  # Python 2 dev headers, etc.
+    build/py.sh ubuntu-deps   # Python 2 dev headers, etc.
                               # Uses sudo apt-get, so it's for Ubuntu/Debian.
                               # may need python2-dev instead of python-dev
-    build/py.sh minimal      # build help, native/libc.c Python extension
+    build/py.sh minimal       # MINIMAL dev build, including native/libc.c Python extension
 
     bin/osh                   # sanity check to make sure it works. 
                               # Make sure you have Python 2 installed.
@@ -39,37 +39,74 @@ Note that this is the **dev build**, which is very different than the **release 
 
     test/spec.sh smoke        # run a single file; there are more but this is a good start
 
-After you've run these tests, you're ready to work on Oil!  Details below.
+You can make many changes to Oil with just 
+
+Full Python build: `build/py.sh all`
+------------------------------------
+
+I left a few things out of `build/dev.sh minimal` to make it easier to get started:
+
+1. It doesn't generate a lexer with `re2c`.
+2. It doesn't generate help text, which depends on CommonMark.
+
+Once you have that working, please do the following:
+
+To install re2c:
+
+```
+deps/from-tar.sh layer-re2c
+
+# smoke test:
+$ ../oil_DEPS/re2c/re2c --help
+```
+
+To install CommonMark (`cmark`) and smoke test generating HTML from Markdown:
+
+```
+deps/from-tar.sh layer-cmark
+
+# smoke test
+doctools/cmark.sh demo-ours
+```
+
+To install Python 3.10 for `mycpp`:
+
+```
+deps/from-tar.sh layer-py3
+
+# smoke test:
+$ ../oil_DEPS/python3 -V
+Python 3.10.4
+```
+
 
 Running Tests
 -------------
 
-
-There are three kinds of tests: unit tests, spec tests, and "wild tests".
+There are many different kinds of tests: unit tests and spec tests are the most important.
 
 ### Unit Tests 
 
-You can run the minimal tests after a minimal build:
+You can run these tests after a minimal build:
 
     $ test/unit.sh minimal
+
+Or after the `all` build:
+
+    $ test/unit.sh all
 
 You can run a single test like so:
 
     $ test/unit.sh one osh/word_parse_test.py
    
-Running the full suite of tests requires a full dev build:
-
-    $ build/dev.sh all
-    $ test/unit.sh all
-
-#### Notes
+Notes:
 
 - Unit tests are written in Python. 
 - `unit.sh` is a simple wrapper that sets `PYTHONPATH`. 
 
 ### Spec Tests
 
-[[Spec Tests]] test Oil against specific versions of existing shells via the `test/sh_spec.py` framework, and require a bit more setup.  Ping us on Zulip if you have problems.
+[[Spec Tests]] test Oil against specific versions of existing shells via the `test/sh_spec.py` framework, and require more setup.  Ping us on Zulip if you have problems.
 
 First, set up the spec tests as described in `test/spec-bin.sh` and [[Spec Tests]]:
 
@@ -91,6 +128,7 @@ Output is in `_tmp/spec`.
 
 See [[Oil Dev Cheat Sheet]] for a quick summary of these commands.
 
+
 ### Other Test Suites
 
 There are many other test suites which are reported on:
@@ -105,34 +143,8 @@ For example, you can run
 To see a big demonstration of parse errors.  I use this to supplement the spec tests when changing the syntax of the language.
 
 
-Running `build/dev.sh all`
---------------------------
-
-I left a few things out of `build/dev.sh minimal` to make it easier to get started:
-
-1. It doesn't generate a lexer with `re2c`.
-2. It doesn't generate help text, which depends on CommonMark.
-
-To install re2c:
-
-```
-deps/from-tar.sh layer-re2c
-
-# smoke test:
-$ ../oil_DEPS/re2c/re2c --help
-```
-
-To install CommonMark (`cmark`) and smoke test generating HTML from Markdown:
-
-```
-deps/from-tar.sh layer-cmark
-
-# smoke test
-doctools/cmark.sh demo-ours
-```
-
-Three Kinds of Builds
----------------------
+Background: Three Kinds of Builds
+---------------------------------
 
 (1) What I've documented above, i.e. running `bin/osh`, can be called the **developer build**.  This builds `native/libc.c` and uses the **system** Python interpreter `/usr/bin/env python2` to run Oil.
 
