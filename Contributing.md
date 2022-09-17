@@ -87,22 +87,16 @@ There are many different kinds of tests: unit tests and spec tests are the most 
 
 ### Unit Tests 
 
-You can run these tests after a minimal build:
-
-    $ test/unit.sh minimal
-
-Or after the `all` build:
+Now that you have the full Python build, run unit tests like this:
 
     $ test/unit.sh all
 
-You can run a single test like so:
+You can run a single test like this:
 
-    $ test/unit.sh one osh/word_parse_test.py
-   
-Notes:
+    $ test/unit.sh unit osh/word_parse_test.py
 
-- Unit tests are written in Python. 
-- `unit.sh` is a simple wrapper that sets `PYTHONPATH`. 
+`test/unit.sh` is a simple wrapper that sets `PYTHONPATH`. 
+
 
 ### Spec Tests
 
