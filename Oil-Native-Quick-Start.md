@@ -4,9 +4,9 @@ Related: [[Oil Dev Cheat Sheet]]
 
 ## 1. Get `bin/osh -c 'echo hi'` Working
 
-The [[Contributing]] page will walk you through it.  You need a Linux machine -- Ubuntu/Debian-ish are most likely to work.  This often takes less than 1 minute.
+The [[Contributing]] page will walk you through it.  You need a Linux machine -- Ubuntu/Debian-ish are most likely to work.
 
-If it takes more than 5 or 10 minutes, something has gone wrong!  Paste the command you ran and the error message in `#oil-dev` at https://oilshell.zulipchat.com/
+This often takes less than 1 minute.  If it takes more than 5 or 10 minutes, something has gone wrong!  Paste the command you ran and the error message in `#oil-dev` at https://oilshell.zulipchat.com/
 
 ### Run the spec tests
 
