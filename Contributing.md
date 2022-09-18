@@ -80,6 +80,12 @@ $ ../oil_DEPS/python3 -V
 Python 3.10.4
 ```
 
+Now you're ready to run:
+
+```
+build/py.sh all
+```
+
 
 Running Tests
 -------------
