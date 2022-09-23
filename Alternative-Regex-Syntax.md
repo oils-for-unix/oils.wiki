@@ -24,6 +24,7 @@ Related: [[Alternative Shells]]
 - [Wolfram String Patterns](https://reference.wolfram.com/language/guide/StringPatterns.html) -- *The Wolfram Language's symbolic string patterns provide a compact yet readable basis for sophisticated string operations. Included directly in programs, or symbolically generated on the fly, ...*
 - [MUMPS Pattern Match Operator](http://71.174.62.16/Demo/AnnoStd?Frame=Main&Page=a901017) - Circa 1967, present in the 1977 ANSI MUMPS language standard.
 - [Remake](https://github.com/ethanpailes/remake) - *A Rust library and programming language for composing regular expressions*
+- [Edify](https://github.com/luciferreeves/edify) - A Python library that allows you to easily create regular expressions for matching text in a programmatically-friendly way. It also allows you to verify a string quickly by providing commonly used regex patterns in its extensive set of built-in patterns.
 
 ### Lisp-Like Syntax
 
