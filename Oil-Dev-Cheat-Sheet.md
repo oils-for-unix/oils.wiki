@@ -103,7 +103,9 @@ ninja mycpp-logs-equal  # run big mycpp-examples test matrix
 ninja -j 1 mycpp-logs-equal  # run serially to isolate last failure
 
 PYTHONPATH=.:mycpp mycpp/examples/parse.py           # run python example directly
-_bin/cxx-asan/mycpp/examples/parse.mycpp             # run C++ translation
+ninja _bin/cxx-asan/mycpp/examples/parse.mycpp       # make sure C++ translation is up to date
+_bin/cxx-asan/mycpp/examples/parse.mycpp             # run C++ translation -- or use $_ trick
+
 BENCHMARK=1 _bin/cxx-opt/mycpp/examples/parse.mycpp  # run optimized binary in benchmark mode
 
 mycpp/TEST.sh unit  # run all mycpp unit tests
