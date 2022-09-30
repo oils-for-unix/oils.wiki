@@ -143,9 +143,18 @@ For example, you can run
 
 To see a big demonstration of parse errors.  I use this to supplement the spec tests when changing the syntax of the language.
 
+Working on C++: oil-native
+--------------------------
 
-Background: Three Kinds of Builds
----------------------------------
+If you did the above, then the Python `bin/osh` should be working.
+
+If you want to work on C++, then you should get `_bin/cxx-dbg/osh_eval` to work.  See [[Oil Native Quick Start]], which links to the mycpp README.md.
+
+
+Background: Python App Bundle Releases
+--------------------------------------
+
+You can look at the Python build this way:
 
 (1) What I've documented above, i.e. running `bin/osh`, can be called the **developer build**.  This builds `native/libc.c` and uses the **system** Python interpreter `/usr/bin/env python2` to run Oil.
 
@@ -218,6 +227,4 @@ Code Overviews
 - See [README.md](https://github.com/oilshell/oil/blob/master/README.md)
 - <https://www.oilshell.org/release/latest/pub/metrics.wwz/line-counts/overview.html>
 - <https://www.oilshell.org/release/latest/pub/metrics.wwz/line-counts/for-translation.html>
-
-
 
