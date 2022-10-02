@@ -29,3 +29,19 @@ Non-open source
 
 - The "Send To" functionality in iOS and Android operating systems.
 
+
+## Perlis-Thompson Problems
+
+These are like Mx N code explosions, but it's often 2x2  or 2x N.  There are 2 things instead of 1.
+
+- Three Perlis-Thompson Problems in Docker/K8s: https://oilshell.zulipchat.com/#narrow/stream/266575-blog-ideas/topic/Perlis-Thompson.20Problems.20in.20Docker.2FK8s
+  1. Separate storage for code and data with Docker registry.  Should just be git.  Although arguably git is only good for source code!
+  2. multistage builds -- should be 2 stages of the same thing!
+  3. persistent processes vs. batch processes -- should be one mechanism
+
+
+
+
+
+
+
