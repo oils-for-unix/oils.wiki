@@ -87,7 +87,7 @@ test/spec-cpp.sh all  # run all OSH tests with C++
 deps/from-binary.sh download-clang
 deps/from-binary.sh extract-clang
 
-test/lint.sh format-oil  # reformat the C++ code.  'git diff' to see the result.
+test/lint.sh format-cpp  # reformat the C++ code.  'git diff' to see the result.
 
 build/clean.sh  # cleans the C++ build too
 ```
