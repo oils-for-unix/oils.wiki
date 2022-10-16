@@ -122,7 +122,7 @@ The improved build system and CI seem to be working great for Melvin, who got up
 
 The C++ unit test harnesses in `*/TEST.sh` also run very quickly now -- under a second for an incremental run.
 
-- We practice thorough (and friendly) pull request review.  It can be (and has been) done over video conference if contributors prefer higher-bandwidth communication.
+- We practice thorough (and friendly) pull request review.  We can do it over video conference if contributors prefer higher-bandwidth communication (and we've done it this way, although Github PRs are still the default)
   - Some contributors haven't worked this way before, and aren't used to "talking" so much about code.  My view is that we should be able to "explain the code with a straight face" :-)  If we can't, then it probably isn't right.
   - The goals are to improve the project, spread knowledge, and learn from one another!
 - We do a lot of code reading of other projects (bash, dash, CPython), and try to learn from their scars (e.g. race conditions in signal handlers)
