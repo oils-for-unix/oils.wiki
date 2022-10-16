@@ -120,10 +120,11 @@ I made over dozen fixes to each of them, see `#oil-dev` on Zulip.
 
 The improved build system and CI seem to be working great for Melvin, who got up to speed very quickly.
 
+The C++ unit test harnesses in `*/TEST.sh` also run very quickly now -- under a second for an incremental run.
+
 - We practice thorough (and friendly) pull request review.  It can be (and has been) done over video conference if contributors prefer higher-bandwidth communication.
   - Some contributors haven't worked this way before, and aren't used to "talking" so much about code.  My view is that we should be able to "explain the code with a straight face" :-)  If we can't, then it probably isn't right.
   - The goals are to improve the project, spread knowledge, and learn from one another!
 - We do a lot of code reading of other projects (bash, dash, CPython), and try to learn from their scars (e.g. race conditions in signal handlers)
   - I often post design ideas, references to code, and references to papers on `#oil-dev` on Zulip.
-
 
