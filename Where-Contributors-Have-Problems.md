@@ -110,9 +110,11 @@ I made over dozen fixes to each of them, see `#oil-dev` on Zulip.
 - [[Oil Ninja Build]] was greatly overhauled and is very incremental / parallel / fast
   - consistent `_gen/` dir structure
 - `{asdl,cpp,mycpp}/TEST.sh` is more consistent (but could still use improvement)
-- Soil 
-  - merge to master only on green from `soil-staging`!  Master branch should not be broken!
-  - It's more consistently containerized, and the UI is a bit better
+- Soil CI
+  - Merge to `master` only on green from `soil-staging`.  The `master` branch should not be broken!
+  - It's more consistently containerized, and the UI is better.  It points you to the command to reproduce locally.
+  - Flakiness drastically reduced
+
 
 ## 2022-10 Update
 
