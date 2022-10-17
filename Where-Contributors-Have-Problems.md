@@ -1,6 +1,8 @@
 Back to [[Contributing]]
 
-This page documents where Oil contributors typically have problems.  As of May 2022, the project has existed for 6 years, and Github says there have been 51 contributors.  I would say at least 30 of them contributed code (as opposed to fixing typos, which is welcome).  Thank you for all the help!
+This page documents where Oil contributors typically have problems.  As of May 2022, the project has existed for 6 years, and Github says there have been 51 contributors.  I would say at least 30 of them contributed code (as opposed to fixing typos, which is welcome).
+
+Thank you for all the help!
 
 The goal of this page is to attract the **right** kind of contributor, by being up front about what to expect.
 
