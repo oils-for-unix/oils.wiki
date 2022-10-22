@@ -112,10 +112,9 @@ This has become a bit of a FAQ too!   Related: [Oil 0.12.7 - Garbage Collector P
   - To make good use of it, you are supposed to give it hints about where pointers may or may not be
   - There are many tuning parameters, and they can be tuned incorrectly.  (author of Nix evaluator rewrite commented on this)
   - the Nix evaluator appears to be carrying around Boehm GC patches for Darwin.  I don't want to become a Boehm maintainer!
-- The risk of imprecision is higher on 32-bit systems; a shell still has good use cases on 32-bit systems.
+- The risk of imprecision is higher on 32-bit systems; a shell has good use cases on 32-bit systems.
 - The safety is questionable -- **it changes when compilers change**, and they have changed a lot since Boehm GC was initially developed
   - Good perspective from from Henderson about this in *Accurate Garbage Collection in Uncooperative Environments* (2002)
-
 
 
 
