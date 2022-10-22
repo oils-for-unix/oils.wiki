@@ -114,8 +114,8 @@ This has become a bit of a FAQ too!   Related: [Oil 0.12.7 - Garbage Collector P
   - the Nix evaluator appears to be carrying around Boehm GC patches for Darwin.  I don't want to become a Boehm maintainer!
 - The risk of imprecision is higher on 32-bit systems; a shell has good use cases on 32-bit systems.
 - The safety is questionable -- **it changes when compilers change**, and they have changed a lot since Boehm GC was initially developed
-  - Good perspective from from Henderson about this in *Accurate Garbage Collection in Uncooperative Environments* (2002)
-
+  - Good perspective from Henderson about this in *Accurate Garbage Collection in Uncooperative Environments* (2002)
+  - My summary of that work: https://old.reddit.com/r/ProgrammingLanguages/comments/y93yvv/oil_0127_garbage_collector_problems/it9uv1h/
 
 
 ## Links
