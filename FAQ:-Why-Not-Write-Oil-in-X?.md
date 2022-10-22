@@ -116,6 +116,8 @@ This has become a bit of a FAQ too!   Related: [Oil 0.12.7 - Garbage Collector P
 - The safety is questionable -- **it changes when compilers change**, and they have changed a lot since Boehm GC was initially developed
   - Good perspective from Henderson about this in *Accurate Garbage Collection in Uncooperative Environments* (2002)
   - My summary of that work: https://old.reddit.com/r/ProgrammingLanguages/comments/y93yvv/oil_0127_garbage_collector_problems/it9uv1h/
+  - 2016 Emacs controversy: https://lists.gnu.org/archive/html/emacs-devel/2016-11/msg00551.html
+    - my point is not to say it's unsafe, but to say it's questionable, which is definitely true!  Oil's philosophy is not to use questionable assumptions about compilers, even if they happen to be true for some compilers.
 
 
 ## Links
