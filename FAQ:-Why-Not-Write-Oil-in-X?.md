@@ -99,6 +99,26 @@ EDIT: It's possible that this would work, we have done an experiment along these
 
 It's less straightforward than what we're doing, since it has to infer types at build time
 
+## Why not use Boehm GC?
+
+This has become a bit of a FAQ too!   Related: [Oil 0.12.7 - Garbage Collector Problems](https://www.oilshell.org/blog/2022/10/garbage-collector.html)
+
+- The technique is inherently unportable
+  - I would like Oil to be able to bootstrap OSes on weird architectures, without writing assembly code.
+- It's pretty big and complex
+  - It's at least 33K lines of C code, and some (arch-specific) assembly.
+  - For comparison, we have less than 7K lines of hand-written C++ in Oil
+  - the Nix evaluator appears to be carrying around Boehm GC patches for Darwin.  I don't want to become a Boehm maintainer!
+- It's supposed to be "drop in", but in reality ...
+  - To make good use of it, you have to give it hints about where pointers may or may not be
+  - There are many tuning parameters.  (author of Nix evaluator rewrite commented on this)
+- The risk of imprecision is higher on 32-bit systems; a shell still has good use cases on 32-bit systems.
+- The safety is questionable -- **it changes when compilers change**, and they have changed a lot since Boehm GC was initially developed
+  - Good perspective from from Henderson about this in *Accurate Garbage Collection in Uncooperative Environments* (2002)
+
+
+
+
 
 ## Links
 
