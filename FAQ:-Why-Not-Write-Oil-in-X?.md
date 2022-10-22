@@ -107,7 +107,7 @@ This has become a bit of a FAQ too!   Related: [Oil 0.12.7 - Garbage Collector P
   - I would like Oil to be able to bootstrap OSes on weird CPU architectures, without writing assembly code.  (recall that one of the first shell programs I ran was "Aboriginal Linux")
 - Compared to the shell, it's big and complex
   - It's at least 33K lines of C code, and some assembly.
-  - For comparison, we have less than 7K lines of hand-written C++ in Oil
+  - We have less than 7K lines of hand-written C++ in Oil -- that's the collector + data structures + OS bindings
 - It's supposed to be "drop in", but in reality ...
   - To make good use of it, you are supposed to give it hints about where pointers may or may not be
   - There are many tuning parameters, and they can be tuned incorrectly.  (author of Nix evaluator rewrite commented on this)
