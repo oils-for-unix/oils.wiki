@@ -28,7 +28,7 @@ build/py.sh all
 ./NINJA-config.sh
 ```
 
-(Sometimes `build/clean.sh` is necessary, but not often.)
+(If that doesn't work, you may also want to `build/clean.sh`.)
 
 
 ## Details
