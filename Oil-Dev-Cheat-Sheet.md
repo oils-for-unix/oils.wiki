@@ -19,6 +19,18 @@ ninja _bin/cxx-dbg/osh_eval   # or any other Ninja target
 [[Oil Ninja Build]]
 
 
+## When should I rebuild?
+
+In general, whenever you `git pull`, or switch branches, you should re-run:
+
+```
+build/py.sh all
+./NINJA-config.sh
+```
+
+(Sometimes `build/clean.sh` is necessary, but not often.)
+
+
 ## Details
 
 ### Oil in Python
