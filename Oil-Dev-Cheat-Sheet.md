@@ -108,22 +108,23 @@ build/clean.sh  # cleans the C++ build too
 ## mycpp
 
 ```
+mycpp/TEST.sh test-runtime   # run the unit tests
+
+mycpp/TEST.sh test-translator  # compare mycpp/examples, includes "ninja mycpp-logs-equal"
+
+ninja -j 1 mycpp-logs-equal  # sometimes useful to run serially and isolate failure
+
 ninja -t targets all | sort  # list hundreds of targets (variants).  Use with grep.
-
-ninja mycpp-logs-equal  # run big mycpp-examples test matrix
-
-ninja -j 1 mycpp-logs-equal  # run serially to isolate last failure
-
-mycpp/TEST.sh test-translator  # includes mycpp-logs-equal, and a few more variants
 
 
 PYTHONPATH=.:mycpp mycpp/examples/parse.py           # run python example directly
 ninja _bin/cxx-asan/mycpp/examples/parse.mycpp       # make sure C++ translation is up to date
-_bin/cxx-asan/mycpp/examples/parse.mycpp             # run C++ translation -- or use $_ trick
+_bin/cxx-asan/mycpp/examples/parse.mycpp             # run C++ translation 
+
+# shell trick I use to automate the above
+ninja _bin/cxx-asan/mycpp/examples/parse.mycpp && $_   # $_ runs last arg as command
 
 BENCHMARK=1 _bin/cxx-opt/mycpp/examples/parse.mycpp  # run optimized binary in benchmark mode
-
-mycpp/TEST.sh unit  # run all mycpp unit tests
 
 _bin/cxx-testgc/mycpp/gc_stress_test               # run an individual test
 _bin/cxx-testgc/mycpp/gc_stress_test -t test_foo   # run an individual case (greatest.h supports -t)
