@@ -84,6 +84,13 @@ cpp/TEST.sh unit
 # Run all C++ unit tests
 test/cpp-unit.sh all-tests
 
+# run individual tests with a specific build variant
+
+ninja _bin/cxx-asan/cpp/core_test && $_
+ninja _bin/cxx-ubsan/cpp/core_test && $_
+ninja _bin/cxx-gcverbose/cpp/core_test && $_
+
+
 
 test/spec-cpp.sh run-with-osh-eval smoke  # run a single suite against oil-native
 
