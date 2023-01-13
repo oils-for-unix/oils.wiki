@@ -12,7 +12,7 @@ I don't claim that Oil's strategy is the only way!  (However I will note that ev
 
 ## Why Not OCaml?
 
-I think OCaml is probably the "top contender" -- it has algebraic data types, garbage collection, and a predictable native compiler.
+I think OCaml is a "top contender" -- it has algebraic data types, garbage collection, and a predictable native compiler.
 
 However, a huge part of a shell codebase is lexing and parsing, and I believe those are more naturally done with imperative / stateful languages.  (On the other hand, type checking is probably more natural in OCaml.  I say "probably" because location info and errors tend to drown out attempts at clean, short code.)
 
