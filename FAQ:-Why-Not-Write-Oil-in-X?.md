@@ -35,7 +35,8 @@ It doesn't necessarily mean Go is a bad choice, but it will cause more work.
 
 Related comment and discussion about threads and fork(), which don't mix: https://news.ycombinator.com/item?id=31741222
 
-Also, as of Jan 2023, the Oil binary is about 1 MB.  As far as I remember, binaries in other compiled languages may be 10x as big, and I believe that matters for a shell.
+Also, as of Jan 2023, the native Oil binary is a little above 1 MB.  As far as I remember, binaries in other compiled languages may be 10x as big, and I believe that matters for a shell.
+
 
 ## Why Not Rust?
 
