@@ -102,7 +102,9 @@ EDIT: It's possible that this would work, we have done an experiment along these
 
 It's less straightforward than what we're doing, since it has to infer types at build time
 
-## Why not use Boehm GC?
+## Memory Management Strategies
+
+### Why not use Boehm GC?
 
 This has become a bit of a FAQ too!   Related: [Oil 0.12.7 - Garbage Collector Problems](https://www.oilshell.org/blog/2022/10/garbage-collector.html)
 
@@ -123,6 +125,9 @@ This has become a bit of a FAQ too!   Related: [Oil 0.12.7 - Garbage Collector P
   - My summary of that work: https://old.reddit.com/r/ProgrammingLanguages/comments/y93yvv/oil_0127_garbage_collector_problems/it9uv1h/
   - 2016 Emacs controversy: https://lists.gnu.org/archive/html/emacs-devel/2016-11/msg00551.html
     - my point is not to say it's unsafe, but to say it's questionable, which is definitely true!  Oil's philosophy is not to use questionable assumptions about compilers, even if they happen to be true for some compilers.
+
+Some more comments on the blog: https://www.oilshell.org/blog/2023/01/garbage-collector.html
+
 
 ### What About Reference Counting?
 
