@@ -124,7 +124,7 @@ This has become a bit of a FAQ too!   Related: [Oil 0.12.7 - Garbage Collector P
   - 2016 Emacs controversy: https://lists.gnu.org/archive/html/emacs-devel/2016-11/msg00551.html
     - my point is not to say it's unsafe, but to say it's questionable, which is definitely true!  Oil's philosophy is not to use questionable assumptions about compilers, even if they happen to be true for some compilers.
 
-### What about ref counting?
+### What About Reference Counting?
 
 Oil is written with an "executable spec", so in theory any memory management strategy can be plugged in.
 
