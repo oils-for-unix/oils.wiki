@@ -2,6 +2,8 @@ Back to  [[Contributing]].
 
 Spec Tests are written with the [[sh_spec.py|https://github.com/oilshell/oil/blob/master/test/sh_spec.py]] framework.  There are some comments at the top of that file.
 
+They live in files like `spec/smoke.test.sh`, and can be run with shell functions `test/spec.sh smoke` (sorry they're in different dirs)
+
 ### Quick Start
 
     $ test/spec.sh install-shells-with-apt
