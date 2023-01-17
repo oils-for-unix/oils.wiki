@@ -68,6 +68,19 @@ Also:
   - a regex parser, which, along with re2c, produces state machines in pure C
   - Gradual typing with MyPy
 
+### Why Not C ?
+
+C has the advantage that many kernel and systems programmers are familiar with C.  
+
+But we use fine-grained **static types** to represent shell, which both C++ and MyPy support.  (In the Zephyr ASDL code generator, sum types are implemented with inheritance, which turns out to work just great and be very useful.)
+
+In contrast, shells generally use a very homogeneous / "untyped" `WORD*` representation, which makes it hard to reason about parsing, evaluation, and quoting.
+
+We also use strongly typed containers like `List<T>` and `Dict<K, V>`, as well as virtual functions and exceptions.
+
+Related FAQ: [Why Generate C++, and Not C?](https://www.oilshell.org/blog/2022/05/mycpp.html#why-generate-c-and-not-c)
+
+
 ## Nim?
 
 Note: a **manual** translation to Nim is being attempted: https://forum.nim-lang.org/t/6756#42018
