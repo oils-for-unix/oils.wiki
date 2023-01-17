@@ -68,11 +68,13 @@ Also:
   - a regex parser, which, along with re2c, produces state machines in pure C
   - Gradual typing with MyPy
 
-### Why Not C ?
+## Why Not C ?
 
 C has the advantage that many kernel and systems programmers are familiar with C.  
 
-But we use fine-grained **static types** to represent shell, which both C++ and MyPy support.  (In the Zephyr ASDL code generator, sum types are implemented with inheritance, which turns out to work just great and be very useful.)
+It has the same disadvantages as C++ -- you'd have to write a very large C program to implement OSH + Oil (i.e. most of bash, and a lot more), and it would be hard to re-design and refactor.
+
+In addition, we use fine-grained **static types** to represent shell, which both C++ and MyPy support.  (In the Zephyr ASDL code generator, sum types are implemented with inheritance, which turns out to work just great and be very useful.)
 
 In contrast, shells generally use a very homogeneous / "untyped" `WORD*` representation, which makes it hard to reason about parsing, evaluation, and quoting.
 
