@@ -26,7 +26,7 @@ The [[Contributing]] page has more details.  Also see [[Spec Tests]].
 
 
 
-## 2. Get `_bin/cxx-dbg/osh_eval -c 'echo hi'` Working
+## 2. Get `_bin/cxx-dbg/osh -c 'echo hi'` Working
 
 This is `oil-native`, the C++ translation.  This is a bit harder to run.
 
