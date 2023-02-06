@@ -44,6 +44,9 @@ This is related: more general, but more complex.
   - *In order to simplify integration of Pointer Compression into existing code, we decided to decompress values on every load and compress them on every store. Thus changing only the storage format of tagged values while keeping the execution format unchanged.*
   - *we observed that Pointer Compression reduces V8 heap size up to 43%! In turn, it reduces Chrome’s renderer process memory up to 20% on Desktop.*
 - [Co-dfns APL Compiler Thesis](https://old.reddit.com/r/ProgrammingLanguages/comments/k258ez/a_gpucpu_hosted_compiler_written_in_17_lines_of/) -- Uses an array-based representation of an AST.  Section 3.2 is *The AST and Its Representation*.  What's novel is that this is a **parallel** compiler hosted on the CPU.  So it's not just compact, but laid out in a way amenable to parallel computation.
+- [[smol_world: Compact garbage-collected heap and JSON-like object model](https://github.com/snej/smol_world)] [comments on lobste.rs](https://lobste.rs/s/jexsmk/smol_world_compact_garbage_collected).  Library in C++ 20 using relative 32-bit "pointers".
+
+
 
 ### Layout Should be Orthogonal to Logic
 
