@@ -92,13 +92,13 @@ ninja _bin/cxx-gcverbose/cpp/core_test && $_
 
 
 
-test/spec-cpp.sh run-with-osh-eval smoke  # run a single suite against oil-native
+test/spec-cpp.sh run-file smoke  # run a single suite against oil-native
 
-test/spec-cpp.sh run-with-osh-eval smoke -r 0 -v  # as above
+test/spec-cpp.sh run-file smoke -r 0 -v  # as above
 
-test/spec-cpp.sh run-with-osh-eval smoke -r 0 -p > _tmp/0.sh  # print code to file
-_bin/cxx-dbg/osh_eval _tmp/0.sh                               # run it directly
-gdb --args _bin/cxx-dbg/osh_eval _tmp/0.sh                    # debug it directly
+test/spec-cpp.sh run-file smoke -r 0 -p > _tmp/0.sh  # print code to file
+_bin/cxx-dbg/osh _tmp/0.sh                               # run it directly
+gdb --args _bin/cxx-dbg/osh _tmp/0.sh                    # debug it directly
 
 test/spec-cpp.sh all  # run all OSH tests with C++
 
