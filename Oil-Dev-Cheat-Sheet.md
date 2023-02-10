@@ -11,9 +11,9 @@ First you have to get dependencies, which is described on the [[Contributing]] p
 Then here is the normal loop:
 
 ```
-build/py.sh all               # now interpreted bin/osh and bin/oil are ready
-./NINJA-config.sh             # crawl Python deps and write build.ninja
-ninja _bin/cxx-dbg/osh_eval   # or any other Ninja target
+build/py.sh all           # now interpreted bin/osh and bin/oil are ready
+./NINJA-config.sh         # crawl Python deps and write build.ninja
+ninja _bin/cxx-dbg/osh    # or any other Ninja target
 ```
 
 [[Oil Ninja Build]]
@@ -69,11 +69,11 @@ test/lint.sh soil-run  # Python linter (not fast!)
 ```
 build/cpp.sh all  # translate Python to C++, and compile oil-native
 
-_bin/cxx-dbg/osh_eval -c 'echo hi'  # directly run oil-native
+_bin/cxx-dbg/osh -c 'echo hi'  # directly run oil-native
 
 ./NINJA-config.sh  # generate build.ninja
 
-ninja _bin/cxx-dbg/osh_eval  
+ninja _bin/cxx-dbg/osh
 
 ninja _bin/cxx-opt/osh_eval.stripped  # compile optimized build
 
