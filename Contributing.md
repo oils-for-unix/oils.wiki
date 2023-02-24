@@ -148,7 +148,7 @@ Working on C++: oil-native
 
 If you did the above, then the Python `bin/osh` should be working.
 
-If you want to work on C++, then you should get `_bin/cxx-dbg/osh_eval` to work.  See [[Oil Native Quick Start]], which links to the mycpp README.md.
+If you want to work on C++, then you should get `_bin/cxx-dbg/osh` to work.  See [[Oil Native Quick Start]], which links to the mycpp README.md.
 
 
 Tips for Developing
