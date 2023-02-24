@@ -69,16 +69,6 @@ deps/from-tar.sh layer-cmark
 doctools/cmark.sh demo-ours
 ```
 
-To install Python 3.10 for `mycpp`:
-
-```
-deps/from-tar.sh download-py3
-deps/from-tar.sh layer-py3
-
-# smoke test:
-$ ../oil_DEPS/python3 -V
-Python 3.10.4
-```
 
 Now you're ready to run:
 
