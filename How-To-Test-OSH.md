@@ -30,6 +30,8 @@ Related: [[What Is Expected to Run Under OSH]]
 
 ### Useful Features for Testing
 
+(These might only work in Python?)
+
 (1) Run `osh` with `OSH_HIJACK_SHEBANG=<shell>`
 
 Example:
