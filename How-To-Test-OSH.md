@@ -6,13 +6,13 @@ It would be great to add more scripts to [[Shell Programs That Run Under OSH]].
 
 Related: [[What Is Expected to Run Under OSH]]
 
-### Installing
+## Installing
 
 - For the Python version, run `./configure`, `make`, `sudo ./install`.  This is described in the [INSTALL.txt](https://www.oilshell.org/release/0.14.2/doc/INSTALL.html).
 - For the C++ version (`oils-for-unix`), run `./configure`, `_build/oils.sh`, `sudo ./install`.  See `README-native.txt` in the tarball.
 
 
-### Notes
+## Notes
 
 - `osh` behaves just like `/bin/bash`:
   - `osh -c 'echo hi'`
@@ -27,7 +27,12 @@ Related: [[What Is Expected to Run Under OSH]]
 
 [1]: https://github.com/oilshell/oil/commit/565e04b8dc37df930ab106f1a21805d5f25f5a83
 
-### Channels for Feedback
+### Feel free to add notes here
+
+- Tips to get a script to work?
+
+
+## Channels for Feedback
 
 - [File issues on Github](https://github.com/oilshell/oil/issues)
 - [oilshell.zulipchat.com](https://oilshell.zulipchat.com/) (log in with Github)
