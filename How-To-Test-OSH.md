@@ -27,6 +27,14 @@ Related: [[What Is Expected to Run Under OSH]]
 
 [1]: https://github.com/oilshell/oil/commit/565e04b8dc37df930ab106f1a21805d5f25f5a83
 
+### Channels for Feedback
+
+- [File issues on Github](https://github.com/oilshell/oil/issues)
+- [oilshell.zulipchat.com](https://oilshell.zulipchat.com/) (log in with Github)
+  - Feel free to post a message to `#oil-discuss` if a script you use works under OSH!  It doesn't have to be a bug report :-)
+
+
+
 
 ### Useful Features for Testing
 
@@ -59,11 +67,6 @@ $ cat _tmp/debug                 # do this on the RIGHT.
 
 Also see [[Debugging Completion Scripts]]
 
-
-### Channels for Feedbak
-
-- [File issues on Github](https://github.com/oilshell/oil/issues)
-- [oilshell.zulipchat.com](https://oilshell.zulipchat.com/) (log in with Github)
 
 
 ### My oshrc file
