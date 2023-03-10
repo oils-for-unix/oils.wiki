@@ -9,7 +9,7 @@ Related: [[What Is Expected to Run Under OSH]]
 ### Installing
 
 - For the Python version, run `./configure`, `make`, `sudo ./install`.  This is described in the [INSTALL.txt](https://www.oilshell.org/release/0.14.2/doc/INSTALL.html).
-- For the C++ version (`oils-for-unix`), run `./configure`, `_build/oils.sh`, `sudo ./install.txt`.  See `README-native.txt`.
+- For the C++ version (`oils-for-unix`), run `./configure`, `_build/oils.sh`, `sudo ./install`.  See `README-native.txt` in the tarball.
 
 
 ### Notes
