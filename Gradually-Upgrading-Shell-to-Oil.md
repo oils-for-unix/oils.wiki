@@ -35,7 +35,7 @@ If you have a test suite for your program, run it with OSH, e.g. `osh foo_test.s
 
 Oil is currently able to run the git test framework, and it may run others.  TODO: Add more to [[Shell Programs That Run Under OSH]].  (Oil should also have its own test framework in the future.)
 
-## Step 2: Add `shopt --set oil:basic` To the Top of Your Program
+## Step 2: Add `shopt --set oil:upgrade` To the Top of Your Program
 
 This breaks a few things, but opens up more features.
 
