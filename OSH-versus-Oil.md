@@ -35,7 +35,7 @@ Here's another way of phrasing the same info above.
 
 1. Run **old** scripts as is (no options)
 2. **Improve** old scripts while keeping compatibility with `sh` or `bash` (`strict:all`)
-3. Start **upgrading** old scripts, dropping compatibility (`oil:basic`)
+3. Start **upgrading** old scripts, dropping compatibility (`oil:upgrade`)
 4. Write **new** scripts (`oil:all` or `bin/oil`)
 
 
