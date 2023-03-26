@@ -20,7 +20,7 @@ For examples of the syntax, see [The Simplest Explanation of Oil](https://www.oi
 ## What's the Difference between `strict:all`, `oil:upgrade`, and `oil:all` ?
 
 - `strict:all`. Use this if you want to run the same script under **multiple shells**, like bash and OSH.
-- `oil:basic`. Use this if you're **upgrading** existing script, and dropping compatibility with other shells.
+- `oil:upgrade`. Use this if you're **upgrading** existing script, and dropping compatibility with other shells.
    - You can use new Oil features, but you won't have to worry about every last `strict_` bug.  
    - You can start writing `if (x > 0) { echo 'positive' }` without worrying about unrelated breakage.
 - `oil:all`. Use this for a brand **new** program.
