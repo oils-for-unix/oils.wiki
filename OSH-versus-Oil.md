@@ -27,7 +27,10 @@ For examples of the syntax, see [The Simplest Explanation of Oil](https://www.oi
   - This is equivalent to running bin/oil rather than bin/osh.
 
 
-[What Options Should I Use For a New Script?](https://www.oilshell.org/blog/2021/12/backlog-language.html#what-shell-options-should-i-use-for-a-new-script)
+- Blog: [What Options Should I Use For a New Script?](https://www.oilshell.org/blog/2021/12/backlog-language.html#what-shell-options-should-i-use-for-a-new-script)
+- Docs: [Global Shell Options](https://www.oilshell.org/release/latest/doc/options.html)
+
+
 
 ## What are the use cases for OSH and Oil?
 
@@ -94,3 +97,5 @@ shopt -s xtrace_rich
 ## Related
 
 [[Gradually Upgrading Shell to Oil]]
+
+
