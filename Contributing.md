@@ -67,6 +67,7 @@ $ ../oil_DEPS/re2c/re2c --help
 To install CommonMark (`cmark`) and smoke test generating HTML from Markdown:
 
 ```
+deps/from-tar.sh download-cmark
 deps/from-tar.sh layer-cmark
 
 # smoke test
