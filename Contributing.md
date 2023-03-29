@@ -19,9 +19,10 @@ Quick Start with "minimal" build (~2 minutes)
 Note that this is the minimal **dev build**, which is very different than the **release build**, due to Oil's use of code generation!  (In particular, don't run `./configure` when developing Oil.)
 
 
-    git clone https://github.com/oilshell/oil.git    # or use your own fork
+    git clone https://github.com/oilshell/oil.git    # please use this repo, not your own fork
+                                                     # this helps us use a Github Action secret on PRs
 
-    cd oil                    # or enter the base directory
+    cd oil                    # enter the base directory
 
     git submodule update --init --recursive # get dependencies
 
