@@ -40,9 +40,9 @@ Note that this is the minimal **dev build**, which is very different than the **
 
     test/spec.sh smoke        # run a single file; there are more but this is a good start
 
-This is all you need to make many changes to Oil.
+This is all you need to make most changes to Oil.
 
-The reasons we want you to send PRs from `oilshell/oil` and not your own fork is so that Github Actions can get our `$TOIL_KEY`, and publish HTML results to <http://travis-ci.oilshell.org/> .
+**Important**: the reason we want you to send PRs from `oilshell/oil` and not your own fork is so that Github Actions can get our `$TOIL_KEY`, and publish HTML results to <http://travis-ci.oilshell.org/> .
 
 
 Full Python build: `build/py.sh all`
