@@ -27,25 +27,28 @@ OSH is a "cleaned up shell/bash" and heavily constrained by compatibility.  But 
 
 Blog: [HOW OSH Is Designed / Why OSH Isn't Bash](http://www.oilshell.org/blog/2021/11/recent-progress.html#how-osh-is-designed-why-osh-isnt-bash)
 
-## Oil Principles
+## YSH Principles
 
-Oil is less constrained by compatibility, although there is still some consideration for it.
+YSH is less constrained by compatibility, although there is still some consideration for it.
 
 - It should be a **smooth ugprade** from OSH.  Avoid "wild" breakage.
   - We keep all the good concepts and throw out some bad ones.
 - It should be **explainable** as clean slate language!  This principle is heavily in conflict with the first, but there were surprisingly  few compromises necessasry!
   * See [A Tour of the Oil Language](https://www.oilshell.org/release/latest/doc/oil-language-tour.html)
-- Oil should be **familiar to Python and JavaScript users**.  Common features like assignment should behave similarly.
+- YSH should be **familiar to Python and JavaScript users**.  Common features like assignment should behave similarly.
   - This principle has "leaked" into OSH when omitting `declare -i`.  Also to some degree our reluctance to implement $a == ${a[0]} is shaped by this.
 - **Don't break the interactive shell / top level / examples printed in books**
   - e.g. We don't break redirect syntax, and we don't break `PYTHONPATH=. foo.py`
 - There Should Only Be **One Kind of Expression**
   - Shell has [3 to 4 recursive expression languages](https://www.oilshell.org/blog/2019/02/07.html#list-of-sublanguages): arith, bool, word.  And bash has regexes.
-  - In contrast, Oil has just **one** expression language.  Note that eggexes are "first class".
+  - In contrast, YSH has just **one** expression language.  Note that eggexes are "first class".
   - Exception: Globs are still a separate expression language. (But in Oil, they're unchanged and compatible.  And they don't have recursive structure, unlike extended globs.)
 - **Avoid single-letter flags** and names.  This was OK in the 70's but no longer scales!
   - For example, `shopt --set`  is better than `shopt -s`;  `test --file` is better than `test -f`
-
+- YSH has reference semantics in general, **value semantics** for everything that shell does
+  - Making copies of List
+  - Passing List as ARGV
+  - But for Python and JS stuff, you have **reference semantics**
 
 
 ## General Principles
