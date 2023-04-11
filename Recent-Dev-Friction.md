@@ -18,9 +18,9 @@ I removed the `except:`, so you can more easily see a stack trace from the Pytho
 
 ### Inverted Python import from `asdl/` -> `core/`
 
-This caused a Python traceback due to a circular import, during the "big parser refactoring".  
+This caused a Python traceback due to a circular import during the "big parser refactoring".  
 
-Solution: duplicate a small `log()` function in ASDL.
+Solution: **duplicate** a small `log()` function in `asdl/`.
 
 The reason it's an inverted dependency is that ASDL is a tool that operates on the OSH interpreter, which includes `core/`.  So it shouldn't import that code too.
 
