@@ -51,3 +51,8 @@ This is an extremely difficult to debug, and we need help!  There should be a be
 
 In practice, it's not a big blocker, because I just run single spec tests on my machine serially, and then rely on the CI to run the whole suite.
 
+### `build/py.sh minimal` left stale `.so` files from Python extensions
+
+We have this split between `build/py.sh all` (creates `.so` files) and `build/py.sh minimal` which I should probably get rid of.  The idea was to let people get started quickly while building less, but it can cause more confusion than it's worth.  See [[Contributing]].
+
+
