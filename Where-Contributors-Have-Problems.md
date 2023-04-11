@@ -150,11 +150,11 @@ I agree this is a problem, but I would say a few things:
 
 Many people agree with the idea of a new shell YSH.  We are trying to design a small and consistent language that has all the functionality of shell.  It shares the same runtime as OSH, so this is possible.
 
-But to work on the project, you'll have to know some shell, and be able to reverse engineer it.  Many small details are not documented in the bash manual, for example.
+But to work on the project, you'll have to know / learn some POSIX shell / bash, and be able to reverse engineer it.  Many small details are not documented in the bash manual, for example.  (FWIW I use a pretty restricted subset of bash myself, but I had to learn a lot more for this project.  Only a few more things made it into my subset :) )
 
-Posting a question on Zulip is always welcome, and a good way to learn.
+---
 
-To be fair, even the experienced contributors have had problems with this.  They've remarked that there are **so many** bash scripts in our repo!  
+So even the experienced contributors have had problems with this.  They've remarked that there are **so many** bash scripts in our repo!  
 
 But they also remarked that these scripts **do a lot**, often things that aren't available in other projects:
 
