@@ -24,7 +24,8 @@ Solution: **duplicate** a small `log()` function in `asdl/`.
 
 The reason it's an inverted dependency is that ASDL is a tool that operates on the OSH interpreter, which includes `core/`.  So it shouldn't import that code too.
 
-Some advice: Run the type checker and unit tests **very often** during refactoring.  I generally do it multiple times a minute.  This way I don't get into a bad state, and build changes on top of it.
+Some advice: Run the type checker and unit tests **very often** during refactoring.  I generally do it multiple times a minute.  This way I avoid building on top of a bad state.
+
 
 ### Spec Test Flakiness on Local Machine
 
