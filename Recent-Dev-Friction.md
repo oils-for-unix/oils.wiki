@@ -56,3 +56,13 @@ In practice, it's not a big blocker, because I just run single spec tests on my 
 We have this split between `build/py.sh all` (creates `.so` files) and `build/py.sh minimal` which I should probably get rid of.  The idea was to let people get started quickly while building less, but it can cause more confusion than it's worth.  See [[Contributing]].
 
 
+### mycpp got confused about a local variable `loc` vs. module name `loc`
+
+It generated the wrong code, and this resulted in a C++ compile error.
+
+The workaround was to rename the variable to `blame_loc`.
+
+This should ideally be fixed, but realistically it's hard given the architecture of mycpp.
+
+(It would be nice to overhaul/rewrite it based on what we know now, but this is probably low benefit / high effort, compared to other stuff we're doing.  [mycpp is getting better](https://www.oilshell.org/blog/2023/03/roadmap.html#appendix-recent-tool-improvements), but it is the most hacky part of the codebase.
+
