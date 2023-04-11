@@ -14,7 +14,7 @@ To do the C++ translation, we moved some constants from their natural place to s
 
 Came up while implementing `compgen -A builtin` with Chris.
 
-I removed this, so you can more reasily see a stack trace from the Python interpreter.
+I removed the `except:`, so you can more easily see a stack trace from the Python interpreter.
 
 ### Inverted Python import from `asdl/` -> `core/`
 
