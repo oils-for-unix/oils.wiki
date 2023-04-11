@@ -63,11 +63,12 @@ It generated the wrong code, and this resulted in a C++ compile error.
 
 The workaround was to rename the variable to `blame_loc`.
 
-This should ideally be fixed, but realistically it's hard given the architecture of mycpp.
+This should ideally be fixed, but realistically it's hard given the architecture of mycpp, and how we build on top of MyPy.
 
-(It would be nice to overhaul/rewrite it based on what we know now, but this is probably low benefit / high effort, compared to other stuff we're doing.  [mycpp is getting better](https://www.oilshell.org/blog/2023/03/roadmap.html#appendix-recent-tool-improvements), but it is the most hacky part of the codebase.
+Though [mycpp is getting better](https://www.oilshell.org/blog/2023/03/roadmap.html#appendix-recent-tool-improvements), and it would be nice to have someone to fix it up a bit.  It's a good intro to compilers.
 
-### Most shell scripts ("task files") in the repo don't have help
+
+### Most shell scripts ("task files") in the repo don't have help (can be hard to use)
 
 There are A LOT of shell scripts that highly automate our dev process.  See the end of [[Where Contributors Have Problems]].
 
@@ -80,8 +81,6 @@ Ironically, this is a deficiency of shell that we should fix in OSH and YSH!!!  
 So for now, you have to read the comments at the top of the file.  I always have an editor and a terminal open **side by side** for this reason.
 
 Or use the hints in the web UI for <https://travis-ci.oilshell.org/github-actions>.  
-
-
 
 
 
