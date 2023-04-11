@@ -26,9 +26,27 @@ The reason it's an inverted dependency is that ASDL is a tool that operates on t
 
 Some advice: Run the type checker and unit tests **very often** during refactoring.  I generally do it multiple times a minute.  This way I don't get into a bad state, and build changes on top of it.
 
+### Spec Test Flakiness on Local Machine
+
+The spec tests start a ton of processes in parallel.  The work pretty reliably in the CI, but on my local machine, I got
+
+```
+__ glob
+__ here-doc
+__ if_
+__ interactive
+
+[1]+  Stopped                 test/spec.sh osh-all
+andy@lenny:~/git/oilshell/oil$
+```
+
+There are random stoppages.
 
 
+Hilariously, this appears to be longstanding bug / race condition in shell job control in some shells, which we probably also have:  https://github.com/oilshell/oil/issues/330 -- bug going back to 2019!
 
+The issue is probably that when a child process is not in the foreground, and it tries to write to the terminal, the kernel will send it SIGTTIN or SIGTTOU.
 
+This is an extremely difficult to debug, and we need help!  There should be a better way of deterministically reproducing it.
 
 
