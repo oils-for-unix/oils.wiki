@@ -8,3 +8,4 @@ Summarizing some of [#oil-dev > Dev Friction / Smells](https://oilshell.zulipcha
 
 To do the C++ translation, we moved some constants from their natural place to say `frontend/consts.py` or `frontend/flag_def.py`.  I would like to move them back at some point.
 
+(There is a lot of code generation -- these files have counterparts `frontend/consts_gen.py` and `frontend/flag_gen.py`.)
