@@ -130,3 +130,38 @@ The C++ unit test harnesses in `*/TEST.sh` also run very quickly now -- under a 
 - We do a lot of code reading of other projects (bash, dash, CPython), and try to learn from their scars (e.g. race conditions in signal handlers)
   - I often post design ideas, references to code, and references to papers on `#oil-dev` on Zulip.
 
+## 2023-04 Update
+
+### "There's Too Much to Read" / Zulip is Hard to Understand
+
+I've gotten the feedback that keeping up with the project is difficult.  There are many parts, and they touch many areas (the kernel, signals, terminals, parsing, data structures, GC, etc.)
+
+And there are many inter-related threads on Zulip about these things.
+
+I agree this is a problem, but I would say two things:
+
+1. We have ongoing lists of self-contained tasks that for people to get started.  I just put some on [#oil-dev > More Places to Get Started](https://oilshell.zulipchat.com/#narrow/stream/121539-oil-dev/topic/More.20Places.20to.20Get.20Started).  So if a specific piece of work seems itneresting, it's OK to ignore most threads on Zulip.
+
+2. We're trying to achieve a coherent design, not one where things are bolted on haphazardly, and Zulip is actually useful in that regard.  It allows deep linking and history.  I sometimes dig up old threads from 2020, and they help with the project!  I also get valuable feedback on Zulip.
+
+3. I think this problem is fundamental to many open source projects.  If I were to try to follow everything going on in CPython or Rust, I would get very confused too!
+
+### Not Knowing Shell / Not Being Able to "Reverse Engineer" It
+
+Many people agree with the idea of a new shell YSH.  We are trying to design a small and consistent language that has all the functionality of shell.  It shares the same runtime as OSH, so this is possible.
+
+But to work on the project, you'll have to know some shell, and be able to reverse engineer it.  Many small details are not documented in the bash manual, for example.
+
+Posting a question on Zulip is always welcome, and a good way to learn.
+
+To be fair, even the experienced contributors have had problems with this.  They've remarked that there are **so many** bash scripts in our repo!  
+
+But they also remarked that these scripts **do a lot**, often things that aren't available in other projects:
+
+- Keep the master branch green.  We merge from `soil-staging` only when 12 different CI tasks pass -- see <http://travis-ci.oilshell.org/github-actions>
+- Run C++ unit tests with ASAN (memory safety), UBSAN (undefined behavior), 32-bit, etc.
+- Extensive spec tests against other shells
+- Being able to write typed Python, and getting C++ performance for free!
+
+
+
