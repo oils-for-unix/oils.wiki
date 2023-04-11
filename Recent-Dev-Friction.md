@@ -4,3 +4,7 @@ Summarizing some of [#oil-dev > Dev Friction / Smells](https://oilshell.zulipcha
 
 ## 2023-04
 
+### Some global constants are in weird places
+
+To do the C++ translation, we moved some constants from their natural place to say `frontend/consts.py` or `frontend/flag_def.py`.  I would like to move them back at some point.
+
