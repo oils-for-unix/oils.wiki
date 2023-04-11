@@ -138,9 +138,9 @@ I've gotten the feedback that keeping up with the project is difficult.  There a
 
 And there are many inter-related threads on Zulip about these things.
 
-I agree this is a problem, but I would say two things:
+I agree this is a problem, but I would say a few things:
 
-1. We have ongoing lists of self-contained tasks that for people to get started.  I just put some on [#oil-dev > More Places to Get Started](https://oilshell.zulipchat.com/#narrow/stream/121539-oil-dev/topic/More.20Places.20to.20Get.20Started).  So if a specific piece of work seems itneresting, it's OK to ignore most threads on Zulip.
+1. We have ongoing lists of self-contained tasks that for people to get started.  I just put some on [#oil-dev > More Places to Get Started](https://oilshell.zulipchat.com/#narrow/stream/121539-oil-dev/topic/More.20Places.20to.20Get.20Started).  So if a specific piece of work seems interesting, it's OK to just focus on that.  Asking questions on Zulip is very welcome, and I might often point you to another thread about it!
 
 2. We're trying to achieve a coherent design, not one where things are bolted on haphazardly, and Zulip is actually useful in that regard.  It allows deep linking and history.  I sometimes dig up old threads from 2020, and they help with the project!  I also get valuable feedback on Zulip.
 
