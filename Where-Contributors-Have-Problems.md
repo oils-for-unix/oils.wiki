@@ -64,7 +64,8 @@ A garbage collector is inherently unsafe code.  The point of writing it is so th
 
 - **BUT** for the initial stage of the NLNet grant project, I suggest we work on pushing the **1496** `test/spec-cpp` number up to the **1775** `test/spec.sh` number, **without garbage collection** (as I've been doing).  This will move the project forward, and prevent us from getting stuck in the mud.
 
-- **Update 2022-10**: We now have less than 7,000 lines of C++ code in the whole project!  This is compared to bash's 140,000+ lines of C.  The goal was to keep the "unsafe core" of the project to a minimum, and I'm happy with the result!  (e.g. compare with every Rust program using jemalloc -- a lot of C -- prior to 2018)
+- **Update 2022-10**: We now have less than 7,000 lines of C++ code in the whole project!  This is compared to bash's 140,000+ lines of C.  The goal was to keep the "unsafe core" of the project to a minimum, and I'm happy with the result!  (e.g. compare with every Rust program using jemalloc -- more than 30K lines of hand-written C -- prior to 2018)
+
 
 
 ## 5. Abstraction and Metalanguages
