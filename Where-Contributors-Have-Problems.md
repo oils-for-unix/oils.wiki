@@ -134,7 +134,7 @@ The C++ unit test harnesses in `*/TEST.sh` also run very quickly now -- under a 
 
 ### "There's Too Much to Read" / Zulip is Hard to Understand
 
-I've gotten the feedback that keeping up with the project is difficult.  There are many parts, and they touch many areas (the kernel, signals, terminals, parsing, data structures, GC, etc.)
+I've gotten the feedback that keeping up with the project is difficult.  There are many parts, and they touch many areas (the kernel, signals, terminals, parsing, data structures, GC, a boatload of test harnesses, a boatload of performance tools, etc.)
 
 And there are many inter-related threads on Zulip about these things.
 
