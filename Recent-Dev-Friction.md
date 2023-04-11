@@ -49,4 +49,5 @@ The issue is probably that when a child process is not in the foreground, and it
 
 This is an extremely difficult to debug, and we need help!  There should be a better way of deterministically reproducing it.
 
+In practice, it's not a big blocker, because I just run single spec tests on my machine serially, and then rely on the CI to run the whole suite.
 
