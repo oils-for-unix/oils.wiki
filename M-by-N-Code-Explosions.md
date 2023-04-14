@@ -6,6 +6,7 @@ Some concrete examples:
   - I know this from Oil.  It is annoying to have 10 different distros!  You have M applications and N packaging tasks.  There
     are some tools that try to ameliorate this.
 - Language package managers {Python pip, JavaScript npm, Rust cargo, ...} x {Linux, Windows, OS X, ...}.  This partly explains the XKCD comic -- Python packaging is messy and hard to test.
+- Build systems likewise have a (M languages) x (N operating systems) problem, e.g. Zig https://lobste.rs/s/cykija/zig_build_system#c_eizab2
 - Shell Completion
   - M applications to write completions for, and N shells.
   - This is what **Shellac** ([[Shell Autocompletion]]) was supposed to solve!   However I think most shells including bash are too weak to support it at the "user level"
