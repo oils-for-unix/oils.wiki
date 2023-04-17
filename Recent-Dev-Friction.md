@@ -80,7 +80,7 @@ Ironically, this is a deficiency of shell that we should fix in OSH and YSH!!!  
 
 So for now, you have to read the comments at the top of the file.  I always have an editor and a terminal open **side by side** for this reason.
 
-Or use the hints in the web UI for <https://travis-ci.oilshell.org/github-actions>.  
+Or use the hints in the web UI for <http://travis-ci.oilshell.org/github-actions>.  
 
 
 
