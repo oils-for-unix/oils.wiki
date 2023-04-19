@@ -47,7 +47,7 @@ Again let us know if anything doesn't work!
 ### Run the Same Spec Tests Against `oil-native`
 
 ```
-~/git/oilshell/oil$ test/spec-cpp.sh run-with-osh-eval smoke
+~/git/oilshell/oil$ test/spec-cpp.sh run-file smoke
 smoke.test.sh
 case    line    osh     osh_.py osh_.cc
   0       4     pass    pass    pass    builtin
