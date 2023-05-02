@@ -11,7 +11,7 @@ Note: the arguments here are more important for big languages/parsers.  For smal
   - Example: Rust changed parsing models early in its life.  [Graydon Hoare said](https://old.reddit.com/r/ProgrammingLanguages/comments/brhdt2/notes_on_rusts_grammar_ll_vs_lr/): *IMO Rust isn’t ideally thought of as LL(k) anymore; I tried to keep it that way for a long time, but it’s grown a lot of bits that work better in LR-family. I highly recommend just deleting anything ANTLR-related and focusing on LR(k) or LALR(k) grammars.*
   - Example: CPython is doing this in Python 3.9 after 30 years.  It's moving from pgen LL(1) to PEG over tokens.  The lexer is kept the same.
   - Note: If you're parsing an existing language, the safest option is to the same parsing model that the original parser used, and the same definition of tokens to divide the lexer and parser.
-- **Performance**, i.e. do the easy thing (lexing) with the **fast** algorithm, and the hard thing (parsing) with the **slow** algorithm.
+- **Performance**.  Any lexer you write is likely to fast.  On the other hand, parsing is more complex, and can be slow.
   - Lexing with regular languages (expressions) is nice because it can be done in `O(n)` time and `O(1)` space (using automata-based techniques).  Many lexers are also straightforward to write by hand.
     - There is essentially **one algorithm** for lexing -- march forward through the input exactly once.
   - Parsing CFGs is `O(n^3)` in general, and parsing PEGs either takes `O(n)` space (packrat parsing) or exponential time (backtracking)
