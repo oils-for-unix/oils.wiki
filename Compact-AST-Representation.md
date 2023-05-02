@@ -24,6 +24,7 @@ This is related: more general, but more complex.
 - [Compressed Ordinary Object Pointers (Oops)](https://wiki.openjdk.org/display/HotSpot/CompressedOops) in 64-bit JVMs mean that 32-bit integers can address 4 GiB * 8 = 32 GiB of memory (since objects are at least 8-byte aligned)
   - [StackOverflow: Trick behind JVM's compressed Oops](https://stackoverflow.com/questions/25120546/trick-behind-jvms-compressed-oops)
   - Apparently this is the default since Java 7 circa 2011, when the max heap size is < 32 GiB
+  - https://shipilev.net/jvm/anatomy-quarks/23-compressed-references/
 - [Relative Pointers](https://www.gingerbill.org/article/2020/05/17/relative-pointers/]).  Good survey of 4 kinds of relative pointers, including two that have the `memcpy()` property:
   1. Virtual Memory Pointers.  What we all use on modern OSes.
   2. Global-based pointers (relative to global variable).  There are compiler extensions I didn't know about.
