@@ -54,6 +54,7 @@ These languages allow you to express structured and dynamically typed data, but 
 
 - [JSON](https://www.json.org/json-en.html) is derived from JavaScript, but it's now available in almost every language.  It's used by node.js in `package.json`.
   * *JavaScript Object Notation is a lightweight data-interchange format. It is easy for humans to read and write. It is easy for machines to parse and generate.*
+  * [JSON5](https://json5.org/) is an extension of JSON that allows trailing commas and comments, among other things. Used by Chromium, Next.js, WebStorm, etc.
 - [TOML](https://toml.io/en/) looks like an .INI file, but it has JSON-like types.  It's used by Rust in `Cargo.toml`.
   * *A config file format for humans.  TOML aims to be a minimal configuration file format that's easy to read due to obvious semantics.*
 - [p-list](https://en.wikipedia.org/wiki/Property_list) is a family of formats used to store serialized objects on [NeXTSTEP]-derived systems. In particular, Apple tools widely use it for configuration.
