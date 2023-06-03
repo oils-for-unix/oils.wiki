@@ -68,6 +68,8 @@ used to customize commands. Scripting is done in Python, by importing a module c
 
 [Atom](https://github.com/adam-mcdaniel/atom) -- *Bash scripting needs to be outlawed*.  Written in Rust.
 
+[Dune](https://github.com/adam-mcdaniel/dune) -- The successor to Atom, from the same author. Offers a few niche metaprogramming features such as quoting (borrowed from [Lisp](https://github.com/adam-mcdaniel/wisp)), operator overloading, and macros.
+
 [[modernish|https://github.com/modernish/modernish]] -- *Modernish is a library for shell script programming which provides features like safer variable and command expansion, new language constructs for loop iteration, and much more.*  I would describe it as an overhaul of shell, written in shell!  That is, it's more of a language than a library.  
 
 [Tcl](https://wiki.tcl-lang.org/) — *Everything is a string.*  A scripting language and interactive shell that has been described as a bastard child of Bash and Lisp.  `$foo` variable substitution works like `"$foo"` in the POSIX shell, eliminating a class of bugs.  Quoting uses balanced delimiters — `{...}` — eliminating escaping hell when doing nested quoting (which is essential for nested data structures).  Written in C as a library and embedded in a bunch of software.
