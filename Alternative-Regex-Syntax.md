@@ -26,6 +26,7 @@ Related: [[Alternative Shells]]
 - [MUMPS Pattern Match Operator](http://71.174.62.16/Demo/AnnoStd?Frame=Main&Page=a901017) - Circa 1967, present in the 1977 ANSI MUMPS language standard.
 - [Remake](https://github.com/ethanpailes/remake) - *A Rust library and programming language for composing regular expressions*
 - [Edify](https://github.com/luciferreeves/edify) - A Python library that allows you to easily create regular expressions for matching text in a programmatically-friendly way. It also allows you to verify a string quickly by providing commonly used regex patterns in its extensive set of built-in patterns.
+- [sgrep](https://www.cs.helsinki.fi/u/jjaakkol/sgrep.html) - structured grep is a tool for searching and indexing text, SGML, XML and HTML files and filtering text streams using structural criteria. The data model of sgrep is based on regions, which are nonempty substrings of text. See [Region Expressions](https://www.cs.helsinki.fi/u/jjaakkol/sgrepman.html#ss0.7)
 
 ### Lisp-Like Syntax
 
