@@ -10,6 +10,7 @@ Related: [[Alternative Shells]]
   - Translates to POSIX ERE for use with grep, awk, sed
   - Literal strings are quoted; operators are unquoted / unescaped
   - Reuse and composition of of patterns
+- [Structural Regular Expressions](https://doc.cat-v.org/bell_labs/structural_regexps/) - *The current UNIX text processing tools are weakened by the built-in concept of a line. There is a simple notation that can describe the `shape' of files when the typical array-of-lines picture is inadequate. When operations using these expressions are composed, the result is reminiscent of shell pipelines.* Structural expressions were originally implemented in the command language for Plan 9's [sam](http://sam.cat-v.org/) text editor, and later in [acme](http://acme.cat-v.org/). More recently it has been used in [vis](https://github.com/martanne/vis).
 - [Verbal Expressions](http://verbalexpressions.github.io/JSVerbalExpressions/) - *A JavaScript library that helps to construct difficult regular expressions*
 - [kleenexp](https://github.com/SonOfLilit/kleenexp) - *modern regular expression syntax everywhere with a painless upgrade path*
 - [SRL - Simple Regex Language](https://simple-regex.com/).  *Regular Expressions Made Simple* ([Hacker News Comments](https://news.ycombinator.com/item?id=12384862))
@@ -34,9 +35,12 @@ Related: [[Alternative Shells]]
 
 ## Parsing Libraries
 
-PEG, etc.
-
+Parsing Expression Grammars
+- [LPeg](https://www.inf.puc-rio.br/~roberto/lpeg/)
 - [Rosie Pattern Language](https://rosie-lang.org/)
+
+Parser Combinators
+- [Parsec](https://hackage.haskell.org/package/parsec)
 
 ## Links
 
