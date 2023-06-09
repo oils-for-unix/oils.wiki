@@ -74,6 +74,8 @@ used to customize commands. Scripting is done in Python, by importing a module c
 
 [Tcl](https://wiki.tcl-lang.org/) — *Everything is a string.*  A scripting language and interactive shell that has been described as a bastard child of Bash and Lisp.  `$foo` variable substitution works like `"$foo"` in the POSIX shell, eliminating a class of bugs.  Quoting uses balanced delimiters — `{...}` — eliminating escaping hell when doing nested quoting (which is essential for nested data structures).  Written in C as a library and embedded in a bunch of software.
 
+[Zrc](https://github.com/Edd12321/zrc) - *Almost-EIAS:* A Tcl-inspired shell and scripting language written in C++ that supports Tcl features like custom keywords, functions with rich return values, lexical scoping and slightly more syntax than "regular" Tcl. It is very experimental, so syntax may change a lot in the future.
+
 [Janet Shell](https://janet-shell.org/) - Interactive shell for system commands mixed with [Janet](https://janet-lang.org/), a Lisp-like language. Supports plugins. Last commit in January 2020
 
 [Yori](http://www.malsmith.net/yori/) - Interactive shell patterned on CMD that's specific to Windows.  Enhancements are primarily to interactive scenarios.  Written in C, runs on ancient versions of Windows without requiring dependencies or installation.
