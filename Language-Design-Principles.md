@@ -45,7 +45,9 @@ YSH is less constrained by compatibility, although there is still some considera
   - Exception: Globs are still a separate expression language. (But in Oil, they're unchanged and compatible.  And they don't have recursive structure, unlike extended globs.)
 - **Avoid single-letter flags** and names.  This was OK in the 70's but no longer scales!
   - For example, `shopt --set`  is better than `shopt -s`;  `test --file` is better than `test -f`
-- YSH has reference semantics in general, **value semantics** for everything that shell does
+- **Arrays are first class**
+  - In particular, no silent splitting and joining, as happens with unquoted substitutions, `$@`, `echo` and `eval`, etc.
+- YSH has reference semantics in general, but **value semantics** for everything that shell does
   - Making copies of List
   - Passing List as ARGV
   - But for Python and JS stuff, you have **reference semantics**
@@ -77,8 +79,6 @@ YSH is less constrained by compatibility, although there is still some considera
   - Rationale: Global state makes code harder to read.  It's a "hidden mode".
   - They should mostly be hidden under groups like `oil:all`
   - Counterexample: `simple_word_eval` is probably the most important one that silently changes behavior, and I think it's justified in that case.
-- Arrays are first class
-  - In particular, no silent splitting and joining, as happens with unquoted substitutions, `$@`, `echo` and `eval`, etc.
 
 ## Interchange Format / Protocol Design Principles
 
