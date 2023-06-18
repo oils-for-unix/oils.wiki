@@ -170,14 +170,11 @@ If only push commits, I won't look at the PR again, because I'll assume it's in 
 Code Style
 ----------
 
-Python code follows [Google's Python style guide](https://github.com/google/styleguide/blob/gh-pages/pyguide.md), which is essentially [PEP 8](https://www.python.org/dev/peps/pep-0008/), but with
+Python code follows [Google's Python style guide](https://github.com/google/styleguide/blob/gh-pages/pyguide.md), which is essentially [PEP 8](https://www.python.org/dev/peps/pep-0008/), but with `CapWords` for function names.
 
-- 2 space indents
-- `CapWords` for function names
+Most python files can be formatted with `test/lint.sh run-yapf-2`.
 
 There are notable exceptions in the `opy/` dir, because I didn't write that code.
-
-The general rule is to **follow existing style**.  (TODO: Should we use an auto-formatter?)
 
 - For shell code, also follow the existing style.  It has 2 space indents, `funcs-like-this` (unless POSIX shell is required), and `vars_like_this`.
 - C code generally follows Python style (except 2 space indents?)
