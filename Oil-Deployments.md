@@ -13,16 +13,23 @@ This page is for linking to places where Oil is used, e.g. its packages on Linux
 
 * https://repology.org/project/oil-shell/versions
 
+### Warning: Two Tarballs
 
-### Naming Recommendations
+We're switching from the Python tarball `oil-$VERSION` to the C++ tarball `oils-for-unix-$VERSION`.
 
-* The package should be called `oil`
-  * In the unlikely event that `oil` isn't available, use `oilshell` (which matches the domain name)
-* The "oil" package will install binaries `osh` and `oil` in the `$PATH`.  Those are both symlinks to the same executable, in the style of busybox.
-  * `osh` is very compatible with POSIX sh and bash, while `oil` flips some switches to make it a coherent new language.
-* Description: *Oil is a Unix shell and programming language.  It's our upgrade path from Bash.*
+Eventually the Python tarball will go away.
+
+### Packaging Guide
+
+* Please call the package `oils-for-unix`
+* The `oils-for-unix` package will install binaries `osh` and `ysh` in the `$PATH`.  Those are both symlinks to the same executable, in the style of busybox.
+  * `osh` is very compatible with POSIX sh and bash, while `ysh` flips some switches to make it a coherent new language.
+* Description: *Oils is a Unix shell with JSON-compatible structured data.  It's our upgrade path from bash to a better language and runtime.*
 * Longer Description:
-  * `bin/osh` runs POSIX shell scripts and many bash scripts.  `bin/oil` is an improved shell language.
+  * `bin/osh` runs POSIX shell scripts and many bash scripts.  `bin/ysh` is an improved shell language.
+
+
+
 
 
 
