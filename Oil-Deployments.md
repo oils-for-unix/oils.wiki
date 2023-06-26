@@ -22,14 +22,10 @@ Eventually the Python tarball will go away.
 ### Packaging Guide
 
 * Please call the package `oils-for-unix`
-* The `oils-for-unix` package will install binaries `osh` and `ysh` in the `$PATH`.  Those are both symlinks to the same executable, in the style of busybox.
+* The `oils-for-unix` package will install the executable `oils-for-unix`
+* It will also install symlinks `osh` and `ysh` to that executable, in the style of `busybox`.
   * `osh` is very compatible with POSIX sh and bash, while `ysh` flips some switches to make it a coherent new language.
 * Description: *Oils is a Unix shell with JSON-compatible structured data.  It's our upgrade path from bash to a better language and runtime.*
 * Longer Description:
   * `bin/osh` runs POSIX shell scripts and many bash scripts.  `bin/ysh` is an improved shell language.
-
-
-
-
-
 
