@@ -6,10 +6,11 @@ They live in files like `spec/smoke.test.sh`, and can be run with shell function
 
 ### Quick Start
 
-    $ test/spec.sh install-shells-with-apt
-    $ test/spec.sh smoke       # run a single file, arg is prefix of spec/smoke.test.sh
-    $ test/spec.sh osh-all     # all OSH spec tests in parallel
-    $ test/spec.sh osh-all     # all Oil spec tests in parallel
+    $ test/spec-bin.sh install-shells-with-apt
+    $ test/spec.sh smoke          # run a single file, which lives in spec/smoke.test.sh
+
+    $ test/spec-py.sh osh-all     # all OSH spec tests in parallel
+    $ test/spec-py.sh ysh-all     # all YSH spec tests in parallel
 
 Useful shortcuts:
 
@@ -22,6 +23,13 @@ Useful shortcuts:
 In general, run `test/spec.sh FOO` to run the cases in `spec/FOO.test.sh`.  Example:
 
     $ test/spec.sh array       # run spec/array.test.sh
+
+Run C++ tests
+
+    $ test/spec-cpp.sh run-file smoke  # one file
+    $ test/spec-cpp.sh osh-all
+
+Also see our README.md: <https://github.com/oilshell/oil/blob/master/spec/README.md>
 
 ### Note: `test/spec-bin.sh` setup is required to make all pass
 
