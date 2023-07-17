@@ -41,7 +41,12 @@ Parsing Expression Grammars
 - [Rosie Pattern Language](https://rosie-lang.org/)
 
 Parser Combinators
-- [Parsec](https://hackage.haskell.org/package/parsec)
+- Haskell
+  - [Parsec](https://hackage.haskell.org/package/parsec)
+  - [Attoparsec](https://hackage.haskell.org/package/attoparsec)
+- Rust
+  - Combine ([Lib.rs](https://lib.rs/crates/combine), [Docs.rs](https://docs.rs/combine))
+  - Nom ([Lib.rs](https://lib.rs/crates/nom), [Docs.rs](https://docs.rs/nom))
 
 ## Links
 
