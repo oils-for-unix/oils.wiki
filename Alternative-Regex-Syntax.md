@@ -44,6 +44,7 @@ Parser Combinators
 - Haskell
   - [Parsec](https://hackage.haskell.org/package/parsec)
   - [Attoparsec](https://hackage.haskell.org/package/attoparsec)
+  - [regex-applicative](https://hackage.haskell.org/package/regex-applicative) - Regex-based parsing with applicative interface
 - Rust
   - Combine ([Lib.rs](https://lib.rs/crates/combine), [Docs.rs](https://docs.rs/combine))
   - Nom ([Lib.rs](https://lib.rs/crates/nom), [Docs.rs](https://docs.rs/nom))
