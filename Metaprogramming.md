@@ -82,9 +82,10 @@ https://news.ycombinator.com/item?id=13630134
 * C++ has `constexpr`
 * Zig has `comptime` (I think the whole language can be evaluated at compile time?)
   * printf implementation is an example: https://ziglang.org/documentation/0.1.1/#case-study-printf
+* Rust: ~2 types of macros and const contexts, which are like `expr`.
+* [Lua/Terra research language](https://terralang.org/) -- great paper
+  - criticism of both design and implementation: https://erikmcclure.com/blog/a-rant-on-terra/
 * Jai also has the ability to evaluate anything at compile time?  It's not released but I think there was a YouTube demo of it.
-* Rust: macros.  However they are still in flux.
-* Lua/Terra
 * [Spiral Language](https://github.com/mrakgr/The-Spiral-Language) -- functional language for machine learning with "first-class staging"
 
 [Comments on "Outperforming everything with anything Python? Sure, why not?"](https://news.ycombinator.com/item?id=19012369)
