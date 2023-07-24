@@ -172,3 +172,6 @@ https://news.ycombinator.com/item?id=13630134
 - [vtparse state machine](https://www.reddit.com/r/ProgrammingLanguages/comments/aazbwp/habermanvtparse_a_library_to_parse_terminal/)
 - [Treesitter grammars](http://tree-sitter.github.io/tree-sitter/creating-parsers#starting-to-define-the-grammar) -- e.g. C++ is defined in terms of C subset, and TypeScript is defined in terms of JavaScript subset
 
+More: [[Metaprogramming Use Cases]]
+
+
