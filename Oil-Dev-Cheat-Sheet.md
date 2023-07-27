@@ -49,7 +49,7 @@ build/py.sh all  # create the Python dev build
 
 bin/osh -c 'echo hi'  # directly run dev build
 
-bin/oil -c 'cd /tmp { echo hi }'  # dev build of Oil
+bin/ysh -c 'cd /tmp { echo hi }'  # dev build of YSH
 
 
 test/unit.sh all  # run all Python unit tests
@@ -70,7 +70,13 @@ build/clean.sh  # remove files created by build/py.sh all
 ```
 devtools/types.sh soil-run  # check types with MyPy
 
-test/lint.sh soil-run  # Python linter (not fast!)
+test/lint.sh soil-run
+```
+
+Reformatting
+
+```
+devtools/format.sh yapf-files osh/cmd_eval.py
 ```
 
 ## oil-native (C++)
@@ -115,7 +121,7 @@ test/spec-cpp.sh all  # run all OSH tests with C++
 deps/from-binary.sh download-clang
 deps/from-binary.sh extract-clang
 
-test/lint.sh format-cpp  # reformat the C++ code.  'git diff' to see the result.
+devtools/format.sh all-cpp  # reformat the C++ code.  'git diff' to see the result.
 
 build/clean.sh  # cleans the C++ build too
 ```
