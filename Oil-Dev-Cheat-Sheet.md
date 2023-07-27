@@ -4,6 +4,15 @@ Here is a list of commands I often run.
 
 IMPORTANT: `source devtools/completion.bash` gives you completion for the "two level structure" of shell files and functions.  You can hit tab and then it will complete function names.  (TODO: There is some flakiness if you hit tab in the wrong place, but it generally works.  [#797](https://github.com/oilshell/oil/issues/797)).
 
+## Install Deps
+
+```
+build/deps.sh fetch
+build/deps.sh install-wedges  # creates /wedge and ~/wedge
+
+build/deps.sh rm-oils-crap  # if you want to start over, removes /wedge and ~/wedge
+```
+
 ## 3 Step Build
 
 First you have to get dependencies, which is described on the [[Contributing]] page.  Example: `deps/from-tar.sh layer-re2c`.
