@@ -34,7 +34,6 @@ YSH is less constrained by compatibility, although there is still some considera
   - See [Oil Language Influences](https://www.oilshell.org/release/latest/doc/language-influences.html)
 - YSH should be **familiar to Python and JavaScript users**.  Common features like assignment should behave similarly.
   - This principle has "leaked" into OSH when omitting `declare -i`.  Also to some degree our reluctance to implement $a == ${a[0]} is shaped by this.
-
 - Conversely, if our syntax looks like JavaScript or Python, it should **behave** like JavaScript or Python, unless we're fixing a wart.
   - e.g. See `#language-design > Things Oils Shipped Without`
   - This is a **corollary** of "syntax and semantics should correspond", but **across languages**
