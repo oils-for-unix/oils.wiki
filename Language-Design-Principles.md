@@ -7,7 +7,7 @@
   - e.g. `find -type f` and the *I'm too lazy to write a lexer pattern* is BANNED!
 - **Failures** should not be ignored.
   - Example: in bash, when evaluating `strftime` in printf strings like `%(%Y)T`, if the result overflows a 128 byte buffer, it's silently truncated!
-- The common behavior should be the **default behavior**.  The short thing should be the right thing.
+- The common behavior should be the **default behavior**.  The **short** thing should be the **right** thing.
   - For example, simple word evaluation makes it so that you can use `$var` instead of `"$var"`.  That's almost always what you want.
   - `read -r` should have been the default in bash -- i.e. it inhibits backslash processing, which most people didn't intend with `read`
   - Note that `bin/oil` has all the right defaults with `shopt --set oil:all`.  `bin/osh` is compatible.
