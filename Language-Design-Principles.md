@@ -11,11 +11,6 @@
   - For example, simple word evaluation makes it so that you can use `$var` instead of `"$var"`.  That's almost always what you want.
   - `read -r` should have been the default in bash -- i.e. it inhibits backslash processing, which most people didn't intend with `read`
   - Note that `bin/oil` has all the right defaults with `shopt --set oil:all`.  `bin/osh` is compatible.
-- **Avoid inventing syntax that doesn't exist in any other language**.  Most of Oil should look familiar to programmers and shell users.
-  - `@` has precedent in Perl, PowerShell, etc.
-  - the expression syntax comes from Python, JavaScript, etc.
-  - However, a corollary of the principle above is:  If Oil has completely new semantics, then inventing a new syntax is justified.
-  - See [Oil Language Influences](https://www.oilshell.org/release/latest/doc/language-influences.html)
 - **Minimize the use of global options** (`shopt`)
   - Oil started out with many such options, but I eliminated them over time because it got unwieldy to explain and document.
   - There are still many of them and they should be used sparingly.   But note that the `strict_` ones don't really have any cost, because they abort your program on disallowed behavior.  They don't silently change the semantics.
@@ -23,6 +18,40 @@
   - They should mostly be hidden under groups like `oil:all`
   - Counterexample: `simple_word_eval` is probably the most important one that silently changes behavior, and I think it's justified in that case.
 - Every feature should have **Predictable, Linear Performance** (extended globs break this rule with backtracking, so they're in OSH but not Oil)
+
+## YSH Principles
+
+YSH is less constrained by compatibility, although there is still some consideration for it.
+
+- It should be a **smooth ugprade** from OSH.  Avoid "wild" breakage.
+  - We keep all the good concepts and throw out some bad ones.
+- It should be **explainable** as clean slate language!  This principle is heavily in conflict with the first, but there were surprisingly  few compromises necessasry!
+  * See [A Tour of the Oil Language](https://www.oilshell.org/release/latest/doc/oil-language-tour.html)
+- **Avoid inventing syntax that doesn't exist in any other language**.  Most of Oil should look familiar to programmers and shell users.
+  - `@` has precedent in Perl, PowerShell, etc.
+  - the expression syntax comes from Python, JavaScript, etc.
+  - However, a corollary of the principle above is:  If Oil has completely new semantics, then inventing a new syntax is justified.
+  - See [Oil Language Influences](https://www.oilshell.org/release/latest/doc/language-influences.html)
+- YSH should be **familiar to Python and JavaScript users**.  Common features like assignment should behave similarly.
+  - This principle has "leaked" into OSH when omitting `declare -i`.  Also to some degree our reluctance to implement $a == ${a[0]} is shaped by this.
+
+- Conversely, if our syntax looks like JavaScript or Python, it should **behave** like JavaScript or Python, unless we're fixing a wart.
+  - e.g. See `#language-design > Things Oils Shipped Without`
+  - This is a **corollary** of "syntax and semantics should correspond", but **across languages**
+- **Don't break the interactive shell / top level / examples printed in books**
+  - e.g. We don't break redirect syntax, and we don't break `PYTHONPATH=. foo.py`
+- There Should Only Be **One Kind of Expression**
+  - Shell has [3 to 4 recursive expression languages](https://www.oilshell.org/blog/2019/02/07.html#list-of-sublanguages): arith, bool, word.  And bash has regexes.
+  - In contrast, YSH has just **one** expression language.  Note that eggexes are "first class".
+  - Exception: Globs are still a separate expression language. (But in Oil, they're unchanged and compatible.  And they don't have recursive structure, unlike extended globs.)
+- **Avoid single-letter flags** and names.  This was OK in the 70's but no longer scales!
+  - For example, `shopt --set`  is better than `shopt -s`;  `test --file` is better than `test -f`
+- **Arrays are first class**
+  - In particular, no silent splitting and joining, as happens with unquoted substitutions, `$@`, `echo` and `eval`, etc.
+- YSH has reference semantics in general, but **value semantics** for everything that shell does
+  - Making copies of List
+  - Passing List as ARGV
+  - But for Python and JS stuff, you have **reference semantics**
 
 
 
@@ -51,36 +80,7 @@ OSH is a "cleaned up shell/bash" and heavily constrained by compatibility.  But 
   - TODO: tag procs with `oil:all` ?  [issue 1147](https://github.com/oilshell/oil/issues/1147)
 
 
-  
-
-
 Blog: [HOW OSH Is Designed / Why OSH Isn't Bash](http://www.oilshell.org/blog/2021/11/recent-progress.html#how-osh-is-designed-why-osh-isnt-bash)
-
-## YSH Principles
-
-YSH is less constrained by compatibility, although there is still some consideration for it.
-
-- It should be a **smooth ugprade** from OSH.  Avoid "wild" breakage.
-  - We keep all the good concepts and throw out some bad ones.
-- It should be **explainable** as clean slate language!  This principle is heavily in conflict with the first, but there were surprisingly  few compromises necessasry!
-  * See [A Tour of the Oil Language](https://www.oilshell.org/release/latest/doc/oil-language-tour.html)
-- YSH should be **familiar to Python and JavaScript users**.  Common features like assignment should behave similarly.
-  - This principle has "leaked" into OSH when omitting `declare -i`.  Also to some degree our reluctance to implement $a == ${a[0]} is shaped by this.
-- **Don't break the interactive shell / top level / examples printed in books**
-  - e.g. We don't break redirect syntax, and we don't break `PYTHONPATH=. foo.py`
-- There Should Only Be **One Kind of Expression**
-  - Shell has [3 to 4 recursive expression languages](https://www.oilshell.org/blog/2019/02/07.html#list-of-sublanguages): arith, bool, word.  And bash has regexes.
-  - In contrast, YSH has just **one** expression language.  Note that eggexes are "first class".
-  - Exception: Globs are still a separate expression language. (But in Oil, they're unchanged and compatible.  And they don't have recursive structure, unlike extended globs.)
-- **Avoid single-letter flags** and names.  This was OK in the 70's but no longer scales!
-  - For example, `shopt --set`  is better than `shopt -s`;  `test --file` is better than `test -f`
-- **Arrays are first class**
-  - In particular, no silent splitting and joining, as happens with unquoted substitutions, `$@`, `echo` and `eval`, etc.
-- YSH has reference semantics in general, but **value semantics** for everything that shell does
-  - Making copies of List
-  - Passing List as ARGV
-  - But for Python and JS stuff, you have **reference semantics**
-
 
 ## Interchange Format / Protocol Design Principles
 
