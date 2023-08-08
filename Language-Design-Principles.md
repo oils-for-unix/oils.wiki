@@ -11,7 +11,7 @@
   - For example, simple word evaluation makes it so that you can use `$var` instead of `"$var"`.  That's almost always what you want.
   - `read -r` should have been the default in bash -- i.e. it inhibits backslash processing, which most people didn't intend with `read`
   - Note that `bin/oil` has all the right defaults with `shopt --set oil:all`.  `bin/osh` is compatible.
-- Every feature should have **Predictable, Linear Performance** (extended globs break this rule with backtracking, so they're in OSH but not Oil)
+- Every feature should have **Predictable, Linear Performance** (extended globs break this rule with backtracking, so they're not in YSH)
 - **Minimize the use of global options** (`shopt`)
   - Oil started out with many such options, but I eliminated them over time because it got unwieldy to explain and document.
   - There are still many of them and they should be used sparingly.   But note that the `strict_` ones don't really have any cost, because they abort your program on disallowed behavior.  They don't silently change the semantics.
