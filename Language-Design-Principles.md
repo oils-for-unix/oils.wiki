@@ -1,3 +1,32 @@
+## General Principles
+
+- **Failures** should not be ignored.
+  - Example: in bash, when evaluating `strftime` in printf strings like `%(%Y)T`, if the result overflows a 128 byte buffer, it's silently truncated!
+- **Syntax and Semantics Should Correspond**
+  - The same semantics should use the same syntax
+  - Different semantics should use different syntax
+  - e.g. discussion in [The Five Meanings of #](http://www.oilshell.org/blog/2016/10/28.html)
+  - e.g. `find -type f` and the *I'm too lazy to write a lexer pattern* is BANNED!
+- Shell has "topped out" in terms of its syntax.  It's too elaborate and unfamiliar.  We won't add more syntax that looks like `${x@P)`, `${x^^}`, `cat <<< 'hi'`, or `exec 2>&-`.
+- The common behavior should be the **default behavior**.  The short thing should be the right thing.
+  - For example, simple word evaluation makes it so that you can use `$var` instead of `"$var"`.  That's almost always what you want.
+  - `read -r` should have been the default in bash -- i.e. it inhibits backslash processing, which most people didn't intend with `read`
+  - Note that `bin/oil` has all the right defaults with `shopt --set oil:all`.  `bin/osh` is compatible.
+- **Avoid inventing syntax that doesn't exist in any other language**.  Most of Oil should look familiar to programmers and shell users.
+  - `@` has precedent in Perl, PowerShell, etc.
+  - the expression syntax comes from Python, JavaScript, etc.
+  - However, a corollary of the principle above is:  If Oil has completely new semantics, then inventing a new syntax is justified.
+  - See [Oil Language Influences](https://www.oilshell.org/release/latest/doc/language-influences.html)
+- **Minimize the use of global options** (`shopt`)
+  - Oil started out with many such options, but I eliminated them over time because it got unwieldy to explain and document.
+  - There are still many of them and they should be used sparingly.   But note that the `strict_` ones don't really have any cost, because they abort your program on disallowed behavior.  They don't silently change the semantics.
+  - Rationale: Global state makes code harder to read.  It's a "hidden mode".
+  - They should mostly be hidden under groups like `oil:all`
+  - Counterexample: `simple_word_eval` is probably the most important one that silently changes behavior, and I think it's justified in that case.
+- Every feature should have **Predictable, Linear Performance** (extended globs break this rule with backtracking, so they're in OSH but not Oil)
+
+
+
 ## OSH Principles
 
 OSH is a "cleaned up shell/bash" and heavily constrained by compatibility.  But there are edge cases where we have to **make choices**.  The spec tests have uncovered dozens of cases where  existing shells disagree, so we have to make a choice!
@@ -52,33 +81,6 @@ YSH is less constrained by compatibility, although there is still some considera
   - Passing List as ARGV
   - But for Python and JS stuff, you have **reference semantics**
 
-
-## General Principles
-
-- Every Feature Should Have **Predictable, Linear Performance** (extended globs break this rule with backtracking, so they're in OSH but not Oil)
-- **Failures** should not be ignored.
-  - Example: in bash, when evaluating `strftime` in printf strings like `%(%Y)T`, if the result overflows a 128 byte buffer, it's silently truncated!
-- **Syntax and Semantics Should Correspond**
-  - The same semantics should use the same syntax
-  - Different semantics should use different syntax
-  - e.g. discussion in [The Five Meanings of #](http://www.oilshell.org/blog/2016/10/28.html)
-  - e.g. `find -type f` and the *I'm too lazy to write a lexer pattern* is BANNED!
-- Shell has "topped out" in terms of its syntax.  It's too elaborate and unfamiliar.  We won't add more syntax that looks like `${x@P)`, `${x^^}`, `cat <<< 'hi'`, or `exec 2>&-`.
-- The common behavior should be the **default behavior**.  The short thing should be the right thing.
-  - For example, simple word evaluation makes it so that you can use `$var` instead of `"$var"`.  That's almost always what you want.
-  - `read -r` should have been the default in bash -- i.e. it inhibits backslash processing, which most people didn't intend with `read`
-  - Note that `bin/oil` has all the right defaults with `shopt --set oil:all`.  `bin/osh` is compatible.
-- **Avoid inventing syntax that doesn't exist in any other language**.  Most of Oil should look familiar to programmers and shell users.
-  - `@` has precedent in Perl, PowerShell, etc.
-  - the expression syntax comes from Python, JavaScript, etc.
-  - However, a corollary of the principle above is:  If Oil has completely new semantics, then inventing a new syntax is justified.
-  - See [Oil Language Influences](https://www.oilshell.org/release/latest/doc/language-influences.html)
-- **Minimize the use of global options** (`shopt`)
-  - Oil started out with many such options, but I eliminated them over time because it got unwieldy to explain and document.
-  - There are still many of them and they should be used sparingly.   But note that the `strict_` ones don't really have any cost, because they abort your program on disallowed behavior.  They don't silently change the semantics.
-  - Rationale: Global state makes code harder to read.  It's a "hidden mode".
-  - They should mostly be hidden under groups like `oil:all`
-  - Counterexample: `simple_word_eval` is probably the most important one that silently changes behavior, and I think it's justified in that case.
 
 ## Interchange Format / Protocol Design Principles
 
