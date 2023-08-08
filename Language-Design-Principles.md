@@ -7,7 +7,6 @@
   - e.g. `find -type f` and the *I'm too lazy to write a lexer pattern* is BANNED!
 - **Failures** should not be ignored.
   - Example: in bash, when evaluating `strftime` in printf strings like `%(%Y)T`, if the result overflows a 128 byte buffer, it's silently truncated!
-- **Avoid complex "line noise** syntax**.  We won't add more syntax that looks like `${x@P)`, `${x^^}`, `cat <<< 'hi'`, or `exec 2>&-`.  It's too elaborate and unfamiliar.
 - The common behavior should be the **default behavior**.  The short thing should be the right thing.
   - For example, simple word evaluation makes it so that you can use `$var` instead of `"$var"`.  That's almost always what you want.
   - `read -r` should have been the default in bash -- i.e. it inhibits backslash processing, which most people didn't intend with `read`
@@ -31,6 +30,7 @@
 
 OSH is a "cleaned up shell/bash" and heavily constrained by compatibility.  But there are edge cases where we have to **make choices**.  The spec tests have uncovered dozens of cases where  existing shells disagree, so we have to make a choice!
 
+- **Avoid complex "line noise" syntax**.  We won't add more syntax that looks like `${x@P)`, `${x^^}`, `cat <<< 'hi'`, or `exec 2>&-`.  It's too elaborate and unfamiliar.
 - The **Common Subset Principle** -- In general, OSH shouldn't introduce incompatible semantics for the same syntax and be very compatible with its legacy shells. It might not run every last bash script. However, in those cases, you should be able to make small modifications to allow your script to run under both, OSH and bash. Most often these changes are to improve clarity.
    - Example: In bash, `echo X > @(*.py)` means the same thing as `echo X > '@(*.py)'` (yes really).  OSH disallows the former for clarity, but the latter is in the common subset of OSH and bash.
    - Example: The meaning of `()` in `declare -A assoc=()`  is changed to obey the common subset principle.  It means empty assoc array rather than empty indexed array because the context is clear, and because in bash `declare -A dict` means something different.
