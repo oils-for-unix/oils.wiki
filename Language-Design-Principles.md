@@ -23,7 +23,7 @@
 
 YSH is less constrained by compatibility, although there is still some consideration for it.
 
-- It should be a **smooth ugprade** from OSH.  Avoid "wild" breakage.
+- It should be a **smooth upgrade** from OSH.  Avoid "wild" breakage.
   - We keep all the good concepts and throw out some bad ones.
 - It should be **explainable** as clean slate language!  This principle is heavily in conflict with the first, but there were surprisingly  few compromises necessary!
   * See [A Tour of the YSH](https://www.oilshell.org/release/latest/doc/ysh-tour.html)
