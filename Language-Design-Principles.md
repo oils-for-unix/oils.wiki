@@ -1,13 +1,13 @@
 ## General Principles
 
-- **Failures** should not be ignored.
-  - Example: in bash, when evaluating `strftime` in printf strings like `%(%Y)T`, if the result overflows a 128 byte buffer, it's silently truncated!
 - **Syntax and Semantics Should Correspond**
   - The same semantics should use the same syntax
   - Different semantics should use different syntax
   - e.g. discussion in [The Five Meanings of #](http://www.oilshell.org/blog/2016/10/28.html)
   - e.g. `find -type f` and the *I'm too lazy to write a lexer pattern* is BANNED!
-- Shell has "topped out" in terms of its syntax.  It's too elaborate and unfamiliar.  We won't add more syntax that looks like `${x@P)`, `${x^^}`, `cat <<< 'hi'`, or `exec 2>&-`.
+- **Failures** should not be ignored.
+  - Example: in bash, when evaluating `strftime` in printf strings like `%(%Y)T`, if the result overflows a 128 byte buffer, it's silently truncated!
+- **Avoid "line noise-y" syntax.  Shell syntax is too elaborate and unfamiliar.  We won't add more syntax that looks like `${x@P)`, `${x^^}`, `cat <<< 'hi'`, or `exec 2>&-`.
 - The common behavior should be the **default behavior**.  The short thing should be the right thing.
   - For example, simple word evaluation makes it so that you can use `$var` instead of `"$var"`.  That's almost always what you want.
   - `read -r` should have been the default in bash -- i.e. it inhibits backslash processing, which most people didn't intend with `read`
