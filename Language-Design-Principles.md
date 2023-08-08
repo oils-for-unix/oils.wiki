@@ -5,6 +5,7 @@
   - Different semantics should use different syntax
   - e.g. discussion in [The Five Meanings of #](http://www.oilshell.org/blog/2016/10/28.html)
   - e.g. `find -type f` and the *I'm too lazy to write a lexer pattern* is BANNED!
+- **Users don't read the manual** -- So syntax should be "guessable" based on common, established behavior -- Python, JavaScript, C, JSON, etc.
 - The common behavior should be the **default behavior**.  The **short** thing should be the **right** thing.
   - For example, simple word evaluation makes it so that you can use `$var` instead of `"$var"`.  That's almost always what you want.
   - `read -r` should have been the default in bash -- i.e. it inhibits backslash processing, which most people didn't intend with `read`
