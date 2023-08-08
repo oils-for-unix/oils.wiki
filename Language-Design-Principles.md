@@ -25,7 +25,7 @@ YSH is less constrained by compatibility, although there is still some considera
 
 - It should be a **smooth ugprade** from OSH.  Avoid "wild" breakage.
   - We keep all the good concepts and throw out some bad ones.
-- It should be **explainable** as clean slate language!  This principle is heavily in conflict with the first, but there were surprisingly  few compromises necessasry!
+- It should be **explainable** as clean slate language!  This principle is heavily in conflict with the first, but there were surprisingly  few compromises necessary!
   * See [A Tour of the Oil Language](https://www.oilshell.org/release/latest/doc/oil-language-tour.html)
 - **Avoid inventing syntax that doesn't exist in any other language**.  Most of Oil should look familiar to programmers and shell users.
   - `@` has precedent in Perl, PowerShell, etc.
