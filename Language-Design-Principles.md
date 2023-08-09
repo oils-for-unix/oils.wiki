@@ -9,12 +9,12 @@
 - The common behavior should be the **default behavior**.  The **short** thing should be the **right** thing.
   - For example, simple word evaluation makes it so that you can use `$var` instead of `"$var"`.  That's almost always what you want.
   - `read -r` should have been the default in bash -- i.e. it inhibits backslash processing, which most people didn't intend with `read`
-  - Note that `bin/oil` has all the right defaults with `shopt --set oil:all`.  `bin/osh` is compatible.
+  - Note that `bin/ysh` has all the right defaults with `shopt --set ysh:all`.  `bin/osh` is compatible.
 - **Failures** should not be ignored.
   - Example: in bash, when evaluating `strftime` in printf strings like `%(%Y)T`, if the result overflows a 128 byte buffer, it's silently truncated!
 - Every feature should have **Predictable, Linear Performance** (extended globs break this rule with backtracking, so they're not in YSH)
 - **Minimize the use of global options** (`shopt`)
-  - Oil started out with many such options, but I eliminated them over time because it got unwieldy to explain and document.
+  - YSH started out with many such options, but I eliminated them over time because it got unwieldy to explain and document.
   - There are still many of them and they should be used sparingly.   But note that the `strict_` ones don't really have any cost, because they abort your program on disallowed behavior.  They don't silently change the semantics.
   - Rationale: Global state makes code harder to read.  It's a "hidden mode".
   - They should mostly be hidden under groups like `ysh:upgrade`
@@ -28,10 +28,10 @@ YSH is less constrained by compatibility, although there is still some considera
   - We keep all the good concepts and throw out some bad ones.
 - It should be **explainable** as clean slate language!  This principle is heavily in conflict with the first, but there were surprisingly  few compromises necessary!
   * See [A Tour of the YSH](https://www.oilshell.org/release/latest/doc/ysh-tour.html)
-- **Avoid inventing syntax that doesn't exist in any other language**.  Most of Oil should look familiar to programmers and shell users.
+- **Avoid inventing syntax that doesn't exist in any other language**.  Most of YSH should look familiar to programmers and shell users.
   - `@` has precedent in Perl, PowerShell, etc.
   - the expression syntax comes from Python, JavaScript, etc.
-  - However, a corollary of the principle above is:  If Oil has completely new semantics, then inventing a new syntax is justified.
+  - However, a corollary of the principle above is:  If YSH has completely new semantics, then inventing a new syntax is justified.
   - See [YSH Language Influences](https://www.oilshell.org/release/latest/doc/language-influences.html)
 - YSH should be **familiar to Python and JavaScript users**.  Common features like assignment should behave similarly.
   - This principle has "leaked" into OSH when omitting `declare -i`.  Also to some degree our reluctance to implement $a == ${a[0]} is shaped by this.
@@ -66,10 +66,10 @@ OSH is a "cleaned up shell/bash" and heavily constrained by compatibility.  But 
 - **Static Parsing**
   - Dynamic Parsing (parsing at runtime) Confuses Code and Data.
 - Consider **Interactions** Between Language Features (bash doesn't do this, e.g. extended globs)
-- Minimize the **combined OSH+Oil language size** to the degree possible.
-  - Where Oil duplicates functionality from OSH (like arithmetic), it has to be significantly better.
-  - This partly explains why we keep OSH string literals in Oil, and why bash `declare -a/-A` behave differently in Oil, and why `declare -i` isn't supported.
-  - It also explains some constraints on the syntax, i.e. that we only have a `ShCommand` lexer mode, and no `OilCommand` lexer mode
+- Minimize the **combined OSH+YSH language size** to the degree possible.
+  - Where YSH duplicates functionality from OSH (like arithmetic), it has to be significantly better.
+  - This partly explains why we keep OSH string literals in YSH, and why bash `declare -a/-A` behave differently in YSH, and why `declare -i` isn't supported.
+  - It also explains some constraints on the syntax, i.e. that we only have a `ShCommand` lexer mode, and no `YshCommand` lexer mode
 - **Don't Silently Change What Code Means**.  Instead choose a new syntax
   * Early on, I wanted to take over `set` for assignment (leaving all options for `shopt`.  But now it's `setvar`.  It was tempting to take it over, but a bad idea.
   * `cols` could have been `select`, but that rare feature was taken.
@@ -77,7 +77,7 @@ OSH is a "cleaned up shell/bash" and heavily constrained by compatibility.  But 
 - **Local reasoning** about code.  You shouldn't have to look at the top of the file constantly to figure out how code behaves.
   - Blocks like `shopt --set errexit { }` allow local reasoning, rather than setting the global permanently
   - `redefine_proc` prevents distant definitions from clobbering your code
-  - TODO: tag procs with `oil:all` ?  [issue 1147](https://github.com/oilshell/oil/issues/1147)
+  - TODO: tag procs with `ysh:all` ?  [issue 1147](https://github.com/oilshell/oil/issues/1147)
 
 
 Blog: [HOW OSH Is Designed / Why OSH Isn't Bash](http://www.oilshell.org/blog/2021/11/recent-progress.html#how-osh-is-designed-why-osh-isnt-bash)
