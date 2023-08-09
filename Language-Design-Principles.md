@@ -43,7 +43,7 @@ YSH is less constrained by compatibility, although there is still some considera
 - There Should Only Be **One Kind of Expression**
   - Shell has [3 to 4 recursive expression languages](https://www.oilshell.org/blog/2019/02/07.html#list-of-sublanguages): arith, bool, word.  And bash has regexes.
   - In contrast, YSH has just **one** expression language.  Note that eggexes are "first class".
-  - Exception: Globs are still a separate expression language. (But in Oil, they're unchanged and compatible.  And they don't have recursive structure, unlike extended globs.)
+  - Exception: Globs are still a separate expression language. (But they're unchanged in YSH, inherited from POSIX)
 - **Avoid single-letter flags** and names.  This was OK in the 70's but no longer scales!
   - For example, `shopt --set`  is better than `shopt -s`;  `test --file` is better than `test -f`
 - **Arrays are first class**
