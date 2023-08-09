@@ -17,7 +17,7 @@
   - Oil started out with many such options, but I eliminated them over time because it got unwieldy to explain and document.
   - There are still many of them and they should be used sparingly.   But note that the `strict_` ones don't really have any cost, because they abort your program on disallowed behavior.  They don't silently change the semantics.
   - Rationale: Global state makes code harder to read.  It's a "hidden mode".
-  - They should mostly be hidden under groups like `oil:all`
+  - They should mostly be hidden under groups like `ysh:upgrade`
   - Counterexample: `simple_word_eval` is probably the most important one that silently changes behavior, and I think it's justified in that case.
 
 ## YSH Principles
