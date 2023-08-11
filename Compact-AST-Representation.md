@@ -74,7 +74,7 @@ This is related: more general, but more complex.
 
 *I think the key point is that some of the frameworks introduce restrictions that make it hard to write a big program like a compiler. There is a hard tradeoff between the amount of fusing that can be done and how expressive the metalanguage is.*
 
-## Serialization
+### Serialization, GC Pressure, Code Reuse
 
 * [Efficient Communication and Collection with Compact Normal Forms](http://ezyang.com/compact.html) - Glasgow Haskell Compiler
   - Paper: http://ezyang.com/papers/ezyang15-cnf.pdf
@@ -85,7 +85,6 @@ This is related: more general, but more complex.
 
 
 ### Reducing Garbage Collection Pressure
-
 
 
 - [[Span, Slices, string_view, StringPiece, etc.|https://www.reddit.com/r/ProgrammingLanguages/comments/7e32j8/span_slices_string_view_stringpiece_etc/]]
