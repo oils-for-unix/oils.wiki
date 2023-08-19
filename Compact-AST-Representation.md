@@ -26,7 +26,7 @@ As opposed to array of pointers to heterogeneous structs
   - Video Explanation: [Practical Data-Oriented Design](https://guide.handmade-seattle.com/c/2021/practical-dod/) - Handmade Seattle 2021
   - Downside: you lose type info since you have integers rather than pointers
 
-- [Modernizing Compiler Design for Carbon's Toolchain (CppNow 2023)](https://www.youtube.com/watch?v=ZI198eFghJk)
+- [Modernizing Compiler Design for Carbon's Toolchain](https://www.youtube.com/watch?v=ZI198eFghJk) - CppNow 2023
   - Primary Homogeneous Dense Array packed with most ubiquitous data
   - Indexed access allows most connections to use adjacency (implicit pointer, no storage required)
   - Side arrays for secondary data, referred to with compressed index
