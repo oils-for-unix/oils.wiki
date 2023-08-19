@@ -13,9 +13,28 @@
   - Cache-Conscious Data Structure Layout
   - Compact Normal Form in Glasgow Haskell Compiler -- reduces both space and garbage collection pressure.
 - Ken Thompson's postfix encoding for regexes (no pointers) is mentioned here: https://swtch.com/~rsc/regexp/regexp1.html
+
+Array of Homogeneous Nodes / "Inverted" Struct-of-Arrays
+--------------------------------------------------------
+
+As opposed to array of pointers to heterogeneous structs
+
+- [Co-dfns APL Compiler Thesis](https://old.reddit.com/r/ProgrammingLanguages/comments/k258ez/a_gpucpu_hosted_compiler_written_in_17_lines_of/) -- Uses an array-based representation of an AST.  Section 3.2 is *The AST and Its Representation*.  What's novel is that this is a **parallel** compiler hosted on the CPU.  So it's not just compact, but laid out in a way amenable to parallel computation.
+
+
 - Zig PR to use Struct-of-Arrays and Indices in AST.  Proof of concept for other IRs: <https://github.com/ziglang/zig/pull/7920>
-  - Video Explanation: https://media.handmade-seattle.com/practical-data-oriented-design/
+  - Video Explanation: [Practical Data-Oriented Design](https://guide.handmade-seattle.com/c/2021/practical-dod/) - Handmade Seattle 2021
   - Downside: you lose type info since you have integers rather than pointers
+
+- [Modernizing Compiler Design for Carbon's Toolchain (CppNow 2023)](https://www.youtube.com/watch?v=ZI198eFghJk)
+  - Primary Homogeneous Dense Array packed with most ubiquitous data
+  - Indexed access allows most connections to use adjacency (implicit pointer, no storage required)
+  - Side arrays for secondary data, referred to with compressed index
+  - Flyweight Handle wrappers
+
+
+
+
 
 
 
@@ -52,7 +71,6 @@ This is related: more general, but more complex.
   - *In order to simplify integration of Pointer Compression into existing code, we decided to decompress values on every load and compress them on every store. Thus changing only the storage format of tagged values while keeping the execution format unchanged.*
   - *we observed that Pointer Compression reduces V8 heap size up to 43%! In turn, it reduces Chrome’s renderer process memory up to 20% on Desktop.*
   - [More comments on Hacker News](https://news.ycombinator.com/item?id=33774046)
-- [Co-dfns APL Compiler Thesis](https://old.reddit.com/r/ProgrammingLanguages/comments/k258ez/a_gpucpu_hosted_compiler_written_in_17_lines_of/) -- Uses an array-based representation of an AST.  Section 3.2 is *The AST and Its Representation*.  What's novel is that this is a **parallel** compiler hosted on the CPU.  So it's not just compact, but laid out in a way amenable to parallel computation.
 - [[smol_world: Compact garbage-collected heap and JSON-like object model](https://github.com/snej/smol_world)] [comments on lobste.rs](https://lobste.rs/s/jexsmk/smol_world_compact_garbage_collected).  Library in C++ 20 using relative 32-bit "pointers".
 
 
