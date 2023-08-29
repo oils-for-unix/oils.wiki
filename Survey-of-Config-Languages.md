@@ -19,7 +19,7 @@ This page is organized by **least** expressive to **most** expressive:
 
 This doesn't imply anything about what solution you should use!
 
-Oil is on the right of that spectrum: [Hay Ain't YAML - Custom Languages for Unix Systems][hay-doc].  It's the only config language embedded in a shell!  It uses a staged evaluation model.
+Oils is on the right of that spectrum: [Hay Ain't YAML - Custom Languages for Unix Systems][hay-doc].  It's the only config language embedded in a shell!  It uses a staged evaluation model.
 
 [hay-doc]: https://www.oilshell.org/release/latest/doc/hay.html
 
