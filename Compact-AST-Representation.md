@@ -19,6 +19,12 @@ Array of Homogeneous Nodes / "Inverted" Struct-of-Arrays
 
 As opposed to array of pointers to heterogeneous structs
 
+- [Vertical object layout and compression for fixed heaps](https://scholar.google.com/scholar?cluster=18440495171488778499&hl=en&as_sdt=0,5&sciodt=0,5)
+  - Implemented in the [Virgil Language](http://lambda-the-ultimate.org/node/4716) by Ben Titzer
+  - Vertical Object Layout basically means transposing objects and fields.  Analogous to arrays of structs ->
+    struct of arrays.  Except the "array" is every instance of a given type on the heap.
+
+
 - [Co-dfns APL Compiler Thesis](https://old.reddit.com/r/ProgrammingLanguages/comments/k258ez/a_gpucpu_hosted_compiler_written_in_17_lines_of/) -- Uses an array-based representation of an AST.  Section 3.2 is *The AST and Its Representation*.  What's novel is that this is a **parallel** compiler hosted on the CPU.  So it's not just compact, but laid out in a way amenable to parallel computation.
 
 
@@ -59,10 +65,6 @@ This is related: more general, but more complex.
 - [[Jai Demo: Relative Pointers|https://www.reddit.com/r/programming/comments/6d9usf/jai_demo_relative_pointers/]]
 - [[Object-Relative Addressing: Compressed Pointers in 64-bit Java Virtual Machines|http://users.elis.ugent.be/~leeckhou/papers/ecoop07.pdf]]
 - Reddit: Idea for [[Tiny Relative Pointers|https://www.reddit.com/r/ProgrammingLanguages/comments/7gzaas/tiny_relative_pointers/]].  Using the LSB for external vs. internal might be a good idea.  I also wanted a bit for const vs. non-const.
-- [Vertical object layout and compression for fixed heaps](https://scholar.google.com/scholar?cluster=18440495171488778499&hl=en&as_sdt=0,5&sciodt=0,5)
-  - Implemented in the [Virgil Language](http://lambda-the-ultimate.org/node/4716) by Ben Titzer
-  - Vertical Object Layout basically means transposing objects and fields.  Analogous to arrays of structs ->
-    struct of arrays.  Except the "array" is every instance of a given type on the heap.
 - [CppCon 2019: Steven Pigeon “Small is beautiful: Techniques to minimise memory footprint”](https://www.youtube.com/watch?v=Dxy66x6v4HE&t=1537s) -- a lot of C++ metaprogramming tricks with `constexpr`, etc.  Goes to the extreme on size but says little about speed.  No benchmarks and no concrete applications, just small pieces of C++.
 - [Why Sorbet Is Fast](https://blog.nelhage.com/post/why-sorbet-is-fast/) -- Fast static type checker for Ruby written in nice C++.  32-bit IDs for interned strings for  fast comparison.  `GlobalState` and `Ref`.
 - [Flat Buffers](https://google.github.io/flatbuffers/) don't need to be deserialized before using them.  Also
