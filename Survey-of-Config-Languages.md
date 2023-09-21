@@ -62,6 +62,7 @@ These languages allow you to express structured and dynamically typed data, but 
 - [sdlang](https://sdlang.org/) -- appears to be used by Oracle, Bank of America, etc.?
   * *SDLang is a simple and concise way to textually represent data. It has an XML-like structure – tags, values and attributes – which makes it a versatile choice for data serialization, configuration files, or declarative languages. Its syntax was inspired by the C family of languages*
 - [kdl](https://kdl.dev/) -- a close relative of SDLang with a specification and a nice looking website.
+- [ron](https://github.com/ron-rs/ron) -- simple readable data serialization format that looks similar to Rust syntax
 
 ## Programmable String-ish Languages
 
