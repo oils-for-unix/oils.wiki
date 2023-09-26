@@ -2,8 +2,9 @@
 - semgrep / coccinelle (OCaml)
   - INRIA -> Facebook -> r2c
   - facebook/pfff repo (OCaml)
-- Comby (OCaml), Strange Loop Talk, CMU paper
+- [Comby](https://comby.dev/) (OCaml), Strange Loop Talk, CMU paper
   - parser parser combinators
+  - <https://comby.dev/en/projects>
 - uchex (Stanford paper, 2016)
   - micro-grammars, parser combinators
   - "belief-style checkers" (not the only supported technique)
