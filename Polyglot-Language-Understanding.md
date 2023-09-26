@@ -1,5 +1,6 @@
 
 - semgrep / coccinelle (OCaml)
+  - [Semgrep: a static analysis journey (2021)](https://lobste.rs/s/lxa416/semgrep_static_analysis_journey)
   - INRIA -> Facebook -> r2c
   - facebook/pfff repo (OCaml)
 - [Comby](https://comby.dev/) (OCaml), Strange Loop Talk, CMU paper
