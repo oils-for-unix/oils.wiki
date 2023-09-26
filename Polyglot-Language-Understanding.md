@@ -1,22 +1,39 @@
+Note: light is not necessarily better than heavy!
+
+It refers to how much code is shared between language "back ends".  If no code is shared, it's "heavy".
+
+## Lightweight Implementation
+
+
+- uchex (Stanford paper, 2016)
+  - micro-grammars, parser combinators
+  - "belief-style checkers" (not the only supported technique)
+  - Haskell Parsec, original implementation was Python
+- [Island Grammars](https://www.program-transformation.org/Transform/IslandGrammars.html)
+  - *An island grammar only precisely defines small portions of the syntax of a language. The rest of the syntax is defined imprecisely, for instance as a list of characters, or a list of tokens.*
+
+These two appear fairly approximate?
+
+- [Comby](https://comby.dev/) (OCaml), Strange Loop Talk, CMU paper
+  - parser parser combinators
+  - <https://comby.dev/en/projects>
+- [sylver](https://docs.sylver.dev/) - not open source?
+  - *Sylver is a language-agnostic tool for source code exploration and analysis.*
+  - *Using the [SYLQ](https://docs.sylver.dev/docs/dsl/sylq) query language REPL, you can perform syntax-aware search on your codebase to find 
+
+
+
+## Heavyweight Implementation
 
 - semgrep / coccinelle (OCaml)
   - [Semgrep: a static analysis journey (2021)](https://lobste.rs/s/lxa416/semgrep_static_analysis_journey) - *How an academic project for the Linux kernel evolved into a multilingual security tool*
   - INRIA -> Facebook -> r2c
   - facebook/pfff repo (OCaml)
-- [Comby](https://comby.dev/) (OCaml), Strange Loop Talk, CMU paper
-  - parser parser combinators
-  - <https://comby.dev/en/projects>
-- uchex (Stanford paper, 2016)
-  - micro-grammars, parser combinators
-  - "belief-style checkers" (not the only supported technique)
-  - Haskell Parsec, original implementation was Python
-- [sylver](https://docs.sylver.dev/) - not open source?
-  - *Sylver is a language-agnostic tool for source code exploration and analysis.*
-  - *Using the [SYLQ](https://docs.sylver.dev/docs/dsl/sylq) query language REPL, you can perform syntax-aware search on your codebase to find style issues and potential bugs.*
+style issues and potential bugs.*
 - github/semantic -- appears inactive
   - Haskell 
-- [Island Grammars](https://www.program-transformation.org/Transform/IslandGrammars.html)
-  - *An island grammar only precisely defines small portions of the syntax of a language. The rest of the syntax is defined imprecisely, for instance as a list of characters, or a list of tokens.*
+- Google Kythe
+
 
 
 ## Other Surveys
