@@ -60,10 +60,16 @@ Implementation Details
 
 - [[Alternative Shells]]
   - [[Internal DSLs for Shell]]
+- [[The Biggest Shell Programs in the World]]
 - [[External Resources|ExternalResources]] -- More Shell Resources
+
+More:
+
 - [[Alternative Regex Syntax]]
 - [[Survey of Config Languages]]
-- [[The Biggest Shell Programs in the World]]
+- [[Polyglot Language Understanding]]
+
+
 
 
 ## Protocol Designs
