@@ -9,13 +9,15 @@
   - micro-grammars, parser combinators
   - "belief-style checkers" (not the only supported technique)
   - Haskell Parsec, original implementation was Python
+- [sylver](https://docs.sylver.dev/) - not open source?
+  - *Sylver is a language-agnostic tool for source code exploration and analysis.*
+  - *Using the [SYLQ](https://docs.sylver.dev/docs/dsl/sylq) query language REPL, you can perform syntax-aware search on your codebase to find style issues and potential bugs.*
 - github/semantic -- appears inactive
   - Haskell 
-
-
 
 ## Other Surveys
 
 - [[Alternative Shells]]
 - [[Alternative Regex Syntax]]
+
 
