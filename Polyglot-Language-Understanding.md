@@ -7,7 +7,7 @@
 - uchex (Stanford paper, 2016)
   - micro-grammars, parser combinators
   - "belief-style checkers" (not the only supported technique)
-  - Haskell, original implementation was Python
+  - Haskell Parsec, original implementation was Python
 - github/semantic -- appears inactive
   - Haskell 
 
