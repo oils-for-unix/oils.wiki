@@ -4,6 +4,8 @@ It refers to how much code is shared between language "back ends".  If no code i
 
 ## Lightweight Implementation
 
+- ctags (Universal, Exuberant) -- Integrated with vim.  Very approximate, text-only analysis of languages.
+  - See FAQ on "what happens when it's wrong?"   
 
 - uchex (Stanford paper, 2016)
   - micro-grammars, parser combinators
@@ -34,11 +36,8 @@ style issues and potential bugs.*
   - Haskell 
 - Google Kythe
 
-
-
 ## Other Surveys
 
 - [[Alternative Shells]]
 - [[Alternative Regex Syntax]]
-
 
