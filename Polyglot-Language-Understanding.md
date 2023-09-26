@@ -1,3 +1,10 @@
+Surveys of projects/research that try to understand multiple programming languages in a "unified" way.
+
+To varying degrees, they're valuable "corpuses" of language info.
+
+
+---
+
 Note: light is not necessarily better than heavy!
 
 It refers to how much code is shared between language "back ends".  If no code is shared, it's "heavy".
@@ -39,9 +46,13 @@ style issues and potential bugs.*
   - Haskell 
 - Google Kythe
 
+## Polyglot Interfaces
+
+- Language Server Protocol
+
+
 ## Other Surveys
 
 - [[Alternative Shells]]
 - [[Alternative Regex Syntax]]
-
 
