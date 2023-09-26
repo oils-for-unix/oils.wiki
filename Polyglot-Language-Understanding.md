@@ -2,16 +2,19 @@ Note: light is not necessarily better than heavy!
 
 It refers to how much code is shared between language "back ends".  If no code is shared, it's "heavy".
 
-## Lightweight Implementation
+## Lightweight Implementations
 
 - ctags (Universal, Exuberant) -- Integrated with vim.  Very approximate, text-only analysis of languages.
   - See FAQ on "what happens when it's wrong?"   
+  - Although it's not clear how much sharing there is
+
 
 - uchex (Stanford paper, 2016)
   - micro-grammars, parser combinators
   - "belief-style checkers" (not the only supported technique)
   - Haskell Parsec, original implementation was Python
-- [Island Grammars](https://www.program-transformation.org/Transform/IslandGrammars.html)
+
+- Concept: [Island Grammars](https://www.program-transformation.org/Transform/IslandGrammars.html)
   - *An island grammar only precisely defines small portions of the syntax of a language. The rest of the syntax is defined imprecisely, for instance as a list of characters, or a list of tokens.*
 
 These two appear fairly approximate?
@@ -25,7 +28,7 @@ These two appear fairly approximate?
 
 
 
-## Heavyweight Implementation
+## Heavyweight Implementations
 
 - semgrep / coccinelle (OCaml)
   - [Semgrep: a static analysis journey (2021)](https://lobste.rs/s/lxa416/semgrep_static_analysis_journey) - *How an academic project for the Linux kernel evolved into a multilingual security tool*
@@ -40,4 +43,5 @@ style issues and potential bugs.*
 
 - [[Alternative Shells]]
 - [[Alternative Regex Syntax]]
+
 
