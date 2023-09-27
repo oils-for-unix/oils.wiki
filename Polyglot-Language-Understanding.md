@@ -48,7 +48,7 @@ style issues and potential bugs.*
 
 ## Polyglot Interfaces
 
-- [SCIP - a better code indexing format than LSIF](https://about.sourcegraph.com/blog/announcing-scip) (2022)
+- [SCIP - a better code indexing format than LSIF](https://about.sourcegraph.com/blog/announcing-scip) (Sourcegraph, 2022)
   - *Sourcegraph code navigation such as “Go to definition” comes in two flavors: search-based and precise. Search-based code navigation is available out-of-the-box. It is fast and always available, but it can occasionally return false-positive and false-negative results. Precise code navigation, on the other hand, requires custom configuration to set up, but the results are compiler-accurate and work across repositories. Both search-based and precise code navigation are useful in their own ways. While search-based is less powerful, it is a quick and convenient solution. Precise is more powerful, but it also requires more upfront investment to configure.*
   - [scip-typescript: a new TypeScript and JavaScript indexer](https://about.sourcegraph.com/blog/announcing-scip-typescript)
     - <https://github.com/sourcegraph/scip-typescript>
