@@ -49,6 +49,7 @@ style issues and potential bugs.*
 - [ROSE](http://rosecompiler.org/ROSE_HTML_Reference/index.html)
   - *Developed at [Lawrence Livermore National Laboratory](https://llnl.gov/) (LLNL), ROSE is an open source compiler infrastructure to build source-to-source program transformation and analysis tools for large-scale C (C89 and C98), C++ (C++98 and C++11), UPC, Fortran (77, 95, 2003), OpenMP, Java, Python, PHP, and Binary applications.*
   - *ROSE is particularly well suited for building custom tools for static analysis, program optimization, arbitrary program transformation, domain-specific optimizations, complex loop optimizations, performance analysis, and cyber-security*
+  - Written in C++ - <https://github.com/rose-compiler/rose/tree/weekly/src/AstNodes/Expression>
 
 
 ## Polyglot Interfaces
@@ -58,8 +59,6 @@ style issues and potential bugs.*
   - [scip-typescript: a new TypeScript and JavaScript indexer](https://about.sourcegraph.com/blog/announcing-scip-typescript)
     - <https://github.com/sourcegraph/scip-typescript>
   - <https://github.com/sourcegraph/scip-java>
-
-
 
 - Language Server Protocol
 
