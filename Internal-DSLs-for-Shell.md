@@ -19,6 +19,8 @@ Every language seems to have an internal DSL for shell commands.  This approach 
 
 [[aush|https://github.com/kbd/aush]] - *aush is a Python library to make calling other programs and getting their output as easy as possible. It's intended to be the best possible melding of shell scripting and Python*
 
+[[duct.py|https://github.com/oconnor663/duct.py]] - *Duct is a library for running child processes. Duct makes it easy to build pipelines and redirect IO like a shell. At the same time, Duct helps you write correct, portable code*; there's some nice [[documentation of gotchas of running processes, and how duct.py avoids them|https://github.com/oconnor663/duct.py/blob/master/gotchas.md]]
+
 ([Feedback on lobste.rs on the differences between these libraries](https://lobste.rs/s/p1hict/zxpy_tool_for_shell_scripting_python#c_8l5pa3))
 
 ### Lisp-y Languages
