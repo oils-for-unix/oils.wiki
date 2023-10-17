@@ -68,15 +68,30 @@ build/clean.sh  # remove files created by build/py.sh all
 ## Static Checks
 
 ```
-devtools/types.sh soil-run  # check types with MyPy
+devtools/types.sh check-oils  # check the Oils codebase
+
+devtools/types.sh soil-run
 
 test/lint.sh soil-run
 ```
 
-Reformatting
+Reformatting Python:
 
 ```
+devtools/format.sh install-yapf  # install a specific version that we need to agree on
+
 devtools/format.sh yapf-files osh/cmd_eval.py
+```
+
+Reformatting C++
+
+```
+# download and extract Clang (used for coverage and auto-formatting)
+deps/from-binary.sh download-clang
+deps/from-binary.sh extract-clang
+
+devtools/format.sh all-cpp  # reformat the C++ code.  'git diff' to see the result.
+
 ```
 
 ## oil-native (C++)
@@ -117,11 +132,6 @@ gdb --args _bin/cxx-dbg/osh _tmp/0.sh                    # debug it directly
 
 test/spec-cpp.sh all  # run all OSH tests with C++
 
-# download and extract Clang (used for coverage and auto-formatting)
-deps/from-binary.sh download-clang
-deps/from-binary.sh extract-clang
-
-devtools/format.sh all-cpp  # reformat the C++ code.  'git diff' to see the result.
 
 build/clean.sh  # cleans the C++ build too
 ```
