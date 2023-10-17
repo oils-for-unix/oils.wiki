@@ -69,6 +69,8 @@ style issues and potential bugs.*
 - ctags (Universal, Exuberant) -- Integrated with vim.  Very approximate, text-only analysis of languages.
   - See FAQ on "what happens when it's wrong?"   
   - Although it's not clear how much sharing there is
+  - Used by OpenGrok source browser (written in Java)
+
 
 * Highlight, by Andre Simon
   * https://gitlab.com/saalen/highlight
