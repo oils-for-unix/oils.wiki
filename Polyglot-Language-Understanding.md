@@ -11,10 +11,6 @@ It refers to how much code is shared between language "back ends".  If no code i
 
 ## Lightweight Implementations
 
-- ctags (Universal, Exuberant) -- Integrated with vim.  Very approximate, text-only analysis of languages.
-  - See FAQ on "what happens when it's wrong?"   
-  - Although it's not clear how much sharing there is
-
 
 - uchex (Stanford paper, 2016)
   - micro-grammars, parser combinators
@@ -63,9 +59,33 @@ style issues and potential bugs.*
 - Language Server Protocol
 
 
+## Syntax Highlighting
+
+- TODO: link to these
+  - TextMate Grammars
+  - Vim grammars
+  - Google code prettify (archived JavaScript library)
+
+- ctags (Universal, Exuberant) -- Integrated with vim.  Very approximate, text-only analysis of languages.
+  - See FAQ on "what happens when it's wrong?"   
+  - Although it's not clear how much sharing there is
+
+* Highlight, by Andre Simon
+  * https://gitlab.com/saalen/highlight
+  * Used by cgit (as a source filter)
+  * C++ Boost Regexes in Lua Config Files
+  * 250+ languages
+  * Shell - https://gitlab.com/saalen/highlight/-/blob/master/langDefs/shellscript.lang?ref_type=heads
+    * some here doc support -- as a Lua function plugin
+    * does it have nested strings support?  I'm very curious to test many implementations
+      * this one is a command line tool, so it should be easy to test
+
+
 ## Other Surveys
 
 - [[Alternative Shells]]
 - [[Alternative Regex Syntax]]
+
+
 
 
