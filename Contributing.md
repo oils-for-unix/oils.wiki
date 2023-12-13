@@ -67,6 +67,8 @@ Now you're ready to run:
 build/py.sh all
 ```
 
+This is also documented in [[Oil Dev Cheat Sheet]]
+
 
 Running Tests
 -------------
