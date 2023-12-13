@@ -58,9 +58,9 @@ test/spec.sh smoke  # run a single test suite
 
 test/spec.sh smoke -r 0 -v  # run a single test 
 
-test/spec.sh osh-all  # run all OSH spec tests
+test/spec-py.sh osh-all  # run all OSH spec tests
 
-test/spec.sh oil-all  # run all Oil spec tests
+test/spec-py.sh ysh-all  # run all YSH spec tests
 
 build/clean.sh  # remove files created by build/py.sh all
 ```
