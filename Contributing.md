@@ -55,25 +55,11 @@ I left a few things out of `build/dev.sh minimal` to make it easier to get start
 
 Once you have that working, please do the following:
 
-To install re2c:
 
 ```
-deps/from-tar.sh layer-re2c
-
-# smoke test:
-$ ../oil_DEPS/re2c/re2c --help
+build/deps.sh fetch  # re2c, CommonMark, etc.
+build/deps.sh install-wedges
 ```
-
-To install CommonMark (`cmark`) and smoke test generating HTML from Markdown:
-
-```
-deps/from-tar.sh download-cmark
-deps/from-tar.sh layer-cmark
-
-# smoke test
-doctools/cmark.sh demo-ours
-```
-
 
 Now you're ready to run:
 
