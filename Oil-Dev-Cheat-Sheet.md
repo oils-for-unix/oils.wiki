@@ -94,11 +94,10 @@ devtools/format.sh all-cpp  # reformat the C++ code.  'git diff' to see the resu
 
 ```
 
-## oil-native (C++)
+## oils-for-unix (C++)
 
 ```
 build/py.sh all  # must build Python before building C++
-
 
 ./NINJA-config.sh  # generate build.ninja
 
