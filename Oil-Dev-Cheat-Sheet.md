@@ -97,15 +97,16 @@ devtools/format.sh all-cpp  # reformat the C++ code.  'git diff' to see the resu
 ## oil-native (C++)
 
 ```
-build/cpp.sh all  # translate Python to C++, and compile oil-native
+build/py.sh all  # must build Python before building C++
 
-_bin/cxx-dbg/osh -c 'echo hi'  # directly run oil-native
 
 ./NINJA-config.sh  # generate build.ninja
 
 ninja _bin/cxx-dbg/osh
 
-ninja _bin/cxx-opt/osh_eval.stripped  # compile optimized build
+_bin/cxx-dbg/osh -c 'echo hi'  # directly run oil-native
+
+ninja _bin/cxx-opt/osh  # optimized version
 
 # run unit tests in these dirs
 asdl/TEST.sh unit
@@ -119,7 +120,6 @@ test/cpp-unit.sh all-tests
 ninja _bin/cxx-asan/cpp/core_test && $_
 ninja _bin/cxx-ubsan/cpp/core_test && $_
 ninja _bin/cxx-gcverbose/cpp/core_test && $_
-
 
 
 test/spec-cpp.sh run-file smoke  # run a single suite against oil-native
