@@ -36,10 +36,7 @@ Note that finding patterns for syntax highlighting kind of "bleeds in" to the pr
   - *Sylver is a language-agnostic tool for source code exploration and analysis.*
   - *Using the [SYLQ](https://docs.sylver.dev/docs/dsl/sylq) query language REPL, you can perform syntax-aware search on your codebase to find 
 
-- Concept: [Island Grammars](https://www.program-transformation.org/Transform/IslandGrammars.html)
-  - *An island grammar only precisely defines small portions of the syntax of a language. The rest of the syntax is defined imprecisely, for instance as a list of characters, or a list of tokens.*
-
-
+Concept: [Island Grammars](https://www.program-transformation.org/Transform/IslandGrammars.html).   *An island grammar only precisely defines small portions of the syntax of a language. The rest of the syntax is defined **imprecisely**, for instance as a list of characters, or a list of tokens.*
 
 
 ## Heavyweight Implementations
