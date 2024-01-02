@@ -1,13 +1,18 @@
 Surveys of projects/research that try to understand multiple programming languages in a "unified" way.
 
-To varying degrees, they're valuable "corpuses" of language info.
+There are many lexing / syntax-highlighting-only projects toward the end of the page.  The more interesting ones attempt something closer to parsing, and even semantic analysis.
 
+But the simpler projects are naturally the most comprehensive in terms of language support.  They're valuable "corpuses" of language info.
 
 ---
 
-Note: light is not necessarily better than heavy!
+I made a rough categorization by light vs. heavy.  It refers to how much code is shared between language "back ends".  If no code is shared, it's "heavy".
 
-It refers to how much code is shared between language "back ends".  If no code is shared, it's "heavy".
+That is, you could "simply" import entire compiler front ends and output protobufs, which is what Google Kythe did I believe.  That would be heavy.  Or you could rewrite lightweight lexers/parsers for every language in your own DSL.
+
+(Note: light is not necessarily better than heavy!)
+
+
 
 ## Lightweight Implementations
 
@@ -38,9 +43,10 @@ These two appear fairly approximate?
   - INRIA -> Facebook -> r2c
   - facebook/pfff repo (OCaml)
 style issues and potential bugs.*
-- github/semantic -- appears inactive
+- <https://github.com/github/semantic> -- appears inactive
   - Haskell 
-- Google Kythe
+- [Google Kythe](https://kythe.io/) - open source version of code search project started by Steve Yegge
+  - [Stanford Seminar - Google's Steve Yegge on GROK](https://www.youtube.com/watch?v=KTJs-0EInW8) (2012)
 
 - [ROSE](http://rosecompiler.org/ROSE_HTML_Reference/index.html)
   - *Developed at [Lawrence Livermore National Laboratory](https://llnl.gov/) (LLNL), ROSE is an open source compiler infrastructure to build source-to-source program transformation and analysis tools for large-scale C (C89 and C98), C++ (C++98 and C++11), UPC, Fortran (77, 95, 2003), OpenMP, Java, Python, PHP, and Binary applications.*
