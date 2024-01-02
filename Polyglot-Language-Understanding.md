@@ -71,8 +71,8 @@ style issues and potential bugs.*
 ## Syntax Highlighting
 
 - TODO: link to these
-  - TextMate Grammars
-  - Vim grammars
+  - TextMate Grammars - [Manual](https://macromates.com/manual/en/language_grammars)
+  - Vim grammars - [vimdoc Manual](https://vimdoc.sourceforge.net/htmldoc/syntax.html)
   - <https://github.com/googlearchive/code-prettify> (archived JavaScript syntax highlighting library)
 
 - [ctags](https://en.wikipedia.org/wiki/Ctags) (Universal, Exuberant) -- Integrated with vim.  Very approximate, text-only analysis of languages.
