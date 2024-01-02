@@ -23,9 +23,9 @@ It refers to how much code is shared between language "back ends".  If no code i
 
 These two appear fairly approximate?
 
-- [Comby](https://comby.dev/) (OCaml), Strange Loop Talk, CMU paper
-  - parser parser combinators
-  - <https://comby.dev/en/projects>
+- [Comby](https://comby.dev/) (OCaml)
+  - <https://comby.dev/en/projects> - CMU paper
+  - Strange Loop 2019 - ["Parser Parser Combinators for Program Transformation" by Rijnard van Tonder](https://www.youtube.com/watch?v=JMZLBB_BFNg)
 - [sylver](https://docs.sylver.dev/) - not open source?
   - *Sylver is a language-agnostic tool for source code exploration and analysis.*
   - *Using the [SYLQ](https://docs.sylver.dev/docs/dsl/sylq) query language REPL, you can perform syntax-aware search on your codebase to find 
