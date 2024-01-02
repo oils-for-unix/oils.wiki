@@ -73,7 +73,7 @@ style issues and potential bugs.*
 - TODO: link to these
   - TextMate Grammars
   - Vim grammars
-  - Google code prettify (archived JavaScript library)
+  - <https://github.com/googlearchive/code-prettify> (archived JavaScript syntax highlighting library)
 
 - [ctags](https://en.wikipedia.org/wiki/Ctags) (Universal, Exuberant) -- Integrated with vim.  Very approximate, text-only analysis of languages.
   - See FAQ on "what happens when it's wrong?"   
