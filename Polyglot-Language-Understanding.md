@@ -14,28 +14,32 @@ That is, you could "simply" import entire compiler front ends and output protobu
 
 (Note: light is not necessarily better than heavy!)
 
+---
+
+Note that finding patterns for syntax highlighting kind of "bleeds in" to the problem of finding patterns that indicate bugs and security issues.
 
 
 ## Lightweight Implementations
 
 - uchex / microchex (Stanford paper, 2016)
+  - implemented with Haskell Parsec, original implementation was Python
   - [How To Build Static Analyzers in Orders of Magnitude Less Code](https://mlfbrown.com/paper.pdf) (PDF)
   - [Morning Paper Writeup](https://blog.acolyer.org/2016/05/31/how-to-build-static-checking-systems-using-orders-of-magnitude-less-code/)
   - micro-grammars, parser combinators
   - "belief-style checkers" (not the only supported technique)
-  - Haskell Parsec, original implementation was Python
+- [Comby](https://comby.dev/) 
+  - Implemented in OCaml
+  - <https://comby.dev/en/projects> - CMU paper
+  - Strange Loop 2019 - ["Parser Parser Combinators for Program Transformation" by Rijnard van Tonder](https://www.youtube.com/watch?v=JMZLBB_BFNg)
+- [sylver](https://docs.sylver.dev/)
+  - not open source?
+  - *Sylver is a language-agnostic tool for source code exploration and analysis.*
+  - *Using the [SYLQ](https://docs.sylver.dev/docs/dsl/sylq) query language REPL, you can perform syntax-aware search on your codebase to find 
 
 - Concept: [Island Grammars](https://www.program-transformation.org/Transform/IslandGrammars.html)
   - *An island grammar only precisely defines small portions of the syntax of a language. The rest of the syntax is defined imprecisely, for instance as a list of characters, or a list of tokens.*
 
-These two appear fairly approximate?
 
-- [Comby](https://comby.dev/) (OCaml)
-  - <https://comby.dev/en/projects> - CMU paper
-  - Strange Loop 2019 - ["Parser Parser Combinators for Program Transformation" by Rijnard van Tonder](https://www.youtube.com/watch?v=JMZLBB_BFNg)
-- [sylver](https://docs.sylver.dev/) - not open source?
-  - *Sylver is a language-agnostic tool for source code exploration and analysis.*
-  - *Using the [SYLQ](https://docs.sylver.dev/docs/dsl/sylq) query language REPL, you can perform syntax-aware search on your codebase to find 
 
 
 ## Heavyweight Implementations
