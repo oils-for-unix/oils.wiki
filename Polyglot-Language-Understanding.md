@@ -57,6 +57,11 @@ style issues and potential bugs.*
   - Written in C++ - <https://github.com/rose-compiler/rose/tree/weekly/src/AstNodes/Expression>
 
 - [Doxygen](https://www.doxygen.nl)
+  - *[Doxygen] automates the generation of documentation from source code comments, parsing information about classes, functions, and variables to produce output in formats like HTML and PDF*
+  - *Doxygen provides robust support for documenting C++ code, recognizing the intricacies of the language and generating comprehensive documentation.*
+  - *Next to C++, Doxygen also supports C, Python, PHP, Java, C#, Objective-C, Fortran, VHDL, Splice, IDL, and Lex.*
+
+
 
 ## Polyglot Interfaces
 
