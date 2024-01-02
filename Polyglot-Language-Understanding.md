@@ -1,8 +1,8 @@
-Surveys of projects/research that try to understand multiple programming languages in a "unified" way.
+This is a survey of projects/research that try to **understand multiple programming languages** in a "unified" way.
 
 There are many lexing / syntax-highlighting-only projects toward the end of the page.  The more interesting ones attempt something closer to parsing, and even semantic analysis.
 
-But the simpler projects are naturally the most comprehensive in terms of language support.  They're valuable "corpuses" of language info.
+But the simpler projects are naturally the most comprehensive in terms of the number of languages supported.  They're valuable "corpuses" of language info.
 
 ---
 
