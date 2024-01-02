@@ -4,6 +4,8 @@ There are many lexing / syntax-highlighting-only projects toward the end of the 
 
 But the simpler projects are naturally the most comprehensive in terms of the number of languages supported.  They're valuable "corpuses" of language info.
 
+This page is **editable** -- feel free to add other projects, with links, a description, and why they're interesting.
+
 ---
 
 I made a rough categorization by light vs. heavy.  It refers to how much code is shared between language "back ends".  If no code is shared, it's "heavy".
