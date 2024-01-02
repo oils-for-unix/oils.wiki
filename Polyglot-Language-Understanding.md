@@ -76,7 +76,7 @@ style issues and potential bugs.*
   - <https://github.com/googlearchive/code-prettify> (archived JavaScript syntax highlighting library)
 
 - [ctags](https://en.wikipedia.org/wiki/Ctags) (Universal, Exuberant) -- Integrated with vim.  Very approximate, text-only analysis of languages.
-  - See FAQ on "what happens when it's wrong?"   
+  - See FAQ on "what happens when it's wrong?" <https://ctags.sourceforge.net/faq.html#10>
   - Although it's not clear how much sharing there is
   - Used by the [OpenGrok](https://oracle.github.io/opengrok/) source browser (written in Java)
 
