@@ -11,8 +11,9 @@ It refers to how much code is shared between language "back ends".  If no code i
 
 ## Lightweight Implementations
 
-
-- uchex (Stanford paper, 2016)
+- uchex / microchex (Stanford paper, 2016)
+  - [How To Build Static Analyzers in Orders of Magnitude Less Code](https://mlfbrown.com/paper.pdf) (PDF)
+  - [Morning Paper Writeup](https://blog.acolyer.org/2016/05/31/how-to-build-static-checking-systems-using-orders-of-magnitude-less-code/)
   - micro-grammars, parser combinators
   - "belief-style checkers" (not the only supported technique)
   - Haskell Parsec, original implementation was Python
@@ -28,7 +29,6 @@ These two appear fairly approximate?
 - [sylver](https://docs.sylver.dev/) - not open source?
   - *Sylver is a language-agnostic tool for source code exploration and analysis.*
   - *Using the [SYLQ](https://docs.sylver.dev/docs/dsl/sylq) query language REPL, you can perform syntax-aware search on your codebase to find 
-
 
 
 ## Heavyweight Implementations
