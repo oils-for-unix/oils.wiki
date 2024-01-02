@@ -75,14 +75,14 @@ style issues and potential bugs.*
   - Vim grammars
   - Google code prettify (archived JavaScript library)
 
-- ctags (Universal, Exuberant) -- Integrated with vim.  Very approximate, text-only analysis of languages.
+- [ctags](https://en.wikipedia.org/wiki/Ctags) (Universal, Exuberant) -- Integrated with vim.  Very approximate, text-only analysis of languages.
   - See FAQ on "what happens when it's wrong?"   
   - Although it's not clear how much sharing there is
   - Used by the [OpenGrok](https://oracle.github.io/opengrok/) source browser (written in Java)
 
 
 * Highlight, by Andre Simon
-  * https://gitlab.com/saalen/highlight
+  * <https://gitlab.com/saalen/highlight>
   * Used by cgit (as a source filter)
   * C++ Boost Regexes in Lua Config Files
   * 250+ languages
