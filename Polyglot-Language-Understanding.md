@@ -61,7 +61,11 @@ style issues and potential bugs.*
   - *Doxygen provides robust support for documenting C++ code, recognizing the intricacies of the language and generating comprehensive documentation.*
   - *Next to C++, Doxygen also supports C, Python, PHP, Java, C#, Objective-C, Fortran, VHDL, Splice, IDL, and Lex.*
 
-
+- [Atom](https://github.com/AppThreat/atom)
+  - [Atom] is a novel intermediate representation and a cli tool for parsing and slicing codebases in multiple programming languages
+  - Generate usages, data flows, and reachable flow slices for codebases in json format
+  - Export the various representations including data flows to graphml and dot format for advanced visualization and analysis
+  - Written in Scala and distributed as a container image and npm package.
 
 ## Polyglot Interfaces
 
