@@ -34,6 +34,9 @@ read untrusted_data < $myfile
 printf -v myvar '%b' "$untrusted_data"  # This should just create a string an not evaluate arbitrary code.
 ```
 
+**2024 Update** - This does **not** work, `%q` and `%b` are not inverses.  `%b` respects `\n` like `echo -e`, but it doesn't respect even basic shell quoting like `\'`.
+
+
 `printf -v` is obviously not
 
 Dynamic assignment is another alternative:
