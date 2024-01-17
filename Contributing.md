@@ -102,8 +102,8 @@ First, set up the spec tests as described in `test/spec-bin.sh` and [[Spec Tests
   
 Now you can run the spec tests.
 
-    $ test/spec.sh osh-all     # all OSH tests in parallel
-    $ test/spec.sh oil-all     # all Oil tests in parallel
+    $ test/spec-py.sh osh-all     # all OSH tests in parallel
+    $ test/spec-py.sh ysh-all     # all YSH tests in parallel
     $ test/spec.sh smoke       # a single file -- look at the list of functions
 
 Output is in `_tmp/spec`.
