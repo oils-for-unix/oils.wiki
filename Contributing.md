@@ -24,8 +24,6 @@ Note that this is the minimal **dev build**, which is very different than the **
 
     cd oil                    # enter the base directory
 
-    git submodule update --init --recursive # get dependencies
-
     build/py.sh ubuntu-deps   # Python 2 dev headers, etc.
                               # Uses sudo apt-get, so it's for Ubuntu/Debian.
                               # may need python2-dev instead of python-dev
