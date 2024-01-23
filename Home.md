@@ -90,12 +90,15 @@ More:
 - [[Distributed Shell]]
 - [[Config Dialect]]
 
-## Analysis of Unix Shell
+## Analysis of Previous Work and Solutions (Existing Warts to Fix)
 
 - [[Shell Security Problems]]
 - [[Shell WTFs]]
 - [[Unix Tools]] -- notes on the things that a shell interacts with.  The shell "standard library".
-- [[Little Languages]] 
+- [[Little Languages]]
+- [Python Gotchas](https://docs.python-guide.org/writing/gotchas/)
+- [Python Gotchas (Dataframes)](https://towardsdatascience.com/five-python-gotchas-3073145fe083)
+- (Broken Link: `#language-design > Things Oils Shipped Without` found in [[Language Design Principles]])
 
 
 ## Programming Language Implementation
