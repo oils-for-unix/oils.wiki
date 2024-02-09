@@ -6,6 +6,7 @@ Welcome to the oil wiki!
 - [[OSH versus Oil]]
 - [[How To Test OSH]]
 - [[Shell Programs That Run Under OSH]]
+- [[Using OSH as a Default Shell]]
 - [[Oil Deployments]]
 - [[Migration Guide]] / [[Gradually Upgrading Shell to Oil]]
 - Drafts
