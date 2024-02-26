@@ -8,7 +8,7 @@ Related: [[ExternalResources]] / [[Alternative Regex Syntax]]
 
 ## Active Alternative Shell Languages
     
-[Oil](https://www.oilshell.org/) -- *Our upgrade path from bash to a better language and runtime.*  Written in [high-level, Python-based DSLs](https://www.oilshell.org/blog/2021/01/why-a-new-shell.html#why-is-it-written-in-python).  FAQ: [Why Create a New Unix Shell?](https://www.oilshell.org/blog/2021/01/why-a-new-shell.html)
+[Oils](https://www.oilshell.org/) -- Both OSH and YSH.  *Our upgrade path from bash to a better language and runtime.*  Written in [high-level, Python-based DSLs](https://www.oilshell.org/blog/2021/01/why-a-new-shell.html#why-is-it-written-in-python).  FAQ: [Why Create a New Unix Shell?](https://www.oilshell.org/blog/2021/01/why-a-new-shell.html)
 
 [[Fish Shell|https://fishshell.com/]] -- Probably the most popular non-POSIX shell (on Linux).  Focused on the interactive use case, but also has a new programming language.  Written in C++.
 
@@ -29,6 +29,9 @@ Related: [[ExternalResources]] / [[Alternative Regex Syntax]]
 [[nushell|https://github.com/nushell/nushell]] -- Focused on pipes and tabular data (compare with [[Structured Data in Oil]]).  ls and ps are a table.  Not POSIX compatible, and it's not clear if it's Turing-complete.  Initiated and first released in 2019.  Written in Rust with async/await.  Uses many Rust libraries for JSON, YAML, TOML, etc. 
 
 [liljencrantz/crush](https://github.com/liljencrantz/crush) -- *an attempt to make a traditional command line shell that is also a modern programming language. It has the features one would expect from a modern programming language like a type system, closures and lexical scoping, but with a syntax geared toward both batch and interactive shell usage.*  Written in Rust.  (from the original author of fish)
+
+[Zuo](https://github.com/racket/zuo) - *A Tiny Racket for Scripting*.  [HN Comments](https://news.ycombinator.com/item?id=31017057).  *Zuo is a tiny Racket with primitives for dealing with files and running processes, and it comes with a make-like embedded DSL.*  *Compile zuo.c with a C compiler. No additional files are needed, other than system and C library headers. No compiler flags should be needed.  Written in ~8000 lines of C, mostly in a single file.
+
 
 ### Shell/Python Hybrids (same spirit as Oil!)
 
