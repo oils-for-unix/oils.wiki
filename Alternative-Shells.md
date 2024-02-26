@@ -30,7 +30,7 @@ Related: [[ExternalResources]] / [[Alternative Regex Syntax]]
 
 [liljencrantz/crush](https://github.com/liljencrantz/crush) -- *an attempt to make a traditional command line shell that is also a modern programming language. It has the features one would expect from a modern programming language like a type system, closures and lexical scoping, but with a syntax geared toward both batch and interactive shell usage.*  Written in Rust.  (from the original author of fish)
 
-[Zuo](https://github.com/racket/zuo) - *A Tiny Racket for Scripting*.  [HN Comments](https://news.ycombinator.com/item?id=31017057).  *Zuo is a tiny Racket with primitives for dealing with files and running processes, and it comes with a make-like embedded DSL.*  *Compile zuo.c with a C compiler. No additional files are needed, other than system and C library headers. No compiler flags should be needed.  Written in ~8000 lines of C, mostly in a single file.
+[Zuo](https://github.com/racket/zuo) - *A Tiny Racket for Scripting*.  [HN Comments](https://news.ycombinator.com/item?id=31017057).  *Zuo is a tiny Racket with primitives for dealing with files and running processes, and it comes with a make-like embedded DSL  ... Compile zuo.c with a C compiler. No additional files are needed, other than system and C library headers. No compiler flags should be needed.*  Written in ~8000 lines of C, mostly in a single file.
 
 
 ### Shell/Python Hybrids (same spirit as Oil!)
