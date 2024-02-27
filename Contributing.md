@@ -129,19 +129,26 @@ Working on C++: oil-native
 
 If you did the above, then the Python `bin/osh` should be working.
 
-If you want to work on C++, then you should get `_bin/cxx-dbg/osh` to work.  See [[Oil Native Quick Start]], which links to the mycpp README.md.
+If you want to work on C++, then you should get `_bin/cxx-asan/osh` to work.  See [[Oil Native Quick Start]], which links to the mycpp `README.md`.
 
 
 Tips for Developing
 -------------------
 
+- Make sure to `build/dev.sh minimal` (or `all`) after you `git pull` !  The Python extension modules (`.so` files) that OSH uses may be out of date, and they have to match the Python code.
+- Use `build/clean.sh` to start over.
+  - It deletes all the temp files created by the tools, in underscore dirs like `_build` and `_tmp`.
+  - See [[Oil Dev Cheat Sheet]]
 - [[Spec Tests]] are very important!  Make sure you know how to run them quickly and maintain a fast, iterative development style.
   - *Where Do I Put Spec Tests?*  If I'm going to change the behavior of the `source` builtin, I do `grep source spec/*.test.sh` and that leads to the spec test that should verify the new behavior.
 - [[Debugging Completion Scripts]] -- Use `--debug-file`!
+
+
+Older tips:
+
 - Debugging OSH / OVM / CPython itself
   - `make _bin/oil.ovm-dbg` and `misc/bin.sh` which creates `_bin/osh-dbg` may be helpful in debugging... although it's not something I do very often!
 - `make clean` is meant for the end user source tarball and will just remove the binaries in `_bin`.  `make clean-repo` is more aggressive and removes the "pre-build" in `_devbuild`.
-- Make sure to `build/dev.sh minimal` (or `all`) after you `git pull` !  The Python extension modules (`.so` files) that OSH uses may be out of date, and they have to match the Python code.
 
 Pull Requests
 -------------
