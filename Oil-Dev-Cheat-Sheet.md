@@ -80,7 +80,13 @@ Reformatting Python:
 ```
 devtools/format.sh install-yapf  # install a specific version that we need to agree on
 
-devtools/format.sh yapf-files osh/cmd_eval.py
+devtools/format.sh yapf-known  # format all files we care about - SLOW
+
+devtools/format.sh yapf-changed  # better: make sure everything is committed on your branch,
+                                 # it only auto formats what's changed
+
+devtools/format.sh yapf-files osh/cmd_eval.py  # select specific files
+
 ```
 
 Reformatting C++
