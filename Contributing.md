@@ -124,8 +124,8 @@ For example, you can run
 
 To see a big demonstration of parse errors.  I use this to supplement the spec tests when changing the syntax of the language.
 
-Working on C++: oil-native
---------------------------
+Working on C++: oils-cpp
+------------------------
 
 If you did the above, then the Python `bin/osh` should be working.
 
@@ -153,12 +153,24 @@ Older tips:
 Pull Requests
 -------------
 
-Most people have used Github pull requests to send patches.  I will use Github's system to make comments.  After addressing them, please:
+Most people use Github pull requests to send patches.  I will use Github's system to make comments.  After addressing them, please:
 
 1. push the commits so I can see them
-2. reply with a message, like "all done", or "I disagree because ..."
+2. reply with a message, like "All done", or "I disagree because ..."
 
-If only push commits, I won't look at the PR again, because I'll assume it's in progress.
+If you only push commits, I won't look at the PR again, because I'll assume it's in progress.
+
+### I aim for 24-hour response time 
+
+**PLEASE** feel free to ping me on Zulip or Github if you're waiting for a pull request review!  (or to ask questions in general)
+
+Usually I can respond in 24 hours.  I might be traveling, in which case I'll respond and say something like this *I hope to look at this by Tuesday*.
+
+I might have also **missed** your Github message.
+
+So it doesn't hurt to ping me.
+
+
 
 Code Style
 ----------
