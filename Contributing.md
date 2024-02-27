@@ -162,14 +162,13 @@ If you only push commits, I won't look at the PR again, because I'll assume it's
 
 ### I aim for 24-hour response time 
 
-**PLEASE** feel free to ping me on Zulip or Github if you're waiting for a pull request review!  (or to ask questions in general)
+Please feel free to ping `andychu` on Zulip or Github if you're **waiting** for a pull request review! (or to ask questions)
 
-Usually I can respond in 24 hours.  I might be traveling, in which case I'll respond and say something like this *I hope to look at this by Tuesday*.
+Usually I can respond in 24 hours. I might be traveling, in which case I'll respond with something like *I hope to look at this by Tuesday*.
 
-I might have also **missed** your Github message.
+I might have also **missed** your Github message, so it doesn't hurt to ping me.
 
-So it doesn't hurt to ping me.
-
+Thank you for the contributions!
 
 
 Code Style
