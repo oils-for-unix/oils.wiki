@@ -56,7 +56,7 @@ YSH is less constrained by compatibility, although there is still some considera
   - `if is-main` is nicer than `if (_is_main())`, even though it conflates success/fail and true/false.  (It is also a builtin, so it doesn't have errexit pitfalls.)
 - Avoid syntax with confusing **corner cases** -- e.g. [What does ${####} Mean?](https://www.oilshell.org/blog/2016/10/28.html) and [[Shell WTFs]]
 - Avoid adding syntax that will be used **rarely**.
-  - Example: You can write `--flag 'foo'`, `--flag u'\n'`, `--flag $mystr`, or `--flag=$mystr`.  There is a corner case for `--flag=u''` (the u is a string), but all proposed "cures" are worse than the disease.
+  - Example: All of these are valid in YSH: `--flag 'foo'`, `--flag u'\n'`, `--flag $mystr`, `--flag=$mystr`.  There is a corner case for `--flag=u''` (the u is **not** significant).  But so far, all proposed "cures" are worse than the disease.
 
 
 ## OSH Principles
