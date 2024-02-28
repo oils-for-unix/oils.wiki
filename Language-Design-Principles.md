@@ -54,6 +54,9 @@ YSH is less constrained by compatibility, although there is still some considera
   - But for Python and JS stuff, you have **reference semantics**
 - It's OK to make common things look pretty, even if they are slightly inconsistent
   - `if is-main` is nicer than `if (_is_main())`, even though it conflates success/fail and true/false.  (It is also a builtin, so it doesn't have errexit pitfalls.)
+- Avoid syntax with confusing **corner cases** -- e.g. [What does ${####} Mean?](https://www.oilshell.org/blog/2016/10/28.html) and [[Shell WTFs]]
+- Avoid adding syntax that will be used **rarely**.
+  - Example: You can write `--flag 'foo'`, `--flag u'\n'`, `--flag $mystr`, or `--flag=$mystr`.  There is a corner case for `--flag=u''` (the u is a string), but all proposed "cures" are worse than the disease.
 
 
 ## OSH Principles
