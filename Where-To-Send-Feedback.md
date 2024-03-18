@@ -34,7 +34,11 @@ This is valid and useful feedback -- questions are always welcome.
 
 You may be pointed to a FAQ, but that's ok!
 
-Please post as much **real code** as you can, with the output you **expect**, and what **actually** happened.
+Please post as much **real code** as you can, along with:
+
+- the output you **expect**
+- what **actually** happened.
+
 
 ### I want to do this in YSH, but I don't know how.
 
