@@ -19,18 +19,24 @@ and more.  You can:
 
 ## Feedback That's Useful
 
-### Bugs With Repro
+### Bugs With a Specific Repro
 
 - <https://github.com/oilshell/oil/issues/1864#issue-2188861648> - crash in `ctx`
 - <https://github.com/oilshell/oil/issues/1822#issuecomment-1969880870> - bug running starship
 
+### Why does OSH/YSH behave like this?
+
+Questions are always welcome.  You may be pointed to a FAQ, but that's ok!
+
 ### I want to do this in YSH, but I don't know how.
 
-Even if you don't know exactly what you want to do, asking on `#oil-help` is valid!
+Even if you don't know exactly what you want to do, asking on `#oil-help` is valid!  The language is still evolving, so we like to hear what problems people have using it.
 
 ### I can't find docs on X.
 
-The docs are still in progress, so this is unfortunately somewhat expected.  Posting this on `#oil-help` should give you a quick answer - either a link to existing docs, or an explanation that can be copied into docs.
+The docs are still in progress, so this is unfortunately somewhat expected.  Posting on `#oil-help` should give you a quick answer - either a link to existing docs, or an explanation that can be copied into docs.
+
+[FAQ on Documentation](https://www.oilshell.org/release/latest/doc/faq-doc.html]()
 
 
 ### I used YSH successfully.
