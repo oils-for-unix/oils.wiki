@@ -50,7 +50,7 @@ Again, posting real code helps.
 
 The docs are still in progress, so this is unfortunately somewhat expected.  Posting on `#oil-help` should give you a quick answer - either a link to existing docs, or an explanation that can be copied into docs.
 
-[FAQ on Documentation](https://www.oilshell.org/release/latest/doc/faq-doc.html]()
+- [**FAQ on Documentation**](https://www.oilshell.org/release/latest/doc/faq-doc.html)
 
 
 ### I used YSH successfully.
