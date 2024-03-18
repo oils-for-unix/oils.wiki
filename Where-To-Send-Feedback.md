@@ -30,11 +30,17 @@ Examples:
 
 ### Why does OSH/YSH behave like this?
 
-Questions are always welcome.  You may be pointed to a FAQ, but that's ok!
+This is valid and useful feedback -- questions are always welcome.
+
+You may be pointed to a FAQ, but that's ok!
+
+Please post as much **real code** as you can, with the output you **expect**, and what **actually** happened.
 
 ### I want to do this in YSH, but I don't know how.
 
 Even if you don't know exactly what you want to do, asking on `#oil-help` is valid!  The language is still evolving, so we like to hear what problems people have using it.
+
+Again, posting real code helps.
 
 ### I can't find docs on X.
 
