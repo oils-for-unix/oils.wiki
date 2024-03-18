@@ -19,7 +19,11 @@ and more.  You can:
 
 ## Feedback That's Useful
 
-### Bugs With a Specific Repro
+### OSH or YSH has a bug -- here is the repro.
+
+Thank you!
+
+Examples:
 
 - <https://github.com/oilshell/oil/issues/1864#issue-2188861648> - crash in `ctx`
 - <https://github.com/oilshell/oil/issues/1822#issuecomment-1969880870> - bug running starship
