@@ -52,6 +52,6 @@ It's often better to start by clearly stating the **problem**, and only then the
 
 Every person has a different background, so what's "intuitive" to one person may not be inuitive to another.
 
-See [[Language Design Principles]] for some core axioms -- e.g. YSH is for Python and JavaScript users that avoid shell.
+See [[Language Design Principles]] for some core axioms -- e.g. *YSH is for Python and JavaScript users that avoid shell*.
 
 
