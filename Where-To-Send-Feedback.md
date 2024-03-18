@@ -17,3 +17,35 @@ and more.  You can:
   * The "new topic" button is usually at the bottom of the page.  For a quick overview of Zulip, see [this picture](https://twitter.com/b0rk/status/986444234365521920) and [this blog post](http://www.oilshell.org/blog/2018/04/26.html).
 * Or chat with me directly.  However basically anything is on topic for `#oil-discuss`.  Don't be shy about asking!  Many things are not documented, and your questions will help me fill that gap.
 
+## Feedback That's Useful
+
+### Bugs With Repro
+
+- <https://github.com/oilshell/oil/issues/1864#issue-2188861648> - crash in `ctx`
+- <https://github.com/oilshell/oil/issues/1822#issuecomment-1969880870> - bug running starship
+
+### I want to do this in YSH, but I don't know how.
+
+Even if you don't know exactly what you want to do, asking on `#oil-help` is valid!
+
+### I can't find docs on X.
+
+The docs are still in progress, so this is unfortunately somewhat expected.  Posting this on `#oil-help` should give you a quick answer - either a link to existing docs, or an explanation that can be copied into docs.
+
+
+### I used YSH successfully.
+
+This is great feedback, and worth posting even if you don't need a response!    I enjoy reading success stories.
+
+
+## Less Useful Feedback
+
+### I want YSH to behave like this.
+
+It's often better to start by clearly stating the **problem**, and only then then the solution you have in mind.  There are always **multiple** solutions to any given problem.
+
+Every person has a different background, so what's "intuitive" to one person may not be inuitive to another.
+
+See [[Language Design Principles]] for some core axioms -- e.g. YSH is for Python and JavaScript users that avoid shell.
+
+
