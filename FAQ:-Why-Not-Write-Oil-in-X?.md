@@ -5,7 +5,7 @@ This is a common set of questions, enough so that I'm making a wiki page about i
 
 ## First: I Encourage Parallel Experiments in Other Languages
 
-I don't claim that Oil's strategy is the only way!  (However I will note that every POSIX-compatible shell is written in C, and there are deeper reasons for that than you might expect.  Shell is a thin layer over the Unix kernel, which has an interface specified in C.  Its major dependency is libc.)
+I don't claim that the Oils strategy is the only way!  (However I will note that every POSIX-compatible shell is written in C, and there are deeper reasons for that than you might expect.  Shell is a thin layer over the Unix kernel, which has an interface specified in C.  Its major dependency is libc.)
 
 
 [How to Rewrite Oil in Nim, C++, D, or Rust (or C)](https://www.oilshell.org/blog/2020/07/blog-roadmap.html#how-to-rewrite-oil-in-nim-c-d-or-rust-or-c) (Summer 2020)
@@ -16,14 +16,14 @@ I think OCaml is a "top contender" -- it has algebraic data types, garbage colle
 
 However, a huge part of a shell codebase is lexing and parsing, and I believe those are more naturally done with imperative / stateful languages.  (On the other hand, type checking is probably more natural in OCaml.  I say "probably" because location info and errors tend to drown out attempts at clean, short code.)
 
-For example, ocamlyacc is no different than a parser generator in C.  There is no real advantage to OCaml there, and C/C++ are faster.  re2c ended up being a perfect code generator for Oil, and I would have to write OCaml bindings for its generated code, which I don't know how to do.
+For example, ocamlyacc is no different than a parser generator in C.  There is no real advantage to OCaml there, and C/C++ are faster.  re2c ended up being a perfect code generator for Oils, and I would have to write OCaml bindings for its generated code, which I don't know how to do.
 
-- Related: The Morbig paper parsed POSIX shell with Menhir (similar to yacc), but Menhir required new features in order for this to work.  Oil handles the much larger bash language with "lexer modes", recursive descent, and algebraic data types.  See [How To Parse Shell Like a Programming Language](https://www.oilshell.org/blog/2019/02/07.html) (most work was done in 2016)
+- Related: The Morbig paper parsed POSIX shell with Menhir (similar to yacc), but Menhir required new features in order for this to work.  Oils handles the much larger bash language with "lexer modes", recursive descent, and algebraic data types.  See [How To Parse Shell Like a Programming Language](https://www.oilshell.org/blog/2019/02/07.html) (most work was done in 2016)
 - [Good Subthread With Examples of Imperative Programming in OCaml](https://old.reddit.com/r/ProgrammingLanguages/comments/puao1v/im_using_python_now_2013/he2syf8/) -- to my eyes, writing a simple `for` loop and `continue` is awkward (short circuiting).  Shell and parsing are full of such code.
 
 ## Why not D?
 
-I think D would be another top contender -- it's a "fast systems language" with garbage collection.  It has builtin dictionaries!  (which are used all over Oil)
+I think D would be another top contender -- it's a "fast systems language" with garbage collection.  It has builtin dictionaries!  (which are used all over Oils)
 
 Though I think we would still want something like Zephyr ASDL for algebraic data types.
 
@@ -35,7 +35,7 @@ It doesn't necessarily mean Go is a bad choice, but it will cause more work.
 
 Related comment and discussion about threads and fork(), which don't mix: https://news.ycombinator.com/item?id=31741222
 
-Also, as of Jan 2023, the native Oil binary is a little above 1 MB.  As far as I remember, binaries in other compiled languages may be 10x as big, and I believe that matters for a shell.
+Also, as of March 2024, the native Oils binary is a little above 2 MB.  As far as I remember, binaries in other compiled languages may be 10x as big, and I believe that matters for a shell.
 
 
 ## Why Not Rust?
@@ -47,7 +47,7 @@ But the shell AST is actually a big graph, and the parser is reused in an unusua
 Also, garbage collection must occur somewhere -- either at the OSH/YSH level or at the host language level (C++ / Rust).  I think having it in the host language is very nice.  You can write garbage collectors in (unsafe) Rust, but I don't know how to do it.
 
 - Another answer here: https://old.reddit.com/r/oilshell/comments/ralaw3/backlog_rough_progress_assessments/hnlksxc/
-  - GCC and Clang still support many more architectures than the Rust compiler.  I'd like Oil to be built on weird embedded systems with limited compiler support.  That's not a dealbreaker, but it's a consideration.
+  - GCC and Clang still support many more architectures than the Rust compiler.  I'd like Oils to be built on weird embedded systems with limited compiler support.  That's not a dealbreaker, but it's a consideration.
 - Note that Zephyr ASDL is more expressive than Rust's algebraic data types in at least one dimension.  ([comment on that](https://lobste.rs/s/77nu3d/oil_s_parser_is_160x_200x_faster_than_it_was#c_gu4oaj))
 
 
@@ -72,7 +72,7 @@ Also:
 
 C has the advantage that many kernel and systems programmers are familiar with C.  
 
-It has the same disadvantages as C++ -- you'd have to write a very large C program to implement OSH + Oil (i.e. most of bash, and a lot more), and it would be hard to re-design and refactor.
+It has the same disadvantages as C++ -- you'd have to write a very large C program to implement OSH + YSH (i.e. most of bash, and a lot more), and it would be hard to re-design and refactor.
 
 In addition, we use fine-grained **static types** to represent shell, which both C++ and MyPy support.  (In the Zephyr ASDL code generator, sum types are implemented with inheritance, which turns out to work just great and be very useful.)
 
@@ -106,7 +106,7 @@ From what I understand, I think Nim could be a good language for writing a shell
 
 It is more like a control flow graph serialized into C, from what I remember.
 
-An explicit goal of Oil's C++ translation is to be able to read, debug, profile the generated code with standard C++ tools, which are  powerful and numerous.  Functions are functions; loops are loops; ifs are ifs; etc.
+An explicit goal of Oils' C++ translation is to be able to read, debug, profile the generated code with standard C++ tools, which are  powerful and numerous.  Functions are functions; loops are loops; ifs are ifs; etc.
 
 
 
@@ -114,11 +114,11 @@ An explicit goal of Oil's C++ translation is to be able to read, debug, profile 
 
 - https://old.reddit.com/r/ProgrammingLanguages/comments/umlo1x/brief_descriptions_of_a_python_to_c_translator/i878m3u/
 
-## Why Not Run the Oil Interpreter with PyPy?
+## Why Not Run the Oils Interpreter with PyPy?
 
 One answer here: https://lobste.rs/s/e6u4zi/garbage_collected_heap_c_shaped_like#c_kgepb7
 
-## Why Not Rewrite the Oil Interpreter in RPython, and generate C without a JIT?
+## Why Not Rewrite the Oils Interpreter in RPython, and generate C without a JIT?
 
 EDIT: It's possible that this would work, we have done an experiment along these lines
 
@@ -146,14 +146,14 @@ This has become a bit of a FAQ too!   Related: [Oil 0.12.7 - Garbage Collector P
   - Good perspective from Henderson about this in *Accurate Garbage Collection in Uncooperative Environments* (2002)
   - My summary of that work: https://old.reddit.com/r/ProgrammingLanguages/comments/y93yvv/oil_0127_garbage_collector_problems/it9uv1h/
   - 2016 Emacs controversy: https://lists.gnu.org/archive/html/emacs-devel/2016-11/msg00551.html
-    - my point is not to say it's unsafe, but to say it's questionable, which is definitely true!  Oil's philosophy is not to use questionable assumptions about compilers, even if they happen to be true for some compilers.
+    - my point is not to say it's unsafe, but to say it's questionable, which is definitely true!  Oils' philosophy is not to use questionable assumptions about compilers, even if they happen to be true for some compilers.
 
 Some more comments on the blog: https://www.oilshell.org/blog/2023/01/garbage-collector.html
 
 
 ### What About Reference Counting?
 
-Oil is written with an "executable spec", so in theory any memory management strategy can be plugged in.
+Oils is written with an "executable spec", so in theory any memory management strategy can be plugged in.
 
 Some comments here: https://lobste.rs/s/de28g8/pictures_working_garbage_collector#c_vc5l9a
 
