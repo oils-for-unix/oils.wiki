@@ -3,6 +3,8 @@ This is a common set of questions, enough so that I'm making a wiki page about i
 - Background: [Oil Is Being Implemented "Middle Out"](https://www.oilshell.org/blog/2022/03/middle-out.html) (with language-oriented programming, by translating Python to C++)
   - Particularly [the appendix](https://www.oilshell.org/blog/2022/03/middle-out.html#more-writing-on-middle-out-and-translation) has links
 
+(2024 update: Renamed Oil -> Oils, though the titles of linked blog posts haven't been changed)
+
 ## First: I Encourage Parallel Experiments in Other Languages
 
 I don't claim that Oils' strategy is the only way!  (However I will note that every POSIX-compatible shell is written in C, and there are deeper reasons for that than you might expect.  Shell is a thin layer over the Unix kernel, which has an interface specified in C.  Its major dependency is libc.)
