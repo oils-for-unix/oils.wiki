@@ -44,7 +44,7 @@ I think Rust is promising in general, and it's obviously possible with enough ef
 
 But the shell AST is actually a big graph, and the parser is reused in an unusual way for interactive completion, giving it odd ownership semantics.  I think garbage collection is natural for this problem.
 
-Also, garbage collection must occur somewhere -- either in the Oil language or the host language (C++ / Rust).  I think having it in the host language is very nice.  You can write garbage collectors in (unsafe) Rust, but I don't know how to do it.
+Also, garbage collection must occur somewhere -- either at the OSH/YSH level or at the host language level (C++ / Rust).  I think having it in the host language is very nice.  You can write garbage collectors in (unsafe) Rust, but I don't know how to do it.
 
 - Another answer here: https://old.reddit.com/r/oilshell/comments/ralaw3/backlog_rough_progress_assessments/hnlksxc/
   - GCC and Clang still support many more architectures than the Rust compiler.  I'd like Oil to be built on weird embedded systems with limited compiler support.  That's not a dealbreaker, but it's a consideration.
@@ -53,7 +53,7 @@ Also, garbage collection must occur somewhere -- either in the Oil language or t
 
 ## Why Not Write it By Hand in C++?
 
-I think you could probably "compress" bash's 142K lines of C into 100K lines of C++ or so.  But then the Oil language would bring that to perhaps 200K lines.
+I think you could probably "compress" bash's 142K lines of C into 100K lines of C++ or so.  But then YSH would bring that to perhaps 200K lines.
 
 I don't think I'm capable of writing 200K lines of C++ from scratch with a good architecture!  (A few people I've worked with probably could, but I can't, and I think even most "good" C++ programmers can't.)
 
