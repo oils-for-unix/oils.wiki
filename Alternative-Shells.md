@@ -10,7 +10,7 @@ Related: [[ExternalResources]] / [[Alternative Regex Syntax]]
     
 [Oils](https://www.oilshell.org/) -- Both OSH and YSH.  *Our upgrade path from bash to a better language and runtime.*  Written in [high-level, Python-based DSLs](https://www.oilshell.org/blog/2021/01/why-a-new-shell.html#why-is-it-written-in-python).  FAQ: [Why Create a New Unix Shell?](https://www.oilshell.org/blog/2021/01/why-a-new-shell.html)
 
-[[Fish Shell|https://fishshell.com/]] -- Probably the most popular non-POSIX shell (on Linux).  Focused on the interactive use case, but also has a new programming language.  Written in C++.
+[[Fish Shell|https://fishshell.com/]] -- Probably the most popular non-POSIX shell (on Linux).  Focused on the interactive use case, but also has a new programming language.  Written in Rust.
 
 [[PowerShell|https://github.com/PowerShell/PowerShell]] -- Microsoft's shell that deals with structured data, and has "workflows".  Even works on Unix.  Depends on a big VM.  850K lines of C# code.
 
