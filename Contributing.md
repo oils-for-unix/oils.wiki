@@ -40,7 +40,15 @@ Note that this is the minimal **dev build**, which is very different than the **
 
 This is all you need to make most changes to Oil.
 
-**Important**: the reason we want you to send PRs from `oilshell/oil` and not your own fork is so that Github Actions can get our `$TOIL_KEY`, and publish HTML results to <http://travis-ci.oilshell.org/> .
+Note on oilshell/oil vs. forks
+------------------------------
+
+Right now we have some awkwardness due to CI permissions.
+
+We want you to send PRs from `oilshell/oil` and not your own fork, so that Github Actions can get our `$TOIL_KEY`, and publish HTML results to <http://travis-ci.oilshell.org/> .
+
+But this is a hiccup for first time contributors.  I have to add you to the Github project so the CI can run.  Ping me on Zulip!
+
 
 
 Full Python build: `build/py.sh all`
