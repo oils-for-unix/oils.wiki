@@ -10,25 +10,22 @@ Related: [[Patterns and Anti-Patterns]]
 - It's also for Python and JavaScript users who avoid shell. (the clean slate view)
   - *Shell should be more like the dynamic languages that won* (Python, JavaScript, Ruby, PHP, etc.)
 - Oils is a Small Tool That Unifies Shell, Python, Regex, JSON, and YAML
+- Oils adds the **missing declarative part** to shell (via Hay, Ruby-like blocks)
 
 
 ## Slogans to Explain Shell
 
 - The Worst Amounts of Shell are 0% and 100%
   - Three Things That Are Worse Than Shell Scripts - Shell in wiki pages, Shell in package.json, shell that's only on other people's computers (YAML)
-
-
-
-
-
-## Slogans
-
-- Oil adds the **missing declarative part** to shell (via Ruby-like blocks)
-- Shell is **now a good language**
-  - *Unix without the 70's style macro processing*
 - Shell is the language of **heterogeneity** and **diversity** (a mix of languages, evaluation models, devices, operating systems, networks, performance characteristics, etc.)
   - but without **cacophony**!  (awk / make / YAML are cacophony)
-- Shell is about **ad hoc reuse**.  It's for gluing together things that weren't meant to be glued together.  Oil lets you do this correctly.
+- Shell is about **ad hoc reuse**.  It's for gluing together things that weren't meant to be glued together.  Oils lets you do this correctly.
+
+## More
+
+- Shell is **now a good language**
+  - *Unix without the 70's style macro processing*
+
 - Shell is the language of **process-based concurrency**.  It can use all your cores.
 - It's for describing the architecture of distributed systems: **processes** and **ports**.
 - Shell is a **"meta-language"** -- in a few senses.  Generating source code in other languages.  Building source code.  Measuring the output of running programs.
