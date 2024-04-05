@@ -10,6 +10,7 @@ Related: [[Patterns and Anti-Patterns]]
 - It's also for Python and JavaScript users who avoid shell. (the clean slate view)
   - *Shell should be more like the dynamic languages that won* (Python, JavaScript, Ruby, PHP, etc.)
 - Oils is a Small Tool That Unifies Shell, Python, Regex, JSON, and YAML
+  - (the project expanded beyond shell -- data has to be fixed too)
 - Oils adds the **missing declarative part** to shell (via Hay, Ruby-like blocks)
 - *The shitty language rehabilitation project*: Oils lets you make your "devops sludge" nicer, incrementally.  Old sludge: sh, make, awk, m4.  New cloud sludge: YAML, JSON, Go templates, etc.
 
@@ -27,15 +28,34 @@ Concepts:
 - *Unix Shell Should Be the Center of User-Centric Computing*.  Shell is a language-oriented interface that does what you say!  It doesn't "nudge" you in certain directions with dark patterns.
 - Shell is the language of **process-based concurrency**.  It can use all your cores.
 - It's for describing the architecture of distributed systems: **processes** and **ports**.
+- Shell is **where software starts** (because it's the language of user space; it bootstraps the rest of the system; all language package managers use it)
+- *Unix Is Equally Inconvenient For Everyone, and That's a Feature* -- https://old.reddit.com/r/ProgrammingLanguages/comments/s7shox/why_static_languages_suffer_from_complexity/htep2dm/
+
+
+Concepts
+
 - Shell is a **"meta-language"** -- in a few senses.  Generating source code in other languages.  Building source code.  Measuring the output of running programs.
+
 
 
 ## Interior vs. Exterior
 
 or Text vs. Types 
 
-
 - **When Models and Reality Collide, Reality Wins** <https://lobste.rs/s/9rrxbh/on_types#c_qanywm>
+- *Protocols and Interchange Formats Over In-Memory Data* !
+  - JSON/TSV/HTML over the network / on disk are **primary**; in-memory representations (struct/classes) are **secondary**.   Most programmers think the opposite, but that's a bias caused by the work they do.
+  - HTML can be processed with DOM or SAX, etc.  
+  - ditto for JSON and jq -- it can cut things down to size first
+  - or grep on QTT
+  - Lazy deserialization, doctools/oil_doc.py, etc.
+
+## Data-Centric Software Architecture
+
+- *Data over Code; Protocols over Services*.  The Kubernetes diagram talks too much about services and not enough about protocols!
+  - this is the rule of representation applies to distributed systems.
+  - *data over code; stateless over stateful, explicit state over implicit state * (Urbit)
+
 
 ## More
 
@@ -43,7 +63,6 @@ or Text vs. Types
   - *Unix without the 70's style macro processing*
 - Naming: Oil and metal (big iron).  Plants and animals.
 - *A New Jersey Design with an MIT Implementation Style* (Oil is a mix of practical and principled)
-- Shell is **where software starts** (because it's the language of user space; it bootstraps the rest of the system; all language package managers use it)
 - [Unix Programmers And Woodworkers Both Make Their Own Tools](https://www.oilshell.org/blog/2021/07/blog-backlog-1.html#slogans)
 - **New Unix Sludge Is Worse Than Old Sludge** <https://www.oilshell.org/blog/2021/07/blog-backlog-1.html#slogans>
 - [Kubernetes is Our Generation's Multics](http://www.oilshell.org/blog/2021/07/blog-backlog-2.html)
@@ -53,19 +72,8 @@ or Text vs. Types
   - Contrast with: Windows, and Virtual Machines.  They're TOO sandboxed.  You want a mix of isolation and sharing.
   - TODO: Link fork() in the road paper.
 - *Cloud Platforms like Github Actions are capable, but the languages are weak*
-- *Data over Code; Protocols over Services*.  The Kubernetes diagram talks too much about services and not enough about protocols!
-  - this is the rule of representation applies to distributed systems.
-  - *data over code; stateless over stateful, explicit state over implicit state * (Urbit)
-- *Protocols and Interchange Formats Over In-Memory Data* !
-  - JSON/TSV/HTML over the network / on disk are **primary**; in-memory representations (struct/classes) are **secondary**.   Most programmers think the opposite, but that's a bias caused by the work they do.
-  - HTML can be processed with DOM or SAX, etc.  
-  - ditto for JSON and jq -- it can cut things down to size first
-  - or grep on QTT
-  - Lazy deserialization, doctools/oil_doc.py, etc.
 - *Shell-Centric Shell Programming* (see xargs post for examples)
 - The OS process is the only software abstraction with **hardware support** (the MMU)
-- *Unix Is Equally Inconvenient For Everyone, and That's a Feature* -- https://old.reddit.com/r/ProgrammingLanguages/comments/s7shox/why_static_languages_suffer_from_complexity/htep2dm/
-- *Processes and Files Are Better Than The Wrong Abstraction*.  Software complexity is related to superfluous abstractions that don't compose (e.g. Docker).  Restoring the simplicity of "code and data" to distributed systems.
 - Re-serializing and Re-parsing are idiomatic in shell and Oil (e.g. $0 dispatch pattern and Hay SHELL nodes)
 
 
@@ -131,6 +139,8 @@ In a distributed system, "shell scripts" are the autopoietic part.
 
 ### Software Architecture Principles
 
+
+
 - **Perlis-Thompson Scaling Principle**
   - Shell, Unix kernel, Plan 9, REST, etc.
 - The **Perlis-Thompson Prophesy** -- the cloud will converge on **single concepts** for distributed OS concepts.  (It won't be Kubernetes; it's not expressive enough or simple enough to be a narrow waist.)
@@ -148,6 +158,7 @@ In a distributed system, "shell scripts" are the autopoietic part.
 - The Graceful Upgrade / Thin Layer Principle
   - The web is a graceful upgrade over Unix and SGML.  It augments the file system hierarchy with URLs and hyperlinks.
   - Oil is a graceful upgrade of Thompson -> Bourne -> Korn -> bash shell, as they each were of each other.  (Whether you want to call it evolution or design is up for debate.  Oil emphasizes design)
+- *Processes and Files Are Better Than The Wrong Abstraction*.  Software complexity is related to superfluous abstractions that don't compose (e.g. Docker).  Restoring the simplicity of "code and data" to distributed systems.
 
 
 ### Systems Thinking vs. Code Thinking
@@ -156,7 +167,6 @@ In a distributed system, "shell scripts" are the autopoietic part.
 * Things vs. The *Relationship between Things*.
   * code vs. data
   * protocols vs. services/processes
-
 
 ### Implementation Concepts
 
@@ -177,5 +187,4 @@ In a distributed system, "shell scripts" are the autopoietic part.
 - Plants vs. Animals
 - Fascia vs big organs (heart, lungs)
 - Autopoietic vs Allopoietic (Richard Gabriel)
-
 
