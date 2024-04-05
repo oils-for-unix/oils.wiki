@@ -1,8 +1,5 @@
 **UNDER CONSTRUCTION**
 
-This page is about **how to understand the Oils project**, and how to understand Unix-style software, with shell.
-
-
 
 Related: [[Patterns and Anti-Patterns]]
 
