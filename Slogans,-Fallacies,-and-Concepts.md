@@ -38,7 +38,8 @@ Concepts
 
 
 
-## Interior vs. Exterior
+## Interior Fictions vs. Exterior Reality
+
 
 or Text vs. Types 
 
