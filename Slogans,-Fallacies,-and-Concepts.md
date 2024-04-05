@@ -13,6 +13,9 @@ Related: [[Patterns and Anti-Patterns]]
 - Oils adds the **missing declarative part** to shell (via Hay, Ruby-like blocks)
 - *The shitty language rehabilitation project*: Oils lets you make your "devops sludge" nicer, incrementally.  Old sludge: sh, make, awk, m4.  New cloud sludge: YAML, JSON, Go templates, etc.
 
+Concepts:
+
+- Tables, Records, and Documents: TSV8, JSON8, and HTML
 
 ## Slogans to Explain Shell
 
@@ -22,9 +25,15 @@ Related: [[Patterns and Anti-Patterns]]
   - but without **cacophony**!  (awk / make / YAML are cacophony)
 - Shell is about **ad hoc reuse**.  It's for gluing together things that weren't meant to be glued together.  Oils lets you do this correctly.
 - *Unix Shell Should Be the Center of User-Centric Computing*.  Shell is a language-oriented interface that does what you say!  It doesn't "nudge" you in certain directions with dark patterns.
+- Shell is the language of **process-based concurrency**.  It can use all your cores.
+- It's for describing the architecture of distributed systems: **processes** and **ports**.
+- Shell is a **"meta-language"** -- in a few senses.  Generating source code in other languages.  Building source code.  Measuring the output of running programs.
 
 
-## Text vs. Types
+## Interior vs. Exterior
+
+or Text vs. Types 
+
 
 - **When Models and Reality Collide, Reality Wins** <https://lobste.rs/s/9rrxbh/on_types#c_qanywm>
 
@@ -32,10 +41,6 @@ Related: [[Patterns and Anti-Patterns]]
 
 - Shell is **now a good language**
   - *Unix without the 70's style macro processing*
-
-- Shell is the language of **process-based concurrency**.  It can use all your cores.
-- It's for describing the architecture of distributed systems: **processes** and **ports**.
-- Shell is a **"meta-language"** -- in a few senses.  Generating source code in other languages.  Building source code.  Measuring the output of running programs.
 - Naming: Oil and metal (big iron).  Plants and animals.
 - *A New Jersey Design with an MIT Implementation Style* (Oil is a mix of practical and principled)
 - Shell is **where software starts** (because it's the language of user space; it bootstraps the rest of the system; all language package managers use it)
@@ -57,7 +62,6 @@ Related: [[Patterns and Anti-Patterns]]
   - ditto for JSON and jq -- it can cut things down to size first
   - or grep on QTT
   - Lazy deserialization, doctools/oil_doc.py, etc.
-- Tables, Records, and Documents: QTT, JSON, and HTML
 - *Shell-Centric Shell Programming* (see xargs post for examples)
 - The OS process is the only software abstraction with **hardware support** (the MMU)
 - *Unix Is Equally Inconvenient For Everyone, and That's a Feature* -- https://old.reddit.com/r/ProgrammingLanguages/comments/s7shox/why_static_languages_suffer_from_complexity/htep2dm/
