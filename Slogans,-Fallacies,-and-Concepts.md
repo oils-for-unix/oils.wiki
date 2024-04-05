@@ -59,6 +59,9 @@ or Text vs. Types
   - ditto for JSON and jq -- it can cut things down to size first
   - or grep on QTT
   - Lazy deserialization, doctools/oil_doc.py, etc.
+- The OS process is the only software abstraction with **hardware support** (the MMU)
+- Re-serializing and Re-parsing are idiomatic in shell and Oil (e.g. $0 dispatch pattern and Hay SHELL nodes)
+
 
 ## Data-Centric Software Architecture
 
@@ -71,7 +74,6 @@ or Text vs. Types
 
 - Shell is **now a good language**
   - *Unix without the 70's style macro processing*
-- Naming: Oil and metal (big iron).  Plants and animals.
 - *A New Jersey Design with an MIT Implementation Style* (Oil is a mix of practical and principled)
 - [Unix Programmers And Woodworkers Both Make Their Own Tools](https://www.oilshell.org/blog/2021/07/blog-backlog-1.html#slogans)
 - **New Unix Sludge Is Worse Than Old Sludge** <https://www.oilshell.org/blog/2021/07/blog-backlog-1.html#slogans>
@@ -83,9 +85,6 @@ or Text vs. Types
   - TODO: Link fork() in the road paper.
 - *Cloud Platforms like Github Actions are capable, but the languages are weak*
 - *Shell-Centric Shell Programming* (see xargs post for examples)
-- The OS process is the only software abstraction with **hardware support** (the MMU)
-- Re-serializing and Re-parsing are idiomatic in shell and Oil (e.g. $0 dispatch pattern and Hay SHELL nodes)
-
 
 
 
