@@ -15,6 +15,11 @@ Related: [[Patterns and Anti-Patterns]]
 - Concept: Tables, Records, and Documents: TSV8, JSON8, and HTML
 - If we do a good job, everyone will be **equally unhappy**
 
+NOT done yet (we need escaping functions):
+
+- To the extent that you believed in RIIR (“Rewrite it in Rust”) for memory safety, you should also believe in RIIY (“rewrite it in YSH”) for string safety. (from https://lobste.rs/s/uihyvs/backdoor_upstream_xz_liblzma_leading_ssh#c_h3urdz)
+
+
 
 ### Interactive Shell
 
