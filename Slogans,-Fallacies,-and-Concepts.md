@@ -4,7 +4,7 @@ This page is about **how to understand shell**.
 
 Related: [[Patterns and Anti-Patterns]]
 
-## Slogans to Explain the Project
+## Slogans to Explain the Oils Project
 
 - Oils is our upgrade path from bash to a better language and runtime. (the evolutionary view) 
 - It's also for Python and JavaScript users who avoid shell. (the clean slate view)
@@ -13,20 +13,29 @@ Related: [[Patterns and Anti-Patterns]]
   - (the project expanded beyond shell -- data has to be fixed too)
 - Oils adds the **missing declarative part** to shell (via Hay, Ruby-like blocks)
 - *The shitty language rehabilitation project*: Oils lets you make your "devops sludge" nicer, incrementally.  Old sludge: sh, make, awk, m4.  New cloud sludge: YAML, JSON, Go templates, etc.
+- Concept: Tables, Records, and Documents: TSV8, JSON8, and HTML
 
-Concepts:
+### Interactive Shell
 
-- Tables, Records, and Documents: TSV8, JSON8, and HTML
+Regarding the **Headless Shell** [[Headless Mode]]
+
+* The shell UI should **have** a terminal, it shouldn't **be** a terminal
+* The shell is a **language-oriented** interface, but it doesn't have to be a **terminal-oriented** one
+
 
 ## Slogans to Explain Shell
 
-- The Worst Amounts of Shell are 0% and 100%
-  - Three Things That Are Worse Than Shell Scripts - Shell in wiki pages, Shell in package.json, shell that's only on other people's computers (YAML)
+- Shell is about **ad hoc, coarse-grained reuse**.  It's for gluing together things that weren't meant to be glued together.  Oils lets you do this correctly.
 - Shell is the language of **heterogeneity** and **diversity** (a mix of languages, evaluation models, devices, operating systems, networks, performance characteristics, etc.)
   - but without **cacophony**!  (awk / make / YAML are cacophony)
-- Shell is about **ad hoc reuse**.  It's for gluing together things that weren't meant to be glued together.  Oils lets you do this correctly.
-- *Unix Shell Should Be the Center of User-Centric Computing*.  Shell is a language-oriented interface that does what you say!  It doesn't "nudge" you in certain directions with dark patterns.
 - Shell is the language of **process-based concurrency**.  It can use all your cores.
+
+---
+
+- The Worst Amounts of Shell are 0% and 100%
+  - Three Things That Are Worse Than Shell Scripts - Shell in wiki pages, Shell in package.json, shell that's only on other people's computers (YAML)
+- *Unix Shell Should Be the Center of User-Centric Computing*.  Shell is a language-oriented interface that does what you say!  It doesn't "nudge" you in certain directions with dark patterns.
+
 - It's for describing the architecture of distributed systems: **processes** and **ports**.
 - Shell is **where software starts** (because it's the language of user space; it bootstraps the rest of the system; all language package managers use it)
 - *Unix Is Equally Inconvenient For Everyone, and That's a Feature* -- https://old.reddit.com/r/ProgrammingLanguages/comments/s7shox/why_static_languages_suffer_from_complexity/htep2dm/
@@ -79,12 +88,6 @@ or Text vs. Types
 
 
 
-### Interactive Shell Slogans
-
-Regarding the **Headless Shell** [[Headless Mode]]
-
-* The shell UI should **have** a terminal, it shouldn't **be** a terminal
-* The shell is a **language-oriented** interface, but it doesn't have to be a **terminal-oriented** one
 
 ## Fallacies
 
