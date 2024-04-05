@@ -18,7 +18,7 @@ Related: [[Patterns and Anti-Patterns]]
 NOT done yet (we need escaping functions):
 
 - To the extent that you believed in RIIR (“Rewrite it in Rust”) for memory safety, you should also believe in RIIY (“rewrite it in YSH”) for string safety. (from https://lobste.rs/s/uihyvs/backdoor_upstream_xz_liblzma_leading_ssh#c_h3urdz)
-
+  - There's also an upgrade path from OSH to YSH, more so than from C++ to Rust.
 
 
 ### Interactive Shell
