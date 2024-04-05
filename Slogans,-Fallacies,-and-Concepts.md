@@ -21,6 +21,12 @@ Related: [[Patterns and Anti-Patterns]]
 - Shell is the language of **heterogeneity** and **diversity** (a mix of languages, evaluation models, devices, operating systems, networks, performance characteristics, etc.)
   - but without **cacophony**!  (awk / make / YAML are cacophony)
 - Shell is about **ad hoc reuse**.  It's for gluing together things that weren't meant to be glued together.  Oils lets you do this correctly.
+- *Unix Shell Should Be the Center of User-Centric Computing*.  Shell is a language-oriented interface that does what you say!  It doesn't "nudge" you in certain directions with dark patterns.
+
+
+## Text vs. Types
+
+- **When Models and Reality Collide, Reality Wins** <https://lobste.rs/s/9rrxbh/on_types#c_qanywm>
 
 ## More
 
@@ -34,8 +40,6 @@ Related: [[Patterns and Anti-Patterns]]
 - *A New Jersey Design with an MIT Implementation Style* (Oil is a mix of practical and principled)
 - Shell is **where software starts** (because it's the language of user space; it bootstraps the rest of the system; all language package managers use it)
 - [Unix Programmers And Woodworkers Both Make Their Own Tools](https://www.oilshell.org/blog/2021/07/blog-backlog-1.html#slogans)
-- *Unix Shell Should Be the Center of User-Centric Computing*.  Shell is a language-oriented interface that does what you say!  It doesn't "nudge" you in certain directions with dark patterns.
-- **When Models and Reality Collide, Reality Wins** <https://lobste.rs/s/9rrxbh/on_types#c_qanywm>
 - **New Unix Sludge Is Worse Than Old Sludge** <https://www.oilshell.org/blog/2021/07/blog-backlog-1.html#slogans>
 - [Kubernetes is Our Generation's Multics](http://www.oilshell.org/blog/2021/07/blog-backlog-2.html)
 - *The Stuff That Happens Between fork() and exec() is Very Important*
