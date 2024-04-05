@@ -11,6 +11,7 @@ Related: [[Patterns and Anti-Patterns]]
   - *Shell should be more like the dynamic languages that won* (Python, JavaScript, Ruby, PHP, etc.)
 - Oils is a Small Tool That Unifies Shell, Python, Regex, JSON, and YAML
 - Oils adds the **missing declarative part** to shell (via Hay, Ruby-like blocks)
+- *The shitty language rehabilitation project*: Oils lets you make your "devops sludge" nicer, incrementally.  Old sludge: sh, make, awk, m4.  New cloud sludge: YAML, JSON, Go templates, etc.
 
 
 ## Slogans to Explain Shell
@@ -29,7 +30,6 @@ Related: [[Patterns and Anti-Patterns]]
 - Shell is the language of **process-based concurrency**.  It can use all your cores.
 - It's for describing the architecture of distributed systems: **processes** and **ports**.
 - Shell is a **"meta-language"** -- in a few senses.  Generating source code in other languages.  Building source code.  Measuring the output of running programs.
-- *The shitty language rehabilitation project*: Oil lets you make your "devops sludge" nicer, incrementally.  Old sludge: sh, make, awk, m4.  New sludge: YAML, JSON, Go templates, etc.
 - Naming: Oil and metal (big iron).  Plants and animals.
 - *A New Jersey Design with an MIT Implementation Style* (Oil is a mix of practical and principled)
 - Shell is **where software starts** (because it's the language of user space; it bootstraps the rest of the system; all language package managers use it)
