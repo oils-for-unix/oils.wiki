@@ -13,6 +13,8 @@ Related: [[Patterns and Anti-Patterns]]
 - Oils adds the **missing declarative part** to shell (via Hay, Ruby-like blocks)
 - *The shitty language rehabilitation project*: Oils lets you make your "devops sludge" nicer, incrementally.  Old sludge: sh, make, awk, m4.  New cloud sludge: YAML, JSON, Go templates, etc.
 - Concept: Tables, Records, and Documents: TSV8, JSON8, and HTML
+- If we do a good job, everyone will be **equally unhappy**
+
 
 ### Interactive Shell
 
