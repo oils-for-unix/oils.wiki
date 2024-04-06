@@ -47,7 +47,7 @@ The most common one is probably subshell:
 # No longer valid
 (cd /tmp; ls -l) 
 
-shopt --set oil:basic  # enable new Oil behavior (parsing and runtime)
+shopt --set ysh:upgrade  # enable new YSH behavior (parsing and runtime)
 
 # The new way to write subshells
 forkwait { cd /tmp; ls -l }  
