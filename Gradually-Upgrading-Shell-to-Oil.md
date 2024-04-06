@@ -73,7 +73,7 @@ Other changes:
   - You can also splice an array with `cp --verbose @list_of_files $dest`.  This doesn't mangle your filenames!
 - If you had something like `echo @mylabel` in your shell script, you should change it to `echo '@mylabel'`  (with quotes) to avoid invoking splicing.  The `@` is only special at the beginning of a word.
 
-## Step 3: Run with `bin/oil`
+## Step 3: Run with `bin/ysh`
 
 This breaks more things, and is still subject to change.  That said, I encourage you to try it and tell me what happens!  Dozens of people have given feedback on the language and improved it.
 
