@@ -9,7 +9,7 @@ This is a series of commands walking you through a develop build.
 - Building
   ```
   build/deps.sh fetch
-  build/deps.sh install-wedges
+  build/deps.sh install-wedges-fast
   build/py.sh all
   build/dev-shell.sh # works for bash
   ```
