@@ -20,6 +20,12 @@
   - They should mostly be hidden under groups like `ysh:upgrade`
   - Counterexample: `simple_word_eval` is probably the most important one that silently changes behavior, and I think it's justified in that case.
 
+## Oils Principles (both OSH and YSH)
+
+- [Oils Is Exterior-First (Code, Text, and Structured Data)](https://www.oilshell.org/blog/2023/06/ysh-design.html)
+  - this means **interior** features are less important: Lisp-like macros as opposed to Unix-like code gen, closures
+
+
 ## YSH Principles
 
 YSH is less constrained by compatibility, although there is still some consideration for it.
