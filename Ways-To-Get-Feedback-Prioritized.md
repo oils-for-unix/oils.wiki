@@ -16,7 +16,8 @@ This puts your problem **in context**.
 
 e.g. Interior vs. Exterior
 
-(There is often a simpler "exterior" way to solve a problem -- Oils is exterior-first
+(There is often a simpler "exterior" way to solve a problem -- Oils is exterior-first)
+
 
 ### Provide a Proof of Concept Implementation
 
