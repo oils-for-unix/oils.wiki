@@ -2,6 +2,13 @@
 
 Bug reports are prioritized -- this is for improving "vague feedback"
 
+### Provide a Proof of Concept Implementation
+
+This is the best way to get feedback prioritized, but the highest effort.
+
+You may want to start a discussion before
+
+
 ### Show Real Code You've Written
 
 Before and After
@@ -27,6 +34,11 @@ e.g. Interior vs. Exterior
 ### Reference Existing Literature
 
 (But summarize the relevant parts)
+
+### Be Familiar with how Oils is Implemented
+
+- e.g. a `value.Place` is a (name, stack frame) tuple, and `setValue()` must occur in a higher stack frame.  It can't occur in a lower one.
+
 
 ### Write a Clear, Crisp Document
 
