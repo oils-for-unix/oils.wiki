@@ -33,13 +33,13 @@ I can help with the style and linting, etc.  See [[Contributing]]
 
 ## YSH Design Feedback
 
-### Show Real Code You've Written
+### Show Real Code You've Written - What does it look like before, and after?
+
+This puts your problem **in context**.
 
 Ideally, the code should work and have runnable tests.
 
 Show what the code looks currently, and after the proposed change.
-
-This puts your problem **in context**.
 
 
 ### Familiarize yourself with YSH idioms and concepts
