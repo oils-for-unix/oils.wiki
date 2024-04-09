@@ -2,12 +2,6 @@
 
 Bug reports are prioritized -- this is for improving "vague feedback"
 
-### Provide a Proof of Concept Implementation
-
-This is the best way to get feedback prioritized, but the highest effort.
-
-You may want to start a discussion before
-
 
 ### Show Real Code You've Written
 
@@ -21,6 +15,14 @@ Put your problem **in context**
 e.g. Interior vs. Exterior
 
 (There is often a simpler "exterior" way to solve a problem -- Oils is exterior-first
+
+### Provide a Proof of Concept Implementation
+
+This is the best way to get feedback prioritized, but the highest effort.
+
+You may want to start a discussion before doing this.
+
+
 
 
 ### Reference Existing Designs
