@@ -26,7 +26,9 @@ This is the best way to get feedback prioritized, but the highest effort.
 You may want to start a discussion before doing this.
 
 
-### Reference Existing Designs
+### Reference Existing Language Designs
+
+Compare and contrast
 
 - Other shells
 - Python, JS, Ruby
@@ -34,7 +36,8 @@ You may want to start a discussion before doing this.
 - Lisps
 - etc.
 
-### Reference Existing Literature
+### Reference Existing Literature on Programming Languages
+
 
 - (But summarize the relevant parts)
 - Define the terms you're using, and use standard terminology where possible
