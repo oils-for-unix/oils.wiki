@@ -1,5 +1,10 @@
 Welcome to the Oils wiki!
 
+Note: older pages still refer to "Oil", [which is now called YSH](https://www.oilshell.org/blog/2023/03/rename.html)
+
+The project is "Oils", and it contains OSH (compatible), YSH (new), and JSON-based data languages.
+
+
 ## For Users 
 
 - [[Where To Send Feedback]]
