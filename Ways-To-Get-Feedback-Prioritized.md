@@ -20,10 +20,14 @@ To get your request prioritized, it's helpful to explain which scripts use a giv
 
 This definitely helps -- writing tests is half the battle!
 
+TODO: show examples of PRs with failing spec tests.
+
+See [[Spec Tests]] and [[Contributing]] for how to write, and run spec test.  Definitely post a message on Zulip if you need help!
+
+
 ### Provide a Patch, Including Tests!
 
-The best possibility!  **It's OK to make it "quick and dirty"**, as long as it works.
-
+The best possibility!  **It's OK to make it "quick and dirty"**, as long as it works. 
 I can help with the style and linting, etc.  See [[Contributing]]
 
 
