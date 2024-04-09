@@ -4,11 +4,11 @@ Bug reports are prioritized -- this is for improving "vague feedback"
 
 ## OSH Compatibility Feature Requests
 
-(bugs are prioritized higher than feature requests)
+In theory, we would implement everything!  In practice, we have to prioritize feature requests.
+
+(Note that bugs/divergences from sh/bash are usually given the highest priority.)
 
 ### Which programs use the missing feature?
-
-In theory, we would implement everything!  In practice, we have to prioritize feature requests.
 
 We are trying to make this list bigger: [[Shell Programs That Run Under OSH]]
 
