@@ -74,3 +74,8 @@ Every person has a different background, so what's "intuitive" to one person may
 See [[Language Design Principles]] for some core axioms -- e.g. *YSH is for Python and JavaScript users that avoid shell*.
 
 
+---
+
+More [[Ways To Get Feedback Prioritized]]
+
+
