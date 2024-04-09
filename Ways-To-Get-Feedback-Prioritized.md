@@ -5,9 +5,11 @@ Bug reports are prioritized -- this is for improving "vague feedback"
 
 ### Show Real Code You've Written
 
-Before and After
+Ideally, the code should work and have runnable tests.
 
-Put your problem **in context**
+Show what the code looks currently, and after the proposed change.
+
+This puts your problem **in context**.
 
 
 ### Familiarize yourself with YSH idioms and concepts
