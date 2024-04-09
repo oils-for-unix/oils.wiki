@@ -1,6 +1,7 @@
 [[Where To Send Feedback]] gives tips on good feedback.
 
-Bug reports are prioritized -- this is for improving "vague feedback"
+If you feel like your feedback isn't being addressed, here are some ways to make it more actionable.
+
 
 ## OSH Compatibility Feature Requests
 
