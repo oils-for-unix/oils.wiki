@@ -2,6 +2,32 @@
 
 Bug reports are prioritized -- this is for improving "vague feedback"
 
+## OSH Compatibility Feature Requests
+
+(bugs are prioritized higher than feature requests)
+
+### Which programs use the missing feature?
+
+In theory, we would implement everything!  In practice, we have to prioritize feature requests.
+
+We are trying to make this list bigger: [[Shell Programs That Run Under OSH]]
+
+And as of 2024, also run some hairy Nix scripts.
+
+To get your request prioritized, it's helpful to explain which scripts use a given feature, e.g. `exec -a`
+
+### Provide Failing Spec Tests
+
+This definitely helps -- writing tests is half the battle!
+
+### Provide a Patch, Including Tests!
+
+The best possibility!  **It's OK to make it "quick and dirty"**, as long as it works.
+
+I can help with the style and linting, etc.  See [[Contributing]]
+
+
+## YSH Design Feedback
 
 ### Show Real Code You've Written
 
