@@ -17,6 +17,11 @@ and more.  You can:
   * The "new topic" button is usually at the bottom of the page.  For a quick overview of Zulip, see [this picture](https://twitter.com/b0rk/status/986444234365521920) and [this blog post](http://www.oilshell.org/blog/2018/04/26.html).
 * Or chat with me directly.  However basically anything is on topic for `#oil-discuss`.  Don't be shy about asking!  Many things are not documented, and your questions will help me fill that gap.
 
+## Please Send Security Issues to andy at oilshell dot org
+
+That is, if disclosing the bug would lead to real systems being hacked, use e-mail rather than Github or Zulip.
+
+
 ## Feedback That's Useful
 
 ### OSH or YSH has a bug -- here is the repro.
