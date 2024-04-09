@@ -57,6 +57,13 @@ This is the best way to get feedback prioritized, but the highest effort.
 You may want to start a discussion before doing this.
 
 
+### Reference issues that other people have had
+
+If there's a problem, you're unlikely to be the **only** one to experience it!
+
+Looking through the issue tracker or Zulip for similar issues can help support your feedback.
+
+
 ### Reference Existing Language Designs
 
 Compare and contrast
@@ -84,6 +91,10 @@ Compare and contrast
 This might be the last resort, but could help.
 
 Crisp code examples are essential.
+
+### Explain your feedback to a friend, and have them write it up in their own words
+
+(The real last resort!)
 
 
 
