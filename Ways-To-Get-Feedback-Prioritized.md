@@ -25,8 +25,6 @@ This is the best way to get feedback prioritized, but the highest effort.
 You may want to start a discussion before doing this.
 
 
-
-
 ### Reference Existing Designs
 
 - Other shells
@@ -37,7 +35,9 @@ You may want to start a discussion before doing this.
 
 ### Reference Existing Literature
 
-(But summarize the relevant parts)
+- (But summarize the relevant parts)
+- Define the terms you're using, and use standard terminology where possible
+
 
 ### Be Familiar with how Oils is Implemented
 
