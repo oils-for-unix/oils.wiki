@@ -94,6 +94,10 @@ Crisp code examples are essential.
 
 ### Explain your feedback to a friend, and have them write it up in their own words
 
+Does it make sense?
+
+Is it actionable?
+
 (The real last resort!)
 
 
