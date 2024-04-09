@@ -28,3 +28,11 @@ e.g. Interior vs. Exterior
 
 (But summarize the relevant parts)
 
+### Write a Clear, Crisp Document
+
+This might be the last resort, but could help.
+
+Crisp code examples are essential.
+
+
+
