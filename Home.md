@@ -1,4 +1,4 @@
-Welcome to the oil wiki!
+Welcome to the Oils wiki!
 
 ## For Users 
 
