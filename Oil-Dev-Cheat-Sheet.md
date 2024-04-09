@@ -7,7 +7,7 @@ IMPORTANT: `source devtools/completion.bash` gives you completion for the "two l
 ## Quickstart
 This is a series of commands walking you through a develop build. 
 - Building
-  ```
+  ```bash
   build/deps.sh fetch
   build/deps.sh install-wedges-fast # If you're from China use the below command instead 
   # PY_FTP_MIRROR=https://mirrors.huaweicloud.com build/deps.sh install-wedges-fast
@@ -15,7 +15,7 @@ This is a series of commands walking you through a develop build.
   build/dev-shell.sh # works for bash
   ```
 - Running
-  ```
+  ```bash
   bin/ysh # for ysh
   bin/osh # for osh
   ```
