@@ -19,6 +19,10 @@
   - Rationale: Global state makes code harder to read.  It's a "hidden mode".
   - They should mostly be hidden under groups like `ysh:upgrade`
   - Counterexample: `simple_word_eval` is probably the most important one that silently changes behavior, and I think it's justified in that case.
+- Borrowed from the [Zen of Python](https://realpython.com/zen-of-python/) (`import this`)
+  - *If the implementation is hard to explain, it's a bad idea.*
+  - *If the implementation is easy to explain, it may be a good idea.*
+
 
 ## Oils Principles (both OSH and YSH)
 
