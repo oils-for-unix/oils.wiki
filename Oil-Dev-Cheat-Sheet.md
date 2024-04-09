@@ -9,7 +9,8 @@ This is a series of commands walking you through a develop build.
 - Building
   ```
   build/deps.sh fetch
-  build/deps.sh install-wedges-fast
+  build/deps.sh install-wedges-fast # If you're from China use the below command instead 
+  # PY_FTP_MIRROR=https://mirrors.huaweicloud.com build/deps.sh install-wedges-fast
   build/py.sh all
   build/dev-shell.sh # works for bash
   ```
