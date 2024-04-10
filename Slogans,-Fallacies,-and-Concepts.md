@@ -6,7 +6,7 @@ Related: [[Patterns and Anti-Patterns]]
 ## Slogans to Explain the Oils Project
 
 - Oils is our upgrade path from bash to a better language and runtime.
-- OSH is the most bash-compatible shell by a mile. 
+- OSH is the most bash-compatible shell, by a mile. 
 - YSH is for Python and JavaScript users who avoid shell. (the clean slate view)
   - *Shell should be more like the dynamic languages that won* (Python, JavaScript, Ruby, PHP, etc.)
 - Oils is a Small Tool That Unifies Shell, Python, Regex, JSON, and YAML
