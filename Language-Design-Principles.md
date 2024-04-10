@@ -68,6 +68,11 @@ YSH is less constrained by compatibility, although there is still some considera
 - Avoid adding syntax that will be used **rarely**.
   - Example: All of these are valid in YSH, and will be **common**: `--flag foo`, `--flag 'foo'`, `--flag $mystr`, `--flag=$mystr`, `--flag u'\n'`, etc.
   - There is a corner case for `--flag=u''` - the u is **not** significant.  But so far, all proposed "cures" are worse than the disease.
+- Don't take on problems you can't solve correctly
+  - a major example of this that we don't assume we know the syntax of external commands like `cp`, `ls`, etc.
+  - for both completion and linting
+- No implicit conversion from typed data to strings, like flags, env vars, or J8 notation
+  - conversions are always explicit
 
 
 ## OSH Principles
