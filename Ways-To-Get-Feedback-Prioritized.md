@@ -83,7 +83,7 @@ Compare and contrast
 
 ### Be Familiar with how Oils is Implemented
 
-- e.g. a `value.Place` is a (name, stack frame) tuple, and `setValue()` must occur in a higher stack frame.  It can't occur in a lower one.
+- e.g. a `value.Place` is a (name, stack frame) tuple, and `setValue()` must occur in a lower stack frame.  It can't occur in a higher one.
 
 
 ### Write a Clear, Crisp Document
