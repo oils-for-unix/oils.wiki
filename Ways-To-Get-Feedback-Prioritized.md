@@ -42,6 +42,9 @@ Ideally, the code should work and have runnable tests.
 
 Show what the code looks currently, and after the proposed change.
 
+### Reference the Project's Goals
+
+e.g. [Sketches of YSH Features](https://www.oilshell.org/blog/2023/06/ysh-sketches.html)
 
 ### Familiarize yourself with YSH idioms and concepts
 
