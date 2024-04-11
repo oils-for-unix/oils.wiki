@@ -71,8 +71,9 @@ YSH is less constrained by compatibility, although there is still some considera
 - Don't take on problems you can't solve correctly
   - a major example of this that we don't assume we know the syntax of external commands like `cp`, `ls`, etc.
   - for both completion and linting
-- No implicit conversion from typed data to strings, like flags, env vars, or J8 notation
-  - conversions are always explicit
+- No implicit serialization / deserialization from typed data to strings
+  - e.g. flags, env vars, or J8 notation
+  - Conversions are always explicit.   This is mainly because they always involve the possibility of **errors**, and we don't hide errors.
 
 
 ## OSH Principles
