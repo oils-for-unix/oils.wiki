@@ -44,7 +44,12 @@ Show what the code looks currently, and after the proposed change.
 
 ### Reference the Project's Goals
 
-e.g. [Sketches of YSH Features](https://www.oilshell.org/blog/2023/06/ysh-sketches.html)
+Show how it applies to examples from
+
+- [Sketches of YSH Features](https://www.oilshell.org/blog/2023/06/ysh-sketches.html)
+- [#language-design > 16 Use Cases for Blocks / Reflection](https://oilshell.zulipchat.com/#narrow/stream/384942-language-design/topic/16.20Use.20Cases.20for.20Blocks.20.2F.20Reflection)
+
+
 
 ### Familiarize yourself with YSH idioms and concepts
 
