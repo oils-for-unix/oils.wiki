@@ -16,7 +16,9 @@ When I'm on a Mac, I use Ubuntu on Virtualbox to develop.
 Quick Start with "minimal" build (~2 minutes)
 ---------------------------------------------
 
-Note that this is the minimal **dev build**, which is very different than the **release build**, due to Oil's use of code generation!  (In particular, don't run `./configure` when developing Oil.)
+This only works if you already `python2` on your machine (which is now deprecated).  If not, skip to the "full build" below.
+
+The minimal **dev build**, which is very different than the **release build**, due to our use of code generation!  (In particular, don't run `./configure` when developing Oil.)
 
 
     git clone https://github.com/oilshell/oil.git    # please use this repo, not your own fork
