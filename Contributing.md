@@ -13,6 +13,17 @@ When I'm on a Mac, I use Ubuntu on Virtualbox to develop.
 - Note that OSH does work on OS X for end users, but development is a different story.
 - 3/2020 update: there's a `shell.nix` in the root of the repo that may work on OS X.  Ping us on Zulip if you need help with it.  ([[Developing Oil With Nix]])
 
+Note on cloning oilshell/oil vs. creating a fork
+------------------------------------------------
+
+
+Right now we have some awkwardness due to CI permissions.
+
+We want you to send PRs from `oilshell/oil` and not your own fork, so that Github Actions can get our `$TOIL_KEY`, and publish HTML results to <http://travis-ci.oilshell.org/> .
+
+But this is a hiccup for first time contributors.  I have to add you to the Github project so the CI can run.  Ping me on Zulip!
+
+
 Quick Start with "minimal" build (~2 minutes)
 ---------------------------------------------
 
@@ -41,15 +52,6 @@ The minimal **dev build**, which is very different than the **release build**, d
     test/spec.sh smoke        # run a single file; there are more but this is a good start
 
 This is all you need to make most changes to Oil.
-
-Note on oilshell/oil vs. forks
-------------------------------
-
-Right now we have some awkwardness due to CI permissions.
-
-We want you to send PRs from `oilshell/oil` and not your own fork, so that Github Actions can get our `$TOIL_KEY`, and publish HTML results to <http://travis-ci.oilshell.org/> .
-
-But this is a hiccup for first time contributors.  I have to add you to the Github project so the CI can run.  Ping me on Zulip!
 
 
 Full Python build: `build/py.sh all` - Required if you don't have Python 2
