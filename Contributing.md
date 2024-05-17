@@ -184,15 +184,16 @@ Thank you for the contributions!
 Code Style
 ----------
 
-Python code follows [Google's Python style guide](https://github.com/google/styleguide/blob/gh-pages/pyguide.md), which is essentially [PEP 8](https://www.python.org/dev/peps/pep-0008/), but with `CapWords` for function names.
+Python code follows [PEP 8](https://www.python.org/dev/peps/pep-0008/), with some modifications from [Google's Python style guide](https://github.com/google/styleguide/blob/gh-pages/pyguide.md), like `CapWords()` for function names.
 
-Most python files can be formatted with `test/lint.sh run-yapf-2`.
+- We use `yapf` to format Python code.  See [[Oil Dev Cheat Sheet]]
+- We use `clang-format`  for C++
 
-There are notable exceptions in the `opy/` dir, because I didn't write that code.
+---
 
 - For shell code, also follow the existing style.  It has 2 space indents, `funcs-like-this` (unless POSIX shell is required), and `vars_like_this`.
-- C code generally follows Python style (except 2 space indents?)
-- C++ is formated with `clang-format` -- see `test/lint.sh`
+- C code generally follows the style that CPython uses (except 2 space indents?)
+
 
 Code Overviews
 --------------
