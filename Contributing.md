@@ -50,16 +50,15 @@ We want you to send PRs from `oilshell/oil` and not your own fork, so that Githu
 But this is a hiccup for first time contributors.  I have to add you to the Github project so the CI can run.  Ping me on Zulip!
 
 
-
-Full Python build: `build/py.sh all`
+Full Python build: `build/py.sh all` - Required if you don't have Python 2
 ------------------------------------
 
-I left a few things out of `build/dev.sh minimal` to make it easier to get started:
+The minimal build assumes that your machine has `python2`, which is now deprecated.
 
-1. It doesn't generate a lexer with `re2c`.
-2. It doesn't generate help text, which depends on CommonMark.
+(It also doesn't  generate a lexer with `re2c`, or generate help text, which depends on CommonMark.)
 
-Once you have that working, please do the following:
+
+To make a full Python build, including python2 compiled from source, please do:
 
 
 ```
@@ -71,7 +70,13 @@ Now you're ready to run:
 
 ```
 build/py.sh all
+
+. build/dev-shell.sh  # put python2, etc. in your $PATH
+
+bin/osh -c 'echo hi'  # test it out
 ```
+
+
 
 This is also documented in [[Oil Dev Cheat Sheet]]
 
