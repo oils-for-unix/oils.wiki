@@ -1,8 +1,13 @@
 This page is for linking to places where Oils is used, e.g. its packages on Linux Distros.  Feel free to edit it!
 
-As of 2024, there is a bit of awkwardness related to the Python -> C++ transition.  The Python tarball is packaged in more places, but the long term plan is for it to go away.
+### Warning: Two Tarballs
+
+As of 2024, there is awkwardness related to the Python -> C++ transition.  The Python tarball is packaged in more places, but the long term plan is for it to go away.
 
 Eventually we will only distribute the C++ tarball.
+
+- the C++ tarball `oils-for-unix-$VERSION`.
+- the Python tarball  is `oil-$VERSION` 
 
 
 ## New Oils for Unix C++ Tarball
@@ -27,12 +32,9 @@ This tarball is going away at some point.
 
 * https://repology.org/project/oil-shell/versions
 
-### Warning: Two Tarballs
-
-We're switching from the Python tarball `oil-$VERSION` to the C++ tarball `oils-for-unix-$VERSION`.
-
-Eventually the Python tarball will go away.
 
 ### Packaging Guidelines
 
 See [[Oils Packaging Guidelines]]
+
+
