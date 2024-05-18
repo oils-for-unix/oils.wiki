@@ -9,7 +9,7 @@ Eventually we will only distribute the C++ tarball.
 
 TODO: Please package Oils, and add to this list
 
-## Old "Oil" Tarball
+## Old "Oil" Tarball (which includes CPython code)
 
 This tarball is going away at some point.
 
