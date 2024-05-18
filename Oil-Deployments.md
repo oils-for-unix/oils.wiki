@@ -1,4 +1,18 @@
-This page is for linking to places where Oil is used, e.g. its packages on Linux Distros.  Feel free to edit it!
+This page is for linking to places where Oils is used, e.g. its packages on Linux Distros.  Feel free to edit it!
+
+As of 2024, there is a bit of awkwardness related to the Python -> C++ transition.  The Python tarball is packaged in more places, but the long term plan is for it to go away.
+
+Eventually we will only distribute the C++ tarball.
+
+
+## New Oils for Unix C++ Tarball
+
+TODO: Please package Oils, and add to this list
+
+## Old "Oil" Tarball
+
+This tarball is going away at some point.
+
 
 - Arch User Repository: https://aur.archlinux.org/packages/osh/
   - Arch Wiki: https://wiki.archlinux.org/index.php/OSH
