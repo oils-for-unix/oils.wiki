@@ -78,7 +78,7 @@ YSH is less constrained by compatibility, although there is still some considera
   * For example, arguably a "high level" language would use some kind of `Decimal` number type, since that would match text and JSON.
   * But we use double-precision floating point numbers, where `0.1 + 0.2 != 0.3`, etc.
   * This is because doubles are familiar to low-level programmers.  We encourage learning base 2, and the details of floating point numbers -- they are essential low level concepts!
-  * In general, I like shell because it's an interesting mix of high level (short code) and low level (close to the system).
+  * In general, I like shell because it's an interesting mix of high level (short code) and low level (close to the system).  YSH preserves that flavor.
 
 
 ## OSH Principles
