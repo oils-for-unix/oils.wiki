@@ -74,7 +74,11 @@ YSH is less constrained by compatibility, although there is still some considera
 - No implicit serialization / deserialization from typed data to strings
   - e.g. flags, env vars, or J8 notation
   - Conversions are always explicit.   This is mainly because they always involve the possibility of **errors**, and we don't hide errors.
-
+- Don't be afraid to be **low-level**
+  * For example, arguably a "high level" language woudl use some kind of Decimal number, since that matches text and JSON.
+  * But we use double-precision floating point numbers, where `0.1 + 0.2 != 0.3`, etc.
+  * This is because doubles are familiar to low-level programmers.  And we encourage learning base 2 and the details of floating point numbers -- it's an essential low level concept!
+  * In general, I like shell because it's an interesting mix of high level (short code) and low level (close to the system).
 
 ## OSH Principles
 
