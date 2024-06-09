@@ -6,11 +6,18 @@ They live in files like `spec/smoke.test.sh`, and can be run with shell function
 
 ### Quick Start
 
-    $ test/spec-bin.sh install-shells-with-apt
+Follow these steps in [[Contributing]]:
+
+    $ build/deps.sh fetch 
+    $ build/deps.sh install-wedges-fast
+
+Then
+
     $ test/spec.sh smoke          # run a single file, which lives in spec/smoke.test.sh
 
-    $ test/spec-py.sh osh-all     # all OSH spec tests in parallel
     $ test/spec-py.sh ysh-all     # all YSH spec tests in parallel
+    $ test/spec-py.sh osh-all     # all OSH spec tests in parallel - this may be flaky
+
 
 Useful shortcuts:
 
