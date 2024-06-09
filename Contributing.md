@@ -16,7 +16,6 @@ When I'm on a Mac, I use Ubuntu on Virtualbox to develop.
 Note on cloning oilshell/oil vs. creating a fork
 ------------------------------------------------
 
-
 Right now we have some awkwardness due to CI permissions.
 
 We want you to send PRs from `oilshell/oil` and not your own fork, so that Github Actions can get our `$TOIL_KEY`, and publish HTML results to <http://travis-ci.oilshell.org/> .
@@ -49,6 +48,12 @@ Every time you `git pull`, you may need to repeat the last step:
     build/py.sh all        
     bin/osh -c 'echo hi' 
 
+In case you get in trouble:
+
+    build/clean.sh              # deletes all the temp files in the repo
+    build/deps.sh rm-oils-crap  # deletes the build "wedges" outside the repo
+                                # this is just rm -rf ~/wedge /wedge - latter requires root permissions
+
 
 Quick Start with "minimal" build (~2 minutes)
 ---------------------------------------------
@@ -78,12 +83,15 @@ Quick Tests
     test/spec-py.sh ysh-all      # all YSH tests
 
 
-See [[Spec Tests]] for [[Oil Dev Cheat Sheet]] for details.
+See [[Spec Tests]] for details.
 
 
 ### Cheat Sheet
 
-See [[Oil Dev Cheat Sheet]] for a quick summary of these commands.
+See [[Oil Dev Cheat Sheet]] for a summary of the commands above.
+
+And tips on running more tests and benchmarks.
+
 
 ### Other Test Suites
 
