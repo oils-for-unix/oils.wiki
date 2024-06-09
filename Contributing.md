@@ -22,8 +22,9 @@ We want you to send PRs from `oilshell/oil` and not your own fork, so that Githu
 
 But this is a hiccup for first time contributors.  I have to add you to the Github project so the CI can run.  Ping me on Zulip!
 
-Build Two Complete Oils Interpreters: in Python and in C++
-----------------------------------------------------------
+Build Two Complete Oils Interpreters: in Python and in C++ (5-10 minutes)
+-------------------------------------------------------------------------
+
 
 This is the standard dev setup, which involves building tools like `re2c`, Python 3, and MyPy:
 
@@ -53,6 +54,8 @@ In case you get in trouble:
     build/clean.sh              # deletes all the temp files in the repo
     build/deps.sh rm-oils-crap  # deletes the build "wedges" outside the repo
                                 # this is just rm -rf ~/wedge /wedge - latter requires root permissions
+
+TODO: Clickable demo in gitpod or some other online dev env.
 
 
 Quick Start with "minimal" build (~2 minutes)
