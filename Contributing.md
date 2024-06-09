@@ -39,9 +39,15 @@ This is the standard dev setup, which involves building tools like `re2c`, Pytho
     build/deps.sh fetch       # Download a bunch of source tarballs
     build/install-wedges-fast # Build and install in parallel
 
-    build/py.sh all           # Uses re2c for lexer, cmark for help, etc.
+    build/py.sh all           # Generates Python code - (re2c for lexer, CommonMark for help, etc.)
 
     bin/osh -c 'echo hi'      # Sanity check to make sure it works.
+
+Every time you `git pull`, you may need to repeat the last step:
+
+    git pull
+    build/py.sh all        
+    bin/osh -c 'echo hi' 
 
 
 Quick Start with "minimal" build (~2 minutes)
