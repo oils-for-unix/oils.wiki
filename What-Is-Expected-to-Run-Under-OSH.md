@@ -27,5 +27,5 @@ TODO: Document these further.
 
 ## Related
 
-- [[Gradually Upgrading Shell to Oil]]
+- [[Gradually Upgrading Shell to YSH]]
 
