@@ -11,7 +11,7 @@ Related: [Known Differences Between OSH and Other Shells](https://www.oilshell.o
 
 * `BASH_VERSINFO` checks should be removed.  We don't emulate a specific version of bash.  Note that
    [[Feature Detection Is Better than Version Detection]] (if you want to write portable scripts)
-* ~~missing `shopt` options like `checkwinsize`~~  (2/2020: we stubbed these out)
+
 
 ### Sometimes Small Rewrites Are Necessary
 
