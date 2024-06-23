@@ -41,6 +41,8 @@ This is the standard dev setup, which involves building tools like `re2c`, Pytho
 
     build/py.sh all           # Generates Python code - (re2c for lexer, CommonMark for help, etc.)
 
+    . build/dev-shell.sh      # put our build of python2 in your $PATH
+
     bin/osh -c 'echo hi'      # Sanity check to make sure it works.
 
 Every time you `git pull`, you may need to repeat the last step:
