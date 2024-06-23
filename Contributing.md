@@ -36,13 +36,13 @@ Note that this process **creates directories `/wedge` and `~/wedge`**. These are
     cd oil                    # enter the base directory
 
                               # Do ONE of these, depending on your distro
-    build/py.sh wedge-deps-debian   # Works on Ubuntu too -- uses sudo apt-get
-                                    # These are apt packages needed to build Python 2 and 3 from scratch ("wedges")
-    build/py.sh wedge-deps-alpine   # We test this in our sourcehut CI, so it should work!
-    build/py.sh wedge-deps-fedora   # Ditto, should work!
+    build/deps.sh wedge-deps-debian   # Works on Ubuntu too -- uses sudo apt-get
+                                      # These are apt packages needed to build Python 2 and 3 from scratch ("wedges")
+    build/deps.sh wedge-deps-alpine   # We test this in our sourcehut CI, so it should work!
+    build/deps.sh wedge-deps-fedora   # Ditto, should work!
 
-    build/deps.sh fetch       # Download a bunch of source tarballs
-    build/install-wedges-fast # Build and install in parallel
+    build/deps.sh fetch                # Download a bunch of source tarballs
+    build/deps.sh install-wedges-fast  # Build and install in parallel - warning: writes to /wedge
 
     build/py.sh all           # Generates Python code - (re2c for lexer, CommonMark for help, etc.)
 
