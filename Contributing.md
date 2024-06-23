@@ -34,7 +34,7 @@ This is the standard dev setup, which involves building tools like `re2c`, Pytho
     cd oil                    # enter the base directory
 
                               # Do ONE of these, depending on your distro
-    build/py.sh wedge-deps-debian   # Works on Debian or Ubuntu -- uses sudo apt-get
+    build/py.sh wedge-deps-debian   # Works on Ubuntu too -- uses sudo apt-get
                                     # These are apt packages needed to build Python 2 and 3 from scratch ("wedges")
     build/py.sh wedge-deps-alpine   # We test this in our sourcehut CI, so it should work!
     build/py.sh wedge-deps-fedora   # Ditto, should work!
