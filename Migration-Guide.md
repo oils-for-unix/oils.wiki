@@ -1,6 +1,6 @@
 (work in progress)
 
-NEWER: [[Gradually Upgrading Shell to Oil]] (TODO: Consolidate these)
+NEWER: [[Gradually Upgrading Shell to YSH]] (TODO: Consolidate these)
 
 ### Test Whether Your Scripts Parse
 
