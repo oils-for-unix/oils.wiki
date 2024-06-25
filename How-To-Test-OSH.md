@@ -41,7 +41,9 @@ Related: [[What Is Expected to Run Under OSH]]
 
 - Write **failing** [[Spec Tests]]!  This is often more than half the work
   - e.g. `spec/nix-idioms.test.sh`, `spec/ble-idioms.test.sh`
-
+- Improve error messages
+  - Add a number like `OILS-ERR-300`
+  - Then write **hints** and **actions** associated with the error in [Oils Error Catalog, With Hints](https://www.oilshell.org/release/latest/doc/error-catalog.html)
 
 
 
