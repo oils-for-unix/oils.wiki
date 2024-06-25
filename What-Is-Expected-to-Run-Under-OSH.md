@@ -28,4 +28,5 @@ TODO: Document these further.
 ## Related
 
 - [[Gradually Upgrading Shell to YSH]]
+- [[Migration Guide]]
 
