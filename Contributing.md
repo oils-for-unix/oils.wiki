@@ -30,6 +30,8 @@ This is the standard dev setup, which involves building tools like `re2c`, Pytho
 
 Note that this process **creates directories `/wedge` and `~/wedge`**. These are the only directories we touch outside the repository. To clean up the directories, you can simply run `rm -rf /wedge ~/wedge` or `build/deps.sh rm-oils-crap`. We plan to get rid of them, but we have not completed it yet.
 
+### One-Time Setup
+
     git clone https://github.com/oilshell/oil.git    # please use this repo, not your own fork
                                                      # this helps us use a Github Action secret on PRs
 
@@ -44,17 +46,14 @@ Note that this process **creates directories `/wedge` and `~/wedge`**. These are
     build/deps.sh fetch                # Download a bunch of source tarballs
     build/deps.sh install-wedges-fast  # Build and install in parallel - warning: writes to /wedge
 
+### Every Time you `git pull`
+
     build/py.sh all           # Generates Python code - (re2c for lexer, CommonMark for help, etc.)
 
     . build/dev-shell.sh      # put our build of python2 in your $PATH
 
     bin/osh -c 'echo hi'      # Sanity check to make sure it works.
 
-Every time you `git pull`, you may need to repeat the last step:
-
-    git pull
-    build/py.sh all        
-    bin/osh -c 'echo hi' 
 
 In case you get in trouble:
 
