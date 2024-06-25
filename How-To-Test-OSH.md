@@ -37,6 +37,11 @@ Related: [[What Is Expected to Run Under OSH]]
 - [oilshell.zulipchat.com](https://oilshell.zulipchat.com/) (log in with Github)
   - Feel free to post a message to `#oil-discuss` if a script you use works under OSH!  It doesn't have to be a bug report :-)
 
+## Other Ways To Help
+
+- Write **failing** [[Spec Tests]]!  This is often more than half the work
+  - e.g. `spec/nix-idioms.test.sh`, `spec/ble-idioms.test.sh`
+
 
 
 
