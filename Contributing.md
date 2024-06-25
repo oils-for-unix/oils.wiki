@@ -30,7 +30,10 @@ This is the standard dev setup, which involves building tools like `re2c`, Pytho
 
 Note that this process **creates directories `/wedge` and `~/wedge`**. These are the only directories we touch outside the repository. To clean up the directories, you can simply run `rm -rf /wedge ~/wedge` or `build/deps.sh rm-oils-crap`. We plan to get rid of them, but we have not completed it yet.
 
-### One-Time Setup
+### One-Time Setup of Custom Tools
+
+This is for shells to test against, or custom Python-to-C++ translator, etc.
+
 
     git clone https://github.com/oilshell/oil.git    # please use this repo, not your own fork
                                                      # this helps us use a Github Action secret on PRs
