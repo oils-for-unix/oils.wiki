@@ -140,6 +140,11 @@ Bash-Specific
 - History substitution syntax is ill-defined, with hacks to avoid conflict with `${!indirect}`, `!(foo|bar)`, etc.
   - there is a horrible code snippet in `bashline.c` I believe
   - https://github.com/oilshell/oil/commit/22ea84e43289c5ea3e26917b171a8016a88cff26
+- `${arr[@]::}` means length zero, while `${arr[@]: }` means length N -- empty expression is zero, unset expression is N
+  - UNDOCUMENTED: [#oil-discuss > ${arr[@]::} in bash - is it documented?](https://oilshell.zulipchat.com/#narrow/stream/121540-oil-discuss/topic/.24.7Barr.5B.40.5D.3A.3A.7D.20in.20bash.20-.20is.20it.20documented.3F/near/447229187)
+
+
+
 
 Categories
 ----------
