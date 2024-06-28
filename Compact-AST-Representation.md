@@ -120,3 +120,9 @@ This is related: more general, but more complex.
   - 4-16-N model: 4 byte refs, 16 byte cells, and N byte slabs.
   - See `ovm2/oheap2.py` 
   - OHeap2 might still be a good idea, but I judged OVM2 not to be a good idea
+
+## Related
+
+- [[Lossless Syntax Tree Pattern]]
+
+
