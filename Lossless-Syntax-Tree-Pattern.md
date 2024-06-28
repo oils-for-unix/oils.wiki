@@ -90,3 +90,8 @@ TODO: What data structures do these use?
 These don't need to use the Lossless Syntax Tree because the resulting code won't be edited by a human.
 
 - CoffeeScript, etc.
+
+### Related
+
+- [[Compact AST Representation]]
+
