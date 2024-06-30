@@ -4,14 +4,12 @@ This is [issue #653](https://github.com/oilshell/oil/issues/653), in particular 
 
 ### Bugs Found by Running Ble.sh
 
-- [ ] [#653](https://github.com/oilshell/oil/issues/653#issuecomment-611830373) 29. BUG: Cannot parse `${arr[@]::}` (Fix [#725](https://github.com/oilshell/oil/pull/725)) (Rejected)
+- [ ] [Zulip](https://oilshell.zulipchat.com/#narrow/stream/121540-oil-discuss/topic/.5Creturn.200.20doesn't.20work) 49. BUG \return 0 doesn't work
+- [ ] [Zulip](https://oilshell.zulipchat.com/#narrow/stream/121540-oil-discuss/topic/option.20-i.20.20in.20declare.20-i.20v.3D1.2B2.2B3.2B4.20is.20silently.20ignored) 51. BUG option -i in declare -i v=1+2+3+4 is silently ignored
 
 ### Features Needed to Run Ble.sh
 
 - [ ] `bind -x` to get user input.  Can we do something simpler/better at first?
-- [x] `read -t 0` (Or `select`/`poll`-like feature)
-  - what C function do we want to wrap?  `select()` on the terminal?
-- [x] [#146](https://github.com/oilshell/oil/issues/146) NYI: `mapfile` / `readarray` ★ (tests [#666](https://github.com/oilshell/oil/issues/666))
 - [ ] [#647](https://github.com/oilshell/oil/issues/647) NYI: `declare -p`, etc.
   - [x] `declare`, `declare -p`  ([#671](https://github.com/oilshell/oil/issues/671))
   - [ ] `declare -f`, `type function` ★
@@ -21,6 +19,9 @@ This is [issue #653](https://github.com/oilshell/oil/issues/653), in particular 
 - [ ] [#653](https://github.com/oilshell/oil/issues/653#issuecomment-609458027) 19. NYI: let ([#622](https://github.com/oilshell/oil/issues/622))
 - [ ] [#653](https://github.com/oilshell/oil/issues/653#issuecomment-611830373) 28. NYI: `declare -iluc` and flags `iluc` in `${var@a}`
 - [ ] [#653](https://github.com/oilshell/oil/issues/653#issuecomment-611830373) 32. NYI: `LC_CTYPE` (or Binary manipulations) ([#527](https://github.com/oilshell/oil/issues/527) and [#529](https://github.com/oilshell/oil/issues/529))
+- [ ] [#1069](https://github.com/oilshell/oil/issues/1069#issuecomment-1547022364) 39. NYI: EPOCHREALTIME, SECONDS, and other dynamic variables
+- [ ] [#1069](https://github.com/oilshell/oil/issues/1069#issuecomment-1547033619) 40. BUG: a=(declare v); "${a[@]}" fails
+- [ ] [Zulip](https://oilshell.zulipchat.com/#narrow/stream/384942-language-design/topic/Other.20BashArray.2FBashAssoc.20compatibility.20issues.20-.20ble.2Esh) 45. NYI sparse array
 
 ### Others
 
@@ -31,6 +32,34 @@ This is [issue #653](https://github.com/oilshell/oil/issues/653), in particular 
 - [ ] [#653](https://github.com/oilshell/oil/issues/653#issuecomment-611830373) 35. COMPAT: Oil session closed by `exec non-existent-command`
 
 ### Done
+
+<details>
+<summary>≦ 2024</summary>
+
+### Bugs
+
+- [x] [#653](https://github.com/oilshell/oil/issues/653#issuecomment-611830373) 29. BUG: Cannot parse `${arr[@]::}`
+  - Fix [#725](https://github.com/oilshell/oil/pull/725) (Rejected)
+  - [#nix &gt; if (( )); then token can't be used in prefix position - Oils - Zulip](https://oilshell.zulipchat.com/#narrow/stream/307442-nix/topic/if.20.28.28.20.29.29.3B.20then.20token.20can't.20be.20used.20in.20prefix.20position)
+  - [#oil-discuss &gt; ${arr[@]::} in bash - is it documented? - Oils - Zulip](https://oilshell.zulipchat.com/#narrow/stream/121540-oil-discuss/topic/.24.7Barr.5B.40.5D.3A.3A.7D.20in.20bash.20-.20is.20it.20documented.3F)
+  - [`b8ec0f72`](https://github.com/oilshell/oil/commit/b8ec0f726c96cc34d696fcc0660e5b3138c87bc4), [`2b679882`](https://github.com/oilshell/oil/commit/2b679882642868557ae4483e8128853511c12aa1), [`986a39e0`](https://github.com/oilshell/oil/commit/986a39e09d963cb741acd25a6328892bd7e275ad)
+- [x] [#1069](https://github.com/oilshell/oil/issues/1069#issuecomment-1009741234) 38. Regression `${var@a}` with compat_array (Fix [`9559c8ad`](https://github.com/oilshell/oil/commit/9559c8ad3aaada39c5cf293b0842e6e2b35566f8))
+- [x] [#1069](https://github.com/oilshell/oil/issues/1069#issuecomment-1547046196) 41. BUG: `[[ -c /dev/null ]]` fails in C++ version (fix [#1618](https://github.com/oilshell/oil/issues/1618))
+- [x] [#1069](https://github.com/oilshell/oil/issues/1069#issuecomment-1548924974) 42. BUG: `osh -c 'read -d :'` fails in the C++ osh (not in the Python osh) (Fix [#1629](https://github.com/oilshell/oil/issues/1629))
+- [x] [#1069](https://github.com/oilshell/oil/issues/1069#issuecomment-1548924974) 43. BUG: `shopt -u expand_aliases` fails in scripts sourced with arguments (Fix [#1628](https://github.com/oilshell/oil/issues/1628))
+- [x] [Zulip](https://oilshell.zulipchat.com/#narrow/stream/121540-oil-discuss/topic/Integer.20truncation.20bugs) 46. BUG(c++) ((1<<32)) fails (Fix [`c84c4054`](https://github.com/oilshell/oil/commit/c84c4054e3923ee1322d7c89b7b125a97222a1d8))
+- [x] [Zulip](https://oilshell.zulipchat.com/#narrow/stream/121540-oil-discuss/topic/Integer.20truncation.20bugs) 47. BUG(c++) printf %d $((1<<31)) fails (Fix [`c26d3202`](https://github.com/oilshell/oil/commit/c26d3202e2dadd44f0c3b098b15d3361eb89332d))
+- [x] [Zulip](https://oilshell.zulipchat.com/#narrow/stream/121540-oil-discuss/topic/osh.20-c.20'echo.20.24.28.28arr.5B0.5D.29.29'.20fails) 48. BUG osh -c 'echo $((arr[0]))' fails (Fix [`435acd16`](https://github.com/oilshell/oil/commit/435acd16ba899702586c8476a01958f98962dccf))
+- [x] [Zulip](https://oilshell.zulipchat.com/#narrow/stream/121540-oil-discuss/topic/builtin.20local.20in.20eval.20doesn't.20work) 50. BUG local in eval doesn't work (Fix [`c3eee5fd`](https://github.com/oilshell/oil/commit/c3eee5fd3b091fff21a58bc821b3c75c499588e5))
+
+## NYI
+
+- [x] `read -t 0` (Or `select`/`poll`-like feature)
+  - what C function do we want to wrap?  `select()` on the terminal?
+- [x] [#146](https://github.com/oilshell/oil/issues/146) NYI: `mapfile` / `readarray` ★ (tests [#666](https://github.com/oilshell/oil/issues/666))
+- [x] [#701](https://github.com/oilshell/oil/issues/701#issuecomment-1548754086) 44. NYI nocasematch (Fix [#1718](https://github.com/oilshell/oil/pull/1748))
+
+</details>
 
 <details>
 <summary>0.8.pre5</summary>
