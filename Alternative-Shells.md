@@ -20,7 +20,7 @@ Related: [[ExternalResources]] / [[Alternative Regex Syntax]]
 
 [[Elvish|https://github.com/elves/elvish]] -- Goal: shell as a real programming language; structured data like lists and maps.  Relies on lambdas for e.g. control structures.  Extends output capture and pipelines to support structured data.  Non-POSIX syntax, but generally looks familiar to POSIX shell users (barewords as strings, prefix syntax, etc.).  Interactive shell enhancements.  Written in Go.
 
-[[Murex|https://github.com/lmorg/murex]] -- *Murex is a cross-platform shell like Bash but with greater emphasis on writing safe shell scripts and powerful one-liners while maintaining readability.*  Written in Go.  [[Syntax Guide|https://github.com/lmorg/murex/blob/master/docs/GUIDE.syntax.md]].
+[[Murex|https://github.com/lmorg/murex]] -- *Murex is a cross-platform shell like Bash but with greater emphasis on writing safe shell scripts and powerful one-liners while maintaining readability.*  Written in Go.  [[Website|https://murex.rocks]].
 
 [[Ion Shell|https://github.com/redox-os/ion]] -- Part of Redox OS, written in Rust.  So far it looks like a fairly conservative design -- a cleaned-up version of shell, similar to Oil.  But it doesn't have the goal of bash compatibility.
 
