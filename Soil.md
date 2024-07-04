@@ -2,7 +2,7 @@ Soil is a shell program that runs Oil's CI across multiple build services.  See 
 
 TODO: Describe this more thoroughly.
 
-Home page: <http://travis-ci.oilshell.org/> (subdomain will change)
+Home page: <https://op.oils.pub/>
 
 Related Blog Post: https://www.oilshell.org/blog/2021/04/build-ci-comments.html
 
