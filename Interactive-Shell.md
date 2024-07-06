@@ -33,6 +33,7 @@
 - [[Integrated development window manager|http://acha.ninja/integrated_development_window_manager.html]] -- A simple
   shell script.
   - https://github.com/andrewchambers/godothecorrectthing
+- [[guish|https://github.com/williamcotton/guish]] - *Write shell pipelines at the command line with a GUI editor* - [HN comment](https://news.ycombinator.com/item?id=40887651)
 
 ### Writing User Interfaces in Shell
 
