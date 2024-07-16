@@ -6,11 +6,13 @@ _NOTE: If anything on this page doesn't work for you, please file a bug!_
 Requirements / Fiddly Bits
 ------------
 
-**You should use Linux to make changes to OSH and test them**.  One reason for this is that the [[spec tests|Spec Tests]] run against four other shells (bash/dash/zsh/mksh), and we don't have a way of building the right versions of these shells on other OSes.
+### Please use Linux to make changes to Oils and test them
+
+One reason for this is that the [[spec tests|Spec Tests]] run against four other shells (bash/dash/zsh/mksh), and we don't have a way of building the right versions of these shells on other OSes.
 
 When I'm on a Mac, I use Ubuntu on Virtualbox to develop.  Note that OSH does work on OS X for end users, but development is a different story.
 
-### Note on cloning oilshell/oil vs. creating a fork
+### Please clone  oilshell/oil (rather than creating a fork)
 
 Right now we have some awkwardness due to CI permissions.
 
