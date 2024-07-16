@@ -4,56 +4,25 @@ Here is a list of commands I often run.
 
 IMPORTANT: `source devtools/completion.bash` gives you completion for the "two level structure" of shell files and functions.  You can hit tab and then it will complete function names.  (TODO: There is some flakiness if you hit tab in the wrong place, but it generally works.  [#797](https://github.com/oilshell/oil/issues/797)).
 
-## Quickstart
-This is a series of commands walking you through a develop build. 
-- Building
-  ```bash
-  build/deps.sh fetch # If you're from China use the below command instead 
-  # PY_FTP_MIRROR=https://mirrors.huaweicloud.com build/deps.sh fetch
-  build/deps.sh install-wedges
-  build/py.sh all
-  build/dev-shell.sh # works for bash
-  ```
-- Running
-  ```bash
-  bin/ysh # for ysh
-  bin/osh # for osh
-  ```
-
-## Install Deps
-
-```
-build/deps.sh fetch
-build/deps.sh install-wedges  # creates /wedge and ~/wedge
-
-build/deps.sh rm-oils-crap  # if you want to start over, removes /wedge and ~/wedge
-```
 
 ## 3 Step Build
 
-First you have to get dependencies, which is described on the [[Contributing]] page.  Example: `deps/from-tar.sh layer-re2c`.
+First you have to get dependencies, which is described on the [[Contributing]] page.
 
-Then here is the normal loop:
+Do this every time you `git pull`, or switch branches:
 
 ```
-build/py.sh all           # now interpreted bin/osh and bin/oil are ready
+build/py.sh all           # now interpreted bin/osh and bin/ysh are ready
 ./NINJA-config.sh         # crawl Python deps and write build.ninja
+```
+
+Build:
+
+```
 ninja _bin/cxx-dbg/osh    # or any other Ninja target
 ```
 
 [[Oil Ninja Build]]
-
-
-## When should I rebuild?
-
-In general, whenever you `git pull`, or switch branches, you should re-run:
-
-```
-build/py.sh all
-./NINJA-config.sh
-```
-
-(If that doesn't work, you may also want to `build/clean.sh`.)
 
 
 ## Details
