@@ -1,9 +1,6 @@
-The [[Contributing]] page walks you through the dev tools.
+Here is a list of commands **I often run**.
 
-Here is a list of commands I often run.
-
-IMPORTANT: `source devtools/completion.bash` gives you completion for the "two level structure" of shell files and functions.  You can hit tab and then it will complete function names.  (TODO: There is some flakiness if you hit tab in the wrong place, but it generally works.  [#797](https://github.com/oilshell/oil/issues/797)).
-
+**The [[Contributing]] page walks you through the setup**.
 
 ## 3 Step Build
 
@@ -23,6 +20,13 @@ ninja _bin/cxx-dbg/osh    # or any other Ninja target
 ```
 
 [[Oil Ninja Build]]
+
+
+## Shell Completion
+
+- `source devtools/completion.bash` gives you completion for the "two level structure" of shell files and functions.  You can hit tab and then it will complete function names.  (TODO: There is some flakiness if you hit tab in the wrong place, but it generally works.  [#797](https://github.com/oilshell/oil/issues/797)).
+
+TODO(andy): replace with "BYO completion"
 
 
 ## Details
