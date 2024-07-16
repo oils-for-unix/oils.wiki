@@ -42,6 +42,9 @@ This is for shells to test against, or custom Python-to-C++ translator, etc.
     build/deps.sh wedge-deps-fedora   # Ditto, should work!
 
     build/deps.sh fetch                # Download a bunch of source tarballs
+                                       # If you're from China, maybe use:
+                                       # PY_FTP_MIRROR=https://mirrors.huaweicloud.com build/deps.sh fetch
+
     build/deps.sh install-wedges-fast  # Build and install in parallel - warning: writes to /wedge
 
 ### Every Time you `git pull`
@@ -51,6 +54,9 @@ This is for shells to test against, or custom Python-to-C++ translator, etc.
     . build/dev-shell.sh      # put our build of python2 in your $PATH
 
     bin/osh -c 'echo hi'      # Sanity check to make sure it works.
+
+    bin/ysh -c '= 1 + 2'      # YSH sanity check
+
 
 
 In case you get in trouble:
