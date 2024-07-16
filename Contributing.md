@@ -49,7 +49,7 @@ This is for shells to test against, or custom Python-to-C++ translator, etc.
 
     build/deps.sh install-wedges-fast  # Build and install in parallel - warning: writes to /wedge
 
-### Every Time you `git pull`
+### Every Time you `git pull`, or switch branches
 
     build/py.sh all           # Generates Python code - (re2c for lexer, CommonMark for help, etc.)
 
@@ -85,7 +85,8 @@ This can be a quicker way to get started.  It only works if you **already have `
     build/py.sh wedge-deps-debian
 
 
-### Every Time you `git pull`
+### Every Time you `git pull`, or switch branches
+
 
                                                       
     build/py.sh minimal       # MINIMAL dev build, including native/libc.c Python extension
