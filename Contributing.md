@@ -65,20 +65,29 @@ TODO: Clickable demo in gitpod or some other online dev env.
 Quick Start with "minimal" build (~2 minutes)
 ---------------------------------------------
 
-This can be a quicker way to get started.  It works only works if you already `python2` on your machine (`python2` being deprecated, of course).
+This can be a quicker way to get started.  It only works if you **already have `python2` on your machine** (`python2` being deprecated, of course).
 
+
+### One Time Setup
 
     git clone https://github.com/oilshell/oil.git 
 
     cd oil 
 
-    build/py.sh ubuntu-deps
+    build/py.sh wedge-deps-debian
+
+
+### Every Time you `git pull`
+
                                                       
     build/py.sh minimal       # MINIMAL dev build, including native/libc.c Python extension
+
+    . build/dev-shell.sh      # Put build tools in $PATH
 
     bin/osh -c 'echo hi' 
 
 This is all you need to make many changes to Oils.
+
 
 Quick Tests
 -----------
