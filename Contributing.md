@@ -3,18 +3,14 @@ _NOTE: If anything on this page doesn't work for you, please file a bug!_
 (Related: [[Oil Native Quick Start]] / [[Where Contributors Have Problems]] / [[Oil Dev Cheat Sheet]] / [[Oil Dev Tips]] / [[Making Pull Requests]])
 
 
-Requirements
+Requirements / Fiddly Bits
 ------------
 
 **You should use Linux to make changes to OSH and test them**.  One reason for this is that the [[spec tests|Spec Tests]] run against four other shells (bash/dash/zsh/mksh), and we don't have a way of building the right versions of these shells on other OSes.
 
-When I'm on a Mac, I use Ubuntu on Virtualbox to develop.
+When I'm on a Mac, I use Ubuntu on Virtualbox to develop.  Note that OSH does work on OS X for end users, but development is a different story.
 
-- Note that OSH does work on OS X for end users, but development is a different story.
-- 3/2020 update: there's a `shell.nix` in the root of the repo that may work on OS X.  Ping us on Zulip if you need help with it.  ([[Developing Oil With Nix]])
-
-Note on cloning oilshell/oil vs. creating a fork
-------------------------------------------------
+### Note on cloning oilshell/oil vs. creating a fork
 
 Right now we have some awkwardness due to CI permissions.
 
@@ -24,7 +20,6 @@ But this is a hiccup for first time contributors.  I have to add you to the Gith
 
 Build Two Complete Oils Interpreters: in Python and in C++ (5-10 minutes)
 -------------------------------------------------------------------------
-
 
 This is the standard dev setup, which involves building tools like `re2c`, Python 3, and MyPy.
 
