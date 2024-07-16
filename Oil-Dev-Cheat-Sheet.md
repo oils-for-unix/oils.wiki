@@ -31,7 +31,7 @@ TODO(andy): replace with "BYO completion"
 
 ## Details
 
-### Oil in Python
+### Oils in Python
 
 ```
 build/py.sh all  # create the Python dev build
