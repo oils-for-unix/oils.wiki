@@ -5,7 +5,7 @@ This is [issue #653](https://github.com/oilshell/oil/issues/653), in particular 
 ### Bugs Found by Running Ble.sh
 
 - [ ] [Zulip](https://oilshell.zulipchat.com/#narrow/stream/121540-oil-discuss/topic/.5Creturn.200.20doesn't.20work) 49. BUG \return 0 doesn't work
-- [ ] [Zulip](https://oilshell.zulipchat.com/#narrow/stream/121540-oil-discuss/topic/option.20-i.20.20in.20declare.20-i.20v.3D1.2B2.2B3.2B4.20is.20silently.20ignored) 51. BUG option -i in declare -i v=1+2+3+4 is silently ignored
+- [x] [Zulip](https://oilshell.zulipchat.com/#narrow/stream/121540-oil-discuss/topic/option.20-i.20.20in.20declare.20-i.20v.3D1.2B2.2B3.2B4.20is.20silently.20ignored) 51. BUG option -i in declare -i v=1+2+3+4 is silently ignored
 
 ### Features Needed to Run Ble.sh
 
