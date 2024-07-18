@@ -1,12 +1,12 @@
 Back to [[Contributing]]
 
-This page documents where Oil contributors typically have problems.  As of May 2022, the project has existed for 6 years, and Github says there have been 51 contributors.  I would say at least 30 of them contributed code (as opposed to fixing typos, which is welcome).
+This page documents where Oils contributors typically have problems.  As of May 2022, the project has existed for 6 years, and Github says there have been 51 contributors.  I would say at least 30 of them contributed code (as opposed to fixing typos, which is welcome).
 
 Thank you for all the help!
 
 The goal of this page is to attract the **right** kind of contributor, by being up front about what to expect.
 
-## 1. Trying to use OS X to develop Oil.
+## 1. Trying to use OS X to develop Oils.
 
 I've noticed that many contributors try to work on OS X.  I tried this at first too, but now I use a Linux VM under VirtualBox when I'm on OS X.
 
@@ -54,7 +54,7 @@ I should add that I think it's valuable for any programmer to learn!  It might s
 
 ## 4. C and C++
 
-There are no "guard rails" for `oil-native`!  I had a lot of problems with the garbage collector and mysterious seg faults.
+There are no "guard rails" for `oils-native`!  I had a lot of problems with the garbage collector and mysterious seg faults.
 
 I spent a lot of time in the debugger.
 
@@ -72,11 +72,11 @@ A garbage collector is inherently unsafe code.  The point of writing it is so th
 
 This is a little fuzzy, but I've noticed that it can be a stretch for some programmers to view **Python syntax** as something other than Python.
 
-We are thinking of it differently.  It's a subset of statically typed Python, used as a **metalanguage** for Oil.  This is so it can be translated to fast C++.
+We are thinking of it differently.  It's a subset of statically typed Python, used as a **metalanguage** for Oils.  This is so it can be translated to fast C++.
 
 [Oil Is Being Implemented "Middle Out"](https://www.oilshell.org/blog/2022/03/middle-out.html) (March 2022)
 
-- However, if you make something cool work in Oil, in Python, **you don't have to translate it to C++**!  (It often works with no effort, though this is not guaranteed.)  You should send it to us **first**, and then we'll talk about the translation.  I feel like not enough contributors have taken advantage of this nice property!
+- However, if you make something cool work in Oils, in Python, **you don't have to translate it to C++**!  (It often works with no effort, though this is not guaranteed.)  You should send it to us **first**, and then we'll talk about the translation.  I feel like not enough contributors have taken advantage of this nice property!
 
 ## 6. The Git Repo and Release Tarball Are Different
 
@@ -89,7 +89,7 @@ Several contributors had issues with this difference.  We have both a "dev build
 
 ## Conclusion
 
-If none of that fazes you, then you might be a great person to work on Oil!  I'm still engaged with this project after many years because it's allowed for an extremely high **pace of learning**.  I have become a much better programmer by working on it.
+If none of that fazes you, then you might be a great person to work on Oils!  I'm still engaged with this project after many years because it's allowed for an extremely high **pace of learning**.  I have become a much better programmer by working on it.
 
 And of course the reason I started the project is that I became a much better programmer by **automating everything with shell**!  I'm able to tackle many subprojects at once because everything is automated and written down.
 
