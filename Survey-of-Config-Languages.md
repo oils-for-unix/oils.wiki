@@ -95,6 +95,7 @@ These languages allow you to express structured and dynamically typed data, but 
   - *Write complex configurations. Modular, correct and boilerplate-free*
   - *Merge; Verify & Validate; Reuse*
 - [Nix Expression Language](https://nixos.wiki/wiki/Nix_Expression_Language) is used to write Nix package definitions.
+- [Pkl](https://pkl-lang.org/) – "An embeddable configuration language which provides rich support for data templating and validation. It can be used from the command line, integrated in a build pipeline, or embedded in a program."
 - [Starlark][]
   - *Starlark is a [dialect of Python] intended for use as a configuration language. It was designed for the [Bazel](https://bazel.build/) build system*
 - [UCG][] (Universal Grammar for Configuration) is designed to solve the "templating" problem for JSON, YAML, etc.
