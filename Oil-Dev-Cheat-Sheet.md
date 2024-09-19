@@ -163,6 +163,24 @@ rm _test/tasks/test/length.py.task.txt
 ninja _test/tasks/test/length.py.task.txt
 ```
 
+## Wedges
+
+Wedges are used for dependencies in two places
+
+1. local dev, e.g. shells for spec test 
+1. CI
+
+The idea is to maintain the CI and dev environments exactly in sync.
+
+```
+build/deps.sh install-debian-packages  # dependencies to build the tarball dependencies!
+
+build/deps.sh install-wedges-fast  # install what you typically need, as above
+
+build/deps.sh install-wedges-fast T  # extra wedges like R-libs
+
+```
+
 
 
 Related:
