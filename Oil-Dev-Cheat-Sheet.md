@@ -168,7 +168,7 @@ ninja _test/tasks/test/length.py.task.txt
 Wedges are used for dependencies in two places
 
 1. local dev, e.g. shells for spec test 
-1. CI
+1. Soil CI
 
 The idea is to maintain the CI and dev environments exactly in sync.
 
