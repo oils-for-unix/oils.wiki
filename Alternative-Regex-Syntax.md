@@ -27,7 +27,8 @@ Related: [[Alternative Shells]]
 - [Remake](https://github.com/ethanpailes/remake) - *A Rust library and programming language for composing regular expressions*
 - [Edify](https://github.com/luciferreeves/edify) - A Python library that allows you to easily create regular expressions for matching text in a programmatically-friendly way. It also allows you to verify a string quickly by providing commonly used regex patterns in its extensive set of built-in patterns.
 - [sgrep](https://www.cs.helsinki.fi/u/jjaakkol/sgrep.html) - structured grep is a tool for searching and indexing text, SGML, XML and HTML files and filtering text streams using structural criteria. The data model of sgrep is based on regions, which are nonempty substrings of text. See [Region Expressions](https://www.cs.helsinki.fi/u/jjaakkol/sgrepman.html#ss0.7)
-- [Pomsky](https://pomsky-lang.org) - a language that compiles to regular expressions. [GitHub repository](https://github.com/pomsky-lang/pomsky), Hacker News comments on [June 10, 2022](https://news.ycombinator.com/item?id=31690878) (under the old name “Rulex”) and [Dec 30, 2022](https://news.ycombinator.com/item?id=34183944), [Lobster](https://lobste.rs/s/7siipy/pomsky_portable_modern_regular).
+- [Pomsky](https://pomsky-lang.org) - a language that compiles to regular expressions. [GitHub repository](https://github.com/pomsky-lang/pomsky) for the CLI, Hacker News comments on [June 10, 2022](https://news.ycombinator.com/item?id=31690878) (under the old name “Rulex”) and [Dec 30, 2022](https://news.ycombinator.com/item?id=34183944), [Lobster](https://lobste.rs/s/7siipy/pomsky_portable_modern_regular).
+- [REXS](https://github.com/uellenberg/REXS), language that compiles to regular expressions, and a JavaScript library as the compiler.
 
 ### Lisp-Like Syntax
 
