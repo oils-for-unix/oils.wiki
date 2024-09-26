@@ -15,6 +15,7 @@ Please package Oils!
 
 ### New "Oils for Unix" C++ Tarball
 
+- DNF (Fedora/RHEL): [`dnf copr enable tkbcopr/oils-for-unix && dnf in oils-for-unix`](https://copr.fedorainfracloud.org/coprs/tkbcopr/oils-for-unix/)
 - Homebrew: [`brew install oils-for-unix`](https://formulae.brew.sh/formula/oils-for-unix)
 - Nix: [`pkgs.oils-for-unix`](https://github.com/NixOS/nixpkgs/blob/master/pkgs/by-name/oi/oils-for-unix/package.nix)
 - Arch User Repository: [`pacman -U oils-for-unix-<version>-<architecture>.pkg.tar.zst`](https://aur.archlinux.org/packages/oils-for-unix)
