@@ -32,6 +32,7 @@ Related: [[ExternalResources]] / [[Alternative Regex Syntax]]
 
 [Zuo](https://github.com/racket/zuo) - *A Tiny Racket for Scripting*.  [HN Comments](https://news.ycombinator.com/item?id=31017057).  *Zuo is a tiny Racket with primitives for dealing with files and running processes, and it comes with a make-like embedded DSL  ... Compile zuo.c with a C compiler. No additional files are needed, other than system and C library headers. No compiler flags should be needed.*  Written in ~8000 lines of C, mostly in a single file.
 
+[Hell](https://chrisdone.github.io/hell/) - *Shell scripting Haskell dialect*. [Blog post](https://chrisdone.com/posts/hell/). Deals with structured data and has built-in functions, similar to PowerShell, but no package/module system in the interest of stability/doneness. 2k-line single file implementation in Haskell. Releases available as a static (musl) amd64 Linux binary. Started in 2023. [Technical implementation overview](https://chrisdone.com/posts/tour-of-hell/).
 
 ### Shell/Python Hybrids (same spirit as Oil!)
 
