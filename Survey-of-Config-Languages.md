@@ -31,7 +31,7 @@ This page is **editable**, so feel free to add links below.  And feel free to ad
 
 - The informal [INI file format](https://en.wikipedia.org/wiki/INI_file) expresses key-value pairs in sections.
   - It's used by git for `.git/config`, and I believe Mercurial.
-  - the [Desktop Entry Specification](https://specifications.freedesktop.org/desktop-entry-spec/latest/ar01s03.html) is a widely used formal extension; particularly note [locale strings](https://specifications.freedesktop.org/desktop-entry-spec/latest/ar01s05.html).
+  - the [Desktop Entry Specification](https://specifications.freedesktop.org/desktop-entry-spec/latest/value-types.html) is a widely used formal extension; particularly note [locale strings](https://specifications.freedesktop.org/desktop-entry-spec/latest/localized-keys.html).
 - [XML][] started as a document language
   - But it's often used in IDE "project files", like Eclipse and Visual Studio.
   - It has a model of tags and attributes, but no arrays, integers, booleans, etc.
