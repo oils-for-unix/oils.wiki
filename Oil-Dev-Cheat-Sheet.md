@@ -10,6 +10,7 @@ Do this every time you `git pull`, or switch branches:
 
 ```
 build/py.sh all           # now interpreted bin/osh and bin/ysh are ready
+. build/dev-shell.sh      # put our build of python2 in your $PATH
 ./NINJA-config.sh         # crawl Python deps and write build.ninja
 ```
 
