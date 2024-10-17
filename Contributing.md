@@ -32,10 +32,10 @@ Note that this process **creates directories `/wedge` and `~/wedge`**. These are
 This is for shells to test against, or custom Python-to-C++ translator, etc.
 
 
-    git clone https://github.com/oilshell/oil.git    # please use this repo, not your own fork
-                                                     # this helps us use a Github Action secret on PRs
+    git clone https://github.com/oils-for-unix/oils.git   # please use this repo, not your own fork
+                                                          # this helps us use a Github Action secret on PRs
 
-    cd oil                    # enter the base directory
+    cd oils                   # enter the base directory
 
                               # Do ONE of these, depending on your distro
     build/deps.sh wedge-deps-debian   # Works on Ubuntu too -- uses sudo apt-get
@@ -78,9 +78,9 @@ This can be a quicker way to get started.  It only works if you **already have `
 
 ### One Time Setup
 
-    git clone https://github.com/oilshell/oil.git 
+    git clone https://github.com/oils-for-unix/oils.git 
 
-    cd oil 
+    cd oils
 
     build/py.sh wedge-deps-debian
 
