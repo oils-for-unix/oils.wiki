@@ -11,6 +11,7 @@ The project is "Oils", and it contains OSH (compatible), YSH (new), and JSON-bas
 - [[OSH versus Oil]]
 - [[How To Test OSH]]
 - [[Shell Programs That Run Under OSH]]
+- [[OSH Compatibility Tips]]
 - [[Using OSH as a Default Shell]]
 - [[Oils Deployments]]
 - [[Migration Guide]] / [[Gradually Upgrading Shell to Oil]]
