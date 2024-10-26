@@ -1,6 +1,13 @@
 ## starship
 
+The minimal, blazing-fast, and infinitely customizable prompt for any shell.
+
 https://github.com/starship/starship/issues/4628
+
+Temporary workaround:
+```sh
+eval "$(starship init bash)"
+```
 
 ## zoxide
 [zoxide](https://github.com/ajeetdsouza/zoxide) is a smarter `cd` command. It remembers which directories you use most frequently, so you can "jump" to them in just a few keystrokes.
