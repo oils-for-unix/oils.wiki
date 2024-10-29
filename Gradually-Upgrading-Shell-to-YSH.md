@@ -1,4 +1,4 @@
-The slogan of Oil is that it's *our upgrade path from bash to a better language and runtime*.
+The slogan of Oils is that it's *our upgrade path from bash to a better language and runtime*.
 
 How exactly does that work?  This page will give you an idea.  Written in response to [this lobste.rs thread](https://lobste.rs/s/d9xics/bourne_shell_bash_aren_t_right_languages).
 
@@ -27,13 +27,13 @@ mycopy mytest /tmp              # a proc is just like a shell function
 
 ```
 
-(Note: early in Oil's life, the project was aiming for automatic translation from bash to Oil.  This is no longer a goal, although the work could be revived by an interested party.)
+(Note: early in Oils' life, the project was aiming for automatic translation from bash to Oils.  This is no longer a goal, although the work could be revived by an interested party.)
 
 ## Run Tests If You Have Them
 
 If you have a test suite for your program, run it with OSH, e.g. `osh foo_test.sh`.
 
-Oil is currently able to run the git test framework, and it may run others.  TODO: Add more to [[Shell Programs That Run Under OSH]].  (Oil should also have its own test framework in the future.)
+Oils is currently able to run the git test framework, and it may run others.  TODO: Add more to [[Shell Programs That Run Under OSH]].  (Oils should also have its own test framework in the future.)
 
 ## Step 2: Add `shopt --set ysh:upgrade` To the Top of Your Program
 
@@ -65,7 +65,7 @@ if (x > 0) {
 }
 ```
 
-You don't have to remember how to type `[ "$x" -gt 0 ]` or `[[ $x -gt 0 ]]` or `test "$x" -gt 0`, or the differences between them.  Oil has Python-like expressions.
+You don't have to remember how to type `[ "$x" -gt 0 ]` or `[[ $x -gt 0 ]]` or `test "$x" -gt 0`, or the differences between them.  Oils has Python-like expressions.
 
 Other changes:
 
@@ -83,8 +83,8 @@ This breaks more things, and is still subject to change.  That said, I encourage
 ## Related
 
 - [[OSH versus Oil]]
-- More motivation for upgrading: [Why Use Oil?](https://www.oilshell.org/why.html)
-- [Oil Language Idioms](http://www.oilshell.org/release/latest/doc/idioms.html): nicer ways to write code
+- More motivation for upgrading: [Why Use Oils?](https://www.oilshell.org/why.html)
+- [Oils Language Idioms](http://www.oilshell.org/release/latest/doc/idioms.html): nicer ways to write code
 - [[What Is Expected To Run Under OSH]]
 - Older: [[Migration Guide]] (Is there anything on this page we should rescue?  Probably `strict:all`)
 
