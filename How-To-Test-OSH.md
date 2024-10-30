@@ -18,7 +18,7 @@ Related: [[What Is Expected to Run Under OSH]]
   - `osh myscript.sh`
   -  Or `source myprog.sh` within OSH.
   - etc.
-- The startup file is `~/.config/oil/oshrc`
+- The startup file is `~/.config/oils/oshrc`
   - Make an `~/.oshrc` symlink if that gets annoying to type.
 -  Our temporary fork of the bash-completion project has some required features: https://github.com/oilshell/bash-completion
    - Check out branch `dev/osh-release-0.6.pre15`
