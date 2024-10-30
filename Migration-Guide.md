@@ -27,13 +27,13 @@ osh myscript.sh
 If you want more errors out of OSH, put this at the top of your shell scripts:
 
 ```
-shopt -s all:strict
+shopt -s strict:all
 ```
 
 To remain compatible with other shells, suppress stderr and ignore failure if this option doesn't exist:
 
 ```
-shopt -s all:strict 2>/dev/null || true
+shopt -s strict:all 2>/dev/null || true
 ```
 
 ### Do You Have Tests?
