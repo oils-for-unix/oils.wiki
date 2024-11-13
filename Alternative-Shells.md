@@ -75,7 +75,6 @@ used to customize commands. Scripting is done in Python, by importing a module c
 
 [[modernish|https://github.com/modernish/modernish]] -- *Modernish is a library for shell script programming which provides features like safer variable and command expansion, new language constructs for loop iteration, and much more.*  I would describe it as an overhaul of shell, written in shell!  That is, it's more of a language than a library.  
 
-[Tcl](https://wiki.tcl-lang.org/) — *Everything is a string.*  A scripting language and interactive shell that has been described as a bastard child of Bash and Lisp.  `$foo` variable substitution works like `"$foo"` in the POSIX shell, eliminating a class of bugs.  Quoting uses balanced delimiters — `{...}` — eliminating escaping hell when doing nested quoting (which is essential for nested data structures).  Written in C as a library and embedded in a bunch of software.  [Tclreadline](https://github.com/flightaware/tclreadline) provides additional interactive capabilities.
 
 [Zrc](https://github.com/Edd12321/zrc) - *Almost-EIAS:* A Tcl-inspired shell and scripting language written in C++ that supports Tcl features like custom keywords, functions with rich return values, lexical scoping and slightly more syntax than "regular" Tcl. It is very experimental, so syntax may change a lot in the future.
 
@@ -143,6 +142,12 @@ This section is for shells which are only interactive -- they do not define a ne
 [[xiki|http://xiki.org/]] -- xsh tries to bring the wiki structure to the command line. *Type Ctrl+X in your favorite shell (bash or zsh etc), and youll expand the command in xsh (Xiki Shell). Then you can type to filter down the output. No need to pipe to grep. Xiki runs in your text editor, so everything is editable text. Type commands anywhere. Edit the output. (Vs. typing commands at the bottom, and read-only output.) Intermix menus, headings, bullet points, wherever you want. Xiki == executable wiki.* - Written in ruby.
 
 [[scsh|https://scsh.net/]] -- The Scheme Shell. Scsh has two main components: a process notation for running programs and setting up pipelines and redirections, and a complete syscall library for low-level access to the operating system, i.e. to POSIX, the least common denominator of more or less all Unices, plus widely supported extensions such as symbolic links and BSD sockets. Moreover, scsh provides an awk facility for pattern-directed computation over streams of records, a rich facility for matching regular-expression patterns in strings, event-based interrupt handling, user-level threads, a futuristic module system, and an interactive environment.
+
+## Related Languages
+
+[Tcl](https://wiki.tcl-lang.org/) — *Everything is a string.*  A scripting language and interactive shell that has been described as a bastard child of Bash and Lisp.  `$foo` variable substitution works like `"$foo"` in the POSIX shell, eliminating a class of bugs.  Quoting uses balanced delimiters — `{...}` — eliminating escaping hell when doing nested quoting (which is essential for nested data structures).  Written in C as a library and embedded in a bunch of software.  [Tclreadline](https://github.com/flightaware/tclreadline) provides additional interactive capabilities.
+
+
 
 ---
 
