@@ -27,7 +27,8 @@ Every language seems to have an internal DSL for shell commands.  This approach 
 
 [[EShell in Emacs Lisp|https://www.gnu.org/software/emacs/manual/eshell.html]] -- A bash-like shell embedded in Emacs.  [[Example Syntax|https://www.emacswiki.org/emacs/EshellForLoop]], [[Mastering EShell|https://www.masteringemacs.org/article/complete-guide-mastering-eshell]].
 
-[[scsh in Scheme|https://scsh.net/]] -- *Scsh has two main components: a process notation for running programs and setting up pipelines and redirections, and a complete syscall library for low-level access to the operating system*.  Oil also aims to have a complete syscall library.
+[[scsh in Scheme|https://scsh.net/]] -- *Scsh has two main components: a process notation for running programs and setting up pipelines and redirections, and a complete syscall library for low-level access to the operating system ... Moreover, scsh provides an awk facility for pattern-directed computation over streams of records, a rich facility for matching regular-expression patterns in strings, event-based interrupt handling, user-level threads, a futuristic module system, and an interactive environment.*
+
 
 [[inferior-shell in Common Lisp|http://quickdocs.org/inferior-shell/]] -- *This CL library allows you to spawn local or remote processes and shell pipes. It lets me use CL in many cases where I would previously write shell scripts.*
 
