@@ -55,14 +55,18 @@ Every language seems to have an internal DSL for shell commands.  This approach 
 
 [grub2](https://www.gnu.org/software/grub/manual/grub/grub.html#Shell_002dlike-scripting) -- *Shell + bootloader. What could possibly go wrong?*
 
+### Haskell
 
-### Statically Typed Languages
-
-[[Ammonite-Ops in Scala|http://www.lihaoyi.com/Ammonite/#Ammonite-Ops]] -- *a library to make common filesystem operations in Scala as concise and easy-to-use as from the Bash shell*
+[Hell](https://chrisdone.github.io/hell/) - *Shell scripting Haskell dialect*. [Blog post](https://chrisdone.com/posts/hell/). Deals with structured data and has built-in functions, similar to PowerShell, but no package/module system in the interest of stability/doneness. 2k-line single file implementation in Haskell. Releases available as a static (musl) amd64 Linux binary. Started in 2023. [Technical implementation overview](https://chrisdone.com/posts/tour-of-hell/).
 
 [[HSH in Haskell|https://github.com/jgoerzen/hsh/wiki]] -- *HSH is designed to let you mix and match shell expressions with Haskell programs.*
 
 [[shh in Haskell|https://github.com/luke-clifton/shh/tree/master/shh]] -- *Enables convenient shell-like programming in Haskell. Also wraps GHCi (Haskell's REPL) to act as an alternative shell. The README also discusses other, similar, projects in Haskell*
+
+
+### Other Statically Typed Languages
+
+[[Ammonite-Ops in Scala|http://www.lihaoyi.com/Ammonite/#Ammonite-Ops]] -- *a library to make common filesystem operations in Scala as concise and easy-to-use as from the Bash shell*
 
 [[Caml-Shcaml: an OCaml Library for Unix Shell Programming|https://scholar.google.com/scholar?cluster=16784460611035264561&hl]]
 
