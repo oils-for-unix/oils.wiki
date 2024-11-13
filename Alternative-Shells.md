@@ -33,7 +33,7 @@ Related: [[ExternalResources]] / [[Alternative Regex Syntax]]
 [Zuo](https://github.com/racket/zuo) - *A Tiny Racket for Scripting*.  [HN Comments](https://news.ycombinator.com/item?id=31017057).  *Zuo is a tiny Racket with primitives for dealing with files and running processes, and it comes with a make-like embedded DSL  ... Compile zuo.c with a C compiler. No additional files are needed, other than system and C library headers. No compiler flags should be needed.*  Written in ~8000 lines of C, mostly in a single file.
 
 
-### Shell/Python Hybrids (same spirit as Oil!)
+### Shell/Python Hybrids (same spirit as YSH!)
 
 [[xonsh|http://xon.sh/index.html]] -- Xonsh is a Python-powered, cross-platform, Unix-gazing shell language and command prompt. The language is a superset of Python 3.5+ with additional shell primitives that you are used to from Bash and IPython. It works on all major systems including Linux, OSX, and Windows. Xonsh is meant for the daily use of experts and novices.
 
