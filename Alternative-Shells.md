@@ -2,7 +2,7 @@ This is a big list of alternative shells!  (As opposed to the common POSIX-ish s
 
 Some of them are more like languages, and some are more interactive.  Some are active and some are dormant.  They are written in many different languages.
 
-This wiki page is EDITABLE.  If you know of another significant or interesting shell, please add a link.  **If it's a DSL embedded in another language (like Python), add it to [[Internal DSLs for Shell]].**
+This wiki page is EDITABLE.  If you know of another significant or interesting shell, please add a link.  **If it's a DSL embedded in another language (like Python or Haskell), add it to [[Internal DSLs for Shell]].**
 
 Related: [[ExternalResources]] / [[Alternative Regex Syntax]]
 
