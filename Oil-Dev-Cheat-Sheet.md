@@ -180,6 +180,7 @@ build/deps.sh install-wedges-fast  # install what you typically need, as above
 
 build/deps.sh install-wedges-fast T  # extra wedges like R-libs
 
+build/deps.sh rm-oils-crap  # if you want to start over !!   removes /wedge and ~/wedge
 ```
 
 
