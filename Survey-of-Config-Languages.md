@@ -42,6 +42,7 @@ This page is **editable**, so feel free to add links below.  And feel free to ad
   - Almost all continuous integration / build services use it: sourcehut, Gitlab CI, Github Actions, Circle CI, Travis CI, etc.
   - Google App Engine uses it for `app.yaml`
   - Kubernetes uses it, often with Go Templates (e.g. Helm)
+  - One of the original creators wrote a [blog post in 2020](https://yaml.com/blog/2020-12/in-the-beginning/) with some of YAML's early history.
 - [NestedText][] is visually similar to YAML, but "it only supports one scalar type: strings."
   - "As such, quoting strings is unnecessary, and without quoting there is no need for escaping."
   - It's one of a few formats used by [Parametrize From File](https://github.com/kalekundert/parametrize_from_file).
