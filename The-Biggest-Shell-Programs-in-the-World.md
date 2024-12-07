@@ -30,6 +30,7 @@ What programs should be listed?  I'm using "biggest" in the sense of **substanti
 * [acme.sh](https://github.com/acmesh-official/acme.sh) -- 7K lines of shell script. Issues and renews certificates.
 * [inxi 2.3.56](https://github.com/smxi/inxi/tree/803a4595658f28decd236c6f8660841abc336cea) [obsolete] -- 16K lines of bash. A fork of `infobash` in 2008 (889 lines then). `infobash` has started in 2005. From v2.9, `inxi` is replaced by the Perl implementation.
 * [bashforth](https://github.com/Bushmills/Bashforth/blob/master/bashforth) -- At ~3800 lines this isn't huge, but it apparently implements a real programming language.  It has a lot of whitespace and comments.
+* [yoda](https://github.com/Bushmills/yoda/blob/main/yoda) -- While only about half the size of the above bashforth, this again is an implementation of a whole interpreter and compiler, while being considerably more feature-packed. Same author, but a 20 years younger implementation. Comment: "What learned you have, unlearn you must!"
 * [vegardit/bash-funk](https://github.com/vegardit/bash-funk) -- 27K LoC (24K SLoC) in total. A Bash library. The first commit in May, 2017 (with 10K LoC / 8K SLoC).
 * [Relax-and-Recover](https://github.com/rear/rear) -- 35K LoC (24K SLoC). Backup and restoration tool. First git commit March, 2009 (with 4K LoC / 3K SLoC)
 * [abcde / A Better CD Encoder](https://abcde.einval.com/wiki/), used for ripping CDs, weighs in at around 5.5k LoC.
