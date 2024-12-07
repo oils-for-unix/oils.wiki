@@ -60,7 +60,7 @@ What programs should be listed?  I'm using "biggest" in the sense of **substanti
   * [bash-core](https://github.com/hyperupcall/bash-core), a library for enhancing the `trap` and `shopt` builtins, adding stacktraces, and many essential amenities
   * [bash-object](https://github.com/hyperupcall/bash-object), a library for constructing arbitrarily nested data structures in pure Bash (nearly 200 tests)
   * [bash-json](https://github.com/hyperupcall/bash-json), a library for parsing and printing JSON in pure Bash 
-* [tablespoon/fun/cliclock](https://github.com/tablespoon/fun/blob/master/cli-clock) - a clock with multiline characters written in bash.
+* [tablespoon/fun/cli-clock](https://github.com/tablespoon/fun/blob/master/cli-clock) - a clock with multiline characters written in bash.
 
 ### Links
 
