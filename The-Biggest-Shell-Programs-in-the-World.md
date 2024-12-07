@@ -33,6 +33,7 @@ What programs should be listed?  I'm using "biggest" in the sense of **substanti
 - [Relax-and-Recover](https://github.com/rear/rear) - 35K LoC (24K SLoC). Backup and restoration tool. First git commit March, 2009 (with 4K LoC / 3K SLoC)
 - [abcde / A Better CD Encoder](https://abcde.einval.com/wiki/), used for ripping CDs, weighs in at around 5.5k LoC.
 - [thc-segfault](https://github.com/hackerschoice/segfault) - 3.3K LoC. A pubnix server built mostly using Bash
+- [ffmpeg/configure](https://git.ffmpeg.org/gitweb/ffmpeg.git/blob/HEAD:/configure) - 8.4K LoC. FFmpeg's configure script is hand-written
 
 ### Shell-Like Languages / DSLs
 
