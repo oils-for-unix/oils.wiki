@@ -56,3 +56,5 @@ What programs should be listed?  I'm using "biggest" in the sense of **substanti
 
 * [Oil's "Wild" Tests](http://www.oilshell.org/release/latest/test/wild.wwz/) parse over a million lines of shell.  However most of these are small programs and distro package definitions like Alpine PKGBUILD and Gentoo ebuilds, which are repetitive.
 * [[Shell Programs That Run Under OSH]]
+
+* [shell script are dangerous](https://yossarian.net/til/post/some-surprising-code-execution-sources-in-bash/) The shell is a program to handle your system internally via an interactive console(or not)... It's feature full and extremely dangerous. it's not done to produce applications.
