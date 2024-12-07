@@ -38,6 +38,7 @@ What programs should be listed?  I'm using "biggest" in the sense of **substanti
 - [ffhevc](https://sourceforge.net/projects/ffhevc/) - 4k LoC. Fully hand-written Bash wrapper script for encoding to HEVC video using FFmpeg and libx265.
 - [ffx264](https://sourceforge.net/projects/ffx264/) - 3.9k LoC. Fully hand-written Bash wrapper script for encoding to H.264/AVC video using FFmpeg and libx264.
 - [h264enc](https://sourceforge.net/projects/h264enc/) - 9.2k LoC. Fully hand-written Bash wrapper script for MEncoder for encoding to H.264/AVC video.
+- [bashtop](https://github.com/aristocratos/bashtop) - 5.3k LoC. A resource monitor
 
 ### Shell-Like Languages / DSLs
 
