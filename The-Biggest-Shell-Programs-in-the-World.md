@@ -29,17 +29,18 @@ What programs should be listed?  I'm using "biggest" in the sense of **substanti
 * [distrobox](https://github.com/89luca89/distrobox) -- over 7k lines of bash script. Use any linux distribution inside your terminal.
 * [acme.sh](https://github.com/acmesh-official/acme.sh) -- 7K lines of shell script. Issues and renews certificates.
 * [inxi 2.3.56](https://github.com/smxi/inxi/tree/803a4595658f28decd236c6f8660841abc336cea) [obsolete] -- 16K lines of bash. A fork of `infobash` in 2008 (889 lines then). `infobash` has started in 2005. From v2.9, `inxi` is replaced by the Perl implementation.
-- [bashforth](https://github.com/Bushmills/Bashforth/blob/master/bashforth) -- At ~3800 lines this isn't huge, but it apparently implements a real programming language.  It has a lot of whitespace and comments.
-- [vegardit/bash-funk](https://github.com/vegardit/bash-funk) -- 27K LoC (24K SLoC) in total. A Bash library. The first commit in May, 2017 (with 10K LoC / 8K SLoC).
-- [Relax-and-Recover](https://github.com/rear/rear) - 35K LoC (24K SLoC). Backup and restoration tool. First git commit March, 2009 (with 4K LoC / 3K SLoC)
-- [abcde / A Better CD Encoder](https://abcde.einval.com/wiki/), used for ripping CDs, weighs in at around 5.5k LoC.
-- [thc-segfault](https://github.com/hackerschoice/segfault) - 3.3K LoC. A pubnix server built mostly using Bash
-- [ffmpeg/configure](https://git.ffmpeg.org/gitweb/ffmpeg.git/blob/HEAD:/configure) - 8.4K LoC. FFmpeg's configure script is hand-written
-- [ffhevc](https://sourceforge.net/projects/ffhevc/) - 4k LoC. Fully hand-written Bash wrapper script for encoding to HEVC video using FFmpeg and libx265.
-- [ffx264](https://sourceforge.net/projects/ffx264/) - 3.9k LoC. Fully hand-written Bash wrapper script for encoding to H.264/AVC video using FFmpeg and libx264.
-- [h264enc](https://sourceforge.net/projects/h264enc/) - 9.2k LoC. Fully hand-written Bash wrapper script for MEncoder for encoding to H.264/AVC video.
-- [bashtop](https://github.com/aristocratos/bashtop) - 5.3k LoC. A resource monitor
-- [halcyon](https://github.com/mietek/halcyon) - 6.6k LoC. A system for installing Haskell apps; hand-written with careful attention to bash semantics and error-checking, in a peculiar style inspired by functional programming.
+* [bashforth](https://github.com/Bushmills/Bashforth/blob/master/bashforth) -- At ~3800 lines this isn't huge, but it apparently implements a real programming language.  It has a lot of whitespace and comments.
+* [vegardit/bash-funk](https://github.com/vegardit/bash-funk) -- 27K LoC (24K SLoC) in total. A Bash library. The first commit in May, 2017 (with 10K LoC / 8K SLoC).
+* [Relax-and-Recover](https://github.com/rear/rear) -- 35K LoC (24K SLoC). Backup and restoration tool. First git commit March, 2009 (with 4K LoC / 3K SLoC)
+* [abcde / A Better CD Encoder](https://abcde.einval.com/wiki/), used for ripping CDs, weighs in at around 5.5k LoC.
+* [thc-segfault](https://github.com/hackerschoice/segfault) -- 3.3K LoC. A pubnix server built mostly using Bash
+* [ffmpeg/configure](https://git.ffmpeg.org/gitweb/ffmpeg.git/blob/HEAD:/configure) - 8.4K LoC. FFmpeg's configure script is hand-written
+* [ffhevc](https://sourceforge.net/projects/ffhevc/) -- 4k LoC. Fully hand-written Bash wrapper script for encoding to HEVC video using FFmpeg and libx265.
+* [ffx264](https://sourceforge.net/projects/ffx264/) -- 3.9k LoC. Fully hand-written Bash wrapper script for encoding to H.264/AVC video using FFmpeg and libx264.
+* [h264enc](https://sourceforge.net/projects/h264enc/) -- 9.2k LoC. Fully hand-written Bash wrapper script for MEncoder for encoding to H.264/AVC video.
+* [bashtop](https://github.com/aristocratos/bashtop) -- 5.3k LoC. A resource monitor
+* [halcyon](https://github.com/mietek/halcyon) -- 6.6k LoC. A system for installing Haskell apps; hand-written with careful attention to bash semantics and error-checking, in a peculiar style inspired by functional programming.
+* [Winetricks](https://github.com/Winetricks/winetricks) -- 22K lines of shell script. Installs various Windows programs under [Wine](https://www.winehq.org)
 
 ### Shell-Like Languages / DSLs
 
