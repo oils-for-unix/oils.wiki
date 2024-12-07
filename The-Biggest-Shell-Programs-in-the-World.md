@@ -40,7 +40,7 @@ What programs should be listed?  I'm using "biggest" in the sense of **substanti
 * [h264enc](https://sourceforge.net/projects/h264enc/) -- 9.2k LoC. Fully hand-written Bash wrapper script for MEncoder for encoding to H.264/AVC video.
 * [bashtop](https://github.com/aristocratos/bashtop) -- 5.3k LoC. A resource monitor
 * [halcyon](https://github.com/mietek/halcyon) -- 6.6k LoC. A system for installing Haskell apps; hand-written with careful attention to bash semantics and error-checking, in a peculiar style inspired by functional programming.
-* [Winetricks](https://github.com/Winetricks/winetricks) -- 22K lines of shell script. Installs various Windows programs under [Wine](https://www.winehq.org)
+* [winetricks](https://github.com/Winetricks/winetricks) -- 22K lines of shell script. Installs various Windows programs under [Wine](https://www.winehq.org)
 
 ### Shell-Like Languages / DSLs
 
