@@ -61,6 +61,7 @@ What programs should be listed?  I'm using "biggest" in the sense of **substanti
   * [bash-object](https://github.com/hyperupcall/bash-object), a library for constructing arbitrarily nested data structures in pure Bash (nearly 200 tests)
   * [bash-json](https://github.com/hyperupcall/bash-json), a library for parsing and printing JSON in pure Bash 
 * [tablespoon/fun/cli-clock](https://github.com/tablespoon/fun/blob/master/cli-clock) - a clock with multiline characters written in bash.
+* [json.bash / jb](https://github.com/h4l/json.bash) — a command-line tool and bash library that creates JSON (~1700 lines, plus ~3000 lines of tests).
 
 ### Links
 
