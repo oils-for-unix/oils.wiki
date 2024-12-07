@@ -31,6 +31,7 @@ What programs should be listed?  I'm using "biggest" in the sense of **substanti
 - [bashforth](https://github.com/Bushmills/Bashforth/blob/master/bashforth) -- At ~3800 lines this isn't huge, but it apparently implements a real programming language.  It has a lot of whitespace and comments.
 - [vegardit/bash-funk](https://github.com/vegardit/bash-funk) -- 27K LoC (24K SLoC) in total. A Bash library. The first commit in May, 2017 (with 10K LoC / 8K SLoC).
 - [Relax-and-Recover](https://github.com/rear/rear) - 35K LoC (24K SLoC). Backup and restoration tool. First git commit March, 2009 (with 4K LoC / 3K SLoC)
+- [abcde / A Better CD Encoder](https://abcde.einval.com/wiki/), used for ripping CDs, weighs in at around 5.5k LoC.
 
 ### Shell-Like Languages / DSLs
 
