@@ -30,6 +30,7 @@ object code; and (3) better, faster support for breakpoints, “step over” and
 * https://www.bashsupport.com/news/bashsupport-future/ -- IntelliJ plugin for bash debugging?
 * bashdb
 * vscode extension, etc.
+* [tbd](https://github.com/kjkuan/tbd) -- The Tmux Bash Debugger. A much simpler and leaner (compared to `bashdb`) debugger for Bash.
 
 ### CPython
 
