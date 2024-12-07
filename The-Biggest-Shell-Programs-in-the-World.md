@@ -42,6 +42,7 @@ What programs should be listed?  I'm using "biggest" in the sense of **substanti
 * [bashtop](https://github.com/aristocratos/bashtop) -- 5.3k LoC. A resource monitor
 * [halcyon](https://github.com/mietek/halcyon) -- 6.6k LoC. A system for installing Haskell apps; hand-written with careful attention to bash semantics and error-checking, in a peculiar style inspired by functional programming.
 * [winetricks](https://github.com/Winetricks/winetricks) -- 22K lines of shell script. Installs various Windows programs under [Wine](https://www.winehq.org)
+* [wordshell](https://github.com/DavidAnderson684/wordshell/blob/master/wordshell) -- ~7k lines of code. Manages multiple WordPress sites from the command-line.
 
 ### Shell-Like Languages / DSLs
 
