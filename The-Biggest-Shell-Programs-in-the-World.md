@@ -35,6 +35,7 @@ What programs should be listed?  I'm using "biggest" in the sense of **substanti
 - [abcde / A Better CD Encoder](https://abcde.einval.com/wiki/), used for ripping CDs, weighs in at around 5.5k LoC.
 - [thc-segfault](https://github.com/hackerschoice/segfault) - 3.3K LoC. A pubnix server built mostly using Bash
 - [ffmpeg/configure](https://git.ffmpeg.org/gitweb/ffmpeg.git/blob/HEAD:/configure) - 8.4K LoC. FFmpeg's configure script is hand-written
+- [ffhevc](https://sourceforge.net/projects/ffhevc/) - 4k LoC. Fully hand-written Bash wrapper script for encoding to HEVC video using FFmpeg and libx265.
 
 ### Shell-Like Languages / DSLs
 
