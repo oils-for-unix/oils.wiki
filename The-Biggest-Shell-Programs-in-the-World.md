@@ -11,7 +11,7 @@ What programs should be listed?  I'm using "biggest" in the sense of **substanti
 ### The List
 
 * [akinomyoga/ble.sh](https://github.com/akinomyoga/ble.sh) -- 61K LoC (46K SLoC) in total. Bash Line Editor---fish-like interactive line editor in pure bash!  The main file `out/ble.sh` has 30K lines of code (23K SLoC), but there are 60K+ lines of code in the repo in total.  There are many comments (in Japanese).
-  * [[How Interactive Shells Work]] has a nice overview of how ble.sh works.  It's very sophisticated, using `bind -x` to read raw bytes from the terminal, decoding those itself in mulitiple explicit state machines, maintaining a drawing buffer, updating the buffer, etc.  It has timing and "fibers", etc.
+  * [[How Interactive Shells Work]] has a nice overview of how ble.sh works.  It's very sophisticated, using `bind -x` to read raw bytes from the terminal, decoding those itself in multiple explicit state machines, maintaining a drawing buffer, updating the buffer, etc.  It has timing and "fibers", etc.
   * [This comment on issue 663](https://github.com/oilshell/oil/issues/663#issuecomment-602147298) has details on the shell parser!  I think this is one of the most sophisticated uses of data structures in shell I've seen.
   * [We are trying to run ble.sh](https://github.com/oilshell/oil/issues/653#issuecomment-599227422) under OSH.  It mostly parses.
   * First commit in 2015 with 8K LoC / 6 SLoC. The actual development has started in 2013.
