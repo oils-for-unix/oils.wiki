@@ -45,7 +45,7 @@ What programs should be listed?  I'm using "biggest" in the sense of **substanti
 * [wordshell](https://github.com/DavidAnderson684/wordshell/blob/master/wordshell) -- ~7k lines of code. Manages multiple WordPress sites from the command-line.
 * [BaCon](https://chiselapp.com/user/bacon/repository/bacon/home) -- ~10k lines of code. Converts programs written in BASIC to C. There are two implementations - one written in BASIC and one as a shell script.
 * [FireHOL](https://firehol.org/) -- 9k lines of code for the main script, another 3k for the FireQOS tool. FireHOL is a language (and a program to run it) which builds secure, stateful firewalls from easy to understand, human-readable configurations.
-
+* [gxadmin](https://github.com/galaxyproject/gxadmin) -- 11kLOC is a collection of templated SQL queries and data processing utilities for managing a scientific workflow engine (Galaxy).
 
 ### Shell-Like Languages / DSLs
 
