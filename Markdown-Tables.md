@@ -1,5 +1,8 @@
 Demo of markdown tables, for comparison with `ul-table`.
 
+From <https://docs.github.com/en/get-started/writing-on-github/working-with-advanced-formatting/organizing-information-with-tables>
+
+
 | Command | Description |
 | --- | --- |
 | git status | List all new or modified files |
