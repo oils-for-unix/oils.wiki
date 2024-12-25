@@ -77,9 +77,7 @@ More:
 - [[Polyglot Language Understanding]]
 
 
-
-
-## Protocol Designs
+## Protocol Designs (old)
 
 * [[Coprocess Protocol Proposal]]
 * [[Shellac Protocol Proposal]] -- for shell-independent command-line completion.
@@ -148,4 +146,8 @@ More:
 
 - [[OSH Parser]] (mostly obsolete) 
 - [[OSH Optimization Log]] (already blogged about stuff after this
+
+## Doc Languages
+
+- [[Markdown Tables]]
 
