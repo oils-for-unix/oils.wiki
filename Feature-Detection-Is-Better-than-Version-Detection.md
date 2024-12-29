@@ -1,15 +1,13 @@
 Summary: Version Detection like checking `$BASH_VERSION == "4.4"` or `User-Agent == "Mozilla"` is bad for portability.
 
-Instead, it's better to test if the feature exists
+Instead, it's better to test if the feature exists:
 
-- with `eval()` in JavaScript
-- by writing a `./configure` script
+- with `eval()`, in JavaScript, shell, Python, etc.
+- by writing a `./configure` script, for C, C++, etc.
   - (preferably without autoconf, although autoconf does follow the philosohpy of feature detection)
 
 ---
 
-
-TODO: Fill out this page more.
 
 - [Comment on Hacker News Thread: Bash Completion in JSON Fields](https://news.ycombinator.com/item?id=19278608)
   - An unnecessary `$BASH_VERSION` check -- `eval 'complete ...'` would suffice.
