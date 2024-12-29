@@ -10,7 +10,7 @@ Requirements / Fiddly Bits
 
 One reason for this is that the [[spec tests|Spec Tests]] run against four other shells (bash/dash/zsh/mksh), and we don't have a way of building the right versions of these shells on other OSes.
 
-When I'm on a Mac, I use Ubuntu on Virtualbox to develop.  Note that OSH does work on OS X for end users, but development is a different story.
+When I'm on a Mac, I use Ubuntu on Virtualbox to develop. Others have had success with OrbStack's Linux VMs. Note that OSH does work on OS X for end users, but development is a different story.
 
 ### Please clone  oilshell/oil (rather than creating a fork)
 
