@@ -17,7 +17,7 @@ Instead, it's better to test if the feature exists:
 
 NOTE: OSH won't pretend it's bash!  It is largely compatible with bash, but not identical.
 
-### How Do I Use Feature Detection?
+## How Do I Use Feature Detection?
 
 In shell (or JavaScript), an easy and effective way is to use `eval`.  (This is perhaps the best reason to use `eval`!)
 
