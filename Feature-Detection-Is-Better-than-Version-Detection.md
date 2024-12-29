@@ -1,6 +1,13 @@
 Summary: Version Detection like checking `$BASH_VERSION == "4.4"` or `User-Agent == "Mozilla"` is bad for portability.
 
-Instead, it's better to simply use the features that you need, and give good errors when they don't work.  You can also  explicitly detect them before using them (often with `eval`).
+Instead, it's better to test if the feature exists
+
+- with `eval()` in JavaScript
+- by writing a `./configure` script
+  - (preferably without autoconf, although autoconf does follow the philosohpy of feature detection)
+
+---
+
 
 TODO: Fill out this page more.
 
