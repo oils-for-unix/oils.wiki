@@ -32,6 +32,27 @@ if test -n "$have_declare"; then
 fi
 ```
 
+Observation: eval() and running the C compiler in `./configure` are the same thing
+---
+
+In JavaScript, Python, or shell, you might do
+
+```
+eval('await foo()')  # newer JS feature
+```
+
+to probe for a language feature.
+
+
+In a `./configure` script, you might try to compile a file like:
+
+```
+int main() {
+  co_yield "foo";   // newer C++ feature
+}
+```
+
+
 
 2024
 ----
