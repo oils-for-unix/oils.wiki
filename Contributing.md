@@ -12,11 +12,11 @@ One reason for this is that the [[spec tests|Spec Tests]] run against four other
 
 When I'm on a Mac, I use Ubuntu on Virtualbox to develop. Others have had success with OrbStack's Linux VMs. Note that OSH does work on OS X for end users, but development is a different story.
 
-### Please clone  oilshell/oil (rather than creating a fork)
+### Please clone  oils-for-unix/oils (rather than creating a fork)
 
 Right now we have some awkwardness due to CI permissions.
 
-We want you to send PRs from `oilshell/oil` and not your own fork, so that Github Actions can get our `$TOIL_KEY`, and publish HTML results to <http://travis-ci.oilshell.org/> .
+We want you to send PRs from `oils-for-unix/oils` and not your own fork, so that Github Actions can get our `$TOIL_KEY`, and publish HTML results to <http://op.oilshell.org/> .
 
 But this is a hiccup for first time contributors.  I have to add you to the Github project so the CI can run.  Ping me on Zulip!
 
