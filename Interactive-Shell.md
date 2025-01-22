@@ -10,6 +10,10 @@
 
 * http://evmar.github.io/smash/related.html
 
+### Terminal Enhancements
+
+- Support / Arguments about Hyperlinks in Terminals: <https://gist.github.com/egmontkob/eb114294efbcd5adb1944c9f3cb5feda>
+
 ### Rich Command Shells
 
 - [[Rich Command Shells|http://waywardmonkeys.org/2014/10/10/rich-command-shells]] ([[Hacker News Comments|https://news.ycombinator.com/item?id=8436309]]) -- Nice article with screenshots!
