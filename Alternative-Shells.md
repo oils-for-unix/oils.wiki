@@ -4,7 +4,8 @@ Some of them are more like languages, and some are more interactive.  Some are a
 
 This wiki page is EDITABLE.  If you know of another significant or interesting shell, please add a link.  **If it's a DSL embedded in another language (like Python or Haskell), add it to [[Internal DSLs for Shell]].**
 
-Related: [[ExternalResources]] / [[Alternative Regex Syntax]]
+Related: [[ExternalResources]] / [[Alternative Regex Syntax]] / [[Survey of Config Languages]] / [[Interactive Shell]] 
+
 
 ## Active Alternative Shell Languages
     
@@ -147,6 +148,3 @@ This section is for shells which are only interactive -- they do not define a ne
 
 
 
----
-
-Also see [[Interactive Shell]] for related experiments.
