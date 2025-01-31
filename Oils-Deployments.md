@@ -20,6 +20,7 @@ Please package Oils!
 - Nix: [`pkgs.oils-for-unix`](https://github.com/NixOS/nixpkgs/blob/master/pkgs/by-name/oi/oils-for-unix/package.nix)
 - Arch User Repository: [`pacman -U oils-for-unix-<version>-<architecture>.pkg.tar.zst`](https://aur.archlinux.org/packages/oils-for-unix)
   - Arch Wiki: <https://wiki.archlinux.org/title/Oil_Shell> (Outdated)
+- Alpine Linux: [`echo https://dl-cdn.alpinelinux.org/alpine/edge/testing >> /etc/apk/repositories && apk add oils-for-unix`](https://gitlab.alpinelinux.org/alpine/aports/-/tree/master/testing/oils-for-unix/?ref_type=heads)
 
 ### Old "Oil" Tarball (which includes CPython code)
 
