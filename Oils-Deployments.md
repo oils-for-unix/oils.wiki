@@ -21,6 +21,8 @@ Please package Oils!
 - Arch User Repository: [`pacman -U oils-for-unix-<version>-<architecture>.pkg.tar.zst`](https://aur.archlinux.org/packages/oils-for-unix)
   - Arch Wiki: <https://wiki.archlinux.org/title/Oil_Shell> (Outdated)
 - Alpine Linux: [`echo https://dl-cdn.alpinelinux.org/alpine/edge/testing >> /etc/apk/repositories && apk add oils-for-unix`](https://gitlab.alpinelinux.org/alpine/aports/-/tree/master/testing/oils-for-unix/?ref_type=heads)
+  - Optionally replace `/bin/sh`: `apk add oils-for-unix-binsh`
+  - Optionally replace `/bin/bash`: `apk add oils-for-unix-bash`
 
 ### Old "Oil" Tarball (which includes CPython code)
 
