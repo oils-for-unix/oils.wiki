@@ -25,6 +25,10 @@
 - Nginx
   - Hobbyist, then a company?
 
+## Academic
+
+- Lua
+  - Academic Research sponsored by industry
 
 ## Corporate
 
