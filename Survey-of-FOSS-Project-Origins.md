@@ -5,6 +5,7 @@
 - NetBSD
 - OpenBSD
 
+
 ---
 
 - C++
@@ -14,6 +15,8 @@
 - Clang/LLVM
   - Lattner was a grad student in compilers
   - Then developed LLVM at Apple for many years
+- Rust
+  - started by Mozilla, now Rust Foundation with corporate sponsors
 
 ---
 
@@ -68,6 +71,16 @@ Named after industrial monopolies:
 
 
 ## Corporate
+
+- Firefox
+  - Mozilla
+- Chromium (derived from Chrome)
+  - Google
+- AOSP (derived from Android)
+  - Google
+
+
+---
 
 - JVM
   - Sun
