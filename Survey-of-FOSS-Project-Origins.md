@@ -18,6 +18,8 @@
   - DHH started it and has maintained it, while also working on commercial SaaS
 - Perl
   - Hobbyist Origins
+- PHP
+  - Hobbyist Origins, then many hosting companies
 - sqlite
   - Hipp started the project, formed a small corporation around it
 - Redis
@@ -29,6 +31,8 @@
 
 - Lua
   - Academic Research sponsored by industry
+- Postgres
+  - a professor's commercial venture shut down?
 
 Named after industrial monopolies:
 
@@ -42,6 +46,8 @@ Named after industrial monopolies:
   - Sun
 - Go
   - Google
+- MySQL
+  - ?
 
 
 ## TODO
