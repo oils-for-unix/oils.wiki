@@ -30,6 +30,12 @@
 - Lua
   - Academic Research sponsored by industry
 
+Named after industrial monopolies:
+
+- SBCL - Steel Bank Common Lisp (CMU)
+- SML - Standard ML of New Jersey (Princeton, NJ and Bell Labs in NJ)
+
+
 ## Corporate
 
 - JVM
