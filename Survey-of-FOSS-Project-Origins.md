@@ -1,3 +1,8 @@
+- Linux
+  - Torvalds was a student, read Tanenbaum's book
+  - Moved to the US,
+- C++
+  - Bjarne was at Bell Labs
 - GCC
   - GNU project
 - Clang/LLVM
@@ -16,4 +21,21 @@
 - sqlite
   - Hipp started the project, formed a small corporation around it
 
+## Corporate
+
+- JVM
+  - Sun
+- Go
+  - Google
+
+
+## TODO
+
+- X.org
+  - Unix vendors wanted to commodotize Sun ?
+- KDE
+- GNOME
+- Debian
+  - Ian Murdock, Bruce Perens (Pixar?)
+  - https://www.debian.org/doc/manuals/project-history/project-history.en.txt
 
