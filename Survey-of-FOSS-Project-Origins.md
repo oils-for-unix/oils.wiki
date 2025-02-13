@@ -5,6 +5,7 @@
 - NetBSD
 - OpenBSD
 
+---
 
 - C++
   - Bjarne was at Bell Labs
@@ -13,6 +14,8 @@
 - Clang/LLVM
   - Lattner was a grad student in compilers
   - Then developed LLVM at Apple for many years
+
+---
 
 - Python 
   - Guido was a research programmer in the Netherlands (Tanenbaum's lab)
@@ -26,6 +29,8 @@
   - Hobbyist Origins, then many hosting companies
 - sqlite
   - Hipp started the project, formed a small corporation around it
+
+---
 
 - Ruby on Rails
   - DHH started it and has maintained it, while also working on commercial SaaS
