@@ -1,6 +1,11 @@
 - Linux
   - Torvalds was a student, read Tanenbaum's book
   - Moved to the US,
+- FreeBSD
+- NetBSD
+- OpenBSD
+
+
 - C++
   - Bjarne was at Bell Labs
 - GCC
@@ -8,20 +13,26 @@
 - Clang/LLVM
   - Lattner was a grad student in compilers
   - Then developed LLVM at Apple for many years
+
 - Python 
   - Guido was a research programmer in the Netherlands (Tanenbaum's lab)
   - Moved to the US, the US defense organization CNRI funded Python
   - Python funded by various corporations, including Google
 - Ruby
   - Hobbyist Origins
-- Ruby on Rails
-  - DHH started it and has maintained it, while also working on commercial SaaS
 - Perl
   - Hobbyist Origins
 - PHP
   - Hobbyist Origins, then many hosting companies
 - sqlite
   - Hipp started the project, formed a small corporation around it
+
+- Ruby on Rails
+  - DHH started it and has maintained it, while also working on commercial SaaS
+
+
+Servers:
+
 - Redis
   - Hobbyist, then Redis Labs?
 - Nginx
