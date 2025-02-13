@@ -14,7 +14,7 @@
 - C++
   - Bjarne was at Bell Labs
 - GCC
-  - GNU project
+  - GNU project / Free Software / Copyleft
 - Clang/LLVM
   - Lattner was a grad student in compilers
   - Then developed LLVM at Apple for many years
@@ -58,6 +58,12 @@ SCM
 - Subversion
   - CollabNet
 - Mercurial
+
+Editors
+
+- Vim
+  - Hobbyist, Donationware
+- Emacs
 
 
 ## Academic
