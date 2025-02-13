@@ -20,6 +20,11 @@
   - Hobbyist Origins
 - sqlite
   - Hipp started the project, formed a small corporation around it
+- Redis
+  - Hobbyist, then Redis Labs?
+- Nginx
+  - Hobbyist, then a company?
+
 
 ## Corporate
 
