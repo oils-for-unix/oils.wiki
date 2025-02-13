@@ -45,6 +45,14 @@ Servers:
 - Apache
   - ?
 
+SCM
+
+- git
+  - Torvalds started it for Linux
+- Subversion
+  - CollabNet
+- Mercurial
+
 
 ## Academic
 
