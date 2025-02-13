@@ -54,15 +54,6 @@ Docs and Writing:
 - [[Technical Writing]]
 - [[Oil Language Docs]]
 
-Other:
-
-- [[Project Goals]] 
-
-Implementation Details
-
-- [[Signal Handling in Oil]]
-- [[OSH Word Evaluation Algorithm]] -- `shopt -s simple_word_eval` (obsolete)
-
 ## Surveys / Design Comparison
 
 - [[Alternative Shells]]
@@ -75,6 +66,16 @@ More:
 - [[Alternative Regex Syntax]]
 - [[Survey of Config Languages]]
 - [[Polyglot Language Understanding]]
+
+History
+
+- [[Survey of FOSS Project Origins]]
+
+
+## Implementation Details
+
+- [[Signal Handling in Oil]]
+- [[OSH Word Evaluation Algorithm]] -- `shopt -s simple_word_eval` (obsolete)
 
 
 ## Protocol Designs (old)
@@ -146,8 +147,10 @@ More:
 
 - [[OSH Parser]] (mostly obsolete) 
 - [[OSH Optimization Log]] (already blogged about stuff after this
+- [[Project Goals]] 
 
 ## Doc Languages
 
 - [[Markdown Tables]]
+
 
