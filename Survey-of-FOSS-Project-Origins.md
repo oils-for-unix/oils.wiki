@@ -2,9 +2,11 @@
   - Torvalds was a student, read Tanenbaum's book
   - Moved to the US,
 - FreeBSD
+  - derived from BSD source code (academic)
 - NetBSD
+  - derived from BSD source code (academic)
 - OpenBSD
-
+  - derived from BSD source code (academic)
 
 ---
 
