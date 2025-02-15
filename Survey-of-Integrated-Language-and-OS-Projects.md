@@ -1,4 +1,4 @@
-## Distributed OS
+## Distributed OS and Language
 
 * [Unison Computing](https://www.unison-lang.org/unison-computing/)
   * Haskell-like language
