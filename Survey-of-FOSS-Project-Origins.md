@@ -1,3 +1,5 @@
+
+
 - Linux
   - Torvalds was a student, read Tanenbaum's book
   - Moved to the US,
@@ -113,3 +115,6 @@ Named after industrial monopolies:
 ## Links
 
 Back to [[Surveys and Comparisons]]
+
+- Related [lobste.rs comment](https://lobste.rs/s/sckewp/so_you_re_writing_programming_language#c_ggujm3) about what you can accomplish with funding, vs. without funding
+
