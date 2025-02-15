@@ -19,7 +19,9 @@ Let's consider hosting platforms as distributed OSes, that mediate 3 things:
 ## Open Source
 
 * Dokku
+  * Built on: Heroku Build Packs, Docker
 * Kubernetes
+  * Built on: Docker
 * Cloud Foundry
   * what happened to this?  Sponsored by VMWare
 
@@ -27,6 +29,7 @@ Older / Obsolete?
 
 * RedShift
 * CoreOS - this was only part of a solution
+* Deis
 
 
 ## Closed Source
