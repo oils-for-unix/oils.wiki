@@ -38,6 +38,8 @@ Older / Obsolete?
 
 ## Links
 
+[[Survey of Integrated Language and OS Projects]]
+
 Back to [[Surveys and Comparisons]]
 
 
