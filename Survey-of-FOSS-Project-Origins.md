@@ -109,3 +109,7 @@ Named after industrial monopolies:
   - Ian Murdock, Bruce Perens (Pixar?)
   - https://www.debian.org/doc/manuals/project-history/project-history.en.txt
 
+
+## Links
+
+Back to [[Surveys and Comparisons]]
