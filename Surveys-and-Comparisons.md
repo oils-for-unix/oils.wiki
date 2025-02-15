@@ -1,3 +1,6 @@
+Here are some surveys and comparisons of many projects.  In particular, we want to learn from their **design** choices !
+
+
 - [[Alternative Shells]]
   - [[Internal DSLs for Shell]]
 - [[The Biggest Shell Programs in the World]]
