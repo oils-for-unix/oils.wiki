@@ -36,8 +36,10 @@ Older / Obsolete?
   * Heroku Build Packs are Open Source
 
 
-## Related
+## Links
 
-[[Surveys and Comparisons]]
+Back to [[Surveys and Comparisons]]
+
+
 
 
