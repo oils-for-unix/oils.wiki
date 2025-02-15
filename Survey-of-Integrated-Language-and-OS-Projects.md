@@ -12,8 +12,23 @@
   * crypto stuff / ethereum for identity
   * not secure yet ?
 
-* [Spritely](https://spritely.institute/)
-  * I think built on Guile Scheme
+* [Spritely](https://spritely.institute/) - I think built on Guile Scheme
+  * *Spritely is building the next generation of decentralized networking technology.*
+  * *Spritely builds on our experience co-authoring [ActivityPub](https://www.w3.org/TR/activitypub/), the largest decentralized social network on the web to date, while applying powerful ideas from [object capability security](https://en.wikipedia.org/wiki/Capability-based_security) research.*
 
 * ScrapScript - this is mostly a design
+
+
+## Older / Classic
+
+* Unix + C from Bell Labs
+* Oberon from Wirth - Pascal/Modula family of languages, and personal operating systems
+* Did Xerox Alto have a language, etc.?
+
+
+PC Era
+
+* Amiga ?
+
+
 
