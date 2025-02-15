@@ -24,12 +24,15 @@ Let's consider hosting platforms as distributed OSes, that mediate 3 things:
   * Built on: Docker
 * Cloud Foundry
   * what happened to this?  Sponsored by VMWare
+* <https://tsuru.io/> - haven't heard of it
 
 Older / Obsolete?
 
 * RedShift
 * Deis
 * Flynn
+* <https://github.com/d2iq-archive/marathon> - Marathon built on Apache Mesos
+
 
 ---
 
