@@ -1,9 +1,10 @@
+## Distributed OS
 
 * [Unison Computing](https://www.unison-lang.org/unison-computing/)
   * Haskell-like language
   * Unison Cloud Platform - *Access scalable storage like in-memory data structures. Call services as easily as local functions.*
 
-## Lisp-y
+### Lisp-y
 
 * [Urbit](https://urbit.org/) - *a clean-slate OS and network for the 21st century*
   * Lisp + Unix kind of architecture
@@ -18,6 +19,11 @@
 
 * ScrapScript - this is mostly a design
 
+## Single Machine
+
+* [Temple OS](https://en.wikipedia.org/wiki/TempleOS)
+  * Holy C was the language 
+
 
 ## Older / Classic
 
@@ -29,6 +35,5 @@
 PC Era
 
 * Amiga ?
-
 
 
