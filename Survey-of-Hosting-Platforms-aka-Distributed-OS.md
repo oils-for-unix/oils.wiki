@@ -28,8 +28,13 @@ Let's consider hosting platforms as distributed OSes, that mediate 3 things:
 Older / Obsolete?
 
 * RedShift
-* CoreOS - this was only part of a solution
 * Deis
+* Flynn
+
+---
+
+* CoreOS - this was only part of a solution
+
 
 
 ## Closed Source
