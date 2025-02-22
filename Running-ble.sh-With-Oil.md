@@ -5,7 +5,9 @@ This is [issue #653](https://github.com/oilshell/oil/issues/653), in particular 
 ### Bugs Found by Running Ble.sh
 
 - [ ] [Zulip](https://oilshell.zulipchat.com/#narrow/stream/121540-oil-discuss/topic/.5Creturn.200.20doesn't.20work) 49. BUG \return 0 doesn't work
-- [x] [Zulip](https://oilshell.zulipchat.com/#narrow/stream/121540-oil-discuss/topic/option.20-i.20.20in.20declare.20-i.20v.3D1.2B2.2B3.2B4.20is.20silently.20ignored) 51. BUG option -i in declare -i v=1+2+3+4 is silently ignored
+- [ ] [#1069](https://github.com/oils-for-unix/oils/issues/1069#issuecomment-2676227009) 52. Regression: `\builtin local v=1` fails
+- [ ] [#1069](https://github.com/oils-for-unix/oils/issues/1069#issuecomment-2676227009) 53. BUG: `a[1 + 1]=2`, etc. fails
+- [ ] [#1069](https://github.com/oils-for-unix/oils/issues/1069#issuecomment-2676242763) 54. BUG: `shopt -u expand_aliases` fails and stops execution
 
 ### Features Needed to Run Ble.sh
 
@@ -21,7 +23,6 @@ This is [issue #653](https://github.com/oilshell/oil/issues/653), in particular 
 - [ ] [#653](https://github.com/oilshell/oil/issues/653#issuecomment-611830373) 32. NYI: `LC_CTYPE` (or Binary manipulations) ([#527](https://github.com/oilshell/oil/issues/527) and [#529](https://github.com/oilshell/oil/issues/529))
 - [ ] [#1069](https://github.com/oilshell/oil/issues/1069#issuecomment-1547022364) 39. NYI: EPOCHREALTIME, SECONDS, and other dynamic variables
 - [ ] [#1069](https://github.com/oilshell/oil/issues/1069#issuecomment-1547033619) 40. BUG: a=(declare v); "${a[@]}" fails
-- [ ] [Zulip](https://oilshell.zulipchat.com/#narrow/stream/384942-language-design/topic/Other.20BashArray.2FBashAssoc.20compatibility.20issues.20-.20ble.2Esh) 45. NYI sparse array
 
 ### Others
 
@@ -32,6 +33,8 @@ This is [issue #653](https://github.com/oilshell/oil/issues/653), in particular 
 - [ ] [#653](https://github.com/oilshell/oil/issues/653#issuecomment-611830373) 35. COMPAT: Oil session closed by `exec non-existent-command`
 
 ### Done
+
+- [x] [Zulip](https://oilshell.zulipchat.com/#narrow/stream/384942-language-design/topic/Other.20BashArray.2FBashAssoc.20compatibility.20issues.20-.20ble.2Esh) 45. NYI sparse array ([List of related pull requests](https://github.com/oils-for-unix/oils/pulls?q=is%3Apr+is%3Aclose+author%3Aakinomyoga+SparseArray))
 
 <details>
 <summary>≦ 2024</summary>
@@ -51,6 +54,7 @@ This is [issue #653](https://github.com/oilshell/oil/issues/653), in particular 
 - [x] [Zulip](https://oilshell.zulipchat.com/#narrow/stream/121540-oil-discuss/topic/Integer.20truncation.20bugs) 47. BUG(c++) printf %d $((1<<31)) fails (Fix [`c26d3202`](https://github.com/oilshell/oil/commit/c26d3202e2dadd44f0c3b098b15d3361eb89332d))
 - [x] [Zulip](https://oilshell.zulipchat.com/#narrow/stream/121540-oil-discuss/topic/osh.20-c.20'echo.20.24.28.28arr.5B0.5D.29.29'.20fails) 48. BUG osh -c 'echo $((arr[0]))' fails (Fix [`435acd16`](https://github.com/oilshell/oil/commit/435acd16ba899702586c8476a01958f98962dccf))
 - [x] [Zulip](https://oilshell.zulipchat.com/#narrow/stream/121540-oil-discuss/topic/builtin.20local.20in.20eval.20doesn't.20work) 50. BUG local in eval doesn't work (Fix [`c3eee5fd`](https://github.com/oilshell/oil/commit/c3eee5fd3b091fff21a58bc821b3c75c499588e5))
+- [x] [Zulip](https://oilshell.zulipchat.com/#narrow/stream/121540-oil-discuss/topic/option.20-i.20.20in.20declare.20-i.20v.3D1.2B2.2B3.2B4.20is.20silently.20ignored) 51. BUG option -i in declare -i v=1+2+3+4 is silently ignored
 
 ## NYI
 
