@@ -4,10 +4,10 @@ This is [issue #653](https://github.com/oilshell/oil/issues/653), in particular 
 
 ### Bugs Found by Running Ble.sh
 
-- [ ] [Zulip](https://oilshell.zulipchat.com/#narrow/stream/121540-oil-discuss/topic/.5Creturn.200.20doesn't.20work) 49. BUG \return 0 doesn't work
-- [ ] [#1069](https://github.com/oils-for-unix/oils/issues/1069#issuecomment-2676227009) 52. Regression: `\builtin local v=1` fails
+- [ ] [Zulip](https://oilshell.zulipchat.com/#narrow/stream/121540-oil-discuss/topic/.5Creturn.200.20doesn't.20work) 49. BUG `\return 0` doesn't work
+- [ ] [#1069](https://github.com/oils-for-unix/oils/issues/1069#issuecomment-2676227009) 52. BUG: `\builtin local v=1` fails
 - [ ] [#1069](https://github.com/oils-for-unix/oils/issues/1069#issuecomment-2676227009) 53. BUG: `a[1 + 1]=2`, etc. fails
-- [ ] [#1069](https://github.com/oils-for-unix/oils/issues/1069#issuecomment-2676242763) 54. BUG: `shopt -u expand_aliases` fails and stops execution
+- [ ] [#1069](https://github.com/oils-for-unix/oils/issues/1069#issuecomment-2676695101) 54. BUG: 1.1 GB memory use with `eval_unsafe_arith` ([#2263](https://github.com/oils-for-unix/oils/issues/2263))
 
 ### Features Needed to Run Ble.sh
 
@@ -35,6 +35,7 @@ This is [issue #653](https://github.com/oilshell/oil/issues/653), in particular 
 ### Done
 
 - [x] [Zulip](https://oilshell.zulipchat.com/#narrow/stream/384942-language-design/topic/Other.20BashArray.2FBashAssoc.20compatibility.20issues.20-.20ble.2Esh) 45. NYI sparse array ([List of related pull requests](https://github.com/oils-for-unix/oils/pulls?q=is%3Apr+is%3Aclose+author%3Aakinomyoga+SparseArray))
+- [x] [#1069](https://github.com/oils-for-unix/oils/issues/1069#issuecomment-2676242763) 54. BUG: `shopt -u expand_aliases` fails and stops execution (fix [`24146f4b`](https://github.com/oils-for-unix/oils/commit/24146f4b0a223354c5f2e42e59cad00358ff82a5))
 
 <details>
 <summary>≦ 2024</summary>
