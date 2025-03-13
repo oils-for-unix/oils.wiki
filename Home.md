@@ -8,13 +8,21 @@ The project is "Oils", and it contains OSH (compatible), YSH (new), and JSON-bas
 ## For Users 
 
 - [[Where To Send Feedback]]
-- [[OSH versus Oil]] (TODO: rename to YSH)
-- [[How To Test OSH]]
-- [[Shell Programs That Run Under OSH]]
-- [[OSH Compatibility Tips]]
-- [[Using OSH as a Default Shell]]
 - [[Oils Deployments]]
-- [[Migration Guide]] / [[Gradually Upgrading Shell to YSH]]
+- OSH
+  - [[Shell Programs That Run Under OSH]]
+  - [[Using OSH as a Default Shell]]
+  - [[OSH Compatibility Tips]]
+  - [[How To Test OSH]]
+- OSH to YSH
+  - [[Migration Guide]] / [[Gradually Upgrading Shell to YSH]]
+- YSH
+  - [[OSH versus Oil]] (TODO: rename to YSH)
+  - [[Oil Language FAQ]]
+- [[The Oils Repo Is Different From the Tarball Releases]]
+
+More:
+
 - Drafts
   - [[Why Use Oil?]] / [[Carrots]]
 - Shell Advocacy
@@ -22,8 +30,7 @@ The project is "Oils", and it contains OSH (compatible), YSH (new), and JSON-bas
   - How to use shell: [[Patterns and Anti-Patterns]] (under construction)
 - Software Architecture
   - [[Perlis-Thompson Principle]]
-- [[Oil Language FAQ]]
-- [[The Oils Repo Is Different From the Tarball Releases]]
+
 
 
 ## For Developers
