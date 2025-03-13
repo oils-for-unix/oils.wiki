@@ -23,6 +23,8 @@ The project is "Oils", and it contains OSH (compatible), YSH (new), and JSON-bas
 - Software Architecture
   - [[Perlis-Thompson Principle]]
 - [[Oil Language FAQ]]
+- [[The Oils Repo Is Different From the Tarball Releases]]
+
 
 ## For Developers
 
@@ -32,7 +34,7 @@ The project is "Oils", and it contains OSH (compatible), YSH (new), and JSON-bas
   - [[Oil Native Quick Start]]
   - [[Where Contributors Have Problems]]
   - OLD: [[Developing Oil With Nix]]
-- [[Toil]] / [[Travis CI for Oil]]
+- [[Soil]]
 - [[Git Tips|GitTips]] -- Patterns for using Git on this project.
 - [[Testing the Interactive Shell]] -- a bunch of manual test cases
 - [[Debugging Completion Scripts]] -- the useful `--debug-file` flag!
@@ -136,6 +138,7 @@ Docs and Writing:
 - [[OSH Parser]] (mostly obsolete) 
 - [[OSH Optimization Log]] (already blogged about stuff after this
 - [[Project Goals]] 
+- [[Travis CI for Oil]]
 
 ## Doc Languages
 
