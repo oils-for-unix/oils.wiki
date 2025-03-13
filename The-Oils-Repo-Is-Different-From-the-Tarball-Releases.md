@@ -24,8 +24,8 @@ This build process is pretty involved, and changes from time to time.  It's **no
 Details:
 
 - Oils developers should follow the instructions on the [[Contributing]] page.
-- It  involves custom tools like Zephyr ASDL and mycpp.  The latter is built on a specific version of the [MyPy](https://mypy-lang.org/) type checker.
-- The [[Soil]] CI makes a tarball at **every commit**, so it's the best documentation.  You can start with `soil/worker.sh` and the `cpp-tarball` job.
+- It  involves custom tools like Zephyr ASDL and mycpp.  mycpp is built on a specific version of the [MyPy](https://mypy-lang.org/) type checker.
+- The [[Soil]] CI makes a tarball at **every commit**.  So we are sure it always works -- start with `soil/worker.sh` and the `cpp-tarball` job.
 
 
 ### I want to "bootstrap" Oils
@@ -36,6 +36,9 @@ However, I wouldn't recommend it as the first thing you do with the source of th
 
 A good first contribution would be to pick a bug from the [issue tracker](https://github.com/oils-for-unix/oils/issues).
 
+### What should be improved about the tarball build?
+
+As of March 2025, we shouldn't require root access for building "wedges", e.g. specific versions of re2c, Python 2, Python 3, etc.
 
 
 
