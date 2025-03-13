@@ -40,7 +40,7 @@ Likewise, with Oils, you  don't need Python to build or run.  You only need a C+
 
 ### I want to "bootstrap" Oils
 
-Everything is open source, and you're welcome to try this.
+Everything is open source, so you can do this.
 
 However, I wouldn't recommend it as the first thing you do with the source of the Oils project.  People have tried before and gotten stuck!
 
