@@ -31,8 +31,6 @@ More:
 - Software Architecture
   - [[Perlis-Thompson Principle]]
 
-
-
 ## For Developers
 
 - [[Contributing]] / [[Spec Tests]]
@@ -41,6 +39,7 @@ More:
   - [[Oil Native Quick Start]]
   - [[Where Contributors Have Problems]]
   - OLD: [[Developing Oil With Nix]]
+- [[Where Contributors Have Problems]]
 - [[Soil]]
 - [[Git Tips|GitTips]] -- Patterns for using Git on this project.
 - [[Testing the Interactive Shell]] -- a bunch of manual test cases
@@ -49,9 +48,6 @@ More:
   - [[Using Zephyr ASDL]]
   - [[Implementing the Oil Expression Language]]
   - [[Fish Oil Brainstorming]]
-- [[Compiler Engineer Job]]
-  - [[Oil Native Quick Start]]
-  - [[Where Contributors Have Problems]]
 - [[FAQ: Why Not Write Oil in X?]]
 - [[Oil Windows Port]]
 
@@ -146,6 +142,7 @@ Docs and Writing:
 - [[OSH Optimization Log]] (already blogged about stuff after this
 - [[Project Goals]] 
 - [[Travis CI for Oil]]
+- [[Compiler Engineer Job]] (2022)
 
 ## Doc Languages
 
