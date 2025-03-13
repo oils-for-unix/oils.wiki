@@ -5,10 +5,10 @@ This page addresses common confusion with Oils.
 - The git repo is hosted at - <https://github.com/oils-for-unix/oils>
 - The **release** tarballs are hosted at <https://oils.pub/release/latest/> 
 
-Their contents are very different.
+Their contents are very **different**:
 
 - The git repo has **Python** source code.
-- The `oils-for-unix` release tarballs have (generated) **C++** source code.  There is no Python.
+- The `oils-for-unix` tarballs have (generated) **C++** source code.  There is no Python.
 
 
 ## FAQs
