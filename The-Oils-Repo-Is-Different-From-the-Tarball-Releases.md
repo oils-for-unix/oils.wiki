@@ -25,7 +25,7 @@ Details:
 
 - Oils developers should follow the instructions on the [[Contributing]] page.
 - It  involves custom tools like Zephyr ASDL and mycpp.  mycpp is built on a specific version of the [MyPy](https://mypy-lang.org/) type checker.
-- The [[Soil]] CI makes a tarball at **every commit**.  So we are sure it always works -- start with `soil/worker.sh` and the `cpp-tarball` job.
+- The [[Soil]] CI makes a tarball at **every commit**.  So we are sure it always works.  See `soil/worker.sh` and the `cpp-tarball` job.
 
 ### Is it Unusual That the Repo Is Different than the Tarball?
 
