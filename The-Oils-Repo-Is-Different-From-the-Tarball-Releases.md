@@ -27,6 +27,16 @@ Details:
 - It  involves custom tools like Zephyr ASDL and mycpp.  mycpp is built on a specific version of the [MyPy](https://mypy-lang.org/) type checker.
 - The [[Soil]] CI makes a tarball at **every commit**.  So we are sure it always works -- start with `soil/worker.sh` and the `cpp-tarball` job.
 
+### Is it Unusual That the Repo Is Different than the Tarball?
+
+Generating C++ from Python is unusual, but many projects have a non-trivial release process.
+
+For example, when a project uses autotools, you run its **generated** shell scripts like `./configure`, and **generated** makefiles.  You're not running the original m4 source code.
+
+You don't need to install m4 to build and autotools project, only shell and make.  This is an intended **feature**.
+
+Likewise, with Oils, you  don't need Python to build or run.  You only need a C++ compiler.
+
 
 ### I want to "bootstrap" Oils
 
