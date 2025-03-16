@@ -188,7 +188,7 @@ Python code follows [PEP 8](https://www.python.org/dev/peps/pep-0008/), with som
 Code Overviews
 --------------
 
-- See [README.md](https://github.com/oilshell/oil/blob/master/README.md)
+- See [README.md](https://github.com/oilshell/oil/blob/master/README.md) and [Repo Overview](https://github.com/oils-for-unix/oils/blob/master/doc/repo-overview.md)
 - <https://www.oilshell.org/release/latest/pub/metrics.wwz/line-counts/overview.html>
 - <https://www.oilshell.org/release/latest/pub/metrics.wwz/line-counts/for-translation.html>
 
