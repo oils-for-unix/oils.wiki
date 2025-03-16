@@ -25,7 +25,7 @@ Build Two Complete Oils Interpreters: in Python and in C++ (5-10 minutes)
 
 This is the standard dev setup, which involves building tools like `re2c`, Python 3, and MyPy.
 
-Note that this process **creates directories `/wedge` and `~/wedge`**. These are the only directories we touch outside the repository. To clean up the directories, you can simply run `rm -rf /wedge ~/wedge` or `build/deps.sh rm-oils-crap`. We plan to get rid of them, but we have not completed it yet.
+Note that this process **creates directories `/wedge` and `~/wedge`**. These are the only directories we touch outside the repository. To clean up the directories, you can simply run `rm -rf /wedge ~/wedge` or `build/deps.sh rm-oils-crap`.  (We plan to get rid of `/wedge`, because it requires root access, but we haven't done it yet)
 
 ### One-Time Setup of Custom Tools
 
