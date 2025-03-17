@@ -9,12 +9,15 @@ Related: [[Patterns and Anti-Patterns]]
 - OSH is the most bash-compatible shell, by a mile. 
 - YSH is for Python and JavaScript users who avoid shell. (the clean slate view)
   - *Shell should be more like the dynamic languages that won* (Python, JavaScript, Ruby, PHP, etc.)
-- Oils is a Small Tool That Unifies Shell, Python, Regex, JSON, and YAML
+- YSH is Shell+Python+Regex+JSON+YAML squished together
   - (the project expanded beyond shell -- data has to be fixed too)
 - Oils adds the **missing declarative part** to shell (via Hay, Ruby-like blocks)
+- Do you need 7 languages to make a distributed system?
+  * <https://lobste.rs/s/1kxvjz/from_languages_language_sets#c_8duyxw>
 - *The shitty language rehabilitation project*: Oils lets you make your "devops sludge" nicer, incrementally.  Old sludge: sh, make, awk, m4.  New cloud sludge: YAML, JSON, Go templates, etc.
 - Concept: Tables, Records, and Documents: TSV8, JSON8, and HTML
 - If we do a good job, everyone will be **equally unhappy**
+  - need an xkcd-like picture of language communities - https://xkcd.com/256/
 
 NOT done yet (we need escaping functions):
 
