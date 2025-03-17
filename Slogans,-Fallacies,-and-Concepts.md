@@ -11,7 +11,8 @@ Related: [[Patterns and Anti-Patterns]]
   - *Shell should be more like the dynamic languages that won* (Python, JavaScript, Ruby, PHP, etc.)
 - YSH is Shell+Python+Regex+JSON+YAML squished together
   - (the project expanded beyond shell -- data has to be fixed too)
-- Oils adds the **missing declarative part** to shell (via Hay, Ruby-like blocks)
+  - Oils adds the **missing declarative part** to shell (via Hay, Ruby-like blocks)
+- *The Ultimate Glue Language*
 - Do you need 7 languages to make a distributed system?
   * <https://lobste.rs/s/1kxvjz/from_languages_language_sets#c_8duyxw>
 - Oils lets you make your "devops sludge" nicer, incrementally.  Unix **sludge**: sh, awk, make, CMake, m4.  New cloud sludge: YAML, JSON, Go templates, etc.
