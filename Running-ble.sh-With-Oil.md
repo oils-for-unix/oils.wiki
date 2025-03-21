@@ -7,7 +7,7 @@ This is [issue #653](https://github.com/oilshell/oil/issues/653), in particular 
 - [ ] [Zulip](https://oilshell.zulipchat.com/#narrow/stream/121540-oil-discuss/topic/.5Creturn.200.20doesn't.20work) 49. BUG `\return 0` doesn't work (Refs: [#2228](https://github.com/oils-for-unix/oils/issues/2228))
 - [ ] [#1069](https://github.com/oils-for-unix/oils/issues/1069#issuecomment-2676227009) 52. BUG: `\builtin local v=1` fails (Refs: [Zulip](https://oilshell.zulipchat.com/#narrow/channel/121540-oil-discuss/topic/builtin.20local.20in.20eval.20doesn't.20work/near/448190466))
 - [ ] [#1069](https://github.com/oils-for-unix/oils/issues/1069#issuecomment-2676227009) 53. BUG: `a[1 + 1]=2`, etc. fails
-- [ ] [#1069](https://github.com/oils-for-unix/oils/issues/1069#issuecomment-2692687254) 56. BUG: `declare -p unset` does not print any error message
+- [x] [#1069](https://github.com/oils-for-unix/oils/issues/1069#issuecomment-2692687254) 56. BUG: `declare -p unset` does not print any error message
 - [ ] [#1069](https://github.com/oils-for-unix/oils/issues/1069#issuecomment-2692687254) 57. BUG: variable v is invisible after `IFS= eval 'local v=...'`
 
 ### Features Needed to Run Ble.sh
