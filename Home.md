@@ -48,6 +48,7 @@ More:
   - [[Using Zephyr ASDL]]
   - [[Implementing the Oil Expression Language]]
   - [[Fish Oil Brainstorming]]
+  - [[Running ble.sh With Oil]]
 - [[FAQ: Why Not Write Oil in X?]]
 - [[Oil Windows Port]]
 
