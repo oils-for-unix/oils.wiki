@@ -5,10 +5,7 @@ This is [issue #653](https://github.com/oilshell/oil/issues/653), in particular 
 ### Bugs Found by Running Ble.sh
 
 - [ ] [Zulip](https://oilshell.zulipchat.com/#narrow/stream/121540-oil-discuss/topic/.5Creturn.200.20doesn't.20work) 49. BUG `\return 0` doesn't work (Refs: [#2228](https://github.com/oils-for-unix/oils/issues/2228))
-- [ ] [#1069](https://github.com/oils-for-unix/oils/issues/1069#issuecomment-2676227009) 52. BUG: `\builtin local v=1` fails (Refs: [Zulip](https://oilshell.zulipchat.com/#narrow/channel/121540-oil-discuss/topic/builtin.20local.20in.20eval.20doesn't.20work/near/448190466))
 - [ ] [#1069](https://github.com/oils-for-unix/oils/issues/1069#issuecomment-2676227009) 53. BUG: `a[1 + 1]=2`, etc. fails
-- [x] [#1069](https://github.com/oils-for-unix/oils/issues/1069#issuecomment-2692687254) 56. BUG: `declare -p unset` does not print any error message
-- [ ] [#1069](https://github.com/oils-for-unix/oils/issues/1069#issuecomment-2692687254) 57. BUG: variable v is invisible after `IFS= eval 'local v=...'`
 
 ### Features Needed to Run Ble.sh
 
@@ -34,6 +31,9 @@ This is [issue #653](https://github.com/oilshell/oil/issues/653), in particular 
 
 ### Completed
 
+- [x] [#1069](https://github.com/oils-for-unix/oils/issues/1069#issuecomment-2676227009) 52. BUG: `\builtin local v=1` fails (Refs: [Zulip](https://oilshell.zulipchat.com/#narrow/channel/121540-oil-discuss/topic/builtin.20local.20in.20eval.20doesn't.20work/near/448190466))
+- [x] [#1069](https://github.com/oils-for-unix/oils/issues/1069#issuecomment-2692687254) 56. BUG: `declare -p unset` does not print any error message
+- [x] [#1069](https://github.com/oils-for-unix/oils/issues/1069#issuecomment-2692687254) 57. BUG: variable v is invisible after `IFS= eval 'local v=...'`
 - [x] [Zulip](https://oilshell.zulipchat.com/#narrow/stream/384942-language-design/topic/Other.20BashArray.2FBashAssoc.20compatibility.20issues.20-.20ble.2Esh) 45. NYI sparse array ([List of related pull requests](https://github.com/oils-for-unix/oils/pulls?q=is%3Apr+is%3Aclose+author%3Aakinomyoga+SparseArray))
 - [x] [#1069](https://github.com/oils-for-unix/oils/issues/1069#issuecomment-2676242763) 54. BUG: `shopt -u expand_aliases` fails and stops execution (fix [`24146f4b`](https://github.com/oils-for-unix/oils/commit/24146f4b0a223354c5f2e42e59cad00358ff82a5))
 - [x] [#1069](https://github.com/oils-for-unix/oils/issues/1069#issuecomment-2676695101) 55. BUG: 1.1 GB memory use with `eval_unsafe_arith` ([#2263](https://github.com/oils-for-unix/oils/issues/2263), Fix: [#2268](https://github.com/oils-for-unix/oils/pull/2268))
