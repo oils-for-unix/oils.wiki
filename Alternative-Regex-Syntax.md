@@ -6,7 +6,7 @@ Related: [[Alternative Shells]]
 
 ## Regex / Regular Language Projects
 
-### DSLs
+### Languages That Compile to Regex
 
 Little languages with their own syntax that compile to common regular expressions like POSIX or PCRE.
 
@@ -23,7 +23,7 @@ Little languages with their own syntax that compile to common regular expression
 
 ### Builders
 
-Libraries for creating regular expressions using their parent language.
+Libraries for creating regular expressions using the syntax of their parent language.
 
 - [Verbal Expressions](http://verbalexpressions.github.io/JSVerbalExpressions/) - *A JavaScript library that helps to construct difficult regular expressions*. [Also ported to many languages](https://github.com/VerbalExpressions).
 - [Rex](https://github.com/hedhyw/rex) - *Flexible regular expressions constructor for Golang.*
