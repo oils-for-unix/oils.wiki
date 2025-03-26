@@ -130,7 +130,7 @@ This is [issue #653](https://github.com/oilshell/oil/issues/653), in particular 
 
 </details>
 
-# Try out ble.sh with Oil
+# Try out ble.sh with OSH
 
 Currently, ble.sh does not fully work on Oil. Only a part can be run for testing purpose.
 
