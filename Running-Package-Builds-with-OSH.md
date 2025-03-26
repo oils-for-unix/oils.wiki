@@ -1,5 +1,5 @@
 
-This document describes issues and notes on running Oils as Shell replacement in package building (either as /bin/bash or /bin/sh)
+This document describes issues and notes on running OSH as Shell replacement in package building (either as /bin/bash or /bin/sh)
 
 ## Nixpkgs
 
