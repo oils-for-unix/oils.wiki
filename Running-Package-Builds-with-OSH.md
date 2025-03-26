@@ -24,7 +24,7 @@ ending in a syntax err instead of as nested subshells
    - Wontfix. [added to known differences](https://github.com/oils-for-unix/oils/commit/ed2e2ac0731158f32c346c0a7a6d28b36ca442db)
    - [ ] patch in oily-nixpkgs
 - [zulip](https://oilshell.zulipchat.com/#narrow/channel/307442-nix/topic/mpfr.20package.20build.20failure.20-.20DLT_OBJDIR) Bug with `IFS=\`
-   - [ ] TODO (apparently there is a fix with `check_ifs_backshlash_broken=:`
+   - [ ] TODO (fixed with `check_ifs_backshlash_broken=:`
 - [ ] [zulip](https://oilshell.zulipchat.com/#narrow/channel/307442-nix/topic/read.20-u.20FD) `read -u $FD` is not implemented (fix: `read <&$FD`)
 
 Related: [[Running ble.sh with OSH]]
