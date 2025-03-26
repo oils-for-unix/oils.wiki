@@ -174,3 +174,7 @@ Specify prompt (`-p`) and initial contents (`-i`):
 ```bash
 $ read -e -p '[\u@\h \W]\$ ' -i 'echo hello'
 ```
+
+
+Related: [[Running Package Builds with OSH]]
+
