@@ -4,7 +4,7 @@ This is [issue #653](https://github.com/oilshell/oil/issues/653), in particular 
 
 ### Bugs Found by Running Ble.sh
 
-- [ ] [Zulip](https://oilshell.zulipchat.com/#narrow/stream/121540-oil-discuss/topic/.5Creturn.200.20doesn't.20work) 49. BUG `\return 0` doesn't work (Refs: [#2228](https://github.com/oils-for-unix/oils/issues/2228))
+- [X] [Zulip](https://oilshell.zulipchat.com/#narrow/stream/121540-oil-discuss/topic/.5Creturn.200.20doesn't.20work) 49. BUG `\return 0` doesn't work (Refs: [#2228](https://github.com/oils-for-unix/oils/issues/2228))
 - [ ] [#1069](https://github.com/oils-for-unix/oils/issues/1069#issuecomment-2676227009) 53. BUG: `a[1 + 1]=2`, etc. fails
 
 ### Features Needed to Run Ble.sh
