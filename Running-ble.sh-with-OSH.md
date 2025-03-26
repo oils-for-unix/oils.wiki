@@ -1,5 +1,5 @@
 
-Related: [[How Interactive Shells Work]]
+Related: [[How Interactive Shells Work]] - <https://github.com/akinomyoga/ble.sh>
 
 This is [issue #653](https://github.com/oilshell/oil/issues/653), in particular [the list of tasks in this comment](https://github.com/oilshell/oil/issues/653#issuecomment-599227422).
 
