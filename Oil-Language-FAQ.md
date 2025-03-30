@@ -1,7 +1,7 @@
 
 This is an initial cut of FAQ based on [questions from lobste.rs](https://lobste.rs/s/9dcsmn/tour_oil_language#c_vdakjz).
 
-You may want to read [A Tour of the Oil Language](http://www.oilshell.org/release/latest/doc/oil-language-tour.html) **before** this FAQ.
+You may want to read [A Tour of YSH](https://oils.pub/release/latest/doc/ysh-tour.html) **before** this FAQ.
 
 
 
