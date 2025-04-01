@@ -132,7 +132,7 @@ Proprietary / non-open-source: Google's BCL
 - [G-Expressions](https://guix.gnu.org/manual/en/html_node/G_002dExpressions.html) in Guile Scheme are used by the [Guix](https://guix.gnu.org/) distro
 - [Ruby][] blocks in Vagrant, Rake, etc.
 - [Tcl][] commands can also be used to define data.
-  - [Data Definition and Code Generation in Tcl](https://trs.jpl.nasa.gov/bitstream/handle/2014/7660/03-1728.pdf) (2003, PDF)
+  - [Data Definition and Code Generation in Tcl](https://www.tcl-lang.org/community/tcl2004/Tcl2003papers/duquette.pdf) (2003, PDF)
 
 
 [Ruby]: https://www.ruby-lang.org/en/
