@@ -167,5 +167,7 @@ Some comments here: https://lobste.rs/s/s2remb/oil_is_being_implemented_middle_o
 
 - [Zulip: Implementation Language FAQ](https://oilshell.zulipchat.com/#narrow/stream/266575-blog-ideas/topic/Implementation.20Language.20FAQ).  (requires login).  Go, Rust, D, Nim, etc.
   - I may copy more links here as necessary
+- [Why Python 2?](https://www.oilshell.org/blog/2018/03/04.html#faq) (2018) Because our Unicode is UTF-8 based, like Go and Rust, not like Python 2 or 3.   Conceptually, it's similar to PyPy, which is also uses Python 2 as the basis for a metalanguage.
+
 
 
