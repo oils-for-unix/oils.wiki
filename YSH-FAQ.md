@@ -7,9 +7,7 @@ You may want to read [A Tour of YSH](https://oils.pub/release/latest/doc/ysh-tou
 
 ### What's the difference between YSH and nushell?
 
-One way to look at it is in this table:
-
-[Oils is Exterior-First > Survey of alternative shells](https://www.oilshell.org/blog/2023/06/ysh-design.html#survey-of-alternative-shells)
+One way to look at it is in this table: [Oils is Exterior-First > Survey of alternative shells](https://www.oilshell.org/blog/2023/06/ysh-design.html#survey-of-alternative-shells)
 
 That is, YSH is like OSH and `sh`: it's **"exterior"**.  That is, it's based on **operating system** processes and pipes.
 
