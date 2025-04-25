@@ -15,7 +15,10 @@ In contrast, PowerShell, nushell, and Elvish are **"interior"**: they have langu
 
 This affects how easy it is to write certain programs.
 
+It's a tradeoff, but for the scripts I write, "exterior" is generally more powerful because it's closer to the OS.  For Windows, the "interior" design might be more convenient, since Windows exposes functionality as shared libraries, which the PowerShell VM can access.  But PowerShell is still not "universal glue".
+
 I view "interior" designs as "one level up".  For example, you may use a shell script to glue together a PowerShell script and a nushell script!
+
 
 ## Design of the Syntax
 
