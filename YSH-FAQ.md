@@ -11,10 +11,11 @@ One way to look at it is in this table: [Oils is Exterior-First > Survey of alte
 
 That is, the design of YSH is what we call **"exterior"**,  like OSH and `sh`.  It's based on **operating system** processes and pipes.
 
-PowerShell, nushell, and Elvish are **"interior"**: they have language- or VM-specific notions of processes and pipes.  They can use the OS primitives, but it's not "primary".
+In contrast, PowerShell, nushell, and Elvish are **"interior"**: they have language- or VM-specific notions of processes and pipes.  They can use the OS primitives, but they are not the  "primary" mechanisms.
+
+This affects how easy it is to write certain programs.
 
 I view "interior" designs as "one level up".  For example, you may use a shell script to glue together a PowerShell script and a nushell script!
-
 
 ## Design of the Syntax
 
