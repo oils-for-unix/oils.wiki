@@ -10,6 +10,8 @@ Their contents are very **different**:
 - The git repo has **Python** source code.
 - The `oils-for-unix` tarballs have (generated) **C++** source code.  There is no Python.
 
+(If you don't want to compile the tarball, you may be able to find pre-built binaries in your package managers: [[Oils Deployments]].)
+
 
 ## FAQs
 
