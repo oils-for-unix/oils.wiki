@@ -9,6 +9,7 @@ The project is "Oils", and it contains OSH (compatible), YSH (new), and JSON-bas
 
 - [[Where To Send Feedback]]
 - [[Oils Deployments]]
+  - [[Oils Packaging Guidelines]]
 - OSH
   - [[Shell Programs That Run Under OSH]]
   - [[Using OSH as a Default Shell]]
