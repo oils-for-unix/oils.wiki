@@ -3,6 +3,19 @@ This is an initial cut of FAQ based on [questions from lobste.rs](https://lobste
 
 You may want to read [A Tour of YSH](https://oils.pub/release/latest/doc/ysh-tour.html) **before** this FAQ.
 
+## Comparisons
+
+### What's the difference between YSH and nushell?
+
+One way to look at it is in this table:
+
+[Oils is Exterior-First > Survey of alternative shells](https://www.oilshell.org/blog/2023/06/ysh-design.html#survey-of-alternative-shells)
+
+That is, YSH is like OSH and `sh`: it's **"exterior"**.  That is, it's based on **operating system** processes and pipes.
+
+PowerShell, nushell, and Elvish are **"interior"**: they have language- or VM-specific notions of processes and pipes.  They can use the OS primitives, but it's not "primary".
+
+I view "interior" designs as "one level up".  For example, you may use a shell script to glue together a PowerShell script and a nushell script!
 
 
 ## Design of the Syntax
@@ -39,9 +52,11 @@ The `!` inverts an exit code; while the `not` operator inverts a Python- / JS- l
 The `!` is only accepted in command mode; and `not` is only accepted in expression mode.
 
 
+
 ### More
 
 - [YSH Language Warts](https://oils.pub/release/latest/doc/warts.html)
 - [YSH Language FAQ](https://oils.pub/release/latest/doc/ysh-faq.html)
+
 
 
