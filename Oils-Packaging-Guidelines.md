@@ -15,9 +15,9 @@
 
 See <https://oils.pub/release/latest/doc/help-mirror.html>
 
-## Update as of version 0.29.0 (2025-04): `oil-$VERSION` tarball was renamed `oils-ref-$VERSION`
+## 2025-04 - Version 0.29.0 Update: The `oil-$VERSION` tarball was renamed `oils-ref-$VERSION`
 
-Because the recommended tarball is `oils-for-unix-$VERSION`.
+The recommended tarball is `oils-for-unix-$VERSION`, **not** `oil-$VERSION`
 
 Some people were using the old `oil` tarball, which is obsolete (as of 2024)
 
@@ -28,3 +28,4 @@ Some people were using the old `oil` tarball, which is obsolete (as of 2024)
 
 - [[Oils Deployments]]
 - [[Oils Packaging Tips]] - Add tips here!
+
