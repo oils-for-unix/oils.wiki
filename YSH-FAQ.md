@@ -9,7 +9,7 @@ You may want to read [A Tour of YSH](https://oils.pub/release/latest/doc/ysh-tou
 
 One way to look at it is in this table: [Oils is Exterior-First > Survey of alternative shells](https://www.oilshell.org/blog/2023/06/ysh-design.html#survey-of-alternative-shells)
 
-That is, YSH is like OSH and `sh`: it's **"exterior"**.  That is, it's based on **operating system** processes and pipes.
+That is, the design of YSH is what we call **"exterior"**,  like OSH and `sh`.  It's based on **operating system** processes and pipes.
 
 PowerShell, nushell, and Elvish are **"interior"**: they have language- or VM-specific notions of processes and pipes.  They can use the OS primitives, but it's not "primary".
 
