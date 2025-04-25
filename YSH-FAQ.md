@@ -25,13 +25,7 @@ It's an abstraction that can be thought of as **either** a "procedure" or "proce
 
 July 2021: The `func` construct will likely be built **on top of** `proc`, but it isn't done yet.
 
-### Why `d->key` rather than `d.key` ?
-
-I wanted to emphasize that the key may not exist.  I think the `d.key` syntax should be reserved for a more static record.
-
-Also, Python has a distinction between dict keys and object attributes.  (But JavaScript doesn't.)
-
-### What's the difference between `d->key` and `d['key']` ?
+### What's the difference between `d.key` and `d['key']` ?
 
 The former is syntactic sugar for the latter.  You could `d['key']` everywhere, and the program would still work.
 
@@ -44,12 +38,10 @@ The `!` inverts an exit code; while the `not` operator inverts a Python- / JS- l
 
 The `!` is only accepted in command mode; and `not` is only accepted in expression mode.
 
-### Why the colon in `read :x` and `json read :x` ?
-
-It's a "pseudo-sigil" that means "this variable is mutated" or "this variable is referenced".  It's optional but I think it makes the code easier to read.
 
 ### More
 
-- [Oil Language Warts](https://www.oilshell.org/release/latest/doc/warts.html)
-- <https://www.oilshell.org/release/latest/doc/oil-language-faq.html> (needs editing)
+- [YSH Language Warts](https://oils.pub/release/latest/doc/warts.html)
+- [YSH Language FAQ](https://oils.pub/release/latest/doc/ysh-faq.html)
+
 
