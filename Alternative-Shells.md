@@ -128,6 +128,7 @@ used to customize commands. Scripting is done in Python, by importing a module c
 
 [[Inferno mash shell|http://www.vitanuova.com/inferno/man/1/mash.html]] -- with [[builtin make functionality|http://www.vitanuova.com/inferno/man/1/mash-make.html]]
 
+[[Smoosh|https://github.com/mgree/smoosh]] -- Smoosh is a formalization of the POSIX shell standard.
 
 ## Distributed Shells
 
