@@ -21,4 +21,4 @@ The implementation is here, with some more notes in the README.
 https://github.com/oilshell/oil/tree/master/asdl
 
 
-For conceptual background, see [blog posts tagged #ASDL](http://www.oilshell.org/blog/tags.html?tag=ASDL#ASDL).
+For conceptual background, see [blog posts tagged #ASDL](http://www.oilshell.org/blog/tags.html?tag=ASDL#ASDL) or the [original Zephyr technical report](https://www.cs.princeton.edu/techreports/1997/554.pdf).
