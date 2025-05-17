@@ -50,6 +50,7 @@ More:
   - [[Implementing the Oil Expression Language]]
   - [[Fish Oil Brainstorming]]
   - [[Running ble.sh With Oil]]
+  - [[Running Package Builds with OSH]]
 - [[FAQ: Why Not Write Oil in X?]]
 - [[Oil Windows Port]]
 
