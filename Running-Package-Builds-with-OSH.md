@@ -35,6 +35,7 @@ ending in a syntax err instead of as nested subshells
 ### Bugs/incompatibilities with nixpkgs (closed means it's fixed. TODO means there is a workaround in place)
 
 - [x] [zulip](https://oilshell.zulipchat.com/#narrow/channel/502349-osh/topic/Perl.20package.20build.20failure.20-.20Nix/with/508274956)  [commit](https://github.com/oils-for-unix/oils/commit/5fce0cee993d1bf10307c2f261a1e49e728dd9da) Repro of nested `make` in different directory fails with `Directory not found` found in nixpkgs
+- [ ] [zulip](https://oilshell.zulipchat.com/#narrow/channel/502349-osh/topic/alpine.20build.20failures.20-.20.3Dword.20is.20not.20allowed/with/518837526) `=word` is a parsing error in OSH (should return `=word command not found` when executed - `shopt -s strict_eval` should be ysh only)
 
 Related: [[Running ble.sh with OSH]]
 
