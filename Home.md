@@ -88,7 +88,8 @@ Docs and Writing:
   * [[Structured Data Over Pipes]]
 - [[Interactive Shell]] -- Ideas about the interactive shell and possibly graphical shell.
   - [[Shell Autocompletion]]
-  - [[Headless Mode]] - new as of 2021/04!  A better, decoupled strategy for the interactive shell.
+  - [[Headless Mode]] (2021)
+  - [[Headless Shell Protocol]]
 - [[Distributed Shell]]
 - [[Config Dialect]]
 
