@@ -1,3 +1,5 @@
+(back: [[Interactive Shell]] / [[Headless Mode]])
+
 Some Zulip threads
 
 - [#shell-gui > Demo idea - Oils + nushell + new GUI terminal](https://oilshell.zulipchat.com/#narrow/channel/266977-shell-gui/topic/Demo.20idea.20-.20Oils.20.2B.20nushell.20.2B.20new.20GUI.20terminal/with/515204900)
