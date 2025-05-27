@@ -1,7 +1,18 @@
 Some Zulip threads
 
+- [#shell-gui > Demo idea - Oils + nushell + new GUI terminal](https://oilshell.zulipchat.com/#narrow/channel/266977-shell-gui/topic/Demo.20idea.20-.20Oils.20.2B.20nushell.20.2B.20new.20GUI.20terminal/with/515204900)
+
+## Demos
 
 - [#shell-gui > HSP proof-of-concept](https://oilshell.zulipchat.com/#narrow/channel/266977-shell-gui/topic/HSP.20proof-of-concept/with/519513132)
+
+### GUIs
+
+Vibe-coded with Claude:
+
+- [#shell-gui > Demo of Shell GUI with Copyable Blocks in PyQT](https://oilshell.zulipchat.com/#narrow/channel/266977-shell-gui/topic/Demo.20of.20Shell.20GUI.20with.20Copyable.20Blocks.20in.20PyQT/with/517869730)
+- [#shell-gui > Demo of embedded terminal on GUI in Linux](https://oilshell.zulipchat.com/#narrow/channel/266977-shell-gui/topic/Demo.20of.20embedded.20terminal.20on.20GUI.20in.20Linux/with/511980293)
+
 
 ## Design 
 
@@ -11,6 +22,7 @@ Some Zulip threads
 
 ### Features
 
+- [#shell-gui > RPC mechanism for completion, history, and more](https://oilshell.zulipchat.com/#narrow/channel/266977-shell-gui/topic/RPC.20mechanism.20for.20completion.2C.20history.2C.20and.20more/with/518883654)
 - [#shell-gui > HSP - REPLs within REPLs](https://oilshell.zulipchat.com/#narrow/channel/266977-shell-gui/topic/HSP.20-.20REPLs.20within.20REPLs/with/520231866)
 
 ## Case Study - Warp
