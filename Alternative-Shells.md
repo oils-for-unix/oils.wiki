@@ -96,7 +96,7 @@ used to customize commands. Scripting is done in Python, by importing a module c
 
 ## Active / New POSIX Shells
 
-[Brush](https://github.com/reubeno/brush) - *(Bo(u)rn(e) RUsty SHell) is a POSIX- and bash-compatible shell, implemented in Rust* ([Discussion](https://news.ycombinator.com/item?id=43908368))
+[Brush](https://github.com/reubeno/brush) - *(Bo(u)rn(e) RUsty SHell) is a POSIX- and bash-compatible shell, implemented in Rust* ([HN comments](https://news.ycombinator.com/item?id=43908368))
 
 [Gash](https://savannah.nongnu.org/projects/gash) -- Part of the Guix project.  *Gash is a POSIX-compatible shell written in Guile Scheme.  It provides both the shell interface, as well as a Guile library for parsing shell scripts. Gash is designed to bootstrap Bash as part of the Guix bootstrap process.  We are planning to develop Gash into a general-purpose shell and tool for building interfaces between Scheme and the shell.*
 
