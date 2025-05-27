@@ -4,7 +4,8 @@
 * Research for Oil: [[How Interactive Shells Work]]
 * [[Testing the Interactive Shell]] -- for Oil Releases
 * [[Alternative Shells]] -- a big list
-* [[Headless Mode]]
+* [[Headless Mode]] (2021)
+* [[Headless Shell Protocol]] (2025)
 
 ### Other Collections of Links
 
