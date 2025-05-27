@@ -25,7 +25,9 @@ Vibe-coded with Claude:
 - [#shell-gui > RPC mechanism for completion, history, and more](https://oilshell.zulipchat.com/#narrow/channel/266977-shell-gui/topic/RPC.20mechanism.20for.20completion.2C.20history.2C.20and.20more/with/518883654)
 - [#shell-gui > HSP - REPLs within REPLs](https://oilshell.zulipchat.com/#narrow/channel/266977-shell-gui/topic/HSP.20-.20REPLs.20within.20REPLs/with/520231866)
 
-## Case Study - Warp
+## Case Studies
+
+### Warp
 
 - [#shell-gui > bash code injected by Warp and Jetbrains terminals](https://oilshell.zulipchat.com/#narrow/channel/266977-shell-gui/topic/bash.20code.20injected.20by.20Warp.20and.20Jetbrains.20terminals/with/502101383)
   - [#shell-gui > Warp "generators" run in background, are killed periodically](https://oilshell.zulipchat.com/#narrow/channel/266977-shell-gui/topic/Warp.20.22generators.22.20run.20in.20background.2C.20are.20killed.20periodically/with/519217582)
