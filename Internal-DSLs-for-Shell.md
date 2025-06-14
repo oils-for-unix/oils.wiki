@@ -68,7 +68,7 @@ Every language seems to have an internal DSL for shell commands.  This approach 
 
 [xshell](https://docs.rs/xshell/0.1.8/xshell/) -- *xshell makes it easy to write cross-platform "bash" scripts in Rust*
 
-[Hypershell](https://contextgeneric.dev/blog/hypershell-release/) [lobste.rs](https://lobste.rs/s/1swikb/hypershell_type_level_dsl_for_shell) - *A Type-Level DSL for Shell-Scripting in Rust*
+[Hypershell](https://contextgeneric.dev/blog/hypershell-release/) ([lobste.rs](https://lobste.rs/s/1swikb/hypershell_type_level_dsl_for_shell)) - *A Type-Level DSL for Shell-Scripting in Rust*
 
 ### OCaml
 
