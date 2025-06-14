@@ -64,16 +64,22 @@ Every language seems to have an internal DSL for shell commands.  This approach 
 
 [[shh in Haskell|https://github.com/luke-clifton/shh/tree/master/shh]] -- *Enables convenient shell-like programming in Haskell. Also wraps GHCi (Haskell's REPL) to act as an alternative shell. The README also discusses other, similar, projects in Haskell*
 
+### Rust
 
-### Other Statically Typed Languages
+[xshell](https://docs.rs/xshell/0.1.8/xshell/) -- *xshell makes it easy to write cross-platform "bash" scripts in Rust*
 
-[[Ammonite-Ops in Scala|http://www.lihaoyi.com/Ammonite/#Ammonite-Ops]] -- *a library to make common filesystem operations in Scala as concise and easy-to-use as from the Bash shell*
+[Hypershell](https://contextgeneric.dev/blog/hypershell-release/) [lobste.rs](https://lobste.rs/s/1swikb/hypershell_type_level_dsl_for_shell) - *A Type-Level DSL for Shell-Scripting in Rust*
+
+### OCaml
 
 [[Caml-Shcaml: an OCaml Library for Unix Shell Programming|https://scholar.google.com/scholar?cluster=16784460611035264561&hl]]
 
 [[janestreet/shexp|https://github.com/janestreet/shexp]] -- *Shexp is composed of two parts: a library providing a process monad for shell scripting in OCaml as well as a simple s-expression based shell interpreter. Both provide good debugging support.*
 
-[xshell](https://docs.rs/xshell/0.1.8/xshell/) -- *xshell makes it easy to write cross-platform "bash" scripts in Rust*
+
+### Other Statically Typed Languages
+
+[[Ammonite-Ops in Scala|http://www.lihaoyi.com/Ammonite/#Ammonite-Ops]] -- *a library to make common filesystem operations in Scala as concise and easy-to-use as from the Bash shell*
 
 [Scripting With Go](https://bitfieldconsulting.com/golang/scripting) -- *script is a Go library for doing the kind of tasks that shell scripts are good at: reading files, executing subprocesses, counting lines, matching strings, and so on. The author liked the elegant and concise nature of well-crafted shell pipelines, but liked Go even more.*
 
