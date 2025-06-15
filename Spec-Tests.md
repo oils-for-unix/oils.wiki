@@ -4,6 +4,11 @@ Spec Tests are written with the [[sh_spec.py|https://github.com/oilshell/oil/blo
 
 They live in files like `spec/smoke.test.sh`, and can be run with shell functions `test/spec.sh smoke` (sorry they're in different dirs)
 
+They are published with each release, on the quality page: <https://oils.pub/release/latest/quality.html>
+
+They're also published at every commit, with our [[Soil]] CI.
+
+
 ### Quick Start
 
 Follow these steps in [[Contributing]]:
