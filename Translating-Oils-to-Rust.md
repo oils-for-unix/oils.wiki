@@ -28,6 +28,8 @@ Why create `liboils`?
 
 ## Oils vs. Bash-Compatible Shells
 
+* fast edit-run cycle - just start the Python interpreter (~50 ms)
+* precise location info and error messages
 * has YSH too
   * simple word evaluation
   * better handling
