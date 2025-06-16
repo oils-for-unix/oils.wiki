@@ -6,7 +6,7 @@
 - mycpp: classes with single inheritance should be easy
 - Garbage Collection
   - start out with Arena
-  - maybe do OHeap-like "data-oriented design" - [[Compact AST Structure]]
+  - maybe do OHeap-like "data-oriented design" - [[Compact AST Representation]]
 
 
 ## Related
