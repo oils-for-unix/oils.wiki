@@ -4,7 +4,7 @@
 Related;
 
 - [[Translating Oils to Rust]]
-- [[Rewriting YSH Only in Windows]]
+- [[Rewriting YSH Only in Rust]]
 
 2022
 ----
