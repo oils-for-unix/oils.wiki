@@ -57,7 +57,10 @@ More:
   - [[Running ble.sh With Oil]]
   - [[Running Package Builds with OSH]]
 - [[FAQ: Why Not Write Oil in X?]]
-- [[Oil Windows Port]]
+- Translation Projects
+  - [[Oil Windows Port]]
+  - [[Translating Oils to Rust]]
+  - [[Rewriting YSH Only in Rust]]
 
 
 Docs and Writing:
