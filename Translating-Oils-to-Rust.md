@@ -2,9 +2,11 @@
 
 Why create `liboils`?
 
-* Tools like `resholve` are built on top of the Oils AST (lossless syntax tree)
-* I want somebody to write an auto-formatter for YSH, and
-
+* Tools like `resholve` are built on top of the Oils AST (lossless syntax tree), in Python
+  * I'd like somebody to write an auto-formatter for YSH.
+  * A formatter based on OSH is also possible, though `shfmt` exists (in Go)
+* It would be nice to use something besides GNU readline
+  * nushell and brush use the [reedline](https://docs.rs/reedline/latest/reedline/) create (developed as part of nushell)
 
 ## Issues
 
