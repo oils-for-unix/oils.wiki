@@ -1,3 +1,11 @@
+## Why?
+
+Why create `liboils`?
+
+* Tools like `resholve` are built on top of the Oils AST (lossless syntax tree)
+* I want somebody to write an auto-formatter for YSH, and
+
+
 ## Issues
 
 - mycpp Modules
@@ -16,4 +24,13 @@
 [[Oils for Windows]]
 
 [[Rewriting YSH Only in Rust]]
+
+
+## Oils vs. Bash-Compatible Shells
+
+* has YSH too
+  * simple word evaluation
+  * better handling
+* less binary code than shells in Rust
+  * though we dynamically link GNU readline, so that is not a totally fair comparison
 
