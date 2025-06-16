@@ -13,7 +13,7 @@
 
 ## Related
 
-[[Oils on Windows]]
+[[Oils for Windows]]
 
 [[Rewriting YSH Only in Rust]]
 
