@@ -26,7 +26,12 @@ Why create `liboils`?
 [[Rewriting YSH Only in Rust]]
 
 
-## Oils vs. Bash-Compatible Shells
+## Oils vs. Other Bash-Compatible Shells
+
+As of 2025, the only bash-compatible shells I know of are Oils, `toysh`, `brush` and `sush`. 
+
+`brush` and `sush` are much more compatible than `toysh`, and both are written in Rust.
+
 
 * fast edit-run cycle - just start the Python interpreter (~50 ms)
 * precise location info and error messages
