@@ -18,6 +18,14 @@ That is, you could "simply" import entire compiler front ends and output protobu
 
 Note that finding patterns for syntax highlighting kind of "bleeds in" to the problem of finding patterns that indicate bugs and security issues.
 
+## Related Links 
+
+
+* [Three Algorithms for YSH Syntax Highlighting](https://codeberg.org/oils/oils.vim/src/branch/main/doc/algorithms.md)
+  * [lobste.rs comments](https://lobste.rs/s/n8gpfg/three_algorithms_for_ysh_syntax)
+* [Story About SublimeText](https://lobste.rs/s/fvxd9q/my_text_editor_is_not_open_source)
+  * comment: *[coarse semantic info] is a VERY interesting point in the IDE design space which is under explored by open source tools*
+
 
 ## Lightweight Implementations
 
