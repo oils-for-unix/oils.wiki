@@ -26,6 +26,14 @@ Note that finding patterns for syntax highlighting kind of "bleeds in" to the pr
 * [Story About SublimeText](https://lobste.rs/s/fvxd9q/my_text_editor_is_not_open_source)
   * comment: *[coarse semantic info] is a VERY interesting point in the IDE design space which is under explored by open source tools*
 
+More:
+
+```
+Ok parsing, great indexing: sublime text
+horrible parsing, bad indexing: tags
+good parsing, no indexing: any editor out there using tree sitter
+good parsing, good indexing: an area in the design space waiting to be occupied!
+```
 
 ## Lightweight Implementations
 
