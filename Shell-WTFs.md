@@ -86,6 +86,9 @@ Command Language
   - `FOO=$(ls /OOPS 2>/dev/null)` vs.
   - `FOO=$(ls /OOPS) 2>/dev/null`
   - assignment builtins can also have redirects
+- Prefix bindings on special builtins mean two differnt things
+  - e.g. `FOO=bar cd` and `FOO=bar eval` (special)
+  - and `exec` even appears to be a special case
 - Semicolon vs. newline can be significant !!!  Sometimes it doesn't behave the same as newlines.
   - Sometimes shells miss optimizations (`test/syscall`)
   - Bash's failglob behaves differently.  It aborts everything on the same line, even if there's a `;`.  But it doesn't abort across lines.
