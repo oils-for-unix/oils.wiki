@@ -56,6 +56,8 @@ test/spec-py.sh ysh-all  # run all YSH spec tests
 build/clean.sh  # remove files created by build/py.sh all
 ```
 
+Related: [[Spec Tests]]
+
 ## Static Checks
 
 ```
