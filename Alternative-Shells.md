@@ -61,7 +61,6 @@ used to customize commands. Scripting is done in Python, by importing a module c
 
 [[dgsh - Directed Graph Shell|https://www.spinellis.gr/sw/dgsh/]] -- A fork of bash which supports "multipipes" and blocks!
 
-
 [[Shill|http://shill.seas.harvard.edu/]] -- *Scripting with Least Privilege*.  Built on Racket, but it appears to be making its way from research into production?  The language looks more like JavaScript than a shell.
 
 [[execline|http://skarnet.org/software/execline/]] -- execline is a — _**non-interactive**_ — scripting language, like sh ; but its syntax is quite different from a traditional shell syntax. The `execlineb` program is meant to be used as an interpreter for a text file; the other commands are essentially useful inside an execlineb script.
@@ -74,29 +73,30 @@ used to customize commands. Scripting is done in Python, by importing a module c
 
 [Dune](https://github.com/adam-mcdaniel/dune) -- The successor to Atom, from the same author. Offers a few niche metaprogramming features such as quoting (borrowed from [Lisp](https://github.com/adam-mcdaniel/wisp)), operator overloading, and macros.
 
-[[modernish|https://github.com/modernish/modernish]] -- *Modernish is a library for shell script programming which provides features like safer variable and command expansion, new language constructs for loop iteration, and much more.*  I would describe it as an overhaul of shell, written in shell!  That is, it's more of a language than a library.  
+[[modernish|https://github.com/modernish/modernish]] -- *Modernish is a library for shell script programming which provides features like safer variable and command expansion, new language constructs for loop iteration, and much more.*  I would describe it as an overhaul of shell, written in shell!  That is, it's more of a language than a library.
 
+[Zrc](https://github.com/Edd12321/zrc) -- *Almost-EIAS:* A Tcl-inspired shell and scripting language written in C++ that supports Tcl features like custom keywords, functions with rich return values, lexical scoping and slightly more syntax than "regular" Tcl. It is very experimental, so syntax may change a lot in the future.
 
-[Zrc](https://github.com/Edd12321/zrc) - *Almost-EIAS:* A Tcl-inspired shell and scripting language written in C++ that supports Tcl features like custom keywords, functions with rich return values, lexical scoping and slightly more syntax than "regular" Tcl. It is very experimental, so syntax may change a lot in the future.
+[Janet Shell](https://janet-shell.org/) -- Interactive shell for system commands mixed with [Janet](https://janet-lang.org/), a Lisp-like language. Supports plugins. Last commit in January 2020
 
-[Janet Shell](https://janet-shell.org/) - Interactive shell for system commands mixed with [Janet](https://janet-lang.org/), a Lisp-like language. Supports plugins. Last commit in January 2020
-
-[Yori](http://www.malsmith.net/yori/) - Interactive shell patterned on CMD that's specific to Windows.  Enhancements are primarily to interactive scenarios.  Written in C, runs on ancient versions of Windows without requiring dependencies or installation.
+[Yori](http://www.malsmith.net/yori/) -- Interactive shell patterned on CMD that's specific to Windows.  Enhancements are primarily to interactive scenarios.  Written in C, runs on ancient versions of Windows without requiring dependencies or installation.
 
 [NYoSh](https://github.com/CampagneLaboratory/NYoSh) -- A shell implemented in jetbrains MPS. Paper: [Composable languages for bioinformatics: the NYoSh experiment](https://peerj.com/articles/241/)
+
+[[Hilbish|https://rosettea.github.io/Hilbish/]] ([Github](https://github.com/Rosettea/Hilbish)) -- Interactive shell that is configured and scripted in the Lua programming language.
 
 ## Translators / Transpilers
 
 [[Batsh|https://github.com/BYVoid/Batsh]] -- *A language that compiles to Bash and Windows Batch*.  Written in OCaml.  Not that active.  Looks a bit like JavaScript, i.e. not a shell-like syntax.
 
-[cotowali](https://github.com/cotowali/cotowali).  *A statically typed scripting language that transpile into POSIX sh*.  Written in V.  [Hacker News Thread](https://news.ycombinator.com/item?id=30802186).
+[cotowali](https://github.com/cotowali/cotowali) --  *A statically typed scripting language that transpile into POSIX sh*.  Written in V.  [Hacker News Thread](https://news.ycombinator.com/item?id=30802186).
 
-[powscript](https://github.com/coderofsalvation/powscript) - *transpiler written in bash: painless shellscript, indentbased, coffee for the shell*.  Big bash codebase!
+[powscript](https://github.com/coderofsalvation/powscript) -- *transpiler written in bash: painless shellscript, indentbased, coffee for the shell*.  Big bash codebase!
 
 
 ## Active / New POSIX Shells
 
-[Brush](https://github.com/reubeno/brush) - *(Bo(u)rn(e) RUsty SHell) is a POSIX- and bash-compatible shell, implemented in Rust* ([HN comments](https://news.ycombinator.com/item?id=43908368))
+[Brush](https://github.com/reubeno/brush) -- *(Bo(u)rn(e) RUsty SHell) is a POSIX- and bash-compatible shell, implemented in Rust* ([HN comments](https://news.ycombinator.com/item?id=43908368))
 
 [Gash](https://savannah.nongnu.org/projects/gash) -- Part of the Guix project.  *Gash is a POSIX-compatible shell written in Guile Scheme.  It provides both the shell interface, as well as a Guile library for parsing shell scripts. Gash is designed to bootstrap Bash as part of the Guix bootstrap process.  We are planning to develop Gash into a general-purpose shell and tool for building interfaces between Scheme and the shell.*
 
