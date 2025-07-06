@@ -17,6 +17,9 @@ See also:
   - JSON parsers
 - rustup.sh
 - The whole OSH release process, which is thousands of lines of our own shell scripts (dogfoods the strict modes)
+- `eval $(starship init bash)`
+  - but `checkwinsize` not implemented
+
 
 If you manage to run any scripts with OSH, edit this page!
 
