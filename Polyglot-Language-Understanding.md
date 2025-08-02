@@ -126,8 +126,6 @@ style issues and potential bugs.*
 
 ## More motivation
 
-- there are too many incomplete SQL formatters, supporting different dialects of SQL
+- 2025-08: There are too many incomplete SQL formatters, supporting different dialects of SQL
   - https://github.com/oils-for-unix/oils/commit/6cc219744cd573532c47f559d02d89cce498a8fb
-- [oil-dev](https://oilshell.zulipchat.com/#narrow/channel/121539-oil-dev)
->
-[Looking for sqlite auto-formatter](https://oilshell.zulipchat.com/#narrow/channel/121539-oil-dev/topic/Looking.20for.20sqlite.20auto-formatter/with/532465774)
+- [oil-dev](https://oilshell.zulipchat.com/#narrow/channel/121539-oil-dev) > [Looking for sqlite auto-formatter](https://oilshell.zulipchat.com/#narrow/channel/121539-oil-dev/topic/Looking.20for.20sqlite.20auto-formatter/with/532465774)
