@@ -10,7 +10,6 @@ This is [issue #653](https://github.com/oilshell/oil/issues/653), in particular 
 
 ### Features Needed to Run Ble.sh
 
-- [ ] `bind -x` to get user input.  Can we do something simpler/better at first?
 - [ ] [#647](https://github.com/oilshell/oil/issues/647) NYI: `declare -p`, etc.
   - [x] `declare`, `declare -p`  ([#671](https://github.com/oilshell/oil/issues/671))
   - [ ] `declare -f`, `type function` ★
@@ -31,7 +30,7 @@ This is [issue #653](https://github.com/oilshell/oil/issues/653), in particular 
 - [ ] [#653](https://github.com/oilshell/oil/issues/653#issuecomment-611830373) 35. COMPAT: Oil session closed by `exec non-existent-command`
 
 ### Completed
-
+- [x] [#2197](https://github.com/oils-for-unix/oils/pull/2197), [#2299](https://github.com/oils-for-unix/oils/pull/2299), [#2306](https://github.com/oils-for-unix/oils/pull/2306) `bind -x` to get user input. 
 - [x] [#1069](https://github.com/oils-for-unix/oils/issues/1069#issuecomment-2676227009) 52. BUG: `\builtin local v=1` fails (Refs: [Zulip](https://oilshell.zulipchat.com/#narrow/channel/121540-oil-discuss/topic/builtin.20local.20in.20eval.20doesn't.20work/near/448190466))
 - [x] [#1069](https://github.com/oils-for-unix/oils/issues/1069#issuecomment-2692687254) 56. BUG: `declare -p unset` does not print any error message
 - [x] [#1069](https://github.com/oils-for-unix/oils/issues/1069#issuecomment-2692687254) 57. BUG: variable v is invisible after `IFS= eval 'local v=...'`
