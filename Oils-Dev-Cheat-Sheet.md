@@ -167,6 +167,22 @@ rm _test/tasks/test/length.py.task.txt
 ninja _test/tasks/test/length.py.task.txt
 ```
 
+## Updating Docs
+
+```
+build/doc.sh split-and-render doc/json.md  # create HTML
+
+build/doc.sh split-and-render doc/ref/chap-errors.md '' ../../web   # quirk: must pass relative URL
+
+build/doc.sh run-code-in-doc ref/chap-type-method  # check whether the code is valid
+
+build/doc.sh run-code-all  # check that all code is valid
+
+build/doc.sh all-ref       # create HTML for all of doc/ref
+build/doc.sh all-markdown
+
+```
+
 ## Wedges
 
 Wedges are used for dependencies in two places
