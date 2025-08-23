@@ -1,8 +1,5 @@
 Back to [[Interactive Shell]]
 
-## Tips
-
-- Use `push-registers { foo }` to avoid clobbering `$?`, `BASH_REMATCH`, and other registers (VM globals).
 
 ## Resources
 
@@ -15,6 +12,11 @@ Back to [[Interactive Shell]]
   - descriptor passing would be nice.  Uses LD_PRELOAD to trick bash into thinking it's running
     from a terminal.
 - `#shell-gui` on Zulip has many discussions: https://oilshell.zulipchat.com/#narrow/stream/266977-shell-gui
+
+## Tips
+
+- Use `push-registers { foo }` to avoid clobbering `$?`, `BASH_REMATCH`, and other registers (VM globals).
+
 
 ## TODO
 
