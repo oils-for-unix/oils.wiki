@@ -5,7 +5,7 @@ Oils has a headless mode with `osh --headless`, which uses the "FANOS" protocol 
 Slogans:
 
 - Let's **divorce the shell and the terminal**
-  - a **language-oriented** UI is not the same thing as a terminal-oriented UI
+  - shell is a **language-oriented** UI, but that is not the same thing as a **terminal-oriented** UI
 - A shell GUI should **have** a terminal; it shouldn't **be** a terminal
 
 
