@@ -21,6 +21,11 @@ Slogans:
 - `#shell-gui` on Zulip has many discussions: https://oilshell.zulipchat.com/#narrow/stream/266977-shell-gui
 - *Shell as an Engine for a GUI or TUI*: https://github.com/oilshell/oil/issues/738
 
+### Code
+
+- C library (~200 lines): <https://github.com/oils-for-unix/oils/blob/master/cpp/fanos_shared.c>
+- Pure Python 3 library (~100 lines): <https://github.com/oils-for-unix/oils/blob/master/client/py_fanos.py>
+
 
 ## Tips
 
