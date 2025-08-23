@@ -2,7 +2,7 @@ Back to [[Interactive Shell]]
 
 Oils has a headless mode with `osh --headless`, which is meant to divorce the shell and the terminal.  You should be able to interact with a shell through a **GUI**, rather than a terminal.
 
-It uses the "FANOS" protocol we invented, which is **~300 lines** of C or ~200 lines of Python.  FANOS stands for "file descriptors and netstrings over sockets".
+It uses the "FANOS" protocol we invented, which is **~200 lines** of C or **~100** lines of Python.  FANOS stands for "file descriptors and netstrings over sockets".
 
 Slogans:
 
