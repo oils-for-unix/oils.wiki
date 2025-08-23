@@ -16,7 +16,7 @@ The shell is a
 - [Blog Posts tagged #headless](https://www.oilshell.org/blog/tags.html?tag=headless#headless)
   - [Interactive Shell Screenshots](https://www.oilshell.org/blog/2023/12/screencasts.html#headless-protocol-oils-web_shell) - the post with a **screenshot** that I show as a demo.  In the web UI, shell input/output is **rendered separately** from child process input/output
   - [Oil's Headless Mode Should Be Useful for UI Research](https://www.oilshell.org/blog/2021/06/hotos-shell-panel.html#oils-headless-mode-should-be-useful-for-ui-research) (Notes on the HotOS Unix Shell Panel)
-- https://oils.pub/release/latest/doc/headless.html
+- Docs in the Oils Repo: <https://oils.pub/release/latest/doc/headless.html>
 - *Shell as an Engine for a GUI or TUI*: https://github.com/oilshell/oil/issues/738
 - web_shell prototype: https://github.com/subhav/web_shell/blob/master/command_server.sh
   - descriptor passing would be nice.  Uses LD_PRELOAD to trick bash into thinking it's running
