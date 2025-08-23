@@ -15,9 +15,6 @@ Slogans:
   - [Interactive Shell Screenshots](https://www.oilshell.org/blog/2023/12/screencasts.html#headless-protocol-oils-web_shell) - the post with a **screenshot** that I show as a demo.  In the web UI, shell input/output is **rendered separately** from child process input/output
   - [Oil's Headless Mode Should Be Useful for UI Research](https://www.oilshell.org/blog/2021/06/hotos-shell-panel.html#oils-headless-mode-should-be-useful-for-ui-research) (Notes on the HotOS Unix Shell Panel)
 - Docs in the Oils Repo: <https://oils.pub/release/latest/doc/headless.html>
-- web_shell prototype: https://github.com/subhav/web_shell/blob/master/command_server.sh
-  - descriptor passing would be nice.  Uses LD_PRELOAD to trick bash into thinking it's running
-    from a terminal.
 - `#shell-gui` on Zulip has many discussions: https://oilshell.zulipchat.com/#narrow/stream/266977-shell-gui
 - *Shell as an Engine for a GUI or TUI*: https://github.com/oilshell/oil/issues/738
 
@@ -38,4 +35,14 @@ Slogans:
 - command line option `--source` (global) (or should it be `--use` (namespaced) ?)
 - Document "registers" ?
 - More docs on how to implement a headless client.  Join `#shell-gui` on Zulip for discussion!
+
+
+## Other
+
+This is a non-FANOS interface:
+
+- web_shell prototype: https://github.com/subhav/web_shell/blob/master/command_server.sh
+  - descriptor passing would be nice.  Uses LD_PRELOAD to trick bash into thinking it's running
+    from a terminal.
+
 
