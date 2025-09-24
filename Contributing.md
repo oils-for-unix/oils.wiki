@@ -113,7 +113,7 @@ See [[Spec Tests]] for details.
 
 ### Cheat Sheet
 
-See [[Oil Dev Cheat Sheet]] for a summary of the commands above.
+See [[Oils Dev Cheat Sheet]] for a summary of the commands above.
 
 And tips on running more tests and benchmarks.
 
