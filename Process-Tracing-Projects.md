@@ -39,11 +39,12 @@ Note: I haven't tried most of these projects; I use the more basic mechanisms at
 ## Comments on This Page With More Projects
 
 - <https://lobste.rs/s/uarqvg/process_tracing_projects>
-
+- <https://news.ycombinator.com/item?id=45388380> - no comments yet
 
 ## Related
 
 - [[Process Tracing Tips and Tools]]
 - [[Surveys and Comparisons]]
+
 
 
