@@ -1,3 +1,7 @@
+This page is **editable**!  Feel free to add similar projects, with good descriptions
+
+Note: I haven't tried most of these projects; I use the more basic mechanisms at [[Process Tracing Tips and Tools]]
+
 ## Projects
 
 - [Traceboot: Precise and lightweight tracing for boot and shell scripts](https://codeberg.org/SpecialSnowflake/traceboot)
