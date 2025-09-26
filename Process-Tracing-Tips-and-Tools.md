@@ -7,15 +7,15 @@ These techniques do NOT require recompilation, debug symbols, or source code mod
 
 ### Single Process Tracing
 
-- Shell interpreter tracing with `set -x` aka `set -o xtrace`
+- Shell interpreter tracing with `set -x` aka `set -o xtrace` - show shell statements executed
   - Example from Andy: I used this to discover that autotool configure scripts call `rm` and `cat` commonly, and then we implemented `builtin rm` and `builtin cat`
 
-- `strace myprog` 
+- `strace myprog` - show syscalls
   - the `-e` flag filters by syscall
   - the `-c` flag creates a histogram of syscalls
   - Samuel used this for the `$PWD` bug
 
-- `ltrace myprog`
+- `ltrace myprog` - show `libc` calls
   - has an `-e` flag
   - Example from Andy: I used this to debug `setlocale()` calls in bash versus OSH
 
