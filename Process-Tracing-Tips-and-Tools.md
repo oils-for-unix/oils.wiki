@@ -9,7 +9,6 @@ e.g. `busybox ash` on an Alpine machine, for reducing bugs from `regtest/aports`
   - Note: bash also has an `XTRACE_FD=` env var to send all the traces to the same place; I don't think OSH has this yet
 
 - `strace myprog` - show syscalls
-  - the `-e` flag filters by syscall
   - the `-c` flag creates a histogram of syscalls
   - `-f` to follow sub processes
   - `-v` to not abbreviate
