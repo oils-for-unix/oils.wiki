@@ -9,6 +9,8 @@
   - <https://news.ycombinator.com/item?id=40297043>
   - *It's useful for debugging build systems, understanding what shell scripts actually do, figuring out what programs does a proprietary software run, etc.*
   - Comments from `abathur` on `resholve` (built with Oils)
+- [Show HN: Timep – A next-gen profiler and flamegraph-generator for bash code](https://github.com/jkool702/timep) 
+  - <https://news.ycombinator.com/item?id=45010461>
 
 
 
