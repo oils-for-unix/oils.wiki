@@ -1,6 +1,6 @@
 ## Tracing Processes You Don't Control
 
-e.g. `busybox ash` on an Alpine machine
+e.g. `busybox ash` on an Alpine machine, for reducing bugs from `regtest/aports`
 
 These techniques do NOT require recompilation, debug symbols, or source code modification
 
