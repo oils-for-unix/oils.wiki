@@ -20,7 +20,7 @@ e.g. `busybox ash` on an Alpine machine, for reducing bugs from `regtest/aports`
   - Example from Andy: I used this to debug `setlocale()` calls in bash versus OSH
 
 
-## Debugging / Tracing Processes You Can Modify
+## Tracing or Debugging Processes You Can Modify
 
 ### Require Symbols / Recompilation
 
