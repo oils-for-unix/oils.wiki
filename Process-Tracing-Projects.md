@@ -11,6 +11,8 @@
   - Comments from `abathur` on `resholve` (built with Oils)
 - [Show HN: Timep – A next-gen profiler and flamegraph-generator for bash code](https://github.com/jkool702/timep) 
   - <https://news.ycombinator.com/item?id=45010461>
+  - this relies on fragile bash mechanisms; maybe OSH can do better - *with profiling there's a bunch of errors but overall it's ~300x slower https://i.imgur.com/qif7Qp3.png so i'm sceptical on all the efficiency claims*
+
 
 
 
