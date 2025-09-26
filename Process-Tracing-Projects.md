@@ -4,6 +4,7 @@
   - <https://lobste.rs/s/fl7ly9/traceboot_precise_lightweight_tracing>
   - *Bootchart but lighter and more precise.* - I remember this bootchart Debian project from many years ago?
   - *Relies on ftrace events to monitor everything needed while incurring a very low overhead. It has a microsecond-precision and doesn't affect the workload being measured by more than a few percents.*
+  - Screenshots with Perfetto (Google Chrome tracing UI)
 
 ## Cool Demo with Linux kernel netlink interface
 
