@@ -46,6 +46,6 @@ These techniques do NOT require recompilation, debug symbols, or source code mod
 ## Related
 
 - [[Process Tracing Projects]]
-- [[How Debuggers Work]]
+- [[Implementing Debuggers]]
 
 
