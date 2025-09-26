@@ -1,8 +1,6 @@
 ## Tracing Processes You Don't Control
 
-e.g. `busybox ash` on an Alpine machine, for reducing bugs from `regtest/aports`
-
-These techniques do NOT require recompilation, debug symbols, or source code modification
+e.g. `busybox ash` on an Alpine machine, for reducing bugs from `regtest/aports`.   These techniques do NOT require recompilation, debug symbols, or source code modification
 
 
 - Shell interpreter tracing with `set -x` aka `set -o xtrace` - show shell statements executed
@@ -15,18 +13,11 @@ These techniques do NOT require recompilation, debug symbols, or source code mod
   - the `-e` flag filters by syscall
   - the `-c` flag creates a histogram of syscalls
   - Samuel used this for the `$PWD` bug
+  - **multi-process tracing** with `strace -ff -o prefix` - follow forks, creates `prefix.$PID` files
 
 - `ltrace myprog` - show `libc` calls
   - has an `-e` flag
   - Example from Andy: I used this to debug `setlocale()` calls in bash versus OSH
-
-
-
-### Multi Process Tracing
-
-
-
-- `strace -ff -o prefix` - follow forks, creates `prefix.$PID` files
 
 
 ## Debugging / Tracing Processes You Can Modify
