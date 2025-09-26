@@ -27,10 +27,11 @@
 
 ### Require Symbols / Recompilation
 
-- `gdb`
-- We are using
+* `gdb`
+* We are using `uftrace` - user space function tracing
+  * it traces all function call entry and exit, by putting probes in the code
 
-### Require instrumentations
+### Require Source Code Instrumentation
 
 - `systemtap` - we have `DTRACE_PROBE()` calls in the Oils C++ source code
 
