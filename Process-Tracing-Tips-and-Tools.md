@@ -30,7 +30,7 @@ These techniques do NOT require recompilation, debug symbols, or source code mod
 - `strace -ff -o prefix` - follow forks, creates `prefix.$PID` files
 
 
-## Debugging Tools 
+## Debugging / Tracing Processes You Can Modify
 
 ### Require Symbols / Recompilation
 
