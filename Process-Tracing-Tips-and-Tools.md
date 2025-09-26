@@ -34,7 +34,8 @@ These techniques do NOT require recompilation, debug symbols, or source code mod
 
 ### Require Symbols / Recompilation
 
-* `gdb`
+* `gdb --args myprog --flag`
+* ASAN gives nicer stack traces
 * We are using `uftrace` - user space function tracing
   * it traces all function call entry and exit, by putting probes in the code
 
