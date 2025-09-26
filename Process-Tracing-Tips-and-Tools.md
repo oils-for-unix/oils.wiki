@@ -5,10 +5,11 @@ e.g. `busybox ash` on an Alpine machine, for reducing bugs from `regtest/aports`
 These techniques do NOT require recompilation, debug symbols, or source code modification
 
 
-### Single Process Tracing
-
 - Shell interpreter tracing with `set -x` aka `set -o xtrace` - show shell statements executed
   - Example from Andy: I used this to discover that autotool configure scripts call `rm` and `cat` commonly, and then we implemented `builtin rm` and `builtin cat`
+  - **multi-process tracing** with `set -x; export SHELLOPTS` - bash and OSH have a feature where you can `export SHELLOPTS` to `set -x` on all child processes
+  - Note: bash also has an `XTRACE_FD=` env var to send all the traces to the same place; I don't think OSH has this yet
+
 
 - `strace myprog` - show syscalls
   - the `-e` flag filters by syscall
@@ -23,8 +24,6 @@ These techniques do NOT require recompilation, debug symbols, or source code mod
 
 ### Multi Process Tracing
 
-- shell tracing with `set -x; export SHELLOPTS` - bash and OSH have a feature where you can `export SHELLOPTS` to make all processes trace
-  * Note: bash also has an `XTRACE_FD=` env var to send all the traces to the same place; I don't think OSH has this yet
 
 
 - `strace -ff -o prefix` - follow forks, creates `prefix.$PID` files
