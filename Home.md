@@ -46,6 +46,7 @@ More:
   - [[Where Contributors Have Problems]]
   - OLD: [[Developing Oil With Nix]]
 - [[Where Contributors Have Problems]]
+  - [[Process Tracing Tips and Tools]]
 - [[Soil]]
 - [[Git Tips|GitTips]] -- Patterns for using Git on this project.
 - [[Testing the Interactive Shell]] -- a bunch of manual test cases
