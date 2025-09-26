@@ -8,6 +8,7 @@
 - [Show HN: Tracexec – TUI for tracing execve and pre-exec behavior](https://github.com/kxxt/tracexec)
   - <https://news.ycombinator.com/item?id=40297043>
   - *It's useful for debugging build systems, understanding what shell scripts actually do, figuring out what programs does a proprietary software run, etc.*
+  - Comments from `abathur` on `resholve` (built with Oils)
 
 
 
