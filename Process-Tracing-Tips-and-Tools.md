@@ -6,6 +6,7 @@
 - `strace myprog` 
   - the `-e` flag filters by syscall
   - the `-c` flag creates a histogram of syscalls
+  - Samuel used this for the `$PWD` bug
 
 - `ltrace myprog`
   - has an `-e` flag
