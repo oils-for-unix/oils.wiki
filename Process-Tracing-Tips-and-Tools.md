@@ -23,14 +23,16 @@
 - `strace -ff -o prefix` - follow forks, creates `prefix.$PID` files
 
 
-## Debugging Tools That Require Symbols / Recompilation
+## Debugging Tools 
+
+### Require Symbols / Recompilation
 
 - `gdb`
 - We are using
 
-### Require probes
+### Require instrumentations
 
-- systemtap
+- `systemtap` - we have `DTRACE_PROBE()` calls in the Oils C++ source code
 
 ## Related
 
