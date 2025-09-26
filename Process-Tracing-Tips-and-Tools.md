@@ -23,6 +23,14 @@
 - `strace -ff -o prefix` - follow forks, creates `prefix.$PID` files
 
 
+## Debugging Tools That Require Symbols / Recompilation
+
+- `gdb`
+- We are using
+
+### Require probes
+
+- systemtap
 
 ## Related
 
