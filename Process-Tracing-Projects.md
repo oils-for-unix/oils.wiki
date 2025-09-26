@@ -6,6 +6,11 @@
   - *Relies on ftrace events to monitor everything needed while incurring a very low overhead. It has a microsecond-precision and doesn't affect the workload being measured by more than a few percents.*
   - Screenshots with Perfetto (Google Chrome tracing UI)
 
+
+- [Show HN: Tracexec – TUI for tracing execve and pre-exec behavior](https://github.com/kxxt/tracexec)
+  - <https://news.ycombinator.com/item?id=40297043>
+
+
 ## Cool Demo with Linux kernel netlink interface
 
 - [Exploring Linux command-line space time
