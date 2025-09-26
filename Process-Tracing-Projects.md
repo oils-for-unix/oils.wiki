@@ -36,6 +36,10 @@ Note: I haven't tried most of these projects; I use the more basic mechanisms at
   - <https://lobste.rs/s/zo4nto/snooping_on_slow_builds_using_syscalls>
 
 
+## Comments on This Page With More Projects
+
+- <https://lobste.rs/s/uarqvg/process_tracing_projects>
+
 
 ## Related
 
