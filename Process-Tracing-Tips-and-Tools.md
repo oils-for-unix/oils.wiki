@@ -17,6 +17,8 @@
 ## Multi Process Tracing
 
 - shell tracing with `set -x; export SHELLOPTS` - bash and OSH have a feature where you can `export SHELLOPTS` to make all processes trace
+  * Note: bash also has an `XTRACE_FD=` env var to send all the traces to the same place; I don't think OSH has this yet
+
 
 - `strace -ff -o prefix` - follow forks, creates `prefix.$PID` files
 
@@ -25,3 +27,4 @@
 ## Related
 
 [[Process Tracing Projects]]
+
