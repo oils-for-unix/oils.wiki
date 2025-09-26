@@ -8,10 +8,14 @@ e.g. `busybox ash` on an Alpine machine, for reducing bugs from `regtest/aports`
   - **multi-process tracing** with `set -x; export SHELLOPTS` - bash and OSH have a feature where you can `export SHELLOPTS` to `set -x` on all child processes
   - Note: bash also has an `XTRACE_FD=` env var to send all the traces to the same place; I don't think OSH has this yet
 
-
 - `strace myprog` - show syscalls
   - the `-e` flag filters by syscall
   - the `-c` flag creates a histogram of syscalls
+  - `-f` to follow sub processes
+  - `-v` to not abbreviate
+  - `-s 1000` to abbreviate strings only after 1000 characters (needs to be in addition to `-v`
+  - it can be helpful to use `-f -o FILE` and then start replacing the PIDs with a human name in the file to analyze e.g. races
+  - use something like `-e t=chdir,file,read,write`, to limit the shown syscalls (e.g. `memory` is usually irrelevant)
   - Samuel used this for the `$PWD` bug
   - **multi-process tracing** with `strace -ff -o prefix` - follow forks, creates `prefix.$PID` files
 
