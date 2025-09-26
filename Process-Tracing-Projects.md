@@ -5,10 +5,10 @@
   - *Bootchart but lighter and more precise.* - I remember this bootchart Debian project from many years ago?
   - *Relies on ftrace events to monitor everything needed while incurring a very low overhead. It has a microsecond-precision and doesn't affect the workload being measured by more than a few percents.*
   - Screenshots with Perfetto (Google Chrome tracing UI)
-
-
 - [Show HN: Tracexec – TUI for tracing execve and pre-exec behavior](https://github.com/kxxt/tracexec)
   - <https://news.ycombinator.com/item?id=40297043>
+  - *It's useful for debugging build systems, understanding what shell scripts actually do, figuring out what programs does a proprietary software run, etc.*
+
 
 
 ## Cool Demo with Linux kernel netlink interface
