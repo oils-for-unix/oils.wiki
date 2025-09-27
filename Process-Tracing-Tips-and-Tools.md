@@ -40,7 +40,7 @@ e.g. `busybox ash` on an Alpine machine, for reducing bugs from `regtest/aports`
 
 - [[Process Tracing Projects]]
 - [[Implementing Debuggers]]
-- [[Tips on Reducing Bugs to Small Test Cases]]
+- [[Tips on Reducing Bugs to Small Test Cases]] - for `regtest/aports`
 
 
 
