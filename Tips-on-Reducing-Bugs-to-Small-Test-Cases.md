@@ -1,16 +1,20 @@
 How can we find bugs more efficiently with `regtest/aports`?  
 
+This page is **editable**.  Please add tips!
+
+## Links
+
 - [[Process Tracing Tips and Tools]]
 - Markdown doc in the repo: [regtest/aports.md](https://github.com/oils-for-unix/oils/blob/master/regtest/aports.md)
   - TODO: maybe we should move that doc to this wiki page
 
-## Top Level Commands
+## Command to Reproduce an Individual Package Failure
 
 This is documented in `regtest/aports-run.sh`
 
 Build package with overlayfs:
 
-    regtest/aports-run.sh build-package-overlayfs osh-as-sh userspace-rcu
+    regtest/aports-run.sh build-package-overlayfs osh-as-sh userspace-rcu  # can also pass 'baseline'
 
 Add the INTERACTIVE=1 flag to drop into a shell:
 
