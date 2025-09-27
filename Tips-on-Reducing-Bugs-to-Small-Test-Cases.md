@@ -17,7 +17,7 @@ Add the INTERACTIVE=1 flag to drop into a shell:
     INTERACTIVE=1 regtest/aports-run.sh build-package-overlayfs osh-as-sh userspace-rcu
 
 
-## Sometimes You Have to Look in a Log File
+## Sometimes You Have to Find a Log File Where the Real Errors Are
 
 e.g for `userspace-rcu`, we get this failure:
 
