@@ -9,13 +9,13 @@ e.g. `busybox ash` on an Alpine machine, for reducing bugs from `regtest/aports`
   - Note: bash also has an `XTRACE_FD=` env var to send all the traces to the same place; I don't think OSH has this yet
 
 - `strace myprog` - show syscalls
-  - the `-c` flag creates a histogram of syscalls
-  - `-f` to follow sub processes
+  - Samuel used this for the `$PWD` bug
+  - It can be helpful to use `-f -o FILE` and then start replacing the PIDs with a human name in the file to analyze e.g. races
+  - use something like `-e t=chdir,file,read,write`, to limit the shown syscalls (e.g. `memory` is usually irrelevant)
   - `-v` to not abbreviate
   - `-s 1000` to abbreviate strings only after 1000 characters (needs to be in addition to `-v`
-  - it can be helpful to use `-f -o FILE` and then start replacing the PIDs with a human name in the file to analyze e.g. races
-  - use something like `-e t=chdir,file,read,write`, to limit the shown syscalls (e.g. `memory` is usually irrelevant)
-  - Samuel used this for the `$PWD` bug
+  - the `-c` flag creates a histogram of syscalls
+  - the `-f` flag follows child processes
   - **multi-process tracing** with `strace -ff -o prefix` - follow forks, creates `prefix.$PID` files
 
 - `ltrace myprog` - show `libc` calls
@@ -40,5 +40,7 @@ e.g. `busybox ash` on an Alpine machine, for reducing bugs from `regtest/aports`
 
 - [[Process Tracing Projects]]
 - [[Implementing Debuggers]]
+- [[Tips on Reducing Bugs to Small Test Cases]]
+
 
 
