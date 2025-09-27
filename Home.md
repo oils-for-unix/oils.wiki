@@ -46,27 +46,33 @@ More:
   - [[Where Contributors Have Problems]]
   - OLD: [[Developing Oil With Nix]]
 - [[Where Contributors Have Problems]]
+- Tips
   - [[Process Tracing Tips and Tools]]
-- [[Soil]]
-- [[Git Tips|GitTips]] -- Patterns for using Git on this project.
+  - [[Tips on Reducing Bugs to Small Test Cases]]
+  - [[Git Tips|GitTips]] -- Patterns for using Git on this project.
+- [[Soil]] our CI
 - [[Testing the Interactive Shell]] -- a bunch of manual test cases
 - [[Debugging Completion Scripts]] -- the useful `--debug-file` flag!
-- Collaborations
-  - [[Using Zephyr ASDL]]
-  - [[Implementing the Oil Expression Language]]
-  - [[Fish Oil Brainstorming]]
-  - [[Running ble.sh With Oil]]
-  - [[Running Package Builds with OSH]]
+
+### Collaborations
+
+- [[Using Zephyr ASDL]]
+- [[Implementing the Oil Expression Language]]
+- [[Fish Oil Brainstorming]]
+- [[Running ble.sh With Oil]]
+- [[Running Package Builds with OSH]]
+
+### More
+
 - [[FAQ: Why Not Write Oil in X?]]
 - Oils Everywhere
   - [[Oil for Windows]]
   - [[Translating Oils to Rust]]
   - [[Rewriting YSH Only in Rust]]
 
+### Docs and Writing:
 
-Docs and Writing:
-
-- #oil-documentation on Zulip
+- `#documentation` channel on Zulip
 - [[Documentation Strategy]]
 - [[Technical Writing]]
 - [[Oil Language Docs]]
