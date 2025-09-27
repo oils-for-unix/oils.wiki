@@ -17,3 +17,22 @@ Add the INTERACTIVE=1 flag to drop into a shell:
     INTERACTIVE=1 regtest/aports-run.sh build-package-overlayfs osh-as-sh userspace-rcu
 
 
+## Sometimes You Have to Look in a Log File
+
+e.g for `userspace-rcu`, we get this failure:
+
+
+> See tests/unit/test-suite.log
+> Please report to mathieu dot desnoyers at efficios dot com
+
+But then you have to know to change to the right directory in the `chroot`, which is `~/aports/main/userspace-rcu`
+
+And then the source is unpacked to `src/userspace-rcu-$VERSION`
+
+```
+osh-0.35$ pwd
+/home/udu/aports/main/userspace-rcu/src/userspace-rcu-0.15.2
+```
+
+Then `tests/unit/test-suite.log` is **relative** to that dir
+
