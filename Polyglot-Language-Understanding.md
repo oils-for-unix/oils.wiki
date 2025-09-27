@@ -8,7 +8,7 @@ This page is **editable** -- feel free to add other projects, with links, a desc
 
 ---
 
-I made a rough categorization by light vs. heavy.  It refers to how much code is shared between language "back ends".  If no code is shared, it's "heavy".
+I made a rough categorization by **light** vs. **heavy**.  It refers to how much code is shared between language "back ends".  If no code is shared, it's "heavy".
 
 That is, you could "simply" import entire compiler front ends and output protobufs, which is what Google Kythe did I believe.  That would be heavy.  Or you could rewrite lightweight lexers/parsers for every language in your own DSL.
 
@@ -82,6 +82,12 @@ style issues and potential bugs.*
   - Generate usages, data flows, and reachable flow slices for codebases in json format
   - Export the various representations including data flows to graphml and dot format for advanced visualization and analysis
   - Written in Scala and distributed as a container image and npm package.
+
+
+- [OpenRewrite by Modern](https://github.com/openrewrite)
+  - *[OpenRewrite](https://www.moderne.ai/community) (founded and managed by [Moderne](https://www.moderne.ai/)) is a community-driven open source project that enables developers to effectively eliminate technical debt within their repositories. It consists of an auto-refactoring engine that runs prepackaged, open source refactoring recipes for common framework migrations, security fixes, and stylistic consistency tasks.*
+  - * OpenRewrite is Apache2 licensed and maintained by Moderne, the company that scales the use of OpenRewrite recipes across large codebases and multiple repositories.*
+
 
 ## Polyglot Interfaces
 
