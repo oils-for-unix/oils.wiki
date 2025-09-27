@@ -24,7 +24,7 @@ The project is "Oils", and it contains OSH (compatible), YSH (new), and JSON-bas
 - YSH
   - [[YSH Editor Support]]
   - [[OSH versus Oil]] (TODO: rename to YSH)
-  - [[Oil Language FAQ]]
+  - [[YSH FAQ]]
 - [[The Oils Repo Is Different From the Tarball Releases]]
 
 More:
