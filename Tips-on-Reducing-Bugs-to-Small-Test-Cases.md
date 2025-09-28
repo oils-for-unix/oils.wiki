@@ -44,4 +44,5 @@ Then `tests/unit/test-suite.log` is **relative** to that dir
 
 This is a feature that's specific to bash, and that OSH also has
 
-This helped Melvin reduce bug #2416
+This helped Melvin reduce bug [#2416](https://github.com/oils-for-unix/oils/issues/2416)
+
