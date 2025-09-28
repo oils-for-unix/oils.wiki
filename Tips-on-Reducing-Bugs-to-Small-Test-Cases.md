@@ -40,7 +40,7 @@ osh-0.35$ pwd
 
 Then `tests/unit/test-suite.log` is **relative** to that dir
 
-### `set -x; export SHELLOPTS` enables tracing across all bash and OSH processes
+### `set -x; export SHELLOPTS` enables tracing across all bash (and OSH) processes
 
 This is a feature that's specific to bash, and that OSH also has
 
