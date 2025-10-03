@@ -5,6 +5,9 @@ Hello!  I posted a request for help yesterday, and got a number of e-mails!
 
 I'm going review each mail and respond.  But I'll also include a link to this page, which includes info relevant to everyone who's interested.
 
+(Note: this page may be **continually** updated, as I respond to e-mails.)
+
+
 ## Details
 
 - **Language Engineer** 
