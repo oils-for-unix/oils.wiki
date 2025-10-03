@@ -51,7 +51,7 @@ NLnet has requested that 60% of the funds (30K euros) go to non-US contributors,
 
 ## Dilemma for Contributors
 
-Our funding situation may create a dilemma / risk for contributors.  It's hard to tell if you'll be able to help the project / advance its  goals, without first spending a bunch of **time** on it!
+Our funding situation may create a dilemma / risk for contributors.  It's hard to tell if you'll be able to help the project, and advance its  goals, without first spending a bunch of **time** on it!
 
 And I also get a lot of inbound interest about the project.  It's hard for me to tell if contributors will stick around!  
 
@@ -63,16 +63,11 @@ Though that's one reason I chose these very concrete bug fixes to advertise.  We
 -->
 
 
-## This Job is Unusual
+## This Job is Unusual / Informal
 
 I'm actually  surprised by how many people responded to my ad!  :-)  From both lobste.rs and Hacker News
 
-
 Sometimes I describe Oils as a **"luxury"** project :-)  Unlike many software engineering jobs, we have the luxury of doing things to a high standard
-
-
-### Contributors Should Self-Select, As With Other Open Source Projects
-
 
 
 ## Problems / Warnings
@@ -106,11 +101,9 @@ We start with failures from the `regtest/aports` harness, which I call **failurs
 * Symptom
 
 
-
 ## Blog Post: Links to Explain Oils in 2025
 
 TODO: I have a draft, and plan to publish this soon.
-
 
 
 ## Links
