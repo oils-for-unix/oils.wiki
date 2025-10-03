@@ -24,6 +24,8 @@ I'm going review each mail and respond.  But I'll also include a link to this pa
 
 Note: not everyone has to wear all these hats.  But if you only wear one hat, you might find that the project doesn't have anything for you to do at a given moment.  Sometimes our progress is bottlenecked on different things
 
+But we appreciate all contributions!  Even if sporadic
+
 ## Funding
 
 We kicked off the 50K euro grant in August, and so far we've paid out 5K euros (10 percent).
