@@ -1,7 +1,7 @@
 Hello!  I posted a request for help yesterday, and got a number of e-mails!
 
 - <https://lobste.rs/s/a3wcu0/who_s_hiring_q4_2025#c_pwnd05> - *Language Engineer / Debugger of Other People’s Cursed Shell Programs / Writer*
-- <https://news.ycombinator.com/item?id=45446865> - I truncated this ad due to length limits.  The one above has a bit more detail.
+- <https://news.ycombinator.com/item?id=45446865> - I truncated this posting due to length limits.  The one above has a bit more detail.
 
 I'm going review each mail and respond.  But I'll also include a link to this page, which includes info relevant to everyone who's interested.
 
