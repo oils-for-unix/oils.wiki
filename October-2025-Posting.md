@@ -1,9 +1,23 @@
 Hello!  I posted a request for help yesterday, and got a number of e-mails!
 
-- <https://lobste.rs/s/a3wcu0/who_s_hiring_q4_2025#c_pwnd05> 
+- <https://lobste.rs/s/a3wcu0/who_s_hiring_q4_2025#c_pwnd05> - *Language Engineer / Debugger of Other People’s Cursed Shell Programs / Writer*
 - <https://news.ycombinator.com/item?id=45446865> - I truncated this ad due to length limits.  The one above has a bit more detail.
 
 I'm going review each mail and respond.  But I'll also include a link to this page, which includes info relevant to everyone who's interested.
+
+## Details
+
+- **Language Engineer** 
+  - A primary goal of our NLnet grants is to get more people involved in the Oils code!
+  - Oils is a traditional AST / tree-walk interpreter in some ways, but it's also quite elaborate, and some things are specific to the shell language
+- *Debugger of Other People’s Cursed Shell Programs*
+  - A great way to get familiar with the code is to debug concrete test cases!
+  - This can be hard!  But existing contributors have done it
+- *Writer*
+  - We also want to pay people to **tell others** about what they're doing!
+  - This can help attract contributors, and it also makes the project understandable to funders like NLnet
+  - We take writing seriously -- it is **normal** for writing about a bug to take longer than finding and fixing it!  
+  - Some contributors want to improve their technical writing skills, so this is a nice opportunity to be paid for self-improvement.
 
 ## Funding
 
