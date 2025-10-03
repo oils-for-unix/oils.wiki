@@ -13,10 +13,12 @@ The funding technically lasts a year, until August 2026.
 
 But I am happy with the fact that we have 41 disagreements in Alpine (~20 bugs maybe) -- I didn't know this until a few weeks ago.
 
-So I think if we get down to the last Alpine bugs in 6 or 9 months, we could definitely apply for another grant to do the same thing with
+So I think if we get down to the last Alpine bugs in 6 or 9 months, we could apply for another grant to do the same thing with
 Debian, so we have more funding.  (There were 3 grants before this, so totaling 150K euros)
 
 I actually wasn't sure what bugs would be surfaced -- but so far they are ALL good bugs, that ONLY a concerted effort like this would fix.
+
+My **long term** goal is for **others** to apply for grants to work on Oils, independently, without my direct involvement.  Right now there are several areas of the project that only I've touched (which is natural, because I worked on it for 6 years before receiving any funding)
 
 ### Details About Payment
 
