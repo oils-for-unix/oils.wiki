@@ -7,7 +7,7 @@ I'm going review each mail and respond.  But I'll also include a link to this pa
 
 ## Funding
 
-We kicked off the 50K euro grant in August, and so far we've paid out 5K euros (10 precent).
+We kicked off the 50K euro grant in August, and so far we've paid out 5K euros (10 percent).
 
 The funding technically lasts a year, until August 2026.
 
