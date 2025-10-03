@@ -26,9 +26,11 @@ As mentioned, for the 4th grant, contributors are being paid 50 euros/hour.  The
 NLnet pays you directly, in increments of 2500 euros (which would be 50 hours).  But we can also pay out of Github sponsors, and we
 recently received a $4K donation, which I mention in the upcoming blog post.
 
-### Non-US Preference
+### NLnet Prefers to Pay Contributors Outside the USA
 
 NLnet has requested that 60% of the funds (30K euros) go to non-US contributors, leaving 20K euros for US contributors.
+
+(Note: I live in the USA, so I am part of the disfavored group!  That is OK with me)
 
 ## Good Signs
 
