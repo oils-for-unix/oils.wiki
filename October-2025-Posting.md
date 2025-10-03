@@ -36,10 +36,16 @@ NLnet has requested that 60% of the funds (30K euros) go to non-US contributors,
 
 ## This Job is Unusual
 
-### How to Self-Select
+### Contributors Should Self-Select, As With Other Open Source Projects
+
+
 
 ###
 
+## Risks for Contributors
+
+* You could spend a lot of time, and not get to 50 hours / 2500 euros
+  * You can probably be paid **once** less than 2500 euros, but this depends on a small group of people who are busy (NLnet, which has 8 employees or so)
 
 
 ## Problems / Warnings
