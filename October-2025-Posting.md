@@ -86,6 +86,8 @@ Being able to set up a dev env is a good sign too!
   - But it should take 5-10 minutes on most Debian-ish Linux machines, I believe, and all current contributors have it set up.
 
 
+**Asking good questions** about any of these things is also very appreciated.
+
 ### Dilemma for Contributors
 
 Our funding situation may create a dilemma / risk for contributors.  It's hard to tell if you'll be able to help the project, and advance its  goals, without first spending a bunch of **time** on it!
