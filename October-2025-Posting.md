@@ -49,7 +49,21 @@ NLnet has requested that 60% of the funds (30K euros) go to non-US contributors,
 
 (Note: I live in the USA, so I am part of the disfavored group!  That is OK with me)
 
-## Dilemma for Contributors
+## FAQ: How do I know if I can contribute?  
+
+I mentioned the bugs linked from these pages:
+
+- <https://github.com/orgs/oils-for-unix/projects/1/views/1>
+- <https://op.oils.pub/aports-build/published.html>
+
+If those pages vaguely make sense to you, that's a good sign!
+
+If you join Zulip, and some of the threads vaguely make sense, that's also a good sign!
+
+- <https://oilshell.zulipchat.com/> - The project is very specialized and dense!
+
+
+### Dilemma for Contributors
 
 Our funding situation may create a dilemma / risk for contributors.  It's hard to tell if you'll be able to help the project, and advance its  goals, without first spending a bunch of **time** on it!
 
