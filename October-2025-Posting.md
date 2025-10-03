@@ -18,7 +18,7 @@ Debian, so we have more funding.  (There were 3 grants before this, so totaling 
 
 I actually wasn't sure what bugs would be surfaced -- but so far they are ALL good bugs, that ONLY a concerted effort like this would fix.
 
-My **long term** goal is for **others** to apply for grants to work on Oils, independently, without my direct involvement.  Right now there are several areas of the project that only I've touched (which is natural, because I worked on it for 6 years before receiving any funding)
+My **long term** goal is for **others** to be able to apply for grants to work on Oils, independently, without my direct involvement.  Right now there are several areas of the project that only I've touched (which is natural, because I worked on it for 6 years before receiving any funding)
 
 ### Details About Payment
 
