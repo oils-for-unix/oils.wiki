@@ -1,0 +1,34 @@
+Hello!  I posted a request for help yesterday, and got a number of e-mails!
+
+- <https://lobste.rs/s/a3wcu0/who_s_hiring_q4_2025#c_pwnd05>
+- <https://news.ycombinator.com/item?id=45446865>
+
+I'm going review each mail, and respond.  I will include a link to this page, which includes additional info relevant to everyone.
+
+## Funding
+
+We kicked off the 50K euro grant in August, and so far we've paid out 5K euros (10 precent).
+
+The funding technically lasts a year, until August 2026.
+
+But I am happy with the fact that we have 41 disagreements in Alpine (~20 bugs maybe) -- I didn't know this until a few weeks ago.
+
+So I think if we get down to the last Alpine bugs in 6 or 9 months, we could definitely apply for another grant to do the same thing with
+Debian, so we have more funding.  (There were 3 grants before this, so totaling 150K euros)
+
+I actually wasn't sure what bugs would be surfaced -- but so far they are ALL good bugs, that ONLY a concerted effort like this would fix.
+
+### Details About Payment
+
+As mentioned, for the 4th grant, contributors are being paid 50 euros/hour.  The hours are self-reported, and include meetings, debugging, testing, writing, etc. as well as writing code.
+
+
+NLnet pays you directly, in increments of 2500 euros (which would be 50 hours).  But we can also pay out of Github sponsors, and we
+recently received a $4K donation, which I mention in the upcoming blog post.
+
+### Non-US Preference
+
+NLnet has requested that 60% of the funds (30K euros) go to non-US contributors, leaving 20K euros for US contributors.
+
+## Good Signs
+
