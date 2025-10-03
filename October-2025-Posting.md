@@ -62,6 +62,12 @@ If you join Zulip, and some of the threads vaguely make sense, that's also a goo
 
 - <https://oilshell.zulipchat.com/> - The project is very specialized and dense!
 
+Being able to set up a dev env is a good sign too!
+
+- [[Contributing]]
+  - I get wide reactions -- some people tell me that it is nice and worked the first time.  Other people say: "why do I have to download and compile all this stuff?"  :-)  
+  - But it should take 5-10 minutes on most Debian-ish Linux machines, I believe, and all current contributors have it set up.
+
 
 ### Dilemma for Contributors
 
