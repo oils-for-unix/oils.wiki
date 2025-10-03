@@ -36,6 +36,9 @@ NLnet has requested that 60% of the funds (30K euros) go to non-US contributors,
 
 ## This Job is Unusual
 
+I'm actually  surprised by how many people responded to my ad!  :-)  From both lobste.rs and Hacker News
+
+
 ### Contributors Should Self-Select, As With Other Open Source Projects
 
 
