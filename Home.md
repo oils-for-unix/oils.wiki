@@ -43,16 +43,19 @@ More:
   - [[Oil Dev Cheat Sheet]] -- useful!
   - [[Oil Ninja Build]]
   - [[Oil Native Quick Start]]
-  - [[Where Contributors Have Problems]]
   - OLD: [[Developing Oil With Nix]]
-- [[Where Contributors Have Problems]]
+- [[Where Contributors Have Problems]] - initially written 2022
+  - [[October 2025 Posting]]
 - Tips
   - [[Process Tracing Tips and Tools]]
   - [[Tips on Reducing Bugs to Small Test Cases]]
   - [[Git Tips|GitTips]] -- Patterns for using Git on this project.
 - [[Soil]] our CI
-- [[Testing the Interactive Shell]] -- a bunch of manual test cases
-- [[Debugging Completion Scripts]] -- the useful `--debug-file` flag!
+- Interactive SHell
+  - [[Testing the Interactive Shell]] -- a bunch of manual test cases
+  - [[Debugging Completion Scripts]] -- the useful `--debug-file` flag!
+
+
 
 ### Collaborations
 
