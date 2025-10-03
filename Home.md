@@ -51,7 +51,7 @@ More:
   - [[Tips on Reducing Bugs to Small Test Cases]]
   - [[Git Tips|GitTips]] -- Patterns for using Git on this project.
 - [[Soil]] our CI
-- Interactive SHell
+- Interactive Shell
   - [[Testing the Interactive Shell]] -- a bunch of manual test cases
   - [[Debugging Completion Scripts]] -- the useful `--debug-file` flag!
 
