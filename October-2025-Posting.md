@@ -34,7 +34,27 @@ NLnet has requested that 60% of the funds (30K euros) go to non-US contributors,
 
 (Note: I live in the USA, so I am part of the disfavored group!  That is OK with me)
 
-## Good Signs
+## This Job is Unusual
+
+### How to Self-Select
+
+###
+
+
+
+## Problems / Warnings
+
+### It's mostly the hard bugs that are left!
+
+For example, the discussion
+
+### A Good Sign: Being able and willing to follow Zulip Threads
+
+Many people get overwhelmed by Zulip!
+
+I regret that this this is the case, but the subject matter is inherently specialized and dense.
+
+If you try to follow say the Rust project, you will experience a similar or greater amount of overwhelming detail.
 
 
 ## Concrete Examples of Work
