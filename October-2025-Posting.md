@@ -12,7 +12,7 @@ I'm going review each mail and respond.  But I'll also include a link to this pa
 
 - **Language Engineer** 
   - A primary goal of our NLnet grants is to get more people involved in the Oils code!
-  - Oils is a traditional AST / tree-walk interpreter in many ways.  It's also quite elaborate, and some things are specific to the shell language
+  - Oils is a traditional AST / tree-walk interpreter in many ways.  It's also pretty elaborate, and some things are specific to the shell language
 - **Debugger of Other People’s Cursed Shell Programs**
   - A great way to get familiar with the code is to debug concrete test cases.  This can be hard! 
   - I also describe Oils as *Crafting Interprters Plus ~30 Unix System Calls*, and am happy to elaborate
@@ -53,9 +53,10 @@ NLnet has requested that 60% of the funds (30K euros) go to non-US contributors,
 
 (Note: I live in the USA, so I am part of the disfavored group!  That is OK with me)
 
-## Risks for Contributors
+## Risks / Dilemma for Contributors
 
-The funding situation creates a risk for contributors
+
+Our funding situation creates a risk for contributors
 
 * You could spend a lot of time, and not get to 50 hours / 2500 euros
   * You can probably be paid **once** less than 2500 euros, but this depends on a small group of people who are busy (NLnet, which has 8 employees or so)
@@ -65,18 +66,18 @@ The funding situation creates a risk for contributors
 I'm actually  surprised by how many people responded to my ad!  :-)  From both lobste.rs and Hacker News
 
 
+Sometimes I describe Oils as a **"luxury"** project :-)  Unlike many software engineering jobs, we have the luxury of doing things to a high standard
+
+
 ### Contributors Should Self-Select, As With Other Open Source Projects
 
-
-
-###
 
 
 ## Problems / Warnings
 
 ### It's mostly the hard bugs that are left!
 
-For example, the discussion
+For example, the discussion on Zulip about [bug 2335](https://github.com/oils-for-unix/oils/issues/2335)
 
 ### Some Tasks Are Bottlenecked On Me
 
