@@ -19,7 +19,7 @@ I'm going review each mail and respond.  But I'll also include a link to this pa
   - We take writing seriously -- it is **normal** for writing about a bug to take longer than finding and fixing it!  
   - Some contributors want to improve their technical writing skills, so this is a nice opportunity to be paid for self-improvement.
 
-Note: not everyone has to play all these roles.  But but you'll  likely find more work to do if you can wear more hats!
+Note: not everyone has to wear all these hats.  But if you only wear one hat, you might that the project doesn't have work for you to do at a given moment.  Sometimes our progressed is bottlenecked on finding bugs, fixing bugs, or writing / attracting new contributors.
 
 ## Funding
 
