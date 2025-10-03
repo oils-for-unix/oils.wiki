@@ -62,7 +62,7 @@ If those pages vaguely make sense to you, that's a good sign!
 
 If you join Zulip, and some of the threads vaguely make sense, that's also a good sign!
 
-- <https://oilshell.zulipchat.com/> - The project is very specialized and dense!
+- <https://oilshell.zulipchat.com/> - The project is very specialized and dense
 
 Being able to set up a dev env is a good sign too!
 
