@@ -12,8 +12,8 @@ I'm going review each mail and respond.  But I'll also include a link to this pa
 
 - **Language Engineer** 
   - A primary goal of our NLnet grants is to get more people involved in the Oils code!
-  - Oils is a traditional AST / tree-walk interpreter in many ways.  It's also pretty elaborate, and some things are specific to the shell 
-  - I also describe Oils as *Crafting Interpreters Plus ~30 Unix System Calls*, and am happy to elaboratelanguage
+  - Oils is a traditional AST / tree-walk interpreter in many ways -- I describeit  as *Crafting Interpreters Plus ~30 Unix System Calls*
+  - It's also pretty elaborate, and some things are specific to the shell 
 - **Debugger of Other People’s Cursed Shell Programs**
   - A great way to get familiar with the code is to debug concrete test cases.  This can be **hard**! 
 - **Writer**
