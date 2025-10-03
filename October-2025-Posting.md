@@ -57,7 +57,9 @@ In the ad, I said
 
 > Anyone who's not “scared” of these bugs is probably a good fit, and you can do as much or as little as you like. 
 
-But we don't want to create administrative overhead for NLnet by paying 10 different people 200 euros each.
+But "as little as you like" is probably not true :-/
+
+This is because we don't want to create administrative overhead for NLnet by paying 10 different people 200 euros each.
 
 We would like to pay each person at least 2500 euros.  So technically, it is a slight issue if you end up doing too little :-)
 
