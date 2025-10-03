@@ -73,9 +73,9 @@ I mentioned the bugs linked from these pages:
 - <https://github.com/orgs/oils-for-unix/projects/1/views/1>
 - <https://op.oils.pub/aports-build/published.html>
 
-If those pages vaguely make sense to you, that's a good sign!
+If you want to **ask questions** about these pages, that's a good sign!
 
-If you join Zulip, and some of the threads vaguely make sense, that's also a good sign!
+If you join Zulip, and you ask good questions on the many threads, that's also a good sign!
 
 - <https://oilshell.zulipchat.com/> - The project is very specialized and dense
 
@@ -86,7 +86,8 @@ Being able to set up a dev env is a good sign too!
   - But it should take 5-10 minutes on most Debian-ish Linux machines, I believe, and all current contributors have it set up.
 
 
-**Asking good questions** about any of these things is also very appreciated.
+Creating a Unix shell seems to require a lot of background knowledge, and there is a lot of it buried in the Oils project.  We would like to spread that knowledge to interested people!
+
 
 ### Dilemma for Contributors
 
