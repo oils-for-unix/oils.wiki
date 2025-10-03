@@ -83,6 +83,8 @@ I'm actually  surprised by how many people responded to my ad!  :-)  From both l
 
 Sometimes I describe Oils as a **"luxury"** project :-)  Unlike many software engineering jobs, we have the luxury of doing things to a high standard
 
+It's definitely a **part time** project, because we don't have a lot of funding, and occasionally things get bottlenecked
+
 
 ## Problems / Warnings
 
