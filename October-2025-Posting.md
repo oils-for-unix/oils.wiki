@@ -12,7 +12,7 @@ I'm going review each mail and respond.  But I'll also include a link to this pa
 
 - **Language Engineer** 
   - A primary goal of our NLnet grants is to get more people involved in the Oils code!
-  - Oils is a traditional AST / tree-walk interpreter in many ways -- I describeit  as *Crafting Interpreters Plus ~30 Unix System Calls*
+  - Oils is a traditional AST / tree-walk interpreter in many ways -- I describe it  as *Crafting Interpreters Plus ~30 Unix System Calls*
   - It's also pretty elaborate, and some things are specific to the shell 
 - **Debugger of Other People’s Cursed Shell Programs**
   - A great way to get familiar with the code is to debug cases where OSH behaves differently than other shells, like `bash` or busybox `ash`.  This can be **hard**! 
