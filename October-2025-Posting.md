@@ -32,3 +32,20 @@ NLnet has requested that 60% of the funds (30K euros) go to non-US contributors,
 
 ## Good Signs
 
+
+## Concrete Examples of Work
+
+### dtc package test failure -> printf %b bug in OSH -> Lexer Fix
+
+We start with failures from the `regtest/aports` harness, which I call **failurs**.
+
+- <https://aolsen.ca/writings/reproducing-dtc-failure>
+
+* Symptom
+
+
+
+## Blog Post: Links to Explain Oils in 2025
+
+TODO: I have a draft, and plan to publish this soon.
+
