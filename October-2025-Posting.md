@@ -53,6 +53,13 @@ NLnet has requested that 60% of the funds (30K euros) go to non-US contributors,
 
 (Note: I live in the USA, so I am part of the disfavored group!  That is OK with me)
 
+## Risks for Contributors
+
+The funding situation creates a risk for contributors
+
+* You could spend a lot of time, and not get to 50 hours / 2500 euros
+  * You can probably be paid **once** less than 2500 euros, but this depends on a small group of people who are busy (NLnet, which has 8 employees or so)
+
 ## This Job is Unusual
 
 I'm actually  surprised by how many people responded to my ad!  :-)  From both lobste.rs and Hacker News
@@ -63,11 +70,6 @@ I'm actually  surprised by how many people responded to my ad!  :-)  From both l
 
 
 ###
-
-## Risks for Contributors
-
-* You could spend a lot of time, and not get to 50 hours / 2500 euros
-  * You can probably be paid **once** less than 2500 euros, but this depends on a small group of people who are busy (NLnet, which has 8 employees or so)
 
 
 ## Problems / Warnings
