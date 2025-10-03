@@ -154,4 +154,11 @@ TODO: I have a draft, and plan to publish this soon.
 ## Links
 
 - [[Where Contributors Have Problems]] - More info for self-selecting
+- Instructions
+  - [[Contributing]]
+  - [[Oils Dev Cheat Sheet]]
+- Tips
+  - [[Process Tracing Tips and Tools]]
+  - [[Tips on Reducing Bugs to Small Test Cases]]
 
+Asking questions on Zulip is always welcome!
