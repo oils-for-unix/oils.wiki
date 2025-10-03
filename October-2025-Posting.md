@@ -141,8 +141,8 @@ If you try to follow say the Rust project, you will experience a similar or grea
 We start with failures from the `regtest/aports` harness, which I call **failurs**.
 
 - <https://aolsen.ca/writings/reproducing-dtc-failure>
-
-* Symptom
+- Symptom -> Root Cause -> Fix framing
+- Moving things from left to right on the Github Project
 
 
 ## Blog Post: Links to Explain Oils in 2025
