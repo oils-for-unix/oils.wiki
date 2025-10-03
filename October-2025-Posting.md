@@ -51,6 +51,19 @@ NLnet has requested that 60% of the funds (30K euros) go to non-US contributors,
 
 (Note: I live in the USA, so I am part of the disfavored group!  That is OK with me)
 
+### Correction
+
+In the ad, I said 
+
+> Anyone who's not “scared” of these bugs is probably a good fit, and you can do as much or as little as you like. 
+
+But we don't want to create administrative overhead for NLnet by paying 10 different people 200 euros each.
+
+We would like to pay each person at least 2500 euros.  So technically, it is a slight issue if you end up doing too little :-)
+
+So there is perhaps a bit of an issue where we have to "estimate" ahead of time whether a given contributor can put in 50 hours that advance the goals of the project (reducing bugs to test cases, fixing bugs, publishing good writing)
+
+
 ## FAQ: How do I know if I can contribute?  
 
 I mentioned the bugs linked from these pages:
