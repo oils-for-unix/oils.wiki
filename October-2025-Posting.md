@@ -101,3 +101,9 @@ We start with failures from the `regtest/aports` harness, which I call **failurs
 
 TODO: I have a draft, and plan to publish this soon.
 
+
+
+## Links
+
+- [[Where Contributors Have Problems]] - More info for self-selecting
+
