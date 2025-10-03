@@ -73,9 +73,12 @@ Being able to set up a dev env is a good sign too!
 
 Our funding situation may create a dilemma / risk for contributors.  It's hard to tell if you'll be able to help the project, and advance its  goals, without first spending a bunch of **time** on it!
 
-And I also get a lot of inbound interest about the project.  It's hard for me to tell if contributors will stick around!  
+And I also get a lot of inbound interest about the project.  It's hard for me to tell if contributors will stick around.
 
-Though that's one reason I chose these very concrete bug fixes to advertise.  We have mostly the hard bugs left, and if you can fix a bug, or reduce it to a small test case, then you've certainly contributed!
+Though that's one reason I chose these very concrete bug fixes to advertise.  We have mostly the hard bugs left, and if you can fix a bug, or reduce it to a small test case, then you've certainly contributed.
+
+Participating in **discussions** about highly specialized / technical issues is also a contribution!  As with other open source projects, probably more than 50% of the work is following different discussions.
+
 
 <!--
 * You could spend a lot of time, and not get to 50 hours / 2500 euros
