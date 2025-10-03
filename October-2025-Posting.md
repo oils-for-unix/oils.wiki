@@ -15,7 +15,7 @@ I'm going review each mail and respond.  But I'll also include a link to this pa
   - Oils is a traditional AST / tree-walk interpreter in many ways -- I describeit  as *Crafting Interpreters Plus ~30 Unix System Calls*
   - It's also pretty elaborate, and some things are specific to the shell 
 - **Debugger of Other People’s Cursed Shell Programs**
-  - A great way to get familiar with the code is to debug concrete test cases.  This can be **hard**! 
+  - A great way to get familiar with the code is to debug cases where OSH behaves differently than other shells, like `bash` or busybox `ash`.  This can be **hard**! 
 - **Writer**
   - We also want to pay people to **tell others** about what they're doing!
   - This can help attract contributors, and it also makes the project understandable to funders like NLnet
