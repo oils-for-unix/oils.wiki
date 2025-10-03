@@ -76,7 +76,12 @@ I'm actually  surprised by how many people responded to my ad!  :-)  From both l
 
 For example, the discussion
 
-### A Good Sign: Being able and willing to follow Zulip Threads
+### Some Tasks Are Bottlenecked On Me
+
+A goal of the NLnet grants is to reduce this problem!  And we have specific milestones for it, like writing a dev guide.
+
+
+### There's a ton to read: Zulip, Github Bugs, Blog Posts, ...
 
 Many people get overwhelmed by Zulip!
 
