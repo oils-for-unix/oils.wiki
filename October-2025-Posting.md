@@ -3,7 +3,7 @@ Hello!  I posted a request for help yesterday, and got a number of e-mails!
 - <https://lobste.rs/s/a3wcu0/who_s_hiring_q4_2025#c_pwnd05>
 - <https://news.ycombinator.com/item?id=45446865>
 
-I'm going review each mail and respond.  But I'll also include a link to this page, which includes additional info relevant to everyone.
+I'm going review each mail and respond.  But I'll also include a link to this page, which includes info relevant to everyone who's interested.
 
 ## Funding
 
