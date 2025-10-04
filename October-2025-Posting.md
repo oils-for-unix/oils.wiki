@@ -139,7 +139,7 @@ If you try to follow say the Rust project, you will experience a similar or grea
 
 ### dtc package test failure -> printf %b bug in OSH -> Lexer Fix
 
-We start with failures from the `regtest/aports` harness, which I call **failurs**.
+We start with failures from the `regtest/aports` harness, which I call **symptoms**.
 
 - <https://aolsen.ca/writings/reproducing-dtc-failure>
 - Symptom -> Root Cause -> Fix framing
