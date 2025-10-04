@@ -13,8 +13,8 @@ This page is **editable**.  Please add tips!
 This is documented at the top of  `regtest/aports-setup.sh`
 
 ```
-regtest/aports-setup.sh  fetch-all
-regtest/aports-setup.sh  prepare-all
+regtest/aports-setup.sh  fetch-all    # git clone aports, etc.
+regtest/aports-setup.sh  prepare-all  # runs alpine-chroot-install  script
 ```
 
 and
