@@ -14,7 +14,7 @@ This is documented at the top of  `regtest/aports-setup.sh`
 
 ```
 regtest/aports-setup.sh  fetch-all    # git clone aports, etc.
-regtest/aports-setup.sh  prepare-all  # runs alpine-chroot-install  script
+regtest/aports-setup.sh  prepare-all  # runs alpine-chroot-install  script; also sets up OverlayFS with oils-for-unix
 ```
 
 and
