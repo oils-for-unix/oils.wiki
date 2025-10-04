@@ -8,6 +8,21 @@ This page is **editable**.  Please add tips!
 - Markdown doc in the repo: [regtest/aports.md](https://github.com/oils-for-unix/oils/blob/master/regtest/aports.md)
   - TODO: maybe we should move that doc to this wiki page
 
+## Set up Chroot
+
+This is documented at the top of  `regtest/aports-setup.sh`
+
+```
+regtest/aports-setup.sh  fetch-all
+regtest/aports-setup.sh  prepare-all
+```
+
+and
+
+```
+regtest/aports-setup.sh  remove-all  # start from scratch
+```
+
 ## Command to Reproduce an Individual Package Failure
 
 This is documented in `regtest/aports-run.sh`
