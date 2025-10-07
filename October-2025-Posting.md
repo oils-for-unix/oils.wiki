@@ -65,6 +65,16 @@ We would like to pay each person at least 2500 euros.  So technically, it is a s
 
 So there is perhaps a bit of an issue where we have to "estimate" ahead of time whether a given contributor can put in 50 hours that advance the goals of the project (reducing bugs to test cases, fixing bugs, publishing good writing)
 
+### Clarification: Debugging is Crucial, But Language Engineering is Too
+
+i.e. a language engineer has worked on the internals of a programming language
+
+I emphasized debugging because some people think that working on a programming language is very fun and exciting :-)
+
+It is, but it's also grinding through obscure test cases!  And then **generalizing** to a clean solution.
+
+So it's a good sign if you can think in both ways: in terms of concrete bugs, and in terms of a clean langauge implementation (there tend to be many trees, graphs, and stacks).  We also have a little compiler and associated -- our "mycpp" translation from typed Python to C++.
+
 
 ## FAQ: How do I know if I can contribute?  
 
