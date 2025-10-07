@@ -78,6 +78,15 @@ So it's a good sign if you can think in both ways: in terms of concrete bugs, an
 
 ## FAQ: How do I know if I can contribute?  
 
+### The Most Important Criteria
+
+You actually want to **use** OSH and/or YSH !!
+
+That is, part of the motivation should be to solve your own problems.  This isn't a normal job where you commit code and then someone else uses it!
+
+We want people who use shell themselves, and also understand programming language implementation.
+
+
 ### 3 Good Signs
 
 I mentioned the bugs linked from these pages:
