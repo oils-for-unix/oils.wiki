@@ -68,6 +68,8 @@ So there is perhaps a bit of an issue where we have to "estimate" ahead of time 
 
 ## FAQ: How do I know if I can contribute?  
 
+### 3 Good Signs
+
 I mentioned the bugs linked from these pages:
 
 - <https://github.com/orgs/oils-for-unix/projects/1/views/1>
@@ -85,8 +87,22 @@ Being able to set up a dev env is a good sign too!
   - I get wide reactions -- some people tell me that it is nice and worked the first time.  Other people say: "why do I have to download and compile all this stuff?"  :-)  
   - But it should take 5-10 minutes on most Debian-ish Linux machines, I believe, and all current contributors have it set up.
 
-
 Creating a Unix shell seems to require a lot of background knowledge, and there is a lot of it buried in the Oils project.  We would like to spread that knowledge to interested people!
+
+### Good Sign: The Blog is Interesting
+
+If my posts on `#parsing-shell` are interesting subject matter: <https://www.oilshell.org/blog/tags.html?tag=parsing-shell#parsing-shell>
+
+We use a particular style of parsing to "tame" the complexity of shell.
+
+### Good Sign: Reasoning By Sets
+
+We use "exhaustive reasoning" with regular languages and algebraic data types.
+
+We use some informal mathematical reasoning, again to "tame" the complexity of shell.
+
+- [#blog-ideas > The difference between programming and math](https://oilshell.zulipchat.com/#narrow/channel/266575-blog-ideas/topic/The.20difference.20between.20programming.20and.20math/with/538049715)
+  - <https://lobste.rs/s/t8fc8a/unexplanations_relational_algebra_is#c_gsdg75>
 
 
 ### Dilemma for Contributors
