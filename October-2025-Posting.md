@@ -75,6 +75,24 @@ It is, but it's also grinding through obscure test cases!  And then **generalizi
 
 So it's a good sign if you can think in both ways: in terms of concrete bugs, and in terms of a clean langauge implementation (there tend to be many trees, graphs, and stacks).  We also have a little compiler and an associated GC runtime: the "mycpp" tool that translates typed Python to C++.
 
+## Dilemma for Contributors
+
+Our funding situation may create a dilemma / risk for contributors.  It's hard to tell if you'll be able to help the project, and advance its  goals, without first spending a bunch of **time** on it!
+
+And I also get a lot of inbound interest about the project.  It's hard for me to tell if contributors will stick around.
+
+Though that's one reason I chose these very concrete bug fixes to advertise.  We have mostly the hard bugs left, and if you can fix a bug, or reduce it to a small test case, then you've certainly contributed.
+
+The sections below may help you **self-select** into working on Oils.
+
+
+
+<!--
+* You could spend a lot of time, and not get to 50 hours / 2500 euros
+  * You can probably be paid **once** less than 2500 euros, but this depends on a small group of people who are busy (NLnet, which has 8 employees or so)
+-->
+
+
 
 ## FAQ: How do I know if I can contribute?  
 
@@ -102,6 +120,10 @@ If you join Zulip, and you ask good questions on the many threads, that's also a
 
 - <https://oilshell.zulipchat.com/> - The project is very specialized and dense
 
+As with other open source projects, **it could be that more than 50% of the time / work is following different discussions**.
+
+---
+
 Being able to set up a dev env is a good sign too!
 
 - [[Contributing]]
@@ -125,27 +147,10 @@ We use some informal mathematical reasoning, again to "tame" the complexity of s
 - [#blog-ideas > The difference between programming and math](https://oilshell.zulipchat.com/#narrow/channel/266575-blog-ideas/topic/The.20difference.20between.20programming.20and.20math/with/538049715)
   - <https://lobste.rs/s/t8fc8a/unexplanations_relational_algebra_is#c_gsdg75>
 
-### Where Contributors Have PRoblems
+### Where Contributors Have Problems
 
 This older wiki page I mentioned in the posting has more info on self-selecting: [[Where Contributors Have Problems]]
 
-
-
-### Dilemma for Contributors
-
-Our funding situation may create a dilemma / risk for contributors.  It's hard to tell if you'll be able to help the project, and advance its  goals, without first spending a bunch of **time** on it!
-
-And I also get a lot of inbound interest about the project.  It's hard for me to tell if contributors will stick around.
-
-Though that's one reason I chose these very concrete bug fixes to advertise.  We have mostly the hard bugs left, and if you can fix a bug, or reduce it to a small test case, then you've certainly contributed.
-
-Participating in **discussions** about highly specialized / technical issues is also a contribution!  As with other open source projects, probably more than 50% of the work is following different discussions.
-
-
-<!--
-* You could spend a lot of time, and not get to 50 hours / 2500 euros
-  * You can probably be paid **once** less than 2500 euros, but this depends on a small group of people who are busy (NLnet, which has 8 employees or so)
--->
 
 
 ## This Job is Unusual / Informal
