@@ -37,6 +37,10 @@ Add the INTERACTIVE=1 flag to drop into a shell:
 
     INTERACTIVE=1 regtest/aports-run.sh build-package-overlayfs osh-as-sh userspace-rcu
 
+Build a package in `community`, not `main`:
+
+    regtest/aports-run.sh build-package-overlayfs osh-as-sh R community
+
 
 ## Sometimes You Have to Find a Log File Where the Real Errors Are
 
