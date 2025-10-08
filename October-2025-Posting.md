@@ -116,6 +116,8 @@ I mentioned the bugs linked from these pages:
 
 If you want to **ask questions** about these pages, that's a good sign!
 
+---
+
 If you join Zulip, and you ask good questions on the many threads, that's also a good sign!
 
 - <https://oilshell.zulipchat.com/> - The project is very specialized and dense
