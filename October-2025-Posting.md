@@ -124,6 +124,11 @@ We use some informal mathematical reasoning, again to "tame" the complexity of s
 - [#blog-ideas > The difference between programming and math](https://oilshell.zulipchat.com/#narrow/channel/266575-blog-ideas/topic/The.20difference.20between.20programming.20and.20math/with/538049715)
   - <https://lobste.rs/s/t8fc8a/unexplanations_relational_algebra_is#c_gsdg75>
 
+### Where Contributors Have PRoblems
+
+This older wiki page I mentioned in the posting has more info on self-selecting: [[Where Contributors Have Problems]]
+
+
 
 ### Dilemma for Contributors
 
@@ -189,7 +194,6 @@ TODO: I have a draft, and plan to publish this soon.
 
 ## Links
 
-- [[Where Contributors Have Problems]] - More info for self-selecting
 - Instructions
   - [[Contributing]]
   - [[Oils Dev Cheat Sheet]]
