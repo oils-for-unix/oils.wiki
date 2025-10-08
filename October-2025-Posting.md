@@ -84,6 +84,7 @@ You actually want to **use** OSH and/or YSH !!
 
 That is, part of the motivation should be to solve your own problems.  This isn't a normal job where you commit code and then someone else uses it!
 
+You should definitely have written a shell script before, probably substantial ones.
 
 (Context: some people are attracted to the project because we're doing things to a high standard, and applying some good ideas.  But it's also important to have real use cases that motivate your work.)
 
