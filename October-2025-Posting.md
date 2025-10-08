@@ -122,7 +122,7 @@ If you join Zulip, and you ask good questions on the many threads, that's also a
 
 - <https://oilshell.zulipchat.com/> - The project is very specialized and dense
 
-As with other open source projects, **it could be that more than 50% of the time / work is following different discussions**.
+As with other open source projects, it could be that **more than 50% of the time / work** is following different discussions.  And **finding work** yourself.
 
 ---
 
