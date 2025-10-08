@@ -40,7 +40,7 @@ More:
 ## For Developers
 
 - [[Contributing]] / [[Spec Tests]]
-  - [[Oil Dev Cheat Sheet]] -- useful!
+  - [[Oils Dev Cheat Sheet]] -- useful!
   - [[Oil Ninja Build]]
   - [[Oil Native Quick Start]]
   - OLD: [[Developing Oil With Nix]]
