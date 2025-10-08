@@ -86,6 +86,8 @@ That is, part of the motivation should be to solve your own problems.  This isn'
 
 We want people who use shell themselves, and also understand programming language implementation.
 
+(Context: some people are attracted to the project because we're doing things to a high standard, and applying some good ideas.  But it's also important to care about shell and OSH and YSH!)
+
 
 ### 3 Good Signs
 
