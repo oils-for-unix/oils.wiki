@@ -73,7 +73,7 @@ I emphasized debugging because some people think that working on a programming l
 
 It is, but it's also grinding through obscure test cases!  And then **generalizing** to a clean solution.
 
-So it's a good sign if you can think in both ways: in terms of concrete bugs, and in terms of a clean langauge implementation (there tend to be many trees, graphs, and stacks).  We also have a little compiler and associated -- our "mycpp" translation from typed Python to C++.
+So it's a good sign if you can think in both ways: in terms of concrete bugs, and in terms of a clean langauge implementation (there tend to be many trees, graphs, and stacks).  We also have a little compiler and an associated GC runtime: the "mycpp" tool that translates typed Python to C++.
 
 
 ## FAQ: How do I know if I can contribute?  
