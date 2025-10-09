@@ -1,4 +1,4 @@
-**OBSOLETE**, See <http://www.oilshell.org/release/latest/doc/simple-word-eval.html>
+**OBSOLETE**, See <http://oils.pub/release/latest/doc/simple-word-eval.html>
 
 This page documents a portion of the OSH implementation.  It differs significantly from other shells in this respect.
 
