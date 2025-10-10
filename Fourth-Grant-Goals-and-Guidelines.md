@@ -41,7 +41,11 @@ Since we're on our 4th NLnet grant, and most of the project is "in shape", I rea
 
 This work is pretty **legible** and **objective**, so I think it's a good candidate for funding.
 
-In contrast, work on **YSH** is hard to explain, and hard to plan / estimate.  You could call it **illegible** or less legible, from the POV of funders
+In contrast, work on **YSH** is hard to explain, and hard to plan / estimate.  Some of it is **research**.
+
+You could call it **illegible** or less legible, from the POV of funders.
+
+And that's OK, because I will continue to work on YSH anyway.
 
 
 ## Tactics for Moving Forward 
