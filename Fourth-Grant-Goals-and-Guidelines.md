@@ -19,11 +19,26 @@ I know it's **a lot** of difficult work, for not that much monetary reward!
 
 I wrote this after writing [[October 2025 Posting]]
 
-## Two Main Goals
+## Two Main Project Goals
+
+### Prove That We Can Build Real Distros with OSH
+
+That's the title of the Kanban board: https://github.com/orgs/oils-for-unix/projects/1/views/1
+
+### Social Goal
+
+But actually that goal might be secondary to the social goal.
+
+Since we're on our 4th NLnet grant, and most of the project is "in shape", I really want **others** to be able to apply for NLnet grants in the future!
+
+This work is pretty **legible** and **objective**, so I think it's a good candidate for funding.
+
+In contrast, work on **YSH** is hard to explain, and hard to plan / estimate.  You could call it **illegible** or less legible, from the POV of funders
 
 
+## Tactics for Moving Forward 
 
-##
+
 
 ## Related
 
