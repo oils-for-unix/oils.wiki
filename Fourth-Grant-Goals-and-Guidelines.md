@@ -15,7 +15,7 @@ My feeling is that people work on Oils for some combination of:
 
 (and feel free to let me know if there is something else you're getting, or **not** getting, from this work)
 
-I know it's **a lot** of work, for not that much monetary reward!
+I know it's **a lot** of difficult work, for not that much monetary reward!
 
 I wrote this after writing [[October 2025 Posting]]
 
