@@ -30,7 +30,7 @@ The general idea is to move bugs from **left** to **right**.
 
 **Any** movement is a good thing -- we purposely set it up so you don't have to take on the whole problem!  This project is necessarily **collaborative**
 
-(For some color, Samuel's work on [oily-pine]() inspired this work.  He found many good bugs, that I know nobody else besides us will fix.  We need funding to fix these bugs.)
+(For some color, Samuel's work on [oily-pine](https://yosemitesam.ch/oily-pine-01/) inspired this work.  He found many good bugs, that our other work wasn't finding.  And  I know nobody  besides us will fix these bugs.  We need funding and a concerted effort to fix these bugs.)
 
 
 ### Social Goal
