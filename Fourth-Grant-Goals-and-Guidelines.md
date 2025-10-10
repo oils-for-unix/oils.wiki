@@ -54,11 +54,13 @@ And that's OK, because I will continue to work on YSH anyway.
 
 As mentioned, you don't have to take on the whole problem!  Different people are good at different things
 
-### Writing is Encouraged
+### Writing is Encouraged (and it's hard)
 
 It spreads knowledge, and you can even teach yourself about a problem by writing about it.
 
 And writing is also a very **hard test** -- do you really understand a topic?  Do your ideas stand up to scrutiny?  Can you explain yourself well?
+
+Writing about a bug often takes **longer** than fixing a bug -- that's normal.  But actually I think a good goal is to be able to write more quickly.  That should come with repetitions.
 
 
 ## Related
