@@ -54,6 +54,21 @@ And that's OK, because I will continue to work on YSH anyway.
 
 As mentioned, you don't have to take on the whole problem!  Different people are good at different things
 
+### I Do Things Step-Wise
+
+The kanban board actually reflects how I do things:
+
+1. Reducing a bug to a small test case is a **separate** step.  You need a "blank mind".
+2. Fixing the bug -- **any fix** is progress, no matter how ugly it is.
+   - I often **lean on the CI** -- if I change this, **what breaks?**
+   - That's also the reason I will ask you to write comprehensive tests for new features -- so we can lean on the CI on the future.
+3. Refactoring afterward is important
+   - To keep the codebase clean.  It's over **9 years** old now!  And IMO still fun and productive to work with.
+4. Removing legacy OSH features from YSH is important
+   - Examples: empty `argv` semantics, `set -` semantics, `trap` quirks, ...
+
+
+
 ### Writing is Encouraged (and it's hard)
 
 It spreads knowledge, and you can even teach yourself about a problem by writing about it.
