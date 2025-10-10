@@ -47,7 +47,6 @@ You could call it **illegible** or less legible, from the POV of funders.
 
 And that's OK, because I will continue to work on YSH anyway.
 
-
 ## Tactics for Moving Forward 
 
 ### Any Movement on the Kanban Board is Progress
@@ -55,6 +54,8 @@ And that's OK, because I will continue to work on YSH anyway.
 As mentioned, you don't have to take on the whole problem!  Different people are good at different things
 
 ### I Do Things Step-Wise
+
+This is a **corrolary** of the above.  You might want to take on "a whole problem", but it still helps to do things in steps.
 
 The kanban board actually reflects how I do things:
 
