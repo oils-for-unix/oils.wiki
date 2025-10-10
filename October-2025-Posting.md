@@ -209,5 +209,6 @@ TODO: I have a draft, and plan to publish this soon.
 - Tips
   - [[Process Tracing Tips and Tools]]
   - [[Tips on Reducing Bugs to Small Test Cases]]
+- [[Fourth Grant Goals and Guidelines]]
 
 Asking questions on Zulip is always welcome!
