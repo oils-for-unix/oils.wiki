@@ -57,7 +57,7 @@ As mentioned, you don't have to take on the whole problem!  Different people are
 
 This is a **corrolary** of the above.  You might want to take on "a whole problem", but it still helps to do things in steps.
 
-The kanban board actually reflects how I do things:
+That is, the kanban board refelcts how I **actually** do things:
 
 1. Reducing a bug to a small test case is a **separate** step.  You need a "blank mind".
 2. Fixing the bug -- **any fix** is progress, no matter how ugly it is.
