@@ -25,6 +25,13 @@ I wrote this after writing [[October 2025 Posting]]
 
 That's the title of the Kanban board: https://github.com/orgs/oils-for-unix/projects/1/views/1
 
+The general idea is to move bugs from **left** to **right**. 
+
+**Any** movement is a good thing -- we purposely set it up so you don't have to take on the whole problem!  This project is necessarily **collaborative**
+
+(For some color, Samuel's work on [oily-pine]() inspired this work.  He found many good bugs, that I know nobody else besides us will fix.  We need funding to fix these bugs.)
+
+
 ### Social Goal
 
 But actually that goal might be secondary to the social goal.
