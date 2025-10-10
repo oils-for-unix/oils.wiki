@@ -33,7 +33,7 @@ The general idea is to move bugs from **left** to **right**.
 (For some color, Samuel's work on [oily-pine](https://yosemitesam.ch/oily-pine-01/) inspired this work.  He found many good bugs, that our other work wasn't finding.  And  I know nobody  besides us will fix these bugs.  We need funding and a concerted effort to fix these bugs.)
 
 
-### Social Goal
+### Social Goal / Help Others Help Us
 
 But actually that goal might be secondary to the social goal.
 
@@ -84,6 +84,11 @@ One of the good things about this project is that it's not a "real job"!  Everyo
 
 (Probably the biggest risk is that if you don't read Zulip for awhile, the "story" can get lost ...  i.e. are we going to achieve our goals?)
 
+## Caveat: Clang Didn't Replace GCC
+
+- OSH is probably  better for **new** distros ... unless a large group of people does a large amount of work
+- my experience is that many distro maintainers don't know shell well
+  - (although this can also be precisely because shell is so hard to learn)
 
 ## Related
 
