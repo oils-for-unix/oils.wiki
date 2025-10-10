@@ -62,6 +62,12 @@ And writing is also a very **hard test** -- do you really understand a topic?  D
 
 Writing about a bug often takes **longer** than fixing a bug -- that's normal.  But actually I think a good goal is to be able to write more quickly.  That should come with repetitions.
 
+### Taking a Break is Good
+
+One of the good things about this project is that it's not a "real job"!  Everyone is working on it part time (except me), so it should fit into your schedule.
+
+(Probably the biggest risk is that if you don't read Zulip for awhile, the "story" can get lost ...)
+
 
 ## Related
 
