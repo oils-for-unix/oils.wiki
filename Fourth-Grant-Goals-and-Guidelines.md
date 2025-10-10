@@ -13,7 +13,7 @@ My feeling is that people work on Oils for some combination of:
 1. Improving writing skills
 1. Having a public record of concrete accomplishments
 
-(and feel free to let me know if there is something else you're getting from this work)
+(and feel free to let me know if there is something else you're getting, or **not** getting, from this work)
 
 I know it's **a lot** of work, for not that much monetary reward!
 
