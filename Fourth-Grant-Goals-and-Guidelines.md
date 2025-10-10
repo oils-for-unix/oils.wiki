@@ -66,14 +66,13 @@ The kanban board actually reflects how I do things:
    - To keep the codebase clean.  It's over **9 years** old now!  And IMO still fun and productive to work with.
 4. Removing legacy OSH features from YSH is important
    - Examples: empty `argv` semantics, `set -` semantics, `trap` quirks, ...
-
-
-
+5. Writing is important
+   - It can be a **harsh test** of your ideas, which is good!
+   - Do you really understand a topic?  Do new ideas stand up to scrutiny?  Can you explain yourself well?
+  
 ### Writing is Encouraged (and it's hard)
 
 It spreads knowledge, and you can even teach yourself about a problem by writing about it.
-
-And writing is also a very **hard test** -- do you really understand a topic?  Do your ideas stand up to scrutiny?  Can you explain yourself well?
 
 Writing about a bug often takes **longer** than fixing a bug -- that's normal.  But actually I think a good goal is to be able to write more quickly.  That should come with repetitions.
 
