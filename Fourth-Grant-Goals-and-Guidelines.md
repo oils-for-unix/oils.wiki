@@ -7,8 +7,8 @@ This page is basically a reminder of my ideas for
 
 My feeling is that people work on Oils for some combination of:
 
-1. To work towards having a better shell in the future (OSH and YSH)
-1. the challenge
+1. Building a better shell in the future (OSH and YSH)
+1. The challenge
 1. Improving debugging, testing, and coding skills
 1. Improving writing skills
 1. Having a public record of concrete accomplishments
