@@ -50,6 +50,9 @@ And that's OK, because I will continue to work on YSH anyway.
 
 ## Tactics for Moving Forward 
 
+### Any Movement on the Kanban Board is Progress
+
+As mentioned, you don't have to take on the whole problem!  Different people are good at different things
 
 
 ## Related
