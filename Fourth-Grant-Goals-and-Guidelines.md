@@ -59,15 +59,16 @@ This is a **corrolary** of the above.  You might want to take on "a whole proble
 
 That is, the kanban board refelcts how I **actually** do things:
 
+1. Reproducing a bug is the first step.
 1. Reducing a bug to a small test case is a **separate** step.  You need a "blank mind".
-2. Fixing the bug -- **any fix** is progress, no matter how ugly it is.
+1. Fixing the bug -- **any fix** is progress, no matter how ugly it is.
    - I often **lean on the CI** -- if I change this, **what breaks?**
    - That's also the reason I will ask you to write comprehensive tests for new features -- so we can lean on the CI on the future.
-3. Refactoring afterward is important
+1. Refactoring afterward is important
    - To keep the codebase clean.  It's over **9 years** old now!  And IMO still fun and productive to work with.
-4. Removing legacy OSH features from YSH is important
+1. Removing legacy OSH features from YSH is important
    - Examples: empty `argv` semantics, `set -` semantics, `trap` quirks, ...
-5. Writing is important
+1. Writing is important
    - It can be a **harsh test** of your ideas, which is good!
    - Do you really understand a topic?  Do new ideas stand up to scrutiny?  Can you explain yourself well?
   
