@@ -66,7 +66,7 @@ Writing about a bug often takes **longer** than fixing a bug -- that's normal.  
 
 One of the good things about this project is that it's not a "real job"!  Everyone is working on it part time (except me), so it should fit into your schedule.
 
-(Probably the biggest risk is that if you don't read Zulip for awhile, the "story" can get lost ...)
+(Probably the biggest risk is that if you don't read Zulip for awhile, the "story" can get lost ...  i.e. are we going to achieve our goals?)
 
 
 ## Related
