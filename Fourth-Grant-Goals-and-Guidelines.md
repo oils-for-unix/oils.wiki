@@ -1,15 +1,32 @@
 Thank you for participating in the 4th NLnet grant for Oils !
 
-This page is basically a reminder of my ideas for making things to go as **smoothly** as possible, and to make it enjoyable
+This page is basically a reminder of my ideas for 
 
-In addition to reaching our project goals, I also want to make sure contributors are getting what they want out of this work!  My feeling is that it's some combination of (1) the challenge (2) improving debugging, testing, and coding skills (3) improving writing skills (4) having a public record of concrete accomplishments
+1. Reaching our project goals
+1. Ensuring a good / rewarding experience for contributors, so it's not a chore to stick around in the years to come!
+
+My feeling is that people work on Oils for some combination of:
+
+1. To work towards having a better shell in the future (OSH and YSH)
+1. the challenge
+1. Improving debugging, testing, and coding skills
+1. Improving writing skills
+1. Having a public record of concrete accomplishments
 
 (and feel free to let me know if there is something else you're getting from this work)
 
 I know it's **a lot** of work, for not that much monetary reward!
 
-I wrote this after [[October 2025 Posting]]
+I wrote this after writing [[October 2025 Posting]]
+
+## Two Main Goals
+
+
+
+##
 
 ## Related
 
 - [[October 2025 Posting]]
+
+
