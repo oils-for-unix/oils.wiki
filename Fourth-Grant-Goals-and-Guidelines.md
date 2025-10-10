@@ -1,9 +1,9 @@
 Thank you for participating in the 4th NLnet grant for Oils !
 
-This page is basically a reminder of my ideas for 
+This page is a reminder of my ideas for 
 
-1. Reaching our project goals
-1. Ensuring a good / rewarding experience for contributors, so it's not a chore to stick around in the years to come!
+1. Reaching our **project** goals
+1. Ensuring a good / rewarding experience for **contributors**, so it's not a chore to stick around in the years to come!
 
 My feeling is that people work on Oils for some combination of:
 
