@@ -112,17 +112,9 @@ echo -e '1\t2'
 ## stdout-json: "1\t2\n"
 ```
 
-### $PWD and Creating Temporary Files
+### Creating Temporary Files
 
-The current directory in the spec tests is the repo root.  Make sure to `cd $TMP` first if you create any temporary files.  (Cleaning them up at the end doesn't work because Ctrl-C could interrupt the tests.)
-
-```sh
-#### test with temporary file
-cd $TMP
-touch foo
-test -f foo
-## status: 0
-```
+The current directory in the spec tests is created for each pair of test and shell. For example, when the third test in `builtin-cd` is run by `osh`, it's current directory will be `_tmp/spec-tmp/builtin-cd.test.sh/02-osh`.
 
 ### Notes
 
