@@ -5,7 +5,7 @@ Hello!  I posted a request for help on October 2nd, and got **over 30** response
 - <https://lobste.rs/s/a3wcu0/who_s_hiring_q4_2025#c_pwnd05> - *Language Engineer / Debugger of Other People’s Cursed Shell Programs / Writer*
 - <https://news.ycombinator.com/item?id=45446865> - The `lobste.rs` has a bit more detail than this one
 
-I replied to several people with [[October 2025 Posting]], but not everybody.
+I replied to the first few people with [[October 2025 Posting]], but not everybody.  It's worth reading that page, but I'll try to make this reply a bit **shorter** and to the point.
 
 What happened is that a few people showed up and just started getting stuff done, which I really appreciate !!!
 
