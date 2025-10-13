@@ -104,3 +104,14 @@ But the "language engineer" part is important too.   See [[October 2025 Posting]
 It also turns out that C and libc / C++ / Unix background has been important for most bugs.  We don't **write** a lot of C and C++, but it's  very useful if you can read it.
 
 
+## Three Kanban Boards Now
+
+I started with one Kanban board:
+
+- **Prove We Can Build Distros with OSH** - https://github.com/orgs/oils-for-unix/projects/1
+
+Now we have two more:
+
+- **aports/community - Build More Packages with OSH** - https://github.com/orgs/oils-for-unix/projects/3
+- **More 4th Grant Work** - https://github.com/orgs/oils-for-unix/projects/2
+
