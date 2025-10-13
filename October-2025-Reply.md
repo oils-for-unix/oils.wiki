@@ -57,5 +57,15 @@ Unfortunately for contributors, our communication style means you're digging thr
 
 
 
+## Corrections / Clarifications
 
+I said in the job listing that you can "do as much or as little as you like".  But this is **not** quite true -- it can create an adminitrative headache for NLnet if there are too many people to pay.
+
+So I'm asking people to **self-select into 50 hours of work** = 2500 euros.
+
+That basically means reading Zulip and **asking good questions**, and then seeing if you can contribute code / testing / public writing to the project.
+
+As I wrote, this is necessarily a **collaborative** process, because many bugs are too hard for one person to fix.
+
+The collaboration happens mostly on Zulip, although we also have video meetings.
 
