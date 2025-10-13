@@ -36,9 +36,21 @@ Andriy and Bram have also fixed other things since then.
 
 (The existing grant contributors Aidan, Koichi, Melvin, and Samuel have all taught me things as well -- getting things done in a way that I wouldn't have necessarily done myself!)
 
-### FAQ: Will We Run Out of Money / This isn't a "normal" Job
+### FAQ: Will We Run Out of Money? / This isn't a "Normal" Job
 
-F
+As mentioned in [[October 2025 Posting]], the grant is for 50K euros, and so far we've paid out 5K euros.
+
+It technically lasts until August 2026, although based on current progress, I believe we could apply for another NLnet grant and receive funding in 6 to 9 months.
+
+My **long-term goal** is for **others to be able to work on OSH and Oils independently**, with or without their own funding.  That is, I  want to spend more time working on **YSH** and related projects.
+
+YSH requires a lot of **design**, while at this point, OSH is more about compatibility.  (A few bugs "expand" into design issues, and that's why I'm still heavily involved in OSH.)
+
+### Is the Project Parallelizable?
+
+That's what I've been working on for the last week -- making it parallelizable.
+
+Unfortunately for contributors, our communication style means you're digging through large Zulip threads.
 
 
 
