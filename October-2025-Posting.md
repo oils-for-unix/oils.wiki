@@ -1,3 +1,7 @@
+Related: [[October 2025 Reply]]
+
+---
+
 Hello!  I posted a request for help yesterday, and got a number of e-mails!
 
 - <https://lobste.rs/s/a3wcu0/who_s_hiring_q4_2025#c_pwnd05> - *Language Engineer / Debugger of Other People’s Cursed Shell Programs / Writer*
