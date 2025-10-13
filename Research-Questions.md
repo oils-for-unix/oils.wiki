@@ -22,6 +22,8 @@ Based on `regtest/aports`, which is a big shell workload:
   - problem: changes are often bottlenecked on **review**
     - case study: `trap` builtin
   - problem: is there an objective metric for "generating ugly code" that's not maintainable by humans?
+    - I guess that's why we use the commit history
+    - `trap` builtin is another good example
 
 ## Themes
 
@@ -30,6 +32,4 @@ Based on `regtest/aports`, which is a big shell workload:
 * parallel and distributed computing
 * program transformation / maintenance
 * Generating source code changes
-
-
 
