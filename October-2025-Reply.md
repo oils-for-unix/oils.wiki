@@ -43,7 +43,7 @@ Andriy and Bram have also fixed other parts of Oils since then.  The general ide
 
 Some people who responded are not that familiar with the Oils project -- e.g. they're not sure what OSH and YSH are.
 
-If so, this "job" is probably not right for you.  The project is 9.5 years old now, and I think most good contributors are "fans" of the project, and want to **use it**.
+If so, this "job" is probably not right for you.  The project is 9.5 years old now, and I think most good contributors are fans of the project, and want to **use it**.
 
 (I mentioned some other "signs" in [[October 2025 Posting]].)
 
