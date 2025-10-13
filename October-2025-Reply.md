@@ -27,7 +27,7 @@ But I know that some people have been following the project for a long time, and
 
 ### Teaching me something is a good sign
 
-- Andriy noticed that [the ulimit -n bug #2335](https://github.com/oils-for-unix/oils/issues/2335) has the symptom "errno EINVAL Invalid Argument", and told us so on the linked **Zulip thread**!
+- Andriy noticed that [the ulimit -n bug #2335](https://github.com/oils-for-unix/oils/issues/2335) has the symptom "errno EINVAL Invalid Argument", and added this information to the linked **Zulip thread**!
   - And he additionally taught me that the `ulimit -n` sets a limit for the maximum descriptor **number** (e.g. 32), not the maximum number of open file descriptors.  That pointed the way toward the **root cause** of the bug.
 
 - Bram encountered build failures with the [[Contributing]] instructions
