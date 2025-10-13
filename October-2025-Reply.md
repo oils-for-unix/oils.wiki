@@ -39,7 +39,7 @@ Andriy and Bram have also fixed other parts of Oils since then.  The general ide
 
 (Existing grant contributors Aidan, Koichi, Melvin, and Samuel have all taught me things too -- getting things done in a way that I wouldn't have necessarily done myself!)
 
-### Quick Test: You should have a personal motivation for shell, and eventually OSH or YSH
+### Quick Test: You should have a personal motivation for shell, and OSH or YSH
 
 Some people who responded are not that familiar with the Oils project -- e.g. they're not sure what OSH and YSH are.
 
