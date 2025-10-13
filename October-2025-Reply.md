@@ -39,6 +39,15 @@ Andriy and Bram have also fixed other parts of Oils since then.  The general ide
 
 (Existing grant contributors Aidan, Koichi, Melvin, and Samuel have all taught me things too -- getting things done in a way that I wouldn't have necessarily done myself!)
 
+## Quick Test: You should have a personal motivation for shell, and eventually OSH or YSH
+
+Some people who responded are only lightly familiar with the Oils project.
+
+If so, this "job" is probably not right for you.  The project is 9.5 years old now, and I think most good contributors are "fans" of the project, and want to **use it**.
+
+(I mentioned some other "signs" in [[October 2025 Posting]].)
+
+
 ## FAQ: Is work still available?  Will We Run Out of Money? 
 
 As mentioned in [[October 2025 Posting]], this is **not** a "normal job".  It's more like an open source project where you happen to get paid.
