@@ -23,7 +23,7 @@ In the job ad, I included these links, so people can **self-select** into the pr
 
 I don't really expect those links to make sense to most people!  
 
-But I know that some people have been following the project for a long time, and may have worked on similar projects, so they may understand it.  (The project is 9.5 years old now!)
+But some people have been following the project for a long time, and have worked on similar projects, so they understand it.  (The project is 9.5 years old now!)
 
 ### Teaching me something is a good sign
 
