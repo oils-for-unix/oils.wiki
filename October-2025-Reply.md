@@ -68,7 +68,7 @@ YSH requires a lot of **design**, which is not parallelizable.  While OSH is mor
 
 ### Is the Project Parallelizable?
 
-That's what I've been working on for the last week -- making it parallelizable.
+That's what I've been working on since this grant started -- and especially for the last week, after all the interst.  I want to make it more it parallelizable, so we have a working shell faster!
 
 As noted, our communication style means you may end up digging through large Zulip threads.  This is similar to other open source projects -- e.g. if you try to follow the Rust project, it's easy to become overwhelemed.
 
