@@ -4,7 +4,8 @@ Based on `regtest/aports`, which is a big shell workload:
   - Can we add always-on runtime instrumentation to detect this?  with **O(1) memory** with respect to program runtime ?
   - Theme: **supply chain security**
 - Shell is slow, so can we use the "spaces" to run telemetry / always-on profiling?
-  - how often is shell invoked in the Alpine Linux build?
+  - how often is shell invoked in the Alpine Linux build?  At Alpine Boot time?  
+  - Debian build / systemd boot ?
   - which shell features are used?
   - Theme: **language runtime implementation**
 - How to visualize shell traces?
