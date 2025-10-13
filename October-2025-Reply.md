@@ -36,7 +36,7 @@ But I know that some people have been following the project for a long time, and
 
 Andriy and Bram have also fixed other things since then.
 
-(The existing grant contributors Aidan, Koichi, Melvin, and Samuel have all taught me things as well -- getting things done in a way that I wouldn't have necessarily done myself!)
+(Existing grant contributors Aidan, Koichi, Melvin, and Samuel have all taught me things too -- getting things done in a way that I wouldn't have necessarily done myself!)
 
 ### FAQ: Will We Run Out of Money? / This isn't a "Normal" Job
 
