@@ -21,7 +21,7 @@ In the job ad, I included these links, so people can **self-select** into the pr
 - <https://op.oils.pub/aports-build/published.html>
 - <https://github.com/orgs/oils-for-unix/projects/1/views/1>
 
-I don't really expect those links to make sense to most people!  
+I **don't** really expect those links to make sense to most people!  
 
 But some people have been following the project for a long time, and have worked on similar projects, so they understand it.  (The project is 9.5 years old now!)
 
