@@ -39,11 +39,13 @@ Andriy and Bram have also fixed other parts of Oils since then.  The general ide
 
 (Existing grant contributors Aidan, Koichi, Melvin, and Samuel have all taught me things too -- getting things done in a way that I wouldn't have necessarily done myself!)
 
-### FAQ: Will We Run Out of Money? / This isn't a "Normal" Job
+## FAQ: Is work still available?  Will We Run Out of Money? 
 
-As mentioned in [[October 2025 Posting]], the grant is for 50K euros, and so far we've paid out 5K euros.
+As mentioned in [[October 2025 Posting]], this is **not** a "normal job".  It's more like an open source project where you happen to get paid.
 
-It technically lasts until August 2026, although based on current progress, I believe we could apply for another NLnet grant and receive more funding in 6 to 9 months.
+The grant is for 50K euros, and so far we've paid out 5K euros.  (We've received 3 grants of 50K euros in the past, so 150K euros.)
+
+This grant technically lasts until August 2026.  Based on current progress, I believe we could apply for another NLnet grant and receive  more funding in 6 to 9 months.  That is, it's better to get it done in *less than a year*.
 
 (We also have Github sponsors money, and a ~$4K **donation** from myself and a former co-worker, which I'll mention on the blog.)
 
