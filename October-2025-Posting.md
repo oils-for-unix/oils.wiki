@@ -195,9 +195,8 @@ If you try to follow say the Rust project, you will experience a similar or grea
 We start with failures from the `regtest/aports` harness, which I call **symptoms**.
 
 - <https://aolsen.ca/writings/reproducing-dtc-failure>
-- Symptom -> Root Cause -> Fix framing
-- Moving things from left to right on the Github Project
-
+  - Symptom -> Root Cause -> Fix framing
+  - Moving things from left to right on the Github Project
 - More from Andriy and Bram on [[October 2025 Reply]]
 
 
@@ -218,3 +217,5 @@ TODO: I have a draft, and plan to publish this soon.
 - [[Fourth Grant Goals and Guidelines]]
 
 Asking questions on Zulip is always welcome!
+
+
