@@ -34,7 +34,7 @@ But some people have been following the project for a long time, and have worked
   - Then he fixed our build scripts to include [-std=gnu99](https://github.com/oils-for-unix/oils/commit/0e857c3c3a05777fb611a4ee9e3f620538797910) and [other flags](https://github.com/oils-for-unix/oils/commit/7d6b7ca925ac8429f05cbe233903113f3e5cac1c)
   - It turns out that this error is related to stricter GCC 15 on Fedora and Arch, compared to GCC 12 on Debian, which I use.  I remember trying to fix this last year, and didn't know this!
 
-Andriy and Bram have also fixed other parts of Oils since then.  The general idea is to that **any movement on the Kanban board**, from left to right, is worthwhile progress.  But I also expect that everyone will need to ask questions about  each issue, which is why it's a **collaborative** process.
+Andriy and Bram have also fixed other parts of Oils since then.  The general idea is that **any movement on the Kanban board**, from left to right, is worthwhile progress.  But I also expect that everyone will need to ask questions about  each issue, which is why it's a **collaborative** process.
 
 
 (Existing grant contributors Aidan, Koichi, Melvin, and Samuel have all taught me things too -- getting things done in a way that I wouldn't have necessarily done myself!)
