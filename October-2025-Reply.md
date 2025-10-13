@@ -41,7 +41,7 @@ Andriy and Bram have also fixed other parts of Oils since then.  The general ide
 
 ### Quick Test: You should have a personal motivation for shell, and eventually OSH or YSH
 
-Some people who responded are only lightly familiar with the Oils project.
+Some people who responded are not that familiar with the Oils project -- e.g. they're not sure what OSH and YSH are.
 
 If so, this "job" is probably not right for you.  The project is 9.5 years old now, and I think most good contributors are "fans" of the project, and want to **use it**.
 
