@@ -81,7 +81,7 @@ I said in the job listing that you can "do as much or as little as you like".  B
 
 So I'm asking people to **self-select into 50 hours of work** = 2500 euros.  I mention this on [[October 2025 Posting]], and I acknowledge that it creates a **dilemma** for some people who are interested: it's hard to tell if you can contribute without putting a bunch of **time** into it.
 
-(Although as mentioned, at least 2 people "just started".  They were probably following the project for awhile, and had the necessary background info.)
+(Although as mentioned, at least 2 people "just started", but I don't expect that to be true for everyone.)
 
 ---
 
@@ -93,4 +93,12 @@ The collaboration happens mostly on Zulip, although we also have video meetings.
 
 
 
-### 
+### Language Engineer / C / C++
+
+Some people interpreted the job as just "debugging shell scripts".
+
+But the "language engineer" part is important too.   See [[October 2025 Posting]].
+
+It also turns out that C and libc / C++ / Unix background has been important for most bugs.  We don't **write** a lot of C and C++, but it's  very useful if you can read it.
+
+
