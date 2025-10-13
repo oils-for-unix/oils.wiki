@@ -70,7 +70,7 @@ YSH requires a lot of **design**, which is not parallelizable.  While OSH is mor
 
 That's what I've been working on since this grant started -- and especially for the last week, after all the interest.  I want everyone to be able to make smooth progress towards the project's goals!
 
-As noted, our communication style means you may end up digging through large Zulip threads.  This is similar to other open source projects -- e.g. if you try to follow the Rust project, it's easy to become overwhelemed.
+As noted, our communication style means you may end up digging through large Zulip threads.  This is similar to other open source projects -- e.g. if you try to follow the Rust project, it's easy to become overwhelmed.
 
 
 ## Corrections / Clarifications
