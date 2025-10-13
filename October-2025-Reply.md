@@ -1,4 +1,4 @@
-## 2025-10-13
+# 2025-10-13
 
 Hello!  I posted a request for help on October 2nd, and got **over 30** responses!
 
