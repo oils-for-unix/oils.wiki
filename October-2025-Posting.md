@@ -198,6 +198,8 @@ We start with failures from the `regtest/aports` harness, which I call **symptom
 - Symptom -> Root Cause -> Fix framing
 - Moving things from left to right on the Github Project
 
+- More from Andriy and Bram on [[October 2025 Reply]]
+
 
 ## Blog Post: Links to Explain Oils in 2025
 
