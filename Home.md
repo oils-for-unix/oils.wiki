@@ -8,7 +8,6 @@ The project is "Oils", and it contains OSH (compatible), YSH (new), and JSON-bas
 
 [[Surveys and Comparisons]]
 
-
 ## For Users 
 
 - [[Where To Send Feedback]]
@@ -55,8 +54,6 @@ More:
   - [[Testing the Interactive Shell]] -- a bunch of manual test cases
   - [[Debugging Completion Scripts]] -- the useful `--debug-file` flag!
 
-
-
 ### Collaborations
 
 - [[Using Zephyr ASDL]]
@@ -64,6 +61,7 @@ More:
 - [[Fish Oil Brainstorming]]
 - [[Running ble.sh With Oil]]
 - [[Running Package Builds with OSH]]
+- [[Research Questions]]
 
 ### More
 
