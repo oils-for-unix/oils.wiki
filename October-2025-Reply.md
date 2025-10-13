@@ -45,9 +45,9 @@ As mentioned in [[October 2025 Posting]], the grant is for 50K euros, and so far
 
 It technically lasts until August 2026, although based on current progress, I believe we could apply for another NLnet grant and receive more funding in 6 to 9 months.
 
-My **long-term goal** is for **others to be able to work on OSH and Oils independently**, with or without their own funding.  I also think NLnet would like to fund **people other than me**.  (Note: I don't need funding to work on Oils, and I took 5K euros and zero euros on our last 2 grants.)
+My **long-term goal** is for **others to be able to work on OSH and Oils independently**, with or without their own funding.  I also think NLnet would like to fund **people other than me**.
 
-That is, I  want to spend more time working on **YSH** and related projects.
+That is, I  want to spend more time working on **YSH** and related projects.  (Note: I don't need funding to work on Oils, and I took 5K euros and zero euros on our last 2 grants.)
 
 YSH requires a lot of **design**, while at this point, OSH is more about compatibility.  (A few bugs "expand" into design issues, and that's why I'm still heavily involved in OSH.)
 
