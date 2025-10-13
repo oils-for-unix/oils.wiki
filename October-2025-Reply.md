@@ -55,9 +55,7 @@ YSH requires a lot of **design**, while at this point, OSH is more about compati
 
 That's what I've been working on for the last week -- making it parallelizable.
 
-Unfortunately for contributors, our communication style means you're digging through large Zulip threads.
-
-
+As noted, our communication style means you may end up digging through large Zulip threads.  This is similar to other open source projects -- e.g. if you try to follow the Rust project, it's easy to become overwhelemed.
 
 
 ## Corrections / Clarifications
