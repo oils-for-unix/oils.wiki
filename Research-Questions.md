@@ -20,6 +20,7 @@ Based on `regtest/aports`, which is a big shell workload:
   - can we use the **~11,000**-commit history of the Oils repo to improve results?
   - problem: changes are often bottlenecked on **review**
     - case study: `trap` builtin
+  - problem: is there an objective metric for "generating ugly code" that's not maintainable by humans?
 
 ## Themes
 
