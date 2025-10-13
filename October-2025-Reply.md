@@ -43,7 +43,7 @@ Andriy and Bram have also fixed other parts of Oils since then.  The general ide
 
 As mentioned in [[October 2025 Posting]], the grant is for 50K euros, and so far we've paid out 5K euros.
 
-It technically lasts until August 2026, although based on current progress, I believe we could apply for another NLnet grant and receive funding in 6 to 9 months.
+It technically lasts until August 2026, although based on current progress, I believe we could apply for another NLnet grant and receive more funding in 6 to 9 months.
 
 My **long-term goal** is for **others to be able to work on OSH and Oils independently**, with or without their own funding.  That is, I  want to spend more time working on **YSH** and related projects.
 
