@@ -9,7 +9,7 @@ I replied to the first few people with [[October 2025 Posting]], but not everybo
 
 What happened is that a few people showed up and just started getting stuff done, which I really appreciate !!!
 
-Oils is an open source project, so it is **intended** that you can "just start".
+Oils is an open source project, so it's a **good sign** that some people can "just start".
 
 ## FAQ: How do I know if I can contribute?
 
