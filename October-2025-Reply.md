@@ -60,9 +60,11 @@ This grant technically lasts until August 2026.  Based on current progress, I be
 
 ---
 
-My **long-term goal** is for **others** to be able to work on OSH and Oils independently, with or without their own funding.  I also think NLnet would like it if people other than me apply for grants.
+My **long-term goal** is for **others** to be able to work on OSH and Oils independently, with or without their own funding.
 
-That is, I want to spend more time working on **YSH** and related projects.  (Note: I don't need funding to work on Oils, and I took 5K euros and zero euros on our last 2 grants.)
+I also think NLnet would like to receive Oils grant applications from people other than me.
+
+That is, I want to spend more time working on **YSH** and related projects.  (I don't need funding to work on Oils, and I took 5K euros and zero euros on our last 2 grants.)
 
 YSH requires a lot of **design**, which is not parallelizable.  While OSH is more about compatibility at this point.  (A few bugs "expand" into design issues, and that's why I'm still heavily involved in OSH.)
 
