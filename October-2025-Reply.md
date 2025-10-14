@@ -115,5 +115,8 @@ Now we have two more:
 - **aports/community - Build More Packages with OSH** - https://github.com/orgs/oils-for-unix/projects/3
 - **More 4th Grant Work** - https://github.com/orgs/oils-for-unix/projects/2
 
-
 Any movement from left to right is progress, and questions are welcome!
+
+Feel free to join https://oilshell.zulipchat.com/ if this makes sense!
+
+
