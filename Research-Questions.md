@@ -8,6 +8,11 @@ Based on `regtest/aports`, which is a big shell workload:
   - Debian build / systemd boot ?
   - which shell features are used?
   - Theme: **language runtime implementation**
+- OSH is as fast as bash, despite being written in **typed Python** (with GC) !
+  - This is because bash is a suboptimal program!
+  - Can OSH be as fast as awk / Python? 
+    - By another translation of the executable spec?  (e.g. with tagged pointers)
+    - Or with hints?  Or by enhancing the metalanguage?
 - How to visualize shell traces?
 - Can the Alpine Linux build with `abuild` be parallelized and distributed?
   - something like Bazel or Nix?
