@@ -63,9 +63,7 @@ Related: [[Spec Tests]]
 ```
 devtools/types.sh check-oils  # check the Oils codebase
 
-devtools/types.sh soil-run
-
-test/lint.sh soil-run
+test/lint.sh soil-run  # or 'all-py' for speed
 ```
 
 Reformatting Python:
