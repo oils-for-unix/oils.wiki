@@ -122,6 +122,7 @@ Now we have two more:
 
 Any movement from left to right is progress, and questions are welcome!
 
-Feel free to join https://oilshell.zulipchat.com/ if this makes sense!
+
+
 
 
