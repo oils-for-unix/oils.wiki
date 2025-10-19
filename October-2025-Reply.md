@@ -104,7 +104,12 @@ But the "language engineer" part is important too.   See [[October 2025 Posting]
 It also turns out that C and libc / C++ / Unix background has been important for most bugs.  We don't **write** a lot of C and C++, but it's  very useful if you can read it.
 
 
-## Three Kanban Boards Now
+## Please Join Us!
+
+If that didn't scare you away, please join https://oilshell.zulipchat.com/ and **ask questions** about anything!
+
+
+### Three Kanban Boards Now
 
 I started with one Kanban board:
 
