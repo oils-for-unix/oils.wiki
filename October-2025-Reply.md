@@ -124,5 +124,17 @@ Any movement from left to right is progress, and questions are welcome!
 
 
 
+## Links
+
+- Instructions
+  - [[Contributing]]
+  - [[Oils Dev Cheat Sheet]]
+  - [regtest/aports.md](https://github.com/oils-for-unix/oils/blob/master/regtest/aports.md) - documentation about the test harness we're using
+- Tips
+  - [[Process Tracing Tips and Tools]]
+  - [[Tips on Reducing Bugs to Small Test Cases]]
+- [[Fourth Grant Goals and Guidelines]]
+
+Asking questions on Zulip is always welcome!
 
 
