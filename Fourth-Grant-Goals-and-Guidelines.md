@@ -20,7 +20,7 @@ I know it's **a lot** of difficult work, for not that much monetary reward!
 
 I wrote this after writing [[October 2025 Posting]]
 
-## Two Main Project Goals
+## Main Project Goals
 
 ### Prove That We Can Build Real Distros with OSH
 
@@ -31,6 +31,12 @@ The general idea is to move bugs from **left** to **right**.
 **Any** movement is a good thing -- we purposely set it up so you don't have to take on the whole problem!  This project is necessarily **collaborative**
 
 (For some color, Samuel's work on [oily-pine](https://yosemitesam.ch/oily-pine-01/) inspired this work.  He found many good bugs, that our other work wasn't finding.  And  I know nobody  besides us will fix these bugs.  We need funding and a concerted effort to fix these bugs.)
+
+### But Also Provide a Stable OSH Language Definition
+
+We **don't** necessarily have to fix every bug -- our goal is to **either** fix each issue explain / **provide a patch** for it.
+
+This is why documentation and writing are important.  A language has to be explained to its users!
 
 
 ### Social Goal / Help Others Help Us
