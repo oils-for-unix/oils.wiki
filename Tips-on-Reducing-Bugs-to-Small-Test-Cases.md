@@ -25,6 +25,10 @@ and
 regtest/aports-setup.sh  remove-all  # start from scratch
 ```
 
+### Having trouble?
+
+- To start **even more** from scratch, fully remove `_chroot` (`rm -r _chroot/`) and don't use sudo when running the above commands.
+
 ## Command to Reproduce an Individual Package Failure
 
 This is documented in `regtest/aports-run.sh`
