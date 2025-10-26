@@ -21,15 +21,15 @@ Suppose you want to edit `regtest/aports/cause.awk` to add new causes.  For exam
  
  First sync the latest report from the `op.oils.pub` web server:
  
-    regtest/aports-html sync-wwz 2025-08-26-ifs.wwz
+    $ regtest/aports-html sync-wwz 2025-08-26-ifs.wwz
  
  Then extract it to a new "epoch":
  
-     regtest/aports-html extract 2025-08-26-ifs.wwz 2025-09-06-edit
+    $ regtest/aports-html extract 2025-08-26-ifs.wwz 2025-09-06-edit
  
  Then re-generate HTML:
  
-     $ regtest/aports-html.sh write-all-reports _tmp/aports-report/2025-09-06-edit
+    $ regtest/aports-html.sh write-all-reports _tmp/aports-report/2025-09-06-edit
  
  You can iterate on `cause.awk`, generating new HTML.
  
