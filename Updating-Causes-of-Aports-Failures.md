@@ -11,6 +11,9 @@ TODO:
 
 ## Updating the Source
  
+(Refer to [**this commit**](https://github.com/oils-for-unix/oils/commit/2f3030a7e9523cb0c2cd0552136368e8761ff113) as an example)
+
+
 First update [regtest/aports/cause.awk](https://github.com/oils-for-unix/oils/blob/master/regtest/aports/cause.awk).
 
 For example, you can associate bug `#2339` with with a string, using this statement:
