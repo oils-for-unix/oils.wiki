@@ -7,7 +7,7 @@ TODO:
 
  ## Updating Causes
  
- See [regtest/aports-cause.awk](regtest/aports-cause.awk).
+ See [regtest/aports/cause.awk](https://github.com/oils-for-unix/oils/blob/master/regtest/aports/cause.awk).
  
  Faster way to test it:
  
