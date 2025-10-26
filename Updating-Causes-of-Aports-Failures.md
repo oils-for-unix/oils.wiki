@@ -23,14 +23,22 @@ This will "grep" each package build log for a string.  If the string appears, th
  
 Suppose you built packages with `aports-run.sh`.  Then you will have `_tmp/aports-report/$APORTS_EPOCH` locally, and you can test it like this:
  
+     $ regtest/aports-html.sh write-all-reports _tmp/aports-report/2025-08-07-fix/
+
+An even faster way:
+
      $ regtest/aports-html.sh merge-diffs _tmp/aports-report/2025-08-07-fix/
 
 
 ### Retrieve Latest Results for Testing
 
-But most people will **not** have run a packaeg build locally.  Then you **don't** have `_tmp/aports-report/$APORTS_EPOCH`
+But most people will **not** have run a package build locally.  Then you **don't** have `_tmp/aports-report/$APORTS_EPOCH`
+
+In this case, you will **sync** results from the server, **extract** them, and **re-run** the report:
+
+---
  
-So first sync the latest report from the `op.oils.pub` web server:
+To sync the latest report from the `op.oils.pub` web server:
  
     $ regtest/aports-html sync-wwz 2025-08-26-ifs.wwz
  
