@@ -1,3 +1,5 @@
+- <https://op.oils.pub/aports-build/published.html>
+
 TODO:
 
 - right now testing it requires SSH access
