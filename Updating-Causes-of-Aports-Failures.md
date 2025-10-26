@@ -29,7 +29,7 @@ Suppose you built packages with `aports-run.sh`.  Then you will have `_tmp/aport
      $ regtest/aports-html.sh merge-diffs _tmp/aports-report/2025-08-07-fix/
 
 
-### Retrieve Latest Resusults for Testing
+### Retrieve Latest Results for Testing
 
 But most people will **not** have run a packaeg build locally.  Then you **don't** have `_tmp/aports-report/$APORTS_EPOCH`
  
