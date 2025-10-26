@@ -43,11 +43,11 @@ In this case, you will **sync** results from the server, **extract** them, and *
  
 To sync the latest report from the `op.oils.pub` web server:
  
-    $ regtest/aports-html sync-wwz 2025-08-26-ifs.wwz
+    $ regtest/aports-html sync-old-wwz 2025-08-26-ifs.wwz
  
 Then extract it to a new "epoch":
  
-    $ regtest/aports-html extract 2025-08-26-ifs.wwz 2025-09-06-edit
+    $ regtest/aports-html extract-old-wwz 2025-08-26-ifs.wwz 2025-09-06-edit
  
 Then re-generate HTML with **one** of these commands:
  
