@@ -4,11 +4,6 @@ I maintain the master list of root causes for `regtest/aports` failures at:
 
 How do you update causes?  This doc describes how.
 
-TODO:
-
-- right now testing it requires SSH access
-  - We can download the `.wwz` files via HTTP
-
 ## Updating the Source
  
 (Refer to [**this commit**](https://github.com/oils-for-unix/oils/commit/2f3030a7e9523cb0c2cd0552136368e8761ff113) as an example)
