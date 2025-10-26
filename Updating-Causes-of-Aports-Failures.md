@@ -61,9 +61,9 @@ Edit the function `regtest/aports-html.sh published-html` to include a link to `
 
 Then do:
 
-    $ regtest/aports-html.sh make-wwz _tmp/aports-report-2025-09-06-edit  # creates .wwz file
+    $ regtest/aports-html.sh make-wwz _tmp/aports-report/2025-09-06-edit  # creates .wwz file
 
-    $ regtest/aports-html.sh deploy-wwz-op _tmp/aports-report-2025-09-06-edit.wwz  # upload it
+    $ regtest/aports-html.sh deploy-wwz-op _tmp/aports-report/2025-09-06-edit.wwz  # upload it
 
 Now look at:
  
