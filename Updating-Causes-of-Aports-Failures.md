@@ -1,22 +1,19 @@
-The master list of root causes for `regtest/aports` failures is:
+I maintain the master list of root causes for `regtest/aports` failures at:
 
 - <https://op.oils.pub/aports-build/published.html>
 
 How do you update causes?  This doc describes how.
 
-
 TODO:
 
 - right now testing it requires SSH access
   - We can download the `.wwz` files via HTTP
-- we can move `regtest/aports.md` docs to this wiki, people can easily update them
-
 
 ## Updating the Source
  
 First update [regtest/aports/cause.awk](https://github.com/oils-for-unix/oils/blob/master/regtest/aports/cause.awk).
 
-For example, you can link to bug `#2339` with a line like:
+For example, you can associate bug `#2339` with with a string, using this statement:
  
     patterns["#2339"] = "requires a signal or hook name"
 
