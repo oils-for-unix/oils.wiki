@@ -13,7 +13,7 @@ Fast way to test it:
  
      $ regtest/aports-html.sh merge-diffs _tmp/aports-report/2025-08-07-fix/
 
-### Update `cause.awk`, re-generate HTML, and re-deploy
+### Update `cause.awk`, re-generate HTML
  
 Suppose you want to edit `regtest/aports/cause.awk` to add new causes.  For example, you can link to bug `#2339` with a line like:
  
@@ -32,6 +32,8 @@ Suppose you want to edit `regtest/aports/cause.awk` to add new causes.  For exam
     $ regtest/aports-html.sh write-all-reports _tmp/aports-report/2025-09-06-edit
  
  You can iterate on `cause.awk`, generating new HTML.
+
+###  Redeploy
  
  And then upload a new report as before.  You can similarly edit the function
  `regtest/aports-html.sh published-html` to include a link.
