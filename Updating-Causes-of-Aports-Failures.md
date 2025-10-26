@@ -46,9 +46,12 @@ Then extract it to a new "epoch":
  
     $ regtest/aports-html extract 2025-08-26-ifs.wwz 2025-09-06-edit
  
-Then re-generate HTML:
+Then re-generate HTML with **one** of these commands:
  
     $ regtest/aports-html.sh write-all-reports _tmp/aports-report/2025-09-06-edit
+    $ regtest/aports-html.sh write-disagree-reports _tmp/aports-report/2025-09-06-edit
+
+That is, `write-disagree-reports` is for **partial** runs.
  
 You can now iterate on `cause.awk`, generating new HTML.
 
