@@ -36,7 +36,7 @@ In this case, you will **sync** results from the server, **extract** them, and *
 
 ---
  
-First change `EDITING_APORTS_EPOCH` in `regtest/aports-html` to something like `2025-08-26-ifs.wwz`
+First change `EDITING_APORTS_EPOCH` in `regtest/aports-html.sh` to something like `2025-08-26-ifs.wwz`
 
 Then sync this old report from the `op.oils.pub` web server:
  
