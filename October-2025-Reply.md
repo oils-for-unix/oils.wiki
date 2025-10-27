@@ -79,7 +79,7 @@ As noted, our communication style means you may end up digging through large Zul
 
 ### 50 Hours
 
-I said in the job listing that you can "do as much or as little as you like".  But this is **not** quite true -- it can create an adminitrative headache for NLnet if there are too many people to pay.
+I said in the job listing that you can "do as much or as little as you like".  But this is **not** quite true -- it can create an administrative headache for NLnet if there are too many people to pay.
 
 So I'm asking people to **self-select into 50 hours of work** = 2500 euros.  I mention this on [[October 2025 Posting]], and I acknowledge that it creates a **dilemma** for some people who are interested: it's hard to tell if you can contribute without putting a bunch of **time** into it.
 
