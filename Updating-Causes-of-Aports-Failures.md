@@ -40,11 +40,11 @@ First change `EDITING_APORTS_EPOCH` in `regtest/aports-html.sh` to something lik
 
 Then sync this old report from the `op.oils.pub` web server:
  
-    $ regtest/aports-html sync-old-wwz  # 2025-08-26-ifs.wwz is optional
+    $ regtest/aports-html.sh sync-old-wwz  # 2025-08-26-ifs.wwz is optional
  
 Then extract it to a new "epoch":
  
-    $ regtest/aports-html extract-old-wwz 2025-09-06-edit
+    $ regtest/aports-html.sh extract-old-wwz 2025-09-06-edit
  
 Then re-generate HTML with **one** of these commands:
  
