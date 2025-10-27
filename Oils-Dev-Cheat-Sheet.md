@@ -126,7 +126,7 @@ test/spec-cpp.sh run-file smoke -r 0 -p > _tmp/0.sh  # print code to file
 _bin/cxx-dbg/osh _tmp/0.sh                               # run it directly
 gdb --args _bin/cxx-dbg/osh _tmp/0.sh                    # debug it directly
 
-test/spec-cpp.sh all  # run all OSH tests with C++
+test/spec-cpp.sh osh-all  # run all OSH tests with C++
 
 
 build/clean.sh  # cleans the C++ build too
