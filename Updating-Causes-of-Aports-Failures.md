@@ -55,6 +55,16 @@ That is, `write-disagree-reports` is for **partial** runs.
  
 You can now iterate on `cause.awk`, generating new HTML.
 
+If you quickly want to test out your pattern, you can manually run grep to test it out. For example:
+```bash
+$ cat _tmp/aports-report/2025-10-27-edit/disagree-2025-10-15-main/osh-as-sh/log/mdev-conf.log.txt \
+| grep -e "readlink disk/by-label/EFI\x20System" 
+grep: warning: stray \ before x # this pattern contains a mistake
+$ cat _tmp/aports-report/2025-10-27-edit/disagree-2025-10-15-main/osh-as-sh/log/mdev-conf.log.txt \
+| grep -e "readlink disk/by-label/EFI" 
+Executing command [ readlink disk/by-label/EFI\x20System ] # this pattern works
+```
+
 ###  Redeploy
  
 Edit the function `regtest/aports-html.sh published-html` to include a link to `2025-09-06-edit`.
