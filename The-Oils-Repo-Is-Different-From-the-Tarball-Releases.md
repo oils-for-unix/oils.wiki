@@ -1,6 +1,6 @@
 (Back to [[Contributing]])
 
-This page addresses common confusion with Oils.
+This page addresses **common confusion** with Oils.
 
 - The git repo is hosted at - <https://github.com/oils-for-unix/oils>
 - The **release** tarballs are hosted at <https://oils.pub/release/latest/> 
