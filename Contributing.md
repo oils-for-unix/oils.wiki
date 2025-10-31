@@ -51,9 +51,9 @@ This is for shells to test against, or custom Python-to-C++ translator, etc.
 
 ### Every Time you `git pull`, or switch branches
 
-    build/py.sh all           # Generates Python code - (re2c for lexer, CommonMark for help, etc.)
-
     . build/dev-shell.sh      # put our build of python2 in your $PATH
+
+    build/py.sh all           # Generates Python code - (re2c for lexer, CommonMark for help, etc.)
 
     bin/osh -c 'echo hi'      # Sanity check to make sure it works.
 
