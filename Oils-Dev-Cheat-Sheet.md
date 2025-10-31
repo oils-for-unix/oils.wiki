@@ -191,13 +191,10 @@ Wedges are used for dependencies in two places
 The idea is to maintain the CI and dev environments exactly in sync.
 
 ```
-build/deps.sh install-debian-packages  # dependencies to build the tarball dependencies!
+build/deps.sh wedge-deps-debian   # dependencies to build the tarball dependencies!
 
-build/deps.sh install-wedges-fast  # install what you typically need, as above
+build/deps.sh install-wedges  # install what you typically need, as above
 
-build/deps.sh install-wedges-fast T  # extra wedges like R-libs
-
-build/deps.sh rm-oils-crap  # if you want to start over !!   removes /wedge and ~/wedge
 ```
 
 
