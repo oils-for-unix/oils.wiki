@@ -47,7 +47,7 @@ This is for shells to test against, or custom Python-to-C++ translator, etc.
                                        # If you're from China, maybe use:
                                        # PY_FTP_MIRROR=https://mirrors.huaweicloud.com build/deps.sh fetch
 
-    build/deps.sh install-wedges-fast  # Build and install in parallel - warning: writes to /wedge
+    build/deps.sh install-wedges      # Build and install wedges in ../oils.DEPS
 
 ### Every Time you `git pull`, or switch branches
 
