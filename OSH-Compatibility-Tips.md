@@ -1,3 +1,7 @@
+## Atuin
+
+Atuin works best in bash when using [ble.sh](https://github.com/akinomyoga/ble.sh) >= 0.4. So depends on [#653](https://github.com/oils-for-unix/oils/issues/653).
+
 ## starship
 
 The minimal, blazing-fast, and infinitely customizable prompt for any shell.
