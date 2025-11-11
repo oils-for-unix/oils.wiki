@@ -124,8 +124,8 @@ When translated to C++, the `break` will only leave the `case` body, continuing 
 ```cpp
 for (int i = 0; i < 10; i++) {
   // Continues here <-----------
-  switch (i) {                |
-    case 7: {                 |
+  switch (i) {                 |
+    case 7: {                  |
       break; // Break here -----
       break; // Unreachable duplicate break
     }
