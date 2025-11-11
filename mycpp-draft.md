@@ -25,7 +25,7 @@ Let's take a look at two examples showcasing why C++ is often a more ambiguous l
 
 Though following similar object-oriented models, Python and C++ disagree in the details. The following snippet illustrates a divergence that caught us off guard:
 
-```
+```python
 def a():
     return
 
@@ -40,7 +40,7 @@ class A:
 
 After naïvely translating to C++, the second call will now invoke the method shadowing the free function:
 
-```
+```cpp
 void a() {
   return;
 }
@@ -70,7 +70,7 @@ This is where the limitations of the visitor architecture of MyPy started to sho
 
 `mycpp` is organized into several passes, each defining its own visitor methods for expressions it handles. The smallest of these passes, `ConstPass`, for example, practically requires only a single method, inheriting the rest of generic visitor methods:
 
-```
+```python
 class ConstPass(MyPyVisitor):
     def visit_str_expr(self, o: mypy.nodes.StrExpr):
         # Hoist the string out into a global const
@@ -80,7 +80,7 @@ The visitor architecture means that any individual visitor method doesn't have a
 
 Solving this problem requires adding global state to the pass - it needs to accumulate the list of all classes and their methods (to check for name conflicts), and it needs to indicate the current class. Simplifying a lot, a new "conflict" pass would look like this:
 
-```
+```python
 class ConflictPass(MyPyVisitor):
     def visit_class_def(self, o: mypy.nodes.ClassDef):
         self.current_class = o.name
@@ -107,7 +107,7 @@ C++ uses `break` ambiguously: either to denote the end of a particular case in a
 
 Python's `match`, however, identifies case body with identation, and a `break` thus leaves the outer loop, not the `match` case in the following example:
 
-```
+```python
 for i in range(10):
     match i:
         case 7:
@@ -121,7 +121,7 @@ for i in range(10):
 
 When translated to C++, the `break` will only leave the `case` body, continuing the loop further:
 
-```
+```cpp
 for (int i = 0; i < 10; i++) {
   # Continues here <-----------
   switch (i) {                |
@@ -141,15 +141,15 @@ for (int i = 0; i < 10; i++) {
 ```
 
 Once again, the visitor for `break` lacks context to determine if it's a legal unambiguous `break` or not:
-```
+```python
 class ControlFlowPass(MyPyVisitor):
     def visit_break_stmt(self, o: mypy.nodes.BreakStmt):
         # Handle break
 ```
 
 It requires more global state to be able to detect incorrect usage:
-```
-def visit_switch(self, o: 'mypy.nodes.WithStmt'):
+```python
+def visit_switch(self, o: mypy.nodes.WithStmt):
     self.inside_switch = True
     # Handle switch
     self.inside_switch = False
