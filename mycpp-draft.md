@@ -1,10 +1,10 @@
-# Don't Lose the Stack: Bumps on the road to naïve translation of Python to C++
+# Translating Python to C++: Don't Lose the Stack
 
-`mycpp` is Oil shell's MyPy-based Python-to-C++ translator. In contrast to other performance-focused Python compilers and interpreters ([SPy](https://antocuni.eu/2025/10/29/inside-spy-part-1-motivations-and-goals/), CPython, PyPy), it trades off generality for speed in an extreme manner - we only ever intend to compile a single project with it, and are willing to change the source code to simplify the translation.
+`mycpp` is the MyPy-based Python-to-C++ translator for the Oils shell project. In contrast to other performance-focused Python compilers and interpreters ([SPy](https://antocuni.eu/2025/10/29/inside-spy-part-1-motivations-and-goals/), CPython, PyPy), it trades off generality for speed in an extreme manner - we only ever intend to compile a single project with it, and are willing to change the source code to simplify the translation.
 
 `mycpp` is practically feature-complete - it runs the same suite of tests as the Python version of oils. It is extremely small:
 * The translator itself (written in Python) is 6KLOC
-* The GC runtime (written in C++) is 5KLOC
+* The garbage-collected runtime (written in C++) is 5KLOC
 * Hand-written C++ code for the stdlib, OS bindings and more amounts to ~3KLOC
 
 (Line counts for additional stubs, build system, and more are available in the [complete report](https://oils.pub/release/latest/pub/metrics.wwz/line-counts/for-translation.html))
@@ -68,33 +68,86 @@ To avoid calling the shadowing method, the translator thus needs to:
 
 This is where the limitations of the visitor architecture of MyPy started to show up.
 
-`mycpp` is organized into several passes, each defining its own visitor methods for expressions it handles. The smallest of these passes, `ConstPass`, for example, practically requires only a single method, inheriting the rest of generic visitor methods:
+### What's the visitor pattern for?
+
+`mycpp` at its core is about traversing Python's Abstract Syntax Tree. It is structured according to the ["visitor pattern"](https://en.wikipedia.org/wiki/Visitor_pattern), which is intended to separate the structure an algorithm operates on from the algorithm itself. As an example, let's consider a hypothetical pattern matching-based implementation of a Python-to-C++ translator:
 
 ```python
-class ConstPass(MyPyVisitor):
-    def visit_str_expr(self, o: mypy.nodes.StrExpr):
-        # Hoist the string out into a global const
+def translator_pass(parent_node):
+    match parent_node:
+        case mypy.nodes.ForStmt:
+            write('for (')
+            translator_pass(parent_node.condition)
+            write(') {')
+            translator_pass(parent_node.body)
+            write('}')
+        case mypy.nodes.BreakStmt:
+            write('break;')
+        ...
+```
+This pass needs to consider every single type of a Python expression, and if their structure is changed or more are added, every pass needs to be modified as well.
+
+Taking the smallest of `mycpp` passes as an example, Const pass (which collects all strings into a global table to be turned into static constants) is structured as follows:
+```python
+class ConstPass(GenericVisitor):
+    # visitor method for StrExpr
+    def visit_str_expr(self, node: mypy.nodes.StrExpr):
+        self.const_strings.append(node.value)
+```
+Particular passes inherit generic "visitors" from a parent generic class, and only implement the methods they provide custom handlers for.
+
+The generic visitor simply walks over the entire tree:
+```python
+class GenericVisitor:
+    # Compound expressions need to be broken down
+    def visit_for_stmt(self, node: mypy.nodes.ForStmt):
+        self.accept(node.condition)
+        self.accept(node.body)
+        if node.else_body:
+            raise AssertionError("can't translate for-else")
+
+    # Simple expressions are handled by inheriting classes
+    def visit_str_expr(self, node: mypy.nodes.StrExpr): 
+        pass
 ```
 
-The visitor architecture means that any individual visitor method doesn't have any of the context of its particular expression - or, in other terms, it "loses the stack". When handling a function call, the visitor on its own does not know the name of the method it's a part of, or the class that the method belongs to! Nor does the visitor know which methods are present in the current class - hence the "naïve" term for this context-less translation.
+With `accept` methods on expressions defined in `MyPy` in a generic manner:
+```python
+class StrExpr(Expression):
+    def accept(self, visitor):
+        return visitor.visit_str_expr(self)
 
-Solving this problem requires adding global state to the pass - it needs to accumulate the list of all classes and their methods (to check for name conflicts), and it needs to indicate the current class. Simplifying a lot, a new "conflict" pass would look like this:
+class AbstractVisitor:
+    @abstractmethod
+    def visit_str_expr(self, node: mypy.nodes.StrExpr) -> T:
+        pass
+```
+
+This way, if MyPy adds a new expression, the visitor classes will not need to be modified. In case of any modifications to `StrExpr`, it's MyPy's task to change its `accept()` method accordingly.
+
+This allows handling trees of arbitrary depths and complexity with relative ease, and APIs can change without requiring clients to adapt.
+
+### Limitations of the visitor pattern
+
+On the other hand, the visitor architecture means that any individual visitor method doesn't have any of the context of its particular expression - or, in other terms, it "loses the stack". Visitor method's only input is the immediate expression it is operating on, as seen in the parameters `node` above. Thus, when handling a function call, the visitor on its own does not know the name of the method it's a part of, or the class that the method belongs to! Nor does the visitor know which methods are present in the current class - hence the "naïve" term for this context-less translation.
+
+Solving this problem requires adding global state to the pass - it needs to accumulate the list of all classes and their methods (to check for name conflicts), and it needs to indicate the current class. Simplifying a lot, a new "conflict" pass resolving conflicting method and free function names would look like this:
 
 ```python
 class ConflictPass(MyPyVisitor):
-    def visit_class_def(self, o: mypy.nodes.ClassDef):
-        self.current_class = o.name
-        self.methods[o.name] = o.methods
+    def visit_class_def(self, node: mypy.nodes.ClassDef):
+        self.current_class = node.name
+        self.methods[node.name] = node.methods
         # handle everything inside the class
         self.current_class = None
 
-    def oils_visit_mypy_file(self, o: MypyFile):
-        self.current_file_name = o.name
+    def oils_visit_mypy_file(self, node: MypyFile):
+        self.current_file_name = node.name
 
 class CppPass(MyPyVisitor):
-    def visit_call_expr(self, o: mypy.nodes.CallExpr):
-        if o.name in self.methods[self.current_class]:
-            write('{self.current_file_name}::{o.name}')
+    def visit_call_expr(self, node: mypy.nodes.CallExpr):
+        if node.name in self.methods[self.current_class]:
+            write('{self.current_file_name}::{node.name}')
 ```
 
 We've opted to handle this issue by improving the translation instead of disallowing it, since detecting the conflict is already a lot of work that could just as well be done to fix the issue. All the conflicting calls to free functions are now prefixed with the correct namespace (luckily, no such conflicts slipped into the codebase so far).
