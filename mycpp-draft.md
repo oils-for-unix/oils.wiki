@@ -50,8 +50,8 @@ void A::a() {
 }
 
 void A::b() {
-  this->a();  # Will call the method
-  a();        # BAD: Will also call the method!
+  this->a();  // Will call the method
+  a();        // BAD: Will also call the method!
 }
 ```
 
@@ -123,11 +123,11 @@ When translated to C++, the `break` will only leave the `case` body, continuing 
 
 ```cpp
 for (int i = 0; i < 10; i++) {
-  # Continues here <-----------
+  // Continues here <-----------
   switch (i) {                |
     case 7: {                 |
-      break; # Break here -----
-      break; # Unreachable duplicate break
+      break; // Break here -----
+      break; // Unreachable duplicate break
     }
     case 3: {
       special_function();
