@@ -1,6 +1,6 @@
 _NOTE: If anything on this page doesn't work for you, please file a bug!_
 
-(Related: [[Oil Native Quick Start]] / [[Where Contributors Have Problems]] / [[Oils Dev Cheat Sheet]] / [[Oil Dev Tips]] / [[Making Pull Requests]] / [[The Oils Repo Is Different From the Tarball Releases]])
+(Related: [[Oil Native Quick Start]] / [[Where Contributors Have Problems]] / [[Oils Dev Cheat Sheet]] / [[Oil Dev Tips]] / [[Making Pull Requests]] / [[The Oils Repo Is Different From the Tarball Releases]] / [[AI Contribution Policy]])
 
 
 Requirements / Fiddly Bits
