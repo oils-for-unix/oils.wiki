@@ -37,14 +37,11 @@ Date:   Wed Sep 24 12:14:15 2025 -0400
 
 ### Example: R versus SQL / R versus gnuplot
 
-- R versus SQL + gnuplot
-  - I am still wrestling with this
-  - We will probably keep SQL, but gnuplot is another language I don't want to learn, and I don't want to force contributors to learn
-  - Most contributors don't know R, but it is arguably worth learning. 
+- I am still wrestling with choices on tools to use for data analysis / plotting
+- We will probably keep SQL, but gnuplot is another language I don't want to learn, and I don't want to force contributors to learn
+- Most contributors don't know R, but it is arguably worth learning. 
 
 We want to use technologies that **repay learning**
 
 I think SQL and R  fall in that category, but gnuplot probably doesn't.
-
-
 
