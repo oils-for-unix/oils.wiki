@@ -35,7 +35,7 @@ Date:   Wed Sep 24 12:14:15 2025 -0400
 - AI could be used to **iterate quickly** on code, **finding the best way** to make it easy to read for humans
   - Or it could be used to **make a mess** by generating a ton of code, in different languages
 
-### Example: R versus SQL; R versus gnuplot
+### Example: R versus SQL / R versus gnuplot
 
 - R versus SQL + gnuplot
   - I am still wrestling with this
@@ -45,4 +45,6 @@ Date:   Wed Sep 24 12:14:15 2025 -0400
 We want to use technologies that **repay learning**
 
 I think SQL and R  fall in that category, but gnuplot probably doesn't.
+
+
 
