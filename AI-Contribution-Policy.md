@@ -23,3 +23,23 @@ Date:   Wed Sep 24 12:14:15 2025 -0400
     Genreated with Claude Code!  See note at the top fo the file. 
 ```
 
+
+## Philosophy
+
+- We are trying to make code **easy to read for humans**
+  - That is one reason Oils is implemented "middle out", in Python
+  - e.g. Python is easier to read than C++, because you don't have to check for memory safety errors!  They are often invisible in the source
+- AI could be used to **iterate quickly** on code, **finding the best way** to make it easy to read for humans
+  - Or it could be used to **make a mess** by generating a ton of code, in different languages
+
+### Example: R versus SQL; R versus gnuplot
+
+- R versus SQL + gnuplot
+  - I am still wrestling with this
+  - We will probably keep SQL, but gnuplot is another language I don't want to learn, and I don't want to force contributors to learn
+  - Most contributors don't know R, but it is arguably worth learning. 
+
+We want to use technologies that **repay learning**
+
+I think SQL and R  fall in that category, but gnuplot probably doesn't.
+
