@@ -14,6 +14,8 @@ These guidelines will help me review PRs more quickly:
 
 If you only push commits, I won't look at the PR again, because I'll assume it's in progress.
 
+Also, please feel free to **ask questions** even if the PR isn't ready for review yet!  There are often many different files to modify.
+
 I aim for a **initial response in 24 hours**, so feel free to ping me after that.  (As of 2025-11, the delay has been a bit longer on occasion.  But still feel free to ping me.)
 
 ## TODO
@@ -22,6 +24,7 @@ I aim for a **initial response in 24 hours**, so feel free to ping me after that
 - Types of tests and our standards for testing
 
 Note: Send PRs from `oils-for-unix/oils` and not your own fork, so that Github Actions can get our $TOIL_KEY, and publish HTML results to https://op.oilshell.org/ 
+
 
 
 
