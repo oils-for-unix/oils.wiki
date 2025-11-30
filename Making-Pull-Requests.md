@@ -4,11 +4,13 @@ These guidelines will help me review PRs more quickly:
 
 1. Please use Github's UI to **request review** , so I know when I should look at a PR.  (This is a new thing as of 2025-11)
 2. Please write a good **commit description**:
+   - What changed? 
    - How did you test it?  Often this is via spec tests, but not always.
-   - What new tests pass?
-3. I will use Github's system to make comments.  After addressing them, please:
-   - push the commits so I can see them
-   - reply with a message, like "All done", or "I disagree because ..."
+3. Do docs need to be updated?
+   - Feel free to ask for help / tips on this.
+4. I will use Github's system to make comments.  After addressing them, please:
+   - Push the commits so I can see them
+   - Reply with a message, like "All done", or "I disagree because ..."
 
 If you only push commits, I won't look at the PR again, because I'll assume it's in progress.
 
