@@ -4,8 +4,8 @@ These guidelines will help me review PRs more quickly:
 
 1. Please use Github's UI to **request review** , so I know when I should look at a PR.  (This is a new thing as of 2025-11)
 2. Please write a good **commit description**:
-   - What changed? 
-   - How did you test it?  Often this is via spec tests, but not always.
+   - What changed?  This can be written for a **user** to read.  (TODO: we should come up with an automated release notes system)
+   - How did you **test** it?  Often this is via spec tests, but not always.
 3. Do docs need to be updated?
    - Feel free to ask for help / tips on this.
 4. I will use Github's system to make comments.  After addressing them, please:
