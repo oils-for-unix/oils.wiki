@@ -150,15 +150,10 @@ Tips for Developing
   - *Where Do I Put Spec Tests?*  If I'm going to change the behavior of the `source` builtin, I do `grep source spec/*.test.sh` and that leads to the spec test that should verify the new behavior.
 - [[Debugging Completion Scripts]] -- Use `--debug-file`!
 
-Pull Requests
+Pull Requests / Code Review
 -------------
 
-Most people use Github pull requests to send patches.  I will use Github's system to make comments.  After addressing them, please:
-
-1. push the commits so I can see them
-2. reply with a message, like "All done", or "I disagree because ..."
-
-If you only push commits, I won't look at the PR again, because I'll assume it's in progress.
+See [[Making Pull Requests]]
 
 ### I aim for 24-hour response time 
 
