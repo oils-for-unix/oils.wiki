@@ -13,6 +13,7 @@ These guidelines will help me review PRs more quickly:
 4. I will use Github's system to make comments.  After addressing them, please:
    - Push the commits so I can see them
    - Reply with a message, like "All done", or "I disagree because ..."
+   - Click on the upper right to **re-request review**, so it appears in my list of things to review
 
 If you only push commits, I won't look at the PR again, because I'll assume it's in progress.
 
