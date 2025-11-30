@@ -1,9 +1,8 @@
-Back to [[Contributing]]
+Back to [[Contributing]] / [[Dev Guide]]
 
-Most people use Github pull requests to send patches.  These guidelines will help me review PRs more quickly:
+These guidelines will help me review PRs more quickly:
 
-
-1. Please use Github's UI to **request review** , so I know when a pull request is ready to review.  (This is a new thing as of 2025-11)
+1. Please use Github's UI to **request review** , so I know when I should look at a PR.  (This is a new thing as of 2025-11)
 2. What should be in the commit description?
    a. How did you test it?  Often this is via spec tests, but not always.
    b. What new tests pass?
