@@ -9,6 +9,8 @@ I will use Github's system to make comments.  After addressing them, please:
 
 If you only push commits, I won't look at the PR again, because I'll assume it's in progress.
 
+I aim for a **initial response in 24 hours**, so feel free to ping me after that.  (As of 2025-11, the delay has been a bit longer on occasion.  But still feel free to ping me.)
+
 ## TODO
 
 1. Instructions on using the CI
@@ -20,6 +22,7 @@ If you only push commits, I won't look at the PR again, because I'll assume it's
 3. Types of tests and our standards for testing
 
 Note: Send PRs from `oils-for-unix/oils` and not your own fork, so that Github Actions can get our $TOIL_KEY, and publish HTML results to https://op.oilshell.org/ 
+
 
 
 
