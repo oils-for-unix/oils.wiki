@@ -2,7 +2,9 @@ Back to [[Contributing]] / [[Dev Guide]]
 
 These guidelines will help me review PRs more quickly:
 
-1. Please use Github's UI to **request review** , so I know when I should look at a PR.  (This is a new thing as of 2025-11)
+1. Please use Github's UI to **request review**, so I know when I should look at a PR.
+   - Add `andychu` as reviewer in the upper right.
+   - (This is a new thing as of 2025-11)
 2. Please write a good **commit description**:
    - What changed?  This can be written for a **user** to read.  (TODO: we should come up with an automated release notes system)
    - How did you **test** it?  Often this is via spec tests, but not always.
