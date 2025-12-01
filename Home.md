@@ -38,6 +38,8 @@ More:
 
 ## For Developers
 
+[[Dev Guide]] in progress
+
 - [[Contributing]] / [[Spec Tests]]
   - [[Oils Dev Cheat Sheet]] -- useful!
   - [[Oil Ninja Build]]
