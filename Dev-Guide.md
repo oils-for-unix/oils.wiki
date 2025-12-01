@@ -10,4 +10,8 @@
 
 - [--help is not a specification](https://btertoolen.eu/posts/shell_help/)
 
+- [Debugging complicated shell scripts](https://btertoolen.eu/posts/debugging/)
+
+- [Tracing shell scripts](https://btertoolen.eu/posts/tracing_shell_scripts/)
+
 TODO: Link to your posts here
