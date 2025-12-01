@@ -8,4 +8,6 @@
 
 ## Blog Posts by Contributors
 
+- [--help is not a specification](https://btertoolen.eu/posts/shell_help/)
+
 TODO: Link to your posts here
