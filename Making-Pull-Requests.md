@@ -30,5 +30,6 @@ Note: Send PRs from `oils-for-unix/oils` and not your own fork, so that Github A
 
 
 
+## Link
 
-
+- This is what I use to find pull requests to review: <https://github.com/oils-for-unix/oils/pulls?q=is%3Apr+is%3Aopen+user-review-requested%3A%40me>
