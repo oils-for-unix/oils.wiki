@@ -38,32 +38,7 @@ More:
 
 ## For Developers
 
-[[Dev Guide]] in progress
-
-- [[Contributing]] / [[Spec Tests]]
-  - [[Oils Dev Cheat Sheet]] -- useful!
-  - [[Oil Ninja Build]]
-  - [[Oil Native Quick Start]]
-  - OLD: [[Developing Oil With Nix]]
-- [[Where Contributors Have Problems]] - initially written 2022
-  - [[October 2025 Posting]]
-- Tips
-  - [[Process Tracing Tips and Tools]]
-  - [[Tips on Reducing Bugs to Small Test Cases]]
-  - [[Git Tips|GitTips]] -- Patterns for using Git on this project.
-- [[Soil]] our CI
-- Interactive Shell
-  - [[Testing the Interactive Shell]] -- a bunch of manual test cases
-  - [[Debugging Completion Scripts]] -- the useful `--debug-file` flag!
-
-### Collaborations
-
-- [[Using Zephyr ASDL]]
-- [[Implementing the Oil Expression Language]]
-- [[Fish Oil Brainstorming]]
-- [[Running ble.sh With Oil]]
-- [[Running Package Builds with OSH]]
-- [[Research Questions]]
+See the [[Dev Guide]] 
 
 ### More
 
