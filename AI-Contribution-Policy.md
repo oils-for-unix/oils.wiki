@@ -46,3 +46,11 @@ We want to use technologies that **repay learning**
 
 I think SQL and R  fall in that category, but gnuplot probably doesn't.
 
+
+
+## NLnet AI Contribution Policy
+
+- <https://nlnet.nl/foundation/policies/generativeAI/> - This is similar to our policy, but also worth reading.  All our work should follow this policy.
+
+
+
