@@ -1,10 +1,17 @@
+If you want to fix or enhance Oils, this is where to start!
+
 ## Table of Contents
 
-- [[Contributing]]
+- [[Contributing]] - setting up your dev environment
   - [[Making Pull Requests]]
-  - [[AI Contribution Policy]]
+  - [[Spec Tests]] are essential for design and implementation
+- [[Oils Dev Cheat Sheet]] - a concise list of commands you may want to run
 - [[Fourth Grant Goals and Guidelines]]
-- [[Oils Dev Cheat Sheet]]
+- Tips
+  - [[Process Tracing Tips and Tools]]
+  - [[Tips on Reducing Bugs to Small Test Cases]]
+  - [[Git Tips|GitTips]] -- Patterns for using Git on this project.
+- [[AI Contribution Policy]]
 
 ## Blog Posts by Contributors
 
@@ -17,18 +24,13 @@ TODO: Link to your posts here
 
 ## To Sort Through
 
+Some of these pages may be old:
 
-- [[Contributing]] / [[Spec Tests]]
-  - [[Oils Dev Cheat Sheet]] -- useful!
-  - [[Oil Ninja Build]]
-  - [[Oil Native Quick Start]]
-  - OLD: [[Developing Oil With Nix]]
+- [[Oil Ninja Build]]
+- [[Oil Native Quick Start]]
+- OLD: [[Developing Oil With Nix]]
 - [[Where Contributors Have Problems]] - initially written 2022
-  - [[October 2025 Posting]]
-- Tips
-  - [[Process Tracing Tips and Tools]]
-  - [[Tips on Reducing Bugs to Small Test Cases]]
-  - [[Git Tips|GitTips]] -- Patterns for using Git on this project.
+  - [[October 2025 Posting]] / [[October 2025 Reply]]
 - [[Soil]] our CI
 - Interactive Shell
   - [[Testing the Interactive Shell]] -- a bunch of manual test cases
