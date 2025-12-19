@@ -28,6 +28,7 @@ regtest/aports-setup.sh  remove-all  # start from scratch
 ### Having trouble?
 
 - To start **even more** from scratch, fully remove `_chroot` (`rm -r _chroot/`) and don't use sudo when running the above commands.
+- If you restart your device, you'll lose the mounts & have `remove-all` and `prepare-all` again.
 
 ## Command to Reproduce an Individual Package Failure
 
