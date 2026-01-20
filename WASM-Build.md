@@ -27,3 +27,23 @@ There's still some work to do to run the `html` file (e.g. passing the proper ar
 ## WASIX
 
 I still haven't managed to get it to build with `wasixcc`, it fails on the link stage. :(
+
+# With emulation
+
+Using [copy/v86](https://github.com/copy/v86#) works, despite being rather slow to start;
+- clone the repo and go to `REPO/tools/docker/alpine`
+- Edit the `Dockerfile` and add:
+    - before the very first `RUN` command: `RUN echo https://dl-cdn.alpinelinux.org/alpine/edge/testing >> /etc/apk/repositories`
+    - add `oils-for-unix` to the list of packages to be installed (I had to add `mkinitfs` to the install list as well)
+- Run `./build.sh`
+    - this requires the pip package `zstandard`
+- Afterwards, the directory `REPO/build/` should exist with the relevant packages
+- in the root of the repository, run `make run`, then open the following URL: http://localhost:8000/examples/alpine.html
+- After the boot finishes; it's possible to run `ysh`, see screenshot below.
+
+TODOs:
+- Manually link osh to `/bin/sh` (`mkinitfs` depends on `busybox-binsh`, thus it's not possible to install `oils-for-unix-binsh`)
+- Add osh or ysh to the cmdline so that it doesn't have to do a full RC-linux boot
+
+<img width="1028" height="823" alt="image" src="https://github.com/user-attachments/assets/d8f19709-c378-4457-9b9e-3132b0403047" />
+
