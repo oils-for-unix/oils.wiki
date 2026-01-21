@@ -30,7 +30,7 @@ I still haven't managed to get it to build with `wasixcc`, it fails on the link 
 
 # With emulation
 
-Using [copy/v86](https://github.com/copy/v86#) works, despite being rather slow to start;
+Using [copy/v86](https://github.com/copy/v86#) works, despite being rather slow to start; See the [Demo](https://melkor333.github.io/oils-in-the-browser) or follow these instructions;
 - clone the repo and go to `REPO/tools/docker/alpine`
 - Edit the `Dockerfile` and add:
     - before the very first `RUN` command: `RUN echo https://dl-cdn.alpinelinux.org/alpine/edge/testing >> /etc/apk/repositories`
