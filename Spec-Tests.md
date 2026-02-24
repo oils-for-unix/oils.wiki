@@ -112,6 +112,17 @@ echo -e '1\t2'
 ## stdout-json: "1\t2\n"
 ```
 
+#### Test Metadata
+
+Each spec test can include some metadata at the top. This is used to allow a number of failures under `OSH`/`YSH` and run the tests with other shells (preferred when adding features to be compatible with Bash, Dash, etc.).
+
+By default, `compare_shells` is an empty list and `oils_failures_allowed` is `0`. `compare_shells` can contain any subset of `ash bash bash-4.4 dash mksh zsh zsh-5.9 yash`.
+
+```
+## compare_shells: bash dash mksh zsh
+## oils_failures_allowed: 0
+```
+
 ### Creating Temporary Files
 
 The current directory in the spec tests is created for each pair of test and shell. For example, when the third test in `builtin-cd` is run by `osh`, it's current directory will be `_tmp/spec-tmp/builtin-cd.test.sh/02-osh`.
