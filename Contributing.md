@@ -145,7 +145,7 @@ Tips for Developing
 - Make sure to `build/dev.sh minimal` (or `all`) after you `git pull` !  The Python extension modules (`.so` files) that OSH uses may be out of date, and they have to match the Python code.
 - Use `build/clean.sh` to start over.
   - It deletes all the temp files created by the tools, in underscore dirs like `_build` and `_tmp`.
-  - See [[Oil Dev Cheat Sheet]]
+  - See [[Oils Dev Cheat Sheet]]
 - [[Spec Tests]] are very important!  Make sure you know how to run them quickly and maintain a fast, iterative development style.
   - *Where Do I Put Spec Tests?*  If I'm going to change the behavior of the `source` builtin, I do `grep source spec/*.test.sh` and that leads to the spec test that should verify the new behavior.
 - [[Debugging Completion Scripts]] -- Use `--debug-file`!
