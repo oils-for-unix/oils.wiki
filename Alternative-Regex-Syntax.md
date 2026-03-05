@@ -10,7 +10,7 @@ Related: [[Alternative Shells]]
 
 Little languages with their own syntax that compile to common regular expressions like POSIX or PCRE.
 
-- [Oil's Egg Expressions](https://www.oilshell.org/release/latest/doc/eggex.html)
+- [Oil's Egg Expressions](https://oils.pub/release/latest/doc/eggex.html)
   - Translates to POSIX ERE for use with grep, awk, sed
   - Literal strings are quoted; operators are unquoted / unescaped
   - Reuse and composition of of patterns
@@ -69,5 +69,3 @@ Parser Combinators
 ## Links
 
 - <https://wiki.c2.com/?AlternativesToRegularExpressions> (as of 2022, last edited in 2014)
-
-

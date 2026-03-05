@@ -46,7 +46,7 @@ When I need to find something, I simply use grep commands like this:
 
 The shell workflow is also test-driven.  Interpreters and compilers are very intricate, so it's useful to isolate a specific piece of code with a failing test (often [[Spec Tests]]), and then make it go green.  
 
-Then make sure that nothing regressed in [[Soil]], our CI system.  These tests run on every commit, and they're published with every release on [the quality.html page](https://www.oilshell.org/release/latest/quality.html).
+Then make sure that nothing regressed in [[Soil]], our CI system.  These tests run on every commit, and they're published with every release on [the quality.html page](https://oils.pub/release/latest/quality.html).
 
 I find that this type of workflow makes collaboration easier, and progress very objective.  However, I've noticed that not every contributor is comfortable with it.
 
@@ -169,5 +169,3 @@ But they also remarked that these scripts **do a lot**, often things that aren't
 I keep track of the places where people have problems: [#oil-dev > Dev Friction / Smells](https://oilshell.zulipchat.com/#narrow/stream/121539-oil-dev/topic/Dev.20Friction.20.2F.20Smells)
 
 And I summarized a few issues here: [[Recent Dev Friction]]
-
-

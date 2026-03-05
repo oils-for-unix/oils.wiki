@@ -122,7 +122,7 @@ And tips on running more tests and benchmarks.
 
 There are many other test suites which are reported on:
 
-1. The [/release/$VERSION/quality.html](https://www.oilshell.org/release/0.10.0/quality.html) page on every release
+1. The [/release/$VERSION/quality.html](https://oils.pub/release/latest/quality.html) page on every release
 2. The "Soil" continuous build at <http://travis-ci.oilshell.org/github-jobs/>
 
 For example, you can run
@@ -184,13 +184,10 @@ Code Overviews
 --------------
 
 - See [README.md](https://github.com/oilshell/oil/blob/master/README.md) and [Repo Overview](https://github.com/oils-for-unix/oils/blob/master/doc/repo-overview.md)
-- <https://www.oilshell.org/release/latest/pub/metrics.wwz/line-counts/overview.html>
-- <https://www.oilshell.org/release/latest/pub/metrics.wwz/line-counts/for-translation.html>
+- <https://oils.pub/release/latest/pub/metrics.wwz/line-counts/overview.html>
+- <https://oils.pub/release/latest/pub/metrics.wwz/line-counts/for-translation.html>
 
 Links
 -----
 
 - [[Python App Bundle]] -- the old "OVM" build
-
-
-

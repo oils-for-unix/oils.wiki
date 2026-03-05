@@ -8,16 +8,16 @@ Oil will parse text so you don't have to!
   * And [[Unix Tools]]
 * [[Oil and the R Language]]
 * Other Oil Use Cases:
-  * [release.sh](https://github.com/oilshell/oil/blob/master/devtools/release.sh#L649) generates [releases.html](http://www.oilshell.org/releases.html)
-  * [benchmarks/*.{sh,R}](https://github.com/oilshell/oil/tree/master/benchmarks) generates [osh-parser report](http://www.oilshell.org/release/0.6.pre18/benchmarks.wwz/osh-parser/), etc.
+  * [release.sh](https://github.com/oilshell/oil/blob/master/devtools/release.sh#L649) generates [releases.html](http://oils.pub/releases.html)
+  * [benchmarks/*.{sh,R}](https://github.com/oilshell/oil/tree/master/benchmarks) generates [osh-parser report](http://oils.pub/release/0.6.pre18/benchmarks.wwz/osh-parser/), etc.
 * [lobste.rs comment on Oil philosophy for structured data](https://lobste.rs/s/k10sfa/why_did_i_write_my_programming_projects#c_fjorni) (2019)
 * [Hacker News comment on the philosophy for structured data](https://news.ycombinator.com/item?id=24083931) (September 2020)
 * [Oil's Table Type vs. Relations](https://lobste.rs/s/j6j1ej/relations_as_first_class_citizen#c_zcaddi) (lobste.rs, July 2021)
 
 ### Design Docs
 
-- [QSN: A Familiar String Interchange Format](https://www.oilshell.org/release/latest/doc/qsn.html) -- spec done, encoder done, still need decoder
-- [QTT](https://www.oilshell.org/release/latest/doc/qtt.html) -- An extension to TSV that builds on top of QSN.
+- [QSN: A Familiar String Interchange Format](https://oils.pub/release/latest/doc/qsn.html) -- spec done, encoder done, still need decoder
+- [QTT](https://oils.pub/release/latest/doc/qtt.html) -- An extension to TSV that builds on top of QSN.
   - older: [[TSV2 Proposal]] 
 - [[each Keyword in Oil]] -- augments xargs, uses TSV2
 - [[Explicit Framing Protocol Proposal]]
@@ -76,4 +76,3 @@ $ mlr --icsv --opprint --barred \
 ```
 
 It has a nice expression language.  You compute new columns as a function of older ones, then drop them.
-

@@ -5,7 +5,7 @@
 
 
 
-Related: [Known Differences Between OSH and Other Shells](https://www.oilshell.org/release/latest/doc/known-differences.html)
+Related: [Known Differences Between OSH and Other Shells](https://oils.pub/release/latest/doc/known-differences.html)
 
 ### Common issues
 
@@ -29,4 +29,3 @@ TODO: Document these further.
 
 - [[Gradually Upgrading Shell to YSH]]
 - [[Migration Guide]]
-

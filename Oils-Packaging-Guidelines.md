@@ -1,6 +1,6 @@
 ## Tips and Naming
 
-* The latest release is at: <https://www.oilshell.org/release/latest/>
+* The latest release is at: <https://oils.pub/release/latest/>
 * Please call the package `oils-for-unix`
   * There is no more "oil".  The project is called **Oils**, or "Oils for Unix"
   * [Reasons for the Big Renaming to Oils, OSH, and YSH](https://www.oilshell.org/blog/2023/03/rename.html) (March 2023)
@@ -28,4 +28,3 @@ Some people were using the old `oil` tarball, which is obsolete (as of 2024)
 
 - [[Oils Deployments]]
 - [[Oils Packaging Tips]] - Add tips here!
-

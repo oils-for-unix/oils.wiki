@@ -1,4 +1,4 @@
-Oil: <http://www.oilshell.org/release/latest/doc/command-vs-expression-mode.html>
+Oil: <http://oils.pub/release/latest/doc/command-vs-expression-mode.html>
 
 elvish: Prefix syntax for arithmetic.  So there's only one mode?  Code can get lispy because () is command substitution.
 
@@ -34,4 +34,3 @@ The shell language for single commands is almost identical, but the rest is homo
 [[Neugram Shell|https://github.com/neugram/ng/blob/master/docs/shell.md]] (Go-based, implemented in Go)
 
 *A $$ ... $$ expression in Neugram is a sequence of shell commands. If used as a top-level statement in the interpreter, commands are executed as they are parsed. Otherwise, shell commands are executed when the $$-expression is evaluated according to standard Neugram rules.*
-

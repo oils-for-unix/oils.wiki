@@ -21,7 +21,7 @@ This doesn't imply anything about what solution you should use!
 
 Oils is on the right of that spectrum: [Hay Ain't YAML - Custom Languages for Unix Systems][hay-doc].  It's the only config language embedded in a shell!  It uses a staged evaluation model.
 
-[hay-doc]: https://www.oilshell.org/release/latest/doc/hay.html
+[hay-doc]: https://oils.pub/release/latest/doc/hay.html
 
 
 This page is **editable**, so feel free to add links below.  And feel free to add notable usages, especially under *Who Uses it?*
@@ -146,5 +146,3 @@ Proprietary / non-open-source: Google's BCL
   * [[Alternative Regex Syntax]]
 * Notes on Oil: [[Config Dialect]] / [[Hay]]
 * [lobste.rs thread on Hay, with more comparisons](https://lobste.rs/s/phqsxk/hay_ain_t_yaml_custom_languages_for_unix)
-
-
