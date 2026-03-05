@@ -2,7 +2,7 @@ Here is a short guide:
 
 - `bin/osh` runs the [OSH language](https://www.oilshell.org/cross-ref.html#osh-language), which is extremely **compatible** with POSIX shell and bash.  It's designed to run existing scripts.
 - `bin/oil` runs the [Oil language](https://www.oilshell.org/cross-ref.html#oil-language), a **new** shell language that's designed to be familiar to Python and JavaScript users.  You can **gracefully upgrade** your shell scripts to it, or write brand new scripts in it.
-  - See [A Tour of the Oil Language](https://www.oilshell.org/release/latest/doc/oil-language-tour.html)
+  - See [A Tour of the Oil Language](https://oils.pub/release/latest/doc/oil-language-tour.html)
 
 But they actually run in the same binary and use the same parser and interpreter!  `bin/osh` and `bin/oil` are **symlinks** (or one line "forwarding" scripts).
 
@@ -28,7 +28,7 @@ For examples of the syntax, see [The Simplest Explanation of Oil](https://www.oi
 
 
 - Blog: [What Options Should I Use For a New Script?](https://www.oilshell.org/blog/2021/12/backlog-language.html#what-shell-options-should-i-use-for-a-new-script)
-- Docs: [Global Shell Options](https://www.oilshell.org/release/latest/doc/options.html)
+- Docs: [Global Shell Options](https://oils.pub/release/latest/doc/options.html)
 
 
 
@@ -97,5 +97,3 @@ shopt -s xtrace_rich
 ## Related
 
 [[Gradually Upgrading Shell to Oil]]
-
-

@@ -4,7 +4,7 @@ Related: [[Oil Language Docs]]
 
 * Everything is plain Markdown files git!  woohoo!
   * Github renders them nicely, e.g. <https://github.com/oilshell/oil/blob/master/doc/eggex.md>
-  * But we also have our own renderings on the site: <http://www.oilshell.org/release/latest/doc/eggex.html>
+  * But we also have our own renderings on the site: <http://oils.pub/release/latest/doc/eggex.html>
 * I open sourced all of the doc toolchain in `doctools/`
 * Lots of tasks left!
   * help builtin
@@ -44,11 +44,9 @@ TODO:
 ### Related
 
 - I use `build/doc.sh update-src-versions` on every release
-- The top of `devtools/release.sh` shows the release process.  A version of [this tree of HTML](http://www.oilshell.org/release/0.6.pre22/) is built every time.
+- The top of `devtools/release.sh` shows the release process.  A version of [this tree of HTML](http://oils.pub/release/0.6.pre22/) is built every time.
 
 
 ### Philosophy
 
 - ... Have a single point of truth, but don't go overboard.  i.e. I think the Python project believes in "separately-written docs"?
-
-

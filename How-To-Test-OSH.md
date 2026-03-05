@@ -8,7 +8,7 @@ Related: [[What Is Expected to Run Under OSH]]
 
 ## Installing
 
-- For the C++ version (`oils-for-unix`), run `./configure`, `_build/oils.sh`, `sudo ./install`.  See [INSTALL.txt](https://www.oilshell.org/release/latest/doc/INSTALL.html) in the tarball.
+- For the C++ version (`oils-for-unix`), run `./configure`, `_build/oils.sh`, `sudo ./install`.  See [INSTALL.txt](https://oils.pub/release/latest/doc/INSTALL.html) in the tarball.
 
 
 ## Notes
@@ -43,7 +43,7 @@ Related: [[What Is Expected to Run Under OSH]]
   - e.g. `spec/nix-idioms.test.sh`, `spec/ble-idioms.test.sh`
 - Improve error messages
   - Add a number like `OILS-ERR-300`
-  - Then write **hints** and **actions** associated with the error in [Oils Error Catalog, With Hints](https://www.oilshell.org/release/latest/doc/error-catalog.html)
+  - Then write **hints** and **actions** associated with the error in [Oils Error Catalog, With Hints](https://oils.pub/release/latest/doc/error-catalog.html)
 
 
 

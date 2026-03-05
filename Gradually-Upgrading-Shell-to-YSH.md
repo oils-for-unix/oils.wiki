@@ -39,7 +39,7 @@ Oils is currently able to run the git test framework, and it may run others.  TO
 
 This breaks a few things, but opens up more features.
 
-See [Shell Language Deprecations](http://www.oilshell.org/release/latest/doc/deprecations.html)
+See [Shell Language Deprecations](http://oils.pub/release/latest/doc/deprecations.html)
 
 The most common one is probably subshell:
 
@@ -69,7 +69,7 @@ You don't have to remember how to type `[ "$x" -gt 0 ]` or `[[ $x -gt 0 ]]` or `
 
 Other changes:
 
-- One of the biggest changes is [Simple Word Evaluation](http://www.oilshell.org/release/latest/doc/simple-word-eval.html).  This means you can now write `cp --verbose $src $dest` without the quotes.
+- One of the biggest changes is [Simple Word Evaluation](http://oils.pub/release/latest/doc/simple-word-eval.html).  This means you can now write `cp --verbose $src $dest` without the quotes.
   - You can also splice an array with `cp --verbose @list_of_files $dest`.  This doesn't mangle your filenames!
 - If you had something like `echo @mylabel` in your shell script, you should change it to `echo '@mylabel'`  (with quotes) to avoid invoking splicing.  The `@` is only special at the beginning of a word.
 
@@ -84,8 +84,6 @@ This breaks more things, and is still subject to change.  That said, I encourage
 
 - [[OSH versus Oil]]
 - More motivation for upgrading: [Why Use Oils?](https://www.oilshell.org/why.html)
-- [Oils Language Idioms](http://www.oilshell.org/release/latest/doc/idioms.html): nicer ways to write code
+- [Oils Language Idioms](http://oils.pub/release/latest/doc/idioms.html): nicer ways to write code
 - [[What Is Expected To Run Under OSH]]
 - Older: [[Migration Guide]] (Is there anything on this page we should rescue?  Probably `strict:all`)
-
-

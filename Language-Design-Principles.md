@@ -37,12 +37,12 @@ YSH is less constrained by compatibility, although there is still some considera
 - It should be a **smooth upgrade** from OSH.  Avoid "wild" breakage.
   - We keep all the good concepts and throw out some bad ones.
 - It should be **explainable** as clean slate language!  This principle is heavily in conflict with the first, but there were surprisingly  few compromises necessary!
-  * See [A Tour of the YSH](https://www.oilshell.org/release/latest/doc/ysh-tour.html)
+  * See [A Tour of the YSH](https://oils.pub/release/latest/doc/ysh-tour.html)
 - **Avoid inventing syntax that doesn't exist in any other language**.  Most of YSH should look familiar to programmers and shell users.
   - `@` has precedent in Perl, PowerShell, etc.
   - the expression syntax comes from Python, JavaScript, etc.
   - However, a corollary of the principle above is:  If YSH has completely new semantics, then inventing a new syntax is justified.
-  - See [YSH Language Influences](https://www.oilshell.org/release/latest/doc/language-influences.html)
+  - See [YSH Language Influences](https://oils.pub/release/latest/doc/language-influences.html)
 - YSH should be **familiar to Python and JavaScript users**.  Common features like assignment should behave similarly.
 - Conversely, if our syntax looks like JavaScript or Python, it should **behave** like JavaScript or Python, unless we're fixing a wart.
   - e.g. See `#language-design > Things Oils Shipped Without`
@@ -119,4 +119,3 @@ Blog: [HOW OSH Is Designed / Why OSH Isn't Bash](http://www.oilshell.org/blog/20
 
 - Avoid [[Shell WTFs]]
 - [[Feature Detection is Better Than Version Detection]]
-

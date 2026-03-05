@@ -16,8 +16,8 @@ Oil will parse text so you don't have to!
 
 ### Design Docs
 
-- [QSN: A Familiar String Interchange Format](https://www.oilshell.org/release/latest/doc/qsn.html) -- spec done, encoder done, still need decoder
-- [QTT](https://www.oilshell.org/release/latest/doc/qtt.html) -- An extension to TSV that builds on top of QSN.
+- [QSN: A Familiar String Interchange Format](https://oils.pub/release/latest/doc/qsn.html) -- spec done, encoder done, still need decoder
+- [QTT](https://oils.pub/release/latest/doc/qtt.html) -- An extension to TSV that builds on top of QSN.
   - older: [[TSV2 Proposal]] 
 - [[each Keyword in Oil]] -- augments xargs, uses TSV2
 - [[Explicit Framing Protocol Proposal]]
@@ -76,4 +76,3 @@ $ mlr --icsv --opprint --barred \
 ```
 
 It has a nice expression language.  You compute new columns as a function of older ones, then drop them.
-
