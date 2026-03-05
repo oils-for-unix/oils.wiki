@@ -4,7 +4,7 @@ How exactly does that work?  This page will give you an idea.  Written in respon
 
 ## Step 1: Run `osh myscript.sh`
 
-Most shell scripts should run as is.  The biggest difference may be better error messages when the script fails.  (If you want gory details, see the [Known Differences doc](https://www.oilshell.org/release/latest/doc/known-differences.html), but again these differences are small and rare.)
+Most shell scripts should run as is.  The biggest difference may be better error messages when the script fails.  (If you want gory details, see the [Known Differences doc](https://oils.pub/release/latest/doc/known-differences.html), but again these differences are small and rare.)
 
 Optional: change the shebang line to something like `#!/usr/local/bin/osh`.
 
