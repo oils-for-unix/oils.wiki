@@ -17,14 +17,9 @@ If you want to fix or enhance Oils, this is where to start!
 
 ## Blog Posts by Contributors
 
-- Bram
-  - [--help is not a specification](https://btertoolen.eu/posts/shell_help/)
-  - [Debugging complicated shell scripts](https://btertoolen.eu/posts/debugging/)
-  - [Tracing shell scripts](https://btertoolen.eu/posts/tracing_shell_scripts/)
-- Aidan
-  - [ASDL for Oils for UNIX Contributors, Algebraic Datatypes in Python (and C++)](https://aolsen.ca/writings/asdl-in-oils-for-unix)
+- [Eight Blog Posts by Contributors](https://oils.pub/blog/2026/03/writing.html)
+- [Four More Blog Posts from Contributors](https://oils.pub/blog/2026/03/writing2.html)
 
-TODO: Link to your posts here
 
 ## To Sort Through
 
