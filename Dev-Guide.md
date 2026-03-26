@@ -1,6 +1,6 @@
 If you want to fix or enhance Oils, this is where to start!
 
-> **Note**: This wiki is also available in HTML at [pages.oils.pub/wiki](https://pages.oils.pub/wiki/Dev-Guide.html).
+> **Note**: This wiki is also available in HTML at [pages.oils.pub/wiki/Dev-Guide.html](https://pages.oils.pub/wiki/Dev-Guide.html).
 
 ## Table of Contents
 
