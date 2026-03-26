@@ -29,7 +29,11 @@ I aim for a **initial response in 24 hours**, so feel free to ping me after that
 
 Note: Send PRs from `oils-for-unix/oils` and not your own fork, so that Github Actions can get our $TOIL_KEY, and publish HTML results to https://op.oilshell.org/ 
 
+## Squashing
 
+If there is messy intermediate work, please squash commits.  But don't squash too much either!
+
+* Related: http://eli.thegreenplace.net/2014/02/19/squashing-github-pull-requests-into-a-single-commit
 
 ## Link
 
