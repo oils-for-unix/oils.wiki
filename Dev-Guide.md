@@ -12,7 +12,7 @@ If you want to fix or enhance Oils, this is where to start!
 - Tips
   - [[Process Tracing Tips and Tools]]
   - [[Tips on Reducing Bugs to Small Test Cases]]
-  - [[Git Tips|GitTips]] -- Patterns for using Git on this project.
+  - [[GitTips]] -- Patterns for using Git on this project.
 - [[AI Contribution Policy]]
 
 ## Blog Posts by Contributors
