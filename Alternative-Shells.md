@@ -85,6 +85,10 @@ used to customize commands. Scripting is done in Python, by importing a module c
 
 [[Hilbish|https://rosettea.github.io/Hilbish/]] ([Github](https://github.com/Rosettea/Hilbish)) -- Interactive shell that is configured and scripted in the Lua programming language.
 
+[schemesh](https://github.com/cosmos72/schemesh) -- Interactive shell that mixes shell syntax with Scheme (provided through [Chez Scheme](https://github.com/cisco/chezscheme), which must be installed). Supports job control, interactive line editing, autocompletion, history, and the familiar Unix shell syntax with a few differences in detail. Also supports structured pipelines inspired by nushell, but with shell and Scheme semantics.
+
+[scsh](http://scsh.net/) -- For scripting only: incorporates shell pipelines into the Scheme48 implementation. Also provides many Posix system calls and a macro that works like the awk language, but with Scheme syntax.
+
 ## Translators / Transpilers
 
 [[Batsh|https://github.com/BYVoid/Batsh]] -- *A language that compiles to Bash and Windows Batch*.  Written in OCaml.  Not that active.  Looks a bit like JavaScript, i.e. not a shell-like syntax.
