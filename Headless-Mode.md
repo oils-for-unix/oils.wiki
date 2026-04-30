@@ -45,5 +45,7 @@ This is a non-FANOS interface:
 - web_shell prototype: https://github.com/subhav/web_shell/blob/master/command_server.sh
   - descriptor passing would be nice.  Uses LD_PRELOAD to trick bash into thinking it's running
     from a terminal.
+- Comment linking to this page: https://lobste.rs/s/ntruuu/lobsters_interview_with_matklad#c_aa9nue
+
 
 
