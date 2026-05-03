@@ -97,7 +97,7 @@ used to customize commands. Scripting is done in Python, by importing a module c
 
 [powscript](https://github.com/coderofsalvation/powscript) -- *transpiler written in bash: painless shellscript, indentbased, coffee for the shell*.  Big bash codebase!
 
-[Amber](https://amber-lang.com/) -- *A language compiled to Bash. A modern, type-safe programming language that catches bugs and errors at compile time.
+[Amber](https://amber-lang.com/) -- *A language compiled to Bash. A modern, type-safe programming language that catches bugs and errors at compile time.*
 
 ## Active / New POSIX Shells
 
