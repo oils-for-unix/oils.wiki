@@ -31,7 +31,10 @@ object code; and (3) better, faster support for breakpoints, “step over” and
 * bashdb
 * vscode extension, etc.
 * [tbd](https://github.com/kjkuan/tbd) -- The Tmux Bash Debugger. A much simpler and leaner (compared to `bashdb`) debugger for Bash.
+* [bbdb](https://github.com/bearstech/bbdb) - *bbdb uses Bash's internal debugging mechanism to provide a kind of debugger which will help you to trace and understand the execution of Bash scripts, even large and multi-files ones.*
+
 
 ### CPython
 
 * [Debugging in Python 3.6: Better, Faster, Stronger](https://www.youtube.com/watch?v=sAvOZlbh9mQ) -- EuroPython video.  Using the frame evaluation API.
+
