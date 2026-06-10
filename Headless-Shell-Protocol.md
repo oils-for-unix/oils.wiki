@@ -27,6 +27,20 @@ Vibe-coded with Claude:
 - [#shell-gui > RPC mechanism for completion, history, and more](https://oilshell.zulipchat.com/#narrow/channel/266977-shell-gui/topic/RPC.20mechanism.20for.20completion.2C.20history.2C.20and.20more/with/518883654)
 - [#shell-gui > HSP - REPLs within REPLs](https://oilshell.zulipchat.com/#narrow/channel/266977-shell-gui/topic/HSP.20-.20REPLs.20within.20REPLs/with/520231866)
 
+### Requirements / scoping
+
+**WIP**
+
+- Eval a command
+- clear separate stdin/stdout/stderr & per command
+- multiplexing/concurrent processes/async?
+- send signal to the command/current external process (ctrl+c)
+- remote (e.g. via SSH/Socket/...)
+- implementable in plain bash?
+- support PTY features (line modes, WINCH, tput, etc.)
+- additional enhancements? (e.g. "upgrade path from PTY?")
+- Don't break any escape sequences
+
 ## Case Studies
 
 ### Warp
