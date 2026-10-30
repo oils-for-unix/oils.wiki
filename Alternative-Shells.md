@@ -103,6 +103,8 @@ used to customize commands. Scripting is done in Python, by importing a module c
 
 [Brush](https://github.com/reubeno/brush) -- *(Bo(u)rn(e) RUsty SHell) is a POSIX- and bash-compatible shell, implemented in Rust* ([HN comments](https://news.ycombinator.com/item?id=43908368))
 
+[cash](https://github.com/tomcoolpxl/cash) -- *A bash-language shell whose execution model is Win32, hosted in Windows Terminal.  No POSIX emulation layer, no VM, no msys-2.0.dll underneath.*  Bash 5.3 compatible: about 900 scripts from 50 projects give the same output as Git Bash 5.3.  Written in Rust, absorbed from Brush and modified; carries the Unix userland (coreutils, sed, awk, grep, find, tar, zip, 7z, rar, lsof, ss, top) built in, so a bare Windows machine gets a complete Bash.
+
 [Gash](https://savannah.nongnu.org/projects/gash) -- Part of the Guix project.  *Gash is a POSIX-compatible shell written in Guile Scheme.  It provides both the shell interface, as well as a Guile library for parsing shell scripts. Gash is designed to bootstrap Bash as part of the Guix bootstrap process.  We are planning to develop Gash into a general-purpose shell and tool for building interfaces between Scheme and the shell.*
 
 [mrsh](https://mrsh.sh/) --  *A minimal POSIX shell*, which is structured as a library and a `/bin/sh` that consumes it.  Written in C99.
